@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect x="0" y="20" width="512" height="492" rx="112" fill="#46a302"/>
+  <rect x="0" y="0" width="512" height="472" rx="112" fill="#58cc02"/>
+  <text x="256" y="275" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-weight="800" font-size="210" fill="#ffffff">LQ</text>
+  <text x="256" y="395" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-weight="800" font-size="72" fill="#e9fbd8">2026</text>
+</svg>

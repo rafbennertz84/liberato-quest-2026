@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#58cc02">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <script>
+    try {
+      const savedTheme = localStorage.getItem("liberato_color_scheme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = savedTheme;
+      }
+    } catch (_) {}
+  </script>
+  <title>Liberato Quest 2026 — Treino Adaptativo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">LQ</span>
+        <div>
+          <h1 class="brand-title">Liberato Quest 2026</h1>
+          <p class="brand-sub">Professor de Sociologia • Legalle Concursos</p>
+        </div>
+      </div>
+
+      <nav class="hud" aria-label="Status do jogador">
+        <div class="hud-pill" title="Ofensiva diária">
+          <span aria-hidden="true">🔥</span>
+          <span id="hud-streak">0</span>
+          <span class="hud-label">dias</span>
+        </div>
+        <div class="hud-pill" title="Experiência total">
+          <span aria-hidden="true">⚡</span>
+          <span id="hud-xp">0</span>
+          <span class="hud-label">XP</span>
+        </div>
+        <div class="hud-pill" title="Nível atual">
+          <span aria-hidden="true">🏆</span>
+          <span>Nv. <strong id="hud-level">1</strong></span>
+        </div>
+        <div class="hud-pill" title="Precisão geral">
+          <span aria-hidden="true">🎯</span>
+          <span id="hud-accuracy">0%</span>
+        </div>
+        <button id="btn-open-settings" class="btn-icon" type="button" aria-label="Configurações e Progresso" title="Configurações e Progresso">
+          ⚙️
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- TELA INICIAL: MAPA DE TRILHAS -->
+    <section id="view-home" class="view active" aria-labelledby="home-heading">
+      <div class="hero-card">
+        <div>
+          <span class="tag-pill">Modo Duolingo Adaptativo</span>
+          <h2 id="home-heading">Rumo ao Gabarito na Liberato</h2>
+          <p>
+            O algoritmo ajusta a dificuldade em tempo real: acertos seguidos sobem o nível; erros reduzem o ritmo, mostram a explicação sem jargão e agendam revisão automática.
+          </p>
+        </div>
+        <button id="btn-start-adaptive" class="btn-primary btn-lg" type="button">
+          Iniciar Lição Adaptativa (10 questões)
+        </button>
+      </div>
+
+      <div class="modes-grid">
+        <article class="mode-card">
+          <div class="mode-head">
+            <span class="mode-icon" aria-hidden="true">📘</span>
+            <span class="mode-badge">100 questões</span>
+          </div>
+          <h3>Foco em Português</h3>
+          <p>Superar a maior barreira da prova: interpretação, crase, concordância, vírgula e conjunções sem jargão.</p>
+          <button class="btn-secondary" type="button" data-mode="portugues">Treinar Português</button>
+        </article>
+
+        <article class="mode-card">
+          <div class="mode-head">
+            <span class="mode-icon" aria-hidden="true">🎓</span>
+            <span class="mode-badge">240 questões • 77,8%</span>
+          </div>
+          <h3>Foco em Específicas</h3>
+          <p>240 questões nos 10 eixos do edital: Didática, Clássicos, Bourdieu, Frankfurt, Trabalho e Sociologia no Brasil.</p>
+          <button class="btn-secondary" type="button" data-mode="especificas">Treinar Específicas</button>
+        </article>
+
+        <article class="mode-card">
+          <div class="mode-head">
+            <span class="mode-icon" aria-hidden="true">⚖️</span>
+            <span class="mode-badge">150 questões • 11,1%</span>
+          </div>
+          <h3>Foco em Legislação</h3>
+          <p>Todas as 13 normas do edital: Liberato, CF/88, CLT, LDB, PNEPT 2025, BNCC, LGPD, LBI, ECA e Igualdade Racial.</p>
+          <button class="btn-secondary" type="button" data-mode="legislacao">Treinar Legislação</button>
+        </article>
+
+        <article class="mode-card">
+          <div class="mode-head">
+            <span class="mode-icon" aria-hidden="true">🔁</span>
+            <span id="review-count-badge" class="mode-badge">0 pendentes</span>
+          </div>
+          <h3>Revisão de Erros</h3>
+          <p>Refaça apenas as questões que você errou até acertá-las duas vezes e zerar suas pendências.</p>
+          <button id="btn-start-review" class="btn-secondary" type="button" data-mode="review">Revisar Erros</button>
+        </article>
+
+        <article class="mode-card">
+          <div class="mode-head">
+            <span class="mode-icon" aria-hidden="true">⏱️</span>
+            <span class="mode-badge">30 questões</span>
+          </div>
+          <h3>Simulado Legalle</h3>
+          <p>Simulado proporcional ao edital (5 Português + 5 Legislação + 20 Específicas), cronometrado e sem limite de vidas.</p>
+          <button class="btn-secondary" type="button" data-mode="simulado">Iniciar Simulado</button>
+        </article>
+      </div>
+
+      <section class="mastery-panel" aria-labelledby="mastery-heading">
+        <div class="panel-header">
+          <h2 id="mastery-heading">Domínio por Módulo (Rumo ao Gabarito)</h2>
+          <span id="mastery-overall-text" class="muted">0 de 490 dominadas</span>
+        </div>
+        <div id="mastery-list" class="mastery-list"></div>
+      </section>
+    </section>
+
+    <!-- TELA DE JOGO (LIÇÃO) -->
+    <section id="view-lesson" class="view" aria-label="Área da lição" hidden>
+      <div class="lesson-topbar">
+        <button id="btn-quit-lesson" class="btn-ghost" type="button" aria-label="Sair da lição">✕ Sair</button>
+        <div class="progress-wrap" aria-label="Progresso da lição">
+          <div id="lesson-progress-bar" class="progress-fill" style="width: 0%"></div>
+        </div>
+        <div class="lesson-stats">
+          <span id="lesson-hearts" class="hearts" title="Vidas restantes">❤️❤️❤️❤️❤️</span>
+          <span id="lesson-timer" class="timer" hidden>00:00</span>
+        </div>
+      </div>
+
+      <div class="lesson-meta">
+        <span id="q-module-badge" class="tag-pill">Módulo</span>
+        <span id="q-diff-badge" class="diff-pill diff-1">Nível 1 • Base</span>
+        <span id="q-combo-badge" class="combo-pill" hidden>🔥 Combo x2</span>
+      </div>
+
+      <article class="question-card">
+        <p id="q-topic" class="q-topic"></p>
+        <blockquote id="q-passage" class="q-passage" hidden></blockquote>
+        <h2 id="q-prompt" class="q-prompt"></h2>
+
+        <div id="q-options" class="options-list" role="radiogroup" aria-labelledby="q-prompt"></div>
+      </article>
+
+      <div id="feedback-banner" class="feedback-banner" aria-live="polite" hidden>
+        <div class="feedback-content">
+          <strong id="feedback-title"></strong>
+          <p id="feedback-explanation"></p>
+        </div>
+        <button id="btn-next-question" class="btn-primary" type="button">Continuar (Enter)</button>
+      </div>
+    </section>
+
+    <!-- TELA DE RESULTADO -->
+    <section id="view-summary" class="view" aria-labelledby="summary-heading" hidden>
+      <div class="summary-card">
+        <div class="summary-emoji" id="summary-emoji" aria-hidden="true">🎉</div>
+        <h2 id="summary-heading">Lição Concluída!</h2>
+        <p id="summary-subtitle" class="muted"></p>
+
+        <div class="summary-metrics">
+          <div class="metric-box">
+            <span class="metric-val" id="sum-xp">+0</span>
+            <span class="metric-lbl">XP Ganho</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-val" id="sum-acc">0%</span>
+            <span class="metric-lbl">Precisão</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-val" id="sum-time">0s</span>
+            <span class="metric-lbl">Tempo</span>
+          </div>
+        </div>
+
+        <div id="summary-mistakes-wrap" class="mistakes-wrap" hidden>
+          <h3>Pontos para revisar:</h3>
+          <ul id="summary-mistakes-list" class="mistakes-list"></ul>
+        </div>
+
+        <div class="summary-actions">
+          <button id="btn-summary-home" class="btn-secondary" type="button">Voltar ao Mapa</button>
+          <button id="btn-summary-retry" class="btn-primary" type="button">Nova Lição</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- DIALOG DE CONFIGURAÇÕES E PROGRESSO -->
+  <dialog id="settings-dialog" class="modal-dialog" aria-labelledby="settings-title">
+    <div class="modal-head">
+      <h2 id="settings-title">Configurações e Progresso</h2>
+      <button id="btn-close-settings" class="btn-ghost" type="button" aria-label="Fechar">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="setting-row">
+        <label for="select-theme"><strong>Tema da interface</strong></label>
+        <select id="select-theme" class="select-input">
+          <option value="light dark">Automático (Sistema)</option>
+          <option value="light">Claro</option>
+          <option value="dark">Escuro</option>
+        </select>
+      </div>
+
+      <div class="setting-row">
+        <div>
+          <strong>Atalhos de teclado na lição</strong>
+          <p class="muted">Use teclas <code>1–5</code> ou <code>A–E</code> para responder e <code>Enter</code> para avançar.</p>
+        </div>
+      </div>
+
+      <div class="setting-actions">
+        <button id="btn-export-progress" class="btn-secondary" type="button">Exportar Progresso (JSON)</button>
+        <label class="btn-secondary file-btn">
+          Importar Progresso
+          <input id="input-import-progress" type="file" accept=".json" hidden>
+        </label>
+        <button id="btn-reset-progress" class="btn-danger" type="button">Zerar Progresso</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="questions_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
