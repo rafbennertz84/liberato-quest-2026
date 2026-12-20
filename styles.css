@@ -1112,6 +1112,10 @@ body {
 
 
 /* === V12 MOBILE-FIRST GLOBAL OVERRIDES === */
+[hidden] {
+  display: none !important;
+}
+
 html, body {
   min-height: 100dvh;
   overflow-x: hidden;
@@ -1229,4 +1233,14 @@ main.container {
     box-shadow: none;
     padding: 0.4rem;
   }
+}
+
+.plain-tip-box {
+  margin-top: 0.65rem;
+  padding: 0.65rem 0.85rem;
+  border-left: 4px solid #3b82f6;
+  background: rgba(59, 130, 246, 0.08);
+  border-radius: 8px;
+  font-size: 0.94rem;
+  line-height: 1.5;
 }

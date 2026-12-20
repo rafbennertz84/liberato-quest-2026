@@ -1,4 +1,4 @@
-// Gerado e auditado automaticamente (v13)
+// Gerado e auditado automaticamente (v14)
 window.LIBERATO_QUESTIONS = [
   {
     "id": "ESP_01_01",
@@ -100,7 +100,7 @@ window.LIBERATO_QUESTIONS = [
       "Aplicação de testes objetivos padronizados ao término do bimestre letivo com a finalidade classificatória de selecionar os alunos aptos à progressão escolar."
     ],
     "answer": 3,
-    "explanation": "Nos cinco passos formulados por Saviani (prática social inicial, problematização, instrumentalização, catarse e prática social final), a catarse é a síntese superior em que o estudante assimila os conteúdos científicos e culturais, transformando sua visão da prática social.\n\n---\n\n## Tópico `b` — Elementos da prática pedagógica, metodologias ativas, currículo e avaliação",
+    "explanation": "Nos cinco passos formulados por Saviani (prática social inicial, problematização, instrumentalização, catarse e prática social final), a catarse é a síntese superior em que o estudante assimila os conteúdos científicos e culturais, transformando sua visão da prática social.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "esp_13_didatica_a_p2"
@@ -205,7 +205,7 @@ window.LIBERATO_QUESTIONS = [
       "O plano de aula deve reproduzir sequencialmente os capítulos do livro didático adotado pelo PNLD, mantendo estrutura fixa e inalterada diante de dificuldades diagnósticas da turma."
     ],
     "answer": 0,
-    "explanation": "Para Libâneo, o planejamento é um processo racional, flexível e contínuo no qual objetivos, conteúdos, métodos e avaliação formam uma unidade dialética articulada às condições concretas dos estudantes.\n\n---\n\n## Tópico `c` — Teorias do conhecimento/aprendizagem, interdisciplinaridade, estágios cognitivos, inteligências múltiplas e lúdico",
+    "explanation": "Para Libâneo, o planejamento é um processo racional, flexível e contínuo no qual objetivos, conteúdos, métodos e avaliação formam uma unidade dialética articulada às condições concretas dos estudantes.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "esp_02_didatica_metodologias"
@@ -310,7 +310,7 @@ window.LIBERATO_QUESTIONS = [
       "O lúdico suspende a dimensão normativa das interações em sala de aula, uma vez que os jogos educativos operam sem regras explícitas ou mediação docente."
     ],
     "answer": 2,
-    "explanation": "Quando articulado a objetivos didáticos claros (como júris simulados ou jogos de representação de conflitos sociais), o lúdico mobiliza o engajamento, a imaginação sociológica e a apropriação crítica de regras e conceitos.\n\n---\n\n## Tópico `d` — Fundamentos e surgimento da Sociologia e métodos de investigação",
+    "explanation": "Quando articulado a objetivos didáticos claros (como júris simulados ou jogos de representação de conflitos sociais), o lúdico mobiliza o engajamento, a imaginação sociológica e a apropriação crítica de regras e conceitos.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "esp_15_didatica_c_p2"
@@ -415,7 +415,7 @@ window.LIBERATO_QUESTIONS = [
       "A Antropologia rejeita o conceito de alteridade cultural, defendendo a superioridade evolutiva das sociedades industriais letradas como critério metodológico de comparação."
     ],
     "answer": 3,
-    "explanation": "Tradicionalmente, a Ciência Política foca poder, Estado, regimes e instituições políticas; a Antropologia, cultura, alteridade e diversidade humana; e a Sociologia, estruturas, relações e transformações da vida social.\n\n---\n\n## Tópico `e` — Teorias sociológicas clássicas e contemporâneas",
+    "explanation": "Tradicionalmente, a Ciência Política foca poder, Estado, regimes e instituições políticas; a Antropologia, cultura, alteridade e diversidade humana; e a Sociologia, estruturas, relações e transformações da vida social.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "esp_16_soc_d_p2"
@@ -520,7 +520,7 @@ window.LIBERATO_QUESTIONS = [
       "Democratizar o acesso crítico à arte autônoma vanguardista, estimulando a emancipação estética e a resistência política dos trabalhadores urbanos."
     ],
     "answer": 3,
-    "explanation": "Para Adorno e Horkheimer, a Indústria Cultural fabrica produtos padronizados e facilmente digeríveis para o consumo passivo, atrofiando a imaginação crítica e integrando o indivíduo à ordem capitalista vigente.\n\n---\n\n## Tópico `f` — Antropologia, cultura, ideologia, mídia/redes sociais, consumo e alienação",
+    "explanation": "Para Adorno e Horkheimer, a Indústria Cultural fabrica produtos padronizados e facilmente digeríveis para o consumo passivo, atrofiando a imaginação crítica e integrando o indivíduo à ordem capitalista vigente.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "esp_18_soc_e2_p2"
@@ -625,7 +625,7 @@ window.LIBERATO_QUESTIONS = [
       "O consumo limita-se à satisfação racional das necessidades biológicas primárias de sobrevivência, reduzindo a relevância simbólica das marcas comerciais."
     ],
     "answer": 1,
-    "explanation": "Para Bauman, na sociedade de consumidores ninguém pode se tornar sujeito sem antes se converter em mercadoria vendável no mercado simbólico; os vínculos e bens tornam-se descartáveis para alimentar a renovação incessante do desejo.\n\n---\n\n## Tópico `g` — Estrutura, dinâmica social, desigualdades, movimentos sociais e violência",
+    "explanation": "Para Bauman, na sociedade de consumidores ninguém pode se tornar sujeito sem antes se converter em mercadoria vendável no mercado simbólico; os vínculos e bens tornam-se descartáveis para alimentar a renovação incessante do desejo.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "esp_19_soc_f_p2"
@@ -730,7 +730,7 @@ window.LIBERATO_QUESTIONS = [
       "O racismo decorre da própria organização histórica, política, econômica e jurídica da sociedade, reproduzindo desigualdades de forma sistemática."
     ],
     "answer": 4,
-    "explanation": "Na obra *Racismo Estrutural*, Silvio Almeida demonstra que práticas e instituições reproduzem privilégios e desvantagens raciais como parte estrutural das relações sociais, econômicas e políticas, e não apenas como exceção individual.\n\n---\n\n## Tópico `h` — Estado, política, globalização, democracia, cidadania e Direitos Humanos",
+    "explanation": "Na obra *Racismo Estrutural*, Silvio Almeida demonstra que práticas e instituições reproduzem privilégios e desvantagens raciais como parte estrutural das relações sociais, econômicas e políticas, e não apenas como exceção individual.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "esp_20_soc_g_p2"
@@ -835,7 +835,7 @@ window.LIBERATO_QUESTIONS = [
       "A democracia representativa veda constitucionalmente a criação de conselhos gestores de políticas públicas, concentrando a participação cidadã no voto periódico."
     ],
     "answer": 1,
-    "explanation": "Conforme a CF/88 e a Lei nº 9.709/1998, o plebiscito é uma consulta prévia ao povo antes da criação da norma ou ato; o referendo é uma consulta posterior para que o eleitorado confirme ou rejeite ato já aprovado pelo Legislativo.\n\n---\n\n## Tópico `i` — Trabalho (Taylorismo, Fordismo, Toyotismo) e meio ambiente/tecnologia no Brasil",
+    "explanation": "Conforme a CF/88 e a Lei nº 9.709/1998, o plebiscito é uma consulta prévia ao povo antes da criação da norma ou ato; o referendo é uma consulta posterior para que o eleitorado confirme ou rejeite ato já aprovado pelo Legislativo.",
     "difficulty": 3,
     "baseRating": 1400,
     "lessonId": "esp_21_soc_h_p2"
@@ -940,7 +940,7 @@ window.LIBERATO_QUESTIONS = [
       "A transição tecnológica para matrizes produtivas de baixo carbono implica necessariamente a paralisação completa das atividades industriais e da pesquisa científica aplicada no país."
     ],
     "answer": 2,
-    "explanation": "Em sintonia com o art. 225 da CF/88 e o conceito de desenvolvimento sustentável (Relatório Brundtland), a agenda socioambiental brasileira demanda integrar preservação ecológica, inovação tecnológica limpa, equidade social e proteção aos povos e comunidades tradicionais.\n\n---\n\n## Tópico `j` — Sociologia no Brasil, Sociologia da Educação, relações étnico-raciais e ensino de Sociologia",
+    "explanation": "Em sintonia com o art. 225 da CF/88 e o conceito de desenvolvimento sustentável (Relatório Brundtland), a agenda socioambiental brasileira demanda integrar preservação ecológica, inovação tecnológica limpa, equidade social e proteção aos povos e comunidades tradicionais.",
     "difficulty": 3,
     "baseRating": 1400,
     "lessonId": "esp_22_soc_i_p2"
@@ -1213,7 +1213,7 @@ window.LIBERATO_QUESTIONS = [
       "A escola técnica pública deve restringir sua atuação às demandas operacionais, deixando a crítica social às universidades."
     ],
     "answer": 2,
-    "explanation": "A alternativa sintetiza com precisão a parte final do primeiro parágrafo, segundo a qual a integração de ciência, tecnologia e humanidades forma cidadãos capazes de inovar e questionar.\n\n---\n\n## Texto Base II (para as questões 09 a 15)\n\n> Na era das redes sociais, muitos acreditam que estar conectado o tempo todo significa estar bem informado. No entanto, a velocidade com que as mensagens circulam nem sempre permite verificar os fatos. Assim, a leitura atenta tornou-se um ato de resistência: parar, checar a fonte e comparar versões é o que separa o cidadão crítico do mero replicador de boatos.",
+    "explanation": "A alternativa sintetiza com precisão a parte final do primeiro parágrafo, segundo a qual a integração de ciência, tecnologia e humanidades forma cidadãos capazes de inovar e questionar.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "pt_11_interpretacao_p2"
@@ -1360,7 +1360,7 @@ window.LIBERATO_QUESTIONS = [
       "Condescendente, justificando a ausência de checagem pela impossibilidade técnica de acessar outras fontes."
     ],
     "answer": 3,
-    "explanation": "O adjetivo anteposto \"mero\" (simples, reduzido a isso) aliado a \"replicador de boatos\" confere tom pejorativo e crítico à falta de senso crítico ao compartilhar conteúdo.\n\n---\n\n## Questões 16 a 25 — Figuras de linguagem, pressupostos, subentendidos e coerência",
+    "explanation": "O adjetivo anteposto \"mero\" (simples, reduzido a isso) aliado a \"replicador de boatos\" confere tom pejorativo e crítico à falta de senso crítico ao compartilhar conteúdo.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "pt_03_lexico"
@@ -3235,7 +3235,7 @@ window.LIBERATO_QUESTIONS = [
       "A escolha do candidato a Diretor Executivo pela comunidade escolar concentra-se no voto dos docentes do quadro permanente e dos representantes patronais, cabendo ao Presidente do Conselho Técnico Deliberativo nomeá-lo sem intervenção estadual."
     ],
     "answer": 3,
-    "explanation": "De acordo com os arts. 15 e 16 do Estatuto (redação do Decreto RS nº 52.101/2014), o Diretor Executivo é nomeado pela Chefia do Poder Executivo estadual após escolha pela comunidade escolar (art. 12, XII), com mandato de 3 anos e possibilidade de apenas uma recondução por igual período, participando das reuniões do CTD como consultor, sem direito a voto e sem remuneração adicional pela presença.\n\n---\n\n## 2. Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214)",
+    "explanation": "De acordo com os arts. 15 e 16 do Estatuto (redação do Decreto RS nº 52.101/2014), o Diretor Executivo é nomeado pela Chefia do Poder Executivo estadual após escolha pela comunidade escolar (art. 12, XII), com mandato de 3 anos e possibilidade de apenas uma recondução por igual período, participando das reuniões do CTD como consultor, sem direito a voto e sem remuneração adicional pela presença.",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Lei Estadual RS nº 14.498/2014 — Institui o Plano de Empregos, Funções e Salários (regime CLT, quadros permanentes e em comissão, promoções e adicionais) da Fundação Liberato.",
@@ -3327,7 +3327,7 @@ window.LIBERATO_QUESTIONS = [
       "Os Estados e o Distrito Federal atuarão prioritariamente na educação infantil e no ensino fundamental, cabendo aos Municípios a responsabilidade exclusiva pelo ensino médio e pela educação profissional técnica."
     ],
     "answer": 1,
-    "explanation": "O art. 212 da CF/88 fixa os percentuais mínimos anuais da receita resultante de impostos na manutenção e desenvolvimento do ensino em 18% para a União e 25% para Estados, DF e Municípios (sem computar no governo transferidor a parcela transferida, art. 212, § 1º). Já o art. 214 estabelece o Plano Nacional de Educação por lei, com duração decenal.\n\n---\n\n## 3. Consolidação das Leis do Trabalho — CLT (Jornada, Descanso e Férias)",
+    "explanation": "O art. 212 da CF/88 fixa os percentuais mínimos anuais da receita resultante de impostos na manutenção e desenvolvimento do ensino em 18% para a União e 25% para Estados, DF e Municípios (sem computar no governo transferidor a parcela transferida, art. 212, § 1º). Já o art. 214 estabelece o Plano Nacional de Educação por lei, com duração decenal.",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
@@ -3419,7 +3419,7 @@ window.LIBERATO_QUESTIONS = [
       "Terá direito a 24 dias corridos de férias, fracionáveis em até três períodos com sua concordância (um ≥ 14 dias e os demais ≥ 5 dias), vedado o início na sexta-feira referida."
     ],
     "answer": 4,
-    "explanation": "Pela tabela proporcional do art. 130 da CLT, quem tem de 6 a 14 faltas injustificadas no período aquisitivo faz jus a 24 dias corridos de férias (vedado descontar faltas do período, § 1º). Pelo art. 134, §§ 1º e 3º (Lei nº 13.467/2017), com concordância do empregado, as férias podem ser divididas em até 3 períodos (um ≥ 14 dias corridos e os demais ≥ 5 dias corridos), mas é vedado o início das férias no período de dois dias que antecede feriado ou dia de repouso semanal remunerado.\n\n---\n\n## 4. Estatuto da Igualdade Racial (Lei nº 12.288/2010 e Lei RS nº 13.694/2011)",
+    "explanation": "Pela tabela proporcional do art. 130 da CLT, quem tem de 6 a 14 faltas injustificadas no período aquisitivo faz jus a 24 dias corridos de férias (vedado descontar faltas do período, § 1º). Pelo art. 134, §§ 1º e 3º (Lei nº 13.467/2017), com concordância do empregado, as férias podem ser divididas em até 3 períodos (um ≥ 14 dias corridos e os demais ≥ 5 dias corridos), mas é vedado o início das férias no período de dois dias que antecede feriado ou dia de repouso semanal remunerado.",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
@@ -3488,7 +3488,7 @@ window.LIBERATO_QUESTIONS = [
       "A inclusão de dados históricos sobre a participação dos negros nas datas cívicas aplica-se às universidades estaduais, não alcançando escolas básicas nem a cultura Hip-Hop."
     ],
     "answer": 2,
-    "explanation": "Segundo a Lei Estadual RS nº 13.694/2011, a norma combate a intolerância contra quaisquer religiões (art. 1º) e torna obrigatória a inclusão do quesito raça, segundo o critério da autoclassificação, em todos os registros administrativos voltados a empregadores e trabalhadores públicos e privados (art. 18). A capoeira é oportunizada em escolas públicas e privadas com participação facultada a mestres tradicionais (art. 14), e a publicidade oficial segue percentual equivalente ao censo IBGE no RS (art. 20).\n\n---\n\n## 5. Lei Maria da Penha (Lei Federal nº 11.340/2006)",
+    "explanation": "Segundo a Lei Estadual RS nº 13.694/2011, a norma combate a intolerância contra quaisquer religiões (art. 1º) e torna obrigatória a inclusão do quesito raça, segundo o critério da autoclassificação, em todos os registros administrativos voltados a empregadores e trabalhadores públicos e privados (art. 18). A capoeira é oportunizada em escolas públicas e privadas com participação facultada a mestres tradicionais (art. 14), e a publicidade oficial segue percentual equivalente ao censo IBGE no RS (art. 20).",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
@@ -3557,7 +3557,7 @@ window.LIBERATO_QUESTIONS = [
       "A concessão de medidas protetivas de urgência depende da oitiva prévia do agressor em audiência de justificação e de boletim de ocorrência por crime doloso contra a vida."
     ],
     "answer": 3,
-    "explanation": "Conforme o art. 19, §§ 1º, 4º e 5º, da Lei nº 11.340/2006 (incluída a Lei nº 14.550/2023), as medidas protetivas podem ser concedidas de imediato, a requerimento do MP ou pedido da ofendida, sem audiência prévia das partes ou prévia manifestação do MP (que deve ser prontamente comunicado), em juízo de cognição sumária e independentemente da tipificação penal da violência, do ajuizamento de ação ou da existência de inquérito.\n\n---\n\n## 6. Lei Brasileira de Inclusão — LBI (Lei Federal nº 13.146/2015)",
+    "explanation": "Conforme o art. 19, §§ 1º, 4º e 5º, da Lei nº 11.340/2006 (incluída a Lei nº 14.550/2023), as medidas protetivas podem ser concedidas de imediato, a requerimento do MP ou pedido da ofendida, sem audiência prévia das partes ou prévia manifestação do MP (que deve ser prontamente comunicado), em juízo de cognição sumária e independentemente da tipificação penal da violência, do ajuizamento de ação ou da existência de inquérito.",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 11.340/2006 (Lei Maria da Penha) — Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher (5 formas de violência e medidas protetivas).",
@@ -3626,7 +3626,7 @@ window.LIBERATO_QUESTIONS = [
       "Garantir a educação inclusiva da educação infantil ao ensino médio, ficando o ensino superior e a educação profissional desobrigados de ofertar tecnologia assistiva."
     ],
     "answer": 2,
-    "explanation": "O art. 28, III e IV, da Lei nº 13.146/2015 incumbe ao poder público assegurar projeto pedagógico que institucionalize o AEE e as adaptações razoáveis, bem como ofertar educação bilíngue com Libras como primeira língua (L1) e modalidade escrita da língua portuguesa como segunda língua (L2), em escolas e classes bilíngues e em escolas inclusivas, em todos os níveis e modalidades (art. 27 e art. 28, I e VIII).\n\n---\n\n## 7. Lei Geral de Proteção de Dados Pessoais — LGPD (Lei Federal nº 13.709/2018)",
+    "explanation": "O art. 28, III e IV, da Lei nº 13.146/2015 incumbe ao poder público assegurar projeto pedagógico que institucionalize o AEE e as adaptações razoáveis, bem como ofertar educação bilíngue com Libras como primeira língua (L1) e modalidade escrita da língua portuguesa como segunda língua (L2), em escolas e classes bilíngues e em escolas inclusivas, em todos os níveis e modalidades (art. 27 e art. 28, I e VIII).",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 13.146/2015 (LBI — Estatuto da Pessoa com Deficiência) — Assegura inclusão escolar, acessibilidade, avaliação biopsicossocial e veda cobrança adicional em escolas privadas.",
@@ -3695,7 +3695,7 @@ window.LIBERATO_QUESTIONS = [
       "Os controladores podem condicionar a participação de crianças em aplicações educacionais de internet ao fornecimento de informações pessoais sobre a renda e a profissão dos genitores, ainda que desnecessárias à atividade pedagógica."
     ],
     "answer": 1,
-    "explanation": "Conforme o art. 14, §§ 1º e 3º, da LGPD, o tratamento de dados pessoais de crianças requer consentimento específico e em destaque de pelo menos um dos pais ou responsável legal, podendo ser dispensado apenas quando a coleta for necessária para contatar os pais/responsável (utilizados uma única vez e sem armazenamento) ou para sua proteção — sendo vedado em qualquer caso o repasse a terceiro sem o consentimento exigido.\n\n---\n\n## 8. Lei de Diretrizes e Bases da Educação Nacional — LDB (Lei nº 9.394/1996 e alterações)",
+    "explanation": "Conforme o art. 14, §§ 1º e 3º, da LGPD, o tratamento de dados pessoais de crianças requer consentimento específico e em destaque de pelo menos um dos pais ou responsável legal, podendo ser dispensado apenas quando a coleta for necessária para contatar os pais/responsável (utilizados uma única vez e sem armazenamento) ou para sua proteção — sendo vedado em qualquer caso o repasse a terceiro sem o consentimento exigido.",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 13.709/2018 (LGPD) — Lei Geral de Proteção de Dados Pessoais; regula tratamento de dados comuns, sensíveis e de crianças/adolescentes sob fiscalização da ANPD.",
@@ -3787,7 +3787,7 @@ window.LIBERATO_QUESTIONS = [
       "I e III."
     ],
     "answer": 4,
-    "explanation": "Estão corretas I e III, reproduzindo fielmente o art. 39, *caput*, §§ 1º e 2º, da LDB (integração aos níveis e dimensões trabalho-ciência-tecnologia, organização por eixos tecnológicos e abrangência nos três níveis: FIC/qualificação profissional, técnica de nível médio e tecnológica de graduação/pós-graduação). A assertiva II é incorreta porque o art. 36-B prevê duas formas para a EPT técnica de nível médio: **articulada** com o ensino médio e **subsequente**.\n\n---\n\n## 9. Decreto Federal nº 12.603/2025 (Política Nacional de Educação Profissional e Tecnológica — PNEPT)",
+    "explanation": "Estão corretas I e III, reproduzindo fielmente o art. 39, *caput*, §§ 1º e 2º, da LDB (integração aos níveis e dimensões trabalho-ciência-tecnologia, organização por eixos tecnológicos e abrangência nos três níveis: FIC/qualificação profissional, técnica de nível médio e tecnológica de graduação/pós-graduação). A assertiva II é incorreta porque o art. 36-B prevê duas formas para a EPT técnica de nível médio: **articulada** com o ensino médio e **subsequente**.",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
@@ -3856,7 +3856,7 @@ window.LIBERATO_QUESTIONS = [
       "Os cursos de formação inicial e continuada podem ser ofertados em articulação com a educação básica, mas ficam legalmente impedidos pelo decreto de compor itinerários formativos que conduzam à obtenção de habilitação técnica de nível médio."
     ],
     "answer": 4,
-    "explanation": "O item E é incorreto porque o art. 8º, § 1º, do Decreto nº 12.603/2025 prevê expressamente que os cursos FIC/qualificação profissional podem ser ofertados de forma articulada em percursos e itinerários formativos (com carga mínima de 160 horas quando estruturados em percursos), integrando a trajetória educacional e profissional dos estudantes. As demais alternativas reproduzem corretamente os arts. 7º a 10 do decreto.\n\n---\n\n## 10. Base Nacional Comum Curricular — BNCC (Ensino Médio e EPT)",
+    "explanation": "O item E é incorreto porque o art. 8º, § 1º, do Decreto nº 12.603/2025 prevê expressamente que os cursos FIC/qualificação profissional podem ser ofertados de forma articulada em percursos e itinerários formativos (com carga mínima de 160 horas quando estruturados em percursos), integrando a trajetória educacional e profissional dos estudantes. As demais alternativas reproduzem corretamente os arts. 7º a 10 do decreto.",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
@@ -3902,7 +3902,7 @@ window.LIBERATO_QUESTIONS = [
       "Experimentação laboratorial; pensamento computacional; cidadania participativa; e aprendizagem profissional supervisionada."
     ],
     "answer": 2,
-    "explanation": "De acordo com a BNCC e as Diretrizes Curriculares Nacionais do Ensino Médio (Resolução CNE/CEB nº 3/2018), os itinerários formativos — inclusive o V (formação técnica e profissional) — organizam-se a partir de quatro eixos estruturantes: **investigação científica**, **processos criativos**, **mediação e intervenção sociocultural** e **empreendedorismo**.\n\n---\n\n## 11. Estatuto da Criança e do Adolescente — ECA (Lei nº 8.069/1990 e Lei nº 14.811/2024)",
+    "explanation": "De acordo com a BNCC e as Diretrizes Curriculares Nacionais do Ensino Médio (Resolução CNE/CEB nº 3/2018), os itinerários formativos — inclusive o V (formação técnica e profissional) — organizam-se a partir de quatro eixos estruturantes: **investigação científica**, **processos criativos**, **mediação e intervenção sociocultural** e **empreendedorismo**.",
     "difficulty": 1,
     "baseRating": 1000,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
@@ -4097,7 +4097,7 @@ window.LIBERATO_QUESTIONS = [
       "A substituição imediata do ensino secundário acadêmico por escolas rurais de ofícios agrícolas como única modalidade pública gratuita."
     ],
     "answer": 3,
-    "explanation": "O Manifesto de 1932 propôs a reconstrução educacional do país por meio de uma escola pública, laica, gratuita, obrigatória e coeducativa, rompendo com o monopólio tradicional e confessional.\n\n---\n\n## Tópico `b` — Elementos da prática pedagógica, metodologias ativas, currículo e avaliação (Q58–Q64)",
+    "explanation": "O Manifesto de 1932 propôs a reconstrução educacional do país por meio de uma escola pública, laica, gratuita, obrigatória e coeducativa, rompendo com o monopólio tradicional e confessional.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "esp_13_didatica_a_p2"
@@ -4244,7 +4244,7 @@ window.LIBERATO_QUESTIONS = [
       "Adotar aplicativos e plataformas digitais como suporte audiovisual para projetar sínteses de livros didáticos tradicionais."
     ],
     "answer": 1,
-    "explanation": "O uso pedagógico qualificado das TDICs não se reduz à modernização instrumental da aula expositiva; exige intencionalidade didática, autoria, acessibilidade e leitura crítica da própria cultura digital.\n\n---\n\n## Tópico `c` — Teorias da aprendizagem, interdisciplinaridade, estágios cognitivos e tipos de conhecimento (Q65–Q71)",
+    "explanation": "O uso pedagógico qualificado das TDICs não se reduz à modernização instrumental da aula expositiva; exige intencionalidade didática, autoria, acessibilidade e leitura crítica da própria cultura digital.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "esp_14_didatica_b_p2"
@@ -4391,7 +4391,7 @@ window.LIBERATO_QUESTIONS = [
       "Infalível e definitivo a partir do momento em que uma teoria obtém consenso institucional nas academias nacionais de ciências."
     ],
     "answer": 2,
-    "explanation": "A ciência distingue-se pelo rigor metodológico, sistematicidade, verificabilidade e falibilidade/provisoriedade, permanecendo aberta ao escrutínio crítico da comunidade científica (ao contrário do dogma religioso e da espontaneidade do senso comum).\n\n---\n\n## Tópico `d` — Fundamentos e surgimento da Sociologia e métodos de investigação (Q72–Q78)",
+    "explanation": "A ciência distingue-se pelo rigor metodológico, sistematicidade, verificabilidade e falibilidade/provisoriedade, permanecendo aberta ao escrutínio crítico da comunidade científica (ao contrário do dogma religioso e da espontaneidade do senso comum).",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "esp_15_didatica_c_p2"
@@ -4538,7 +4538,7 @@ window.LIBERATO_QUESTIONS = [
       "Subordinar a classificação científica dos fatos sociais a juízos morais prévios sobre o que é socialmente desejável ou reprovável."
     ],
     "answer": 0,
-    "explanation": "Durkheim formula a regra de \"tratar os fatos sociais como coisas\" — isto é, como realidades externas, coercitivas e gerais, passíveis de observação científica objetiva mediante o afastamento sistemático das pré-noções.\n\n---\n\n## Tópico `e` — Teorias sociológicas clássicas e contemporâneas (Q79–Q85)",
+    "explanation": "Durkheim formula a regra de \"tratar os fatos sociais como coisas\" — isto é, como realidades externas, coercitivas e gerais, passíveis de observação científica objetiva mediante o afastamento sistemático das pré-noções.",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "esp_16_soc_d_p2"
@@ -4685,7 +4685,7 @@ window.LIBERATO_QUESTIONS = [
       "As tecnologias digitais de comunicação substituem o trabalho humano assalariado por relações feudais baseadas na servidão territorial local."
     ],
     "answer": 2,
-    "explanation": "Para Castells, o informacionalismo e a organização em redes digitais estruturam a nova economia global em tempo real, transformando trabalho, poder, espaço de fluxos e movimentos sociais, sem eliminar desigualdades e exclusões (\"quarto mundo\").\n\n---\n\n## Tópico `f` — Antropologia, cultura, ideologia e mídia (Q86–Q92)",
+    "explanation": "Para Castells, o informacionalismo e a organização em redes digitais estruturam a nova economia global em tempo real, transformando trabalho, poder, espaço de fluxos e movimentos sociais, sem eliminar desigualdades e exclusões (\"quarto mundo\").",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "esp_18_soc_e2_p2"
@@ -4832,7 +4832,7 @@ window.LIBERATO_QUESTIONS = [
       "A substituição homogênea e definitiva de todas as manifestações folclóricas locais por padrões estéticos uniformes da cultura de massa."
     ],
     "answer": 3,
-    "explanation": "Para Canclini, o hibridismo rompe a dicotomia estanque entre tradicional e moderno ou local e global, mostrando como sujeitos e grupos recombinam repertórios culturais diversos em novas práticas simbólicas.\n\n---\n\n## Tópico `g` — Estrutura social, desigualdades, movimentos e violência (Q93–Q99)",
+    "explanation": "Para Canclini, o hibridismo rompe a dicotomia estanque entre tradicional e moderno ou local e global, mostrando como sujeitos e grupos recombinam repertórios culturais diversos em novas práticas simbólicas.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "esp_19_soc_f_p2"
@@ -4979,7 +4979,7 @@ window.LIBERATO_QUESTIONS = [
       "Adotaram a rejeição sistemática da pauta dos direitos humanos universais em favor do isolamento comunitário sem demandas ao Estado."
     ],
     "answer": 1,
-    "explanation": "Os novos movimentos sociais e as redes associativas da transição democrática brasileira articularam emendas populares na Constituinte de 1988 e ampliaram o repertório de participação via conselhos, conferências e ações afirmativas.\n\n---\n\n## Tópico `h` — Estado, política, cidadania e Direitos Humanos (Q100–Q106)",
+    "explanation": "Os novos movimentos sociais e as redes associativas da transição democrática brasileira articularam emendas populares na Constituinte de 1988 e ampliaram o repertório de participação via conselhos, conferências e ações afirmativas.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "esp_20_soc_g_p2"
@@ -5126,7 +5126,7 @@ window.LIBERATO_QUESTIONS = [
       "A ausência de experiências autoritárias no século XX permitiu o desenvolvimento linear e ininterrupto das liberdades públicas desde 1889."
     ],
     "answer": 3,
-    "explanation": "Enquanto Marshall descreveu na Inglaterra a sequência civil → política → social, Carvalho mostra que no Brasil os direitos sociais foram colocados na frente (especialmente na Era Vargas) em contextos de restrição dos direitos políticos e fragilidade dos direitos civis.\n\n---\n\n## Tópico `i` — Trabalho e meio ambiente (Q107–Q113)",
+    "explanation": "Enquanto Marshall descreveu na Inglaterra a sequência civil → política → social, Carvalho mostra que no Brasil os direitos sociais foram colocados na frente (especialmente na Era Vargas) em contextos de restrição dos direitos políticos e fragilidade dos direitos civis.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "esp_21_soc_h_p2"
@@ -5273,7 +5273,7 @@ window.LIBERATO_QUESTIONS = [
       "Fragmenta um mesmo processo produtivo em operações parciais repetitivas no interior da oficina ou fábrica, sob comando do capital."
     ],
     "answer": 4,
-    "explanation": "Marx contrasta a divisão social do trabalho (mediada pela troca entre ramos distintos, como agricultura e indústria) com a divisão manufatureira/técnica dentro da fábrica (regida pela autoridade do capitalista, que reduz o trabalhador a uma tarefa parcial unilateral).\n\n---\n\n## Tópico `j` — Sociologia no Brasil, Sociologia da Educação e ensino (Q114–Q120)",
+    "explanation": "Marx contrasta a divisão social do trabalho (mediada pela troca entre ramos distintos, como agricultura e indústria) com a divisão manufatureira/técnica dentro da fábrica (regida pela autoridade do capitalista, que reduz o trabalhador a uma tarefa parcial unilateral).",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "esp_22_soc_i_p2"
@@ -5556,7 +5556,7 @@ window.LIBERATO_QUESTIONS = [
       "O Conselho de Curadores funciona com a presença mínima de dois membros e delibera por maioria qualificada de dois terços sobre a admissão, demissão e punição disciplinar dos empregados permanentes e em comissão da Fundação."
     ],
     "answer": 0,
-    "explanation": "Os Arts. 12 (II), 15, 16, 17 e 19 do Estatuto atualizado estabelecem que o Diretor Executivo (mandato de 3 anos, 1 recondução) representa a Fundação em juízo ou fora dele, movimenta contas bancárias com o encarregado da Tesouraria, encaminha a prestação de contas ao TCE e participa do CTD como consultor sem voto. O Conselho de Curadores tem 5 membros (mandato de 2 anos, vedada recondução no biênio seguinte) e funciona com quórum mínimo de 3.\n\n---\n\n## Constituição Federal de 1988 — Art. 37 e Arts. 205 a 214 (Q42–Q50)",
+    "explanation": "Os Arts. 12 (II), 15, 16, 17 e 19 do Estatuto atualizado estabelecem que o Diretor Executivo (mandato de 3 anos, 1 recondução) representa a Fundação em juízo ou fora dele, movimenta contas bancárias com o encarregado da Tesouraria, encaminha a prestação de contas ao TCE e participa do CTD como consultor sem voto. O Conselho de Curadores tem 5 membros (mandato de 2 anos, vedada recondução no biênio seguinte) e funciona com quórum mínimo de 3.",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Lei Estadual RS nº 14.498/2014 — Institui o Plano de Empregos, Funções e Salários (regime CLT, quadros permanentes e em comissão, promoções e adicionais) da Fundação Liberato.",
@@ -5763,7 +5763,7 @@ window.LIBERATO_QUESTIONS = [
       "A educação básica pública terá como fonte adicional de financiamento a contribuição social do salário-educação, recolhida pelas empresas e destinada exclusivamente ao custeio das universidades federais e estaduais."
     ],
     "answer": 1,
-    "explanation": "Os Arts. 212 e 213 da CF/88 fixam os pisos de 18% (União) e 25% (Estados, DF e Municípios) da receita de impostos, admitem repasse a escolas comunitárias/confessionais/filantrópicas que comprovem finalidade não lucrativa, apliquem excedentes em educação e assegurem destinação do patrimônio a congênere ou ao Poder Público, além de obrigar o Poder Público a investir prioritariamente na expansão da rede oficial quando conceder bolsas por falta de vagas.\n\n---\n\n## CLT + Reforma Trabalhista (Lei nº 13.467/2017) — Jornada, Descanso e Férias (Q51–Q59)",
+    "explanation": "Os Arts. 212 e 213 da CF/88 fixam os pisos de 18% (União) e 25% (Estados, DF e Municípios) da receita de impostos, admitem repasse a escolas comunitárias/confessionais/filantrópicas que comprovem finalidade não lucrativa, apliquem excedentes em educação e assegurem destinação do patrimônio a congênere ou ao Poder Público, além de obrigar o Poder Público a investir prioritariamente na expansão da rede oficial quando conceder bolsas por falta de vagas.",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
@@ -5970,7 +5970,7 @@ window.LIBERATO_QUESTIONS = [
       "A concessão de férias coletivas exige a celebração prévia de acordo coletivo de trabalho com o sindicato profissional, sendo vedada sua aplicação a um setor específico do estabelecimento."
     ],
     "answer": 1,
-    "explanation": "Conforme a CLT: Art. 139 (férias coletivas a todos ou a determinados estabelecimentos/setores, em até 2 períodos anuais, nenhum inferior a 10 dias corridos, com comunicação prévia de 15 dias ao órgão trabalhista e aos sindicatos); Art. 143, § 1º (abono pecuniário requerido até 15 dias antes do término do período aquisitivo); Art. 145 (pagamento até 2 dias antes do início das férias).\n\n---\n\n## Igualdade Racial — Lei nº 12.288/2010 e Lei RS nº 13.694/2011 (Q60–Q65)",
+    "explanation": "Conforme a CLT: Art. 139 (férias coletivas a todos ou a determinados estabelecimentos/setores, em até 2 períodos anuais, nenhum inferior a 10 dias corridos, com comunicação prévia de 15 dias ao órgão trabalhista e aos sindicatos); Art. 143, § 1º (abono pecuniário requerido até 15 dias antes do término do período aquisitivo); Art. 145 (pagamento até 2 dias antes do início das férias).",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "CLT (Decreto-Lei nº 5.452/1943, alt. pela Lei nº 13.467/2017) — Regulamenta duração da jornada de trabalho, intervalos de descanso, trabalho noturno e regras de concessão/fracionamento de férias.",
@@ -6108,7 +6108,7 @@ window.LIBERATO_QUESTIONS = [
       "O Poder Público estadual é proibido de requerer auditoria nas contratações de serviços de produção de filmes ou peças publicitárias para verificar o cumprimento das cláusulas de iguais oportunidades de emprego."
     ],
     "answer": 3,
-    "explanation": "Conforme a Lei RS nº 13.694/2011: o Art. 18 torna obrigatório o quesito raça por autoclassificação em todos os registros administrativos de empregadores e trabalhadores dos setores público e privado; o Art. 20 vincula a participação em peças publicitárias do Poder Público ao percentual do censo do IBGE no RS; os Arts. 22 (parágrafo único) e 23 (§ 4º) excepcionam obras que abordem especificidades de grupos étnicos determinados; e o Art. 23, § 3º, autoriza a auditoria pelo Poder Público.\n\n---\n\n## Lei Maria da Penha — Lei nº 11.340/2006 (Q66–Q71)",
+    "explanation": "Conforme a Lei RS nº 13.694/2011: o Art. 18 torna obrigatório o quesito raça por autoclassificação em todos os registros administrativos de empregadores e trabalhadores dos setores público e privado; o Art. 20 vincula a participação em peças publicitárias do Poder Público ao percentual do censo do IBGE no RS; os Arts. 22 (parágrafo único) e 23 (§ 4º) excepcionam obras que abordem especificidades de grupos étnicos determinados; e o Art. 23, § 3º, autoriza a auditoria pelo Poder Público.",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 12.288/2010 — Institui o Estatuto da Igualdade Racial, garantindo ações afirmativas, ensino de história da África, saúde e liberdade de cultos de matriz africana.",
@@ -6223,7 +6223,7 @@ window.LIBERATO_QUESTIONS = [
       "O comparecimento obrigatório do agressor a programas de recuperação e reeducação e o acompanhamento psicossocial só podem ser impostos como efeito secundário de sentença condenatória definitiva transitada em julgado."
     ],
     "answer": 0,
-    "explanation": "O Art. 9º, § 2º, I e II, da Lei nº 11.340/2006 assegura à servidora pública (administração direta ou indireta) acesso prioritário à remoção e à trabalhadora em geral a manutenção do vínculo trabalhista por até 6 meses quando necessário o afastamento do local de trabalho. O Art. 22 prevê medidas ao agressor como suspensão da posse ou restrição do porte de armas (I), comparecimento a programas de recuperação e reeducação (VI) e acompanhamento psicossocial (VII).\n\n---",
+    "explanation": "O Art. 9º, § 2º, I e II, da Lei nº 11.340/2006 assegura à servidora pública (administração direta ou indireta) acesso prioritário à remoção e à trabalhadora em geral a manutenção do vínculo trabalhista por até 6 meses quando necessário o afastamento do local de trabalho. O Art. 22 prevê medidas ao agressor como suspensão da posse ou restrição do porte de armas (I), comparecimento a programas de recuperação e reeducação (VI) e acompanhamento psicossocial (VII).",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 11.340/2006 (Lei Maria da Penha) — Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher (5 formas de violência e medidas protetivas).",
@@ -6246,7 +6246,7 @@ window.LIBERATO_QUESTIONS = [
       "A renúncia à representação só é admitida perante o juiz em audiência específica antes do recebimento da denúncia, ouvido o MP, e o descumprimento de medida protetiva sujeita o agente a reclusão de 2 a 5 anos e multa."
     ],
     "answer": 4,
-    "explanation": "Pelo Art. 16 da Lei nº 11.340/2006, a renúncia à representação só é admitida perante o juiz, em audiência especialmente designada, antes do recebimento da denúncia e ouvido o Ministério Público (mediante manifestação expressa da vítima). No Art. 24-A (redação da Lei nº 14.994/2024), o descumprimento de medida protetiva independe da competência civil ou criminal do juiz, não admite fiança pela autoridade policial (§ 2º) e tem pena de reclusão de 2 a 5 anos e multa.\n\n---\n\n## LBI — Lei Brasileira de Inclusão (Lei nº 13.146/2015) (Q72–Q77)",
+    "explanation": "Pelo Art. 16 da Lei nº 11.340/2006, a renúncia à representação só é admitida perante o juiz, em audiência especialmente designada, antes do recebimento da denúncia e ouvido o Ministério Público (mediante manifestação expressa da vítima). No Art. 24-A (redação da Lei nº 14.994/2024), o descumprimento de medida protetiva independe da competência civil ou criminal do juiz, não admite fiança pela autoridade policial (§ 2º) e tem pena de reclusão de 2 a 5 anos e multa.",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 11.340/2006 (Lei Maria da Penha) — Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher (5 formas de violência e medidas protetivas).",
@@ -6384,7 +6384,7 @@ window.LIBERATO_QUESTIONS = [
       "A pessoa com deficiência tem assegurada sua capacidade legal em igualdade de condições, podendo adotar a tomada de decisão apoiada; a curatela é medida protetiva extraordinária limitada a atos patrimoniais e negociais."
     ],
     "answer": 4,
-    "explanation": "Conforme os Arts. 84 e 85 da LBI, a pessoa com deficiência tem capacidade legal plena, sendo-lhe facultada a tomada de decisão apoiada (§ 2º). A curatela constitui medida protetiva extraordinária, proporcional e pelo menor tempo possível (§ 3º), afetando **tão somente os atos relacionados aos direitos de natureza patrimonial e negocial** (Art. 85), sem alcançar próprio corpo, sexualidade, matrimônio, privacidade, educação, saúde, trabalho e voto (§ 1º).\n\n---\n\n## LGPD — Lei Geral de Proteção de Dados (Lei nº 13.709/2018) (Q78–Q83)",
+    "explanation": "Conforme os Arts. 84 e 85 da LBI, a pessoa com deficiência tem capacidade legal plena, sendo-lhe facultada a tomada de decisão apoiada (§ 2º). A curatela constitui medida protetiva extraordinária, proporcional e pelo menor tempo possível (§ 3º), afetando **tão somente os atos relacionados aos direitos de natureza patrimonial e negocial** (Art. 85), sem alcançar próprio corpo, sexualidade, matrimônio, privacidade, educação, saúde, trabalho e voto (§ 1º).",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 11.340/2006 (Lei Maria da Penha) — Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher (5 formas de violência e medidas protetivas).",
@@ -6522,7 +6522,7 @@ window.LIBERATO_QUESTIONS = [
       "A ANPD aplica as sanções administrativas de suspensão parcial do banco de dados ou eliminação de dados de ofício, sem procedimento administrativo prévio com direito à ampla defesa."
     ],
     "answer": 0,
-    "explanation": "Conforme o Art. 48 da LGPD, o controlador deve comunicar à ANPD e ao titular, em prazo razoável, incidentes que possam acarretar risco ou dano relevante. Pelo Art. 52, § 3º, aplicam-se às entidades e aos órgãos públicos as sanções dos incisos I, IV, V, VI, X, XI e XII (advertência, publicização, bloqueio, eliminação, suspensão e proibição), ficando **excluídas** as multas simples e diárias (incisos II e III), sem prejuízo das Leis nº 8.112/1990, 8.429/1992 e 12.527/2011.\n\n---\n\n## LDB — Lei nº 9.394/1996 + Leis nº 14.533/2023 e nº 14.811/2024 (Q84–Q92)",
+    "explanation": "Conforme o Art. 48 da LGPD, o controlador deve comunicar à ANPD e ao titular, em prazo razoável, incidentes que possam acarretar risco ou dano relevante. Pelo Art. 52, § 3º, aplicam-se às entidades e aos órgãos públicos as sanções dos incisos I, IV, V, VI, X, XI e XII (advertência, publicização, bloqueio, eliminação, suspensão e proibição), ficando **excluídas** as multas simples e diárias (incisos II e III), sem prejuízo das Leis nº 8.112/1990, 8.429/1992 e 12.527/2011.",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 13.709/2018 (LGPD) — Lei Geral de Proteção de Dados Pessoais; regula tratamento de dados comuns, sensíveis e de crianças/adolescentes sob fiscalização da ANPD.",
@@ -6729,7 +6729,7 @@ window.LIBERATO_QUESTIONS = [
       "Determina que a gestão democrática incide igualmente sobre as instituições privadas confessionais e filantrópicas sem fins lucrativos, impondo-lhes a eleição direta da mantenedora pelos estudantes."
     ],
     "answer": 3,
-    "explanation": "O Art. 14 da LDB (com a redação da Lei nº 14.644/2023) estabelece que lei dos Estados, DF e Municípios definirá as normas da gestão democrática do ensino **público** na educação básica, observando a participação dos profissionais da educação na elaboração do projeto pedagógico da escola (I) e a participação das comunidades escolar e local em **Conselhos Escolares** e em **Fóruns dos Conselhos Escolares** (II).\n\n---\n\n## Decreto Federal nº 12.603/2025 (PNEPT) (Q93–Q96)",
+    "explanation": "O Art. 14 da LDB (com a redação da Lei nº 14.644/2023) estabelece que lei dos Estados, DF e Municípios definirá as normas da gestão democrática do ensino **público** na educação básica, observando a participação dos profissionais da educação na elaboração do projeto pedagógico da escola (I) e a participação das comunidades escolar e local em **Conselhos Escolares** e em **Fóruns dos Conselhos Escolares** (II).",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
@@ -6821,7 +6821,7 @@ window.LIBERATO_QUESTIONS = [
       "Os ciclos de avaliação periódica da PNEPT são anuais e obrigatórios, dependendo de ratificação prévia do Congresso Nacional antes da divulgação de quaisquer indicadores pelo Ministério da Educação."
     ],
     "answer": 2,
-    "explanation": "Conforme o Art. 21 do Decreto nº 12.603/2025, a PNEPT é custeada por dotações da União, recursos estaduais/distritais/municipais (com possibilidade de inclusão de recursos do **Propag**, nos termos da LC nº 212/2025), doações e outras fontes compatíveis. Pelo Art. 23, a PNEPT será avaliada periodicamente em **ciclos de até quatro anos**, mediante critérios e indicadores estabelecidos pelo MEC.\n\n---\n\n## BNCC — Etapa Ensino Médio e EPT (Q97–Q100)",
+    "explanation": "Conforme o Art. 21 do Decreto nº 12.603/2025, a PNEPT é custeada por dotações da União, recursos estaduais/distritais/municipais (com possibilidade de inclusão de recursos do **Propag**, nos termos da LC nº 212/2025), doações e outras fontes compatíveis. Pelo Art. 23, a PNEPT será avaliada periodicamente em **ciclos de até quatro anos**, mediante critérios e indicadores estabelecidos pelo MEC.",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
@@ -6913,7 +6913,7 @@ window.LIBERATO_QUESTIONS = [
       "Priorizar a memorização cronológica de fatos políticos nacionais em detrimento da elaboração de hipóteses, da dúvida sistemática e da compreensão da alteridade cultural."
     ],
     "answer": 1,
-    "explanation": "As Competências Específicas 1, 4, 5 e 6 de Ciências Humanas e Sociais Aplicadas na BNCC (pp. 570–571) propõem superar matrizes conceituais dicotômicas (modernidade/atraso, Ocidente/Oriente, civilização/barbárie), analisar relações de produção, capital e trabalho em diferentes contextos, combater injustiça, preconceito e violência com respeito aos Direitos Humanos e participar do debate público de forma crítica com base em argumentos e fontes científicas.\n\n---\n\n## ECA — Estatuto da Criança e do Adolescente (Lei nº 8.069/1990) (Q101–Q105)",
+    "explanation": "As Competências Específicas 1, 4, 5 e 6 de Ciências Humanas e Sociais Aplicadas na BNCC (pp. 570–571) propõem superar matrizes conceituais dicotômicas (modernidade/atraso, Ocidente/Oriente, civilização/barbárie), analisar relações de produção, capital e trabalho em diferentes contextos, combater injustiça, preconceito e violência com respeito aos Direitos Humanos e participar do debate público de forma crítica com base em argumentos e fontes científicas.",
     "difficulty": 1,
     "baseRating": 1000,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
@@ -7282,7 +7282,7 @@ window.LIBERATO_QUESTIONS = [
       "Limitar o currículo escolar à reprodução do senso comum dos educandos para evitar conflitos culturais em sala de aula."
     ],
     "answer": 2,
-    "explanation": "Na Pedagogia Crítico-Social dos Conteúdos, a democratização do saber sistematizado — articulado às condições reais de vida dos estudantes — é condição indispensável para a prática social transformadora.\n\n---\n\n## Tópico `b` — Prática pedagógica, currículo, avaliação e metodologias ativas (Q133–Q144)",
+    "explanation": "Na Pedagogia Crítico-Social dos Conteúdos, a democratização do saber sistematizado — articulado às condições reais de vida dos estudantes — é condição indispensável para a prática social transformadora.",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "esp_13_didatica_a_p2"
@@ -7534,7 +7534,7 @@ window.LIBERATO_QUESTIONS = [
       "Deixar os estudantes em atividade livre sem intencionalidade pedagógica ou problematização conceitual, evitando qualquer intervenção sobre erros conceituais."
     ],
     "answer": 0,
-    "explanation": "A mediação didática pressupõe intencionalidade pedagógica: o docente parte dos saberes iniciais dos educandos e cria situações problematizadoras para conduzi-los à apropriação crítica dos conceitos científicos.\n\n---\n\n## Tópico `c` — Teorias da aprendizagem, cognição, interdisciplinaridade e lúdico (Q145–Q156)",
+    "explanation": "A mediação didática pressupõe intencionalidade pedagógica: o docente parte dos saberes iniciais dos educandos e cria situações problematizadoras para conduzi-los à apropriação crítica dos conceitos científicos.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "esp_14_didatica_b_p2"
@@ -7786,7 +7786,7 @@ window.LIBERATO_QUESTIONS = [
       "Equilibração majorante, motor interno do desenvolvimento cognitivo."
     ],
     "answer": 4,
-    "explanation": "Para Piaget, a equilibração majorante é o processo dinâmico de autorregulação que, diante de desequilíbrios cognitivos, promove novas acomodações e conduz o pensamento a níveis superiores de organização.\n\n---\n\n## Tópico `d` — Fundamentos, surgimento e métodos das Ciências Sociais (Q157–Q168)",
+    "explanation": "Para Piaget, a equilibração majorante é o processo dinâmico de autorregulação que, diante de desequilíbrios cognitivos, promove novas acomodações e conduz o pensamento a níveis superiores de organização.",
     "difficulty": 3,
     "baseRating": 1400,
     "lessonId": "esp_15_didatica_c_p2"
@@ -8038,7 +8038,7 @@ window.LIBERATO_QUESTIONS = [
       "Submete as crenças cotidianas ao crivo teórico, metodológico e empírico, desnaturalizando fenômenos socialmente construídos."
     ],
     "answer": 4,
-    "explanation": "O conhecimento sociológico rompe com o caráter imediato, fragmentário e naturalizante do senso comum ao investigar, com método e teoria, as raízes históricas e estruturais dos fenômenos sociais.\n\n---\n\n## Tópico `e` — Teorias sociológicas clássicas e contemporâneas (Q169–Q180)",
+    "explanation": "O conhecimento sociológico rompe com o caráter imediato, fragmentário e naturalizante do senso comum ao investigar, com método e teoria, as raízes históricas e estruturais dos fenômenos sociais.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "esp_16_soc_d_p2"
@@ -8542,7 +8542,7 @@ window.LIBERATO_QUESTIONS = [
       "Conjunto de saberes técnicos especializados restritos às elites intelectuais orgânicas do Estado, inacessível à experiência cotidiana das classes trabalhadoras urbanas."
     ],
     "answer": 0,
-    "explanation": "Para Gramsci, a filosofia da práxis não ignora o senso comum: parte dele e de seu núcleo de \"bom senso\" para superá-lo criticamente rumo a uma concepção histórica coerente e autônoma.\n\n---\n\n## Tópico `g` — Estrutura social, desigualdades, movimentos sociais e violência (Q193–Q204)",
+    "explanation": "Para Gramsci, a filosofia da práxis não ignora o senso comum: parte dele e de seu núcleo de \"bom senso\" para superá-lo criticamente rumo a uma concepção histórica coerente e autônoma.",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "esp_07_soc_cultura_midia"
@@ -8794,7 +8794,7 @@ window.LIBERATO_QUESTIONS = [
       "O conjunto estrito de características anatômicas, gonadais e cromossômicas verificadas no momento do parto para o registro civil obrigatório de nascimento."
     ],
     "answer": 0,
-    "explanation": "Identidade de gênero (cisgênero, transgênero, não binária) refere-se ao autorreconhecimento identitário, não se confundindo com sexo biológico nem com orientação sexual.\n\n---\n\n## Tópico `h` — Estado, política, globalização, democracia, cidadania e Direitos Humanos (Q205–Q216)",
+    "explanation": "Identidade de gênero (cisgênero, transgênero, não binária) refere-se ao autorreconhecimento identitário, não se confundindo com sexo biológico nem com orientação sexual.",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "esp_20_soc_g_p2"
@@ -9046,7 +9046,7 @@ window.LIBERATO_QUESTIONS = [
       "Acesso inclusivo, letramento crítico contra desinformação, proteção de dados pessoais (LGPD) e participação ética no ambiente virtual."
     ],
     "answer": 4,
-    "explanation": "Cidadania digital vai além da conectividade material: exige educação midiática, segurança jurídica sobre dados pessoais (Lei nº 13.709/2018) e atuação democrática responsável.\n\n---\n\n## Tópico `i` — Trabalho e meio ambiente (Q217–Q228)",
+    "explanation": "Cidadania digital vai além da conectividade material: exige educação midiática, segurança jurídica sobre dados pessoais (Lei nº 13.709/2018) e atuação democrática responsável.",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "esp_21_soc_h_p2"
@@ -9298,7 +9298,7 @@ window.LIBERATO_QUESTIONS = [
       "A transição energética justa exige a suspensão imediata de investimentos em energias renováveis nos países em desenvolvimento até que atinjam o padrão industrial europeu."
     ],
     "answer": 3,
-    "explanation": "A justiça climática articula desigualdade social e crise ambiental, defendendo responsabilidades comuns porém diferenciadas e proteção prioritária aos grupos mais expostos a secas, enchentes e deslocamentos.\n\n---\n\n## Tópico `j` — Sociologia no Brasil, Sociologia da Educação, relações étnico-raciais e ensino (Q229–Q240)",
+    "explanation": "A justiça climática articula desigualdade social e crise ambiental, defendendo responsabilidades comuns porém diferenciadas e proteção prioritária aos grupos mais expostos a secas, enchentes e deslocamentos.",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "esp_22_soc_i_p2"
@@ -9893,7 +9893,7 @@ window.LIBERATO_QUESTIONS = [
       "Nos atos de admissão e documentos funcionais de identificação, a Lei determina a utilização exclusiva de nomenclatura neutra no masculino genérico para todos os empregos."
     ],
     "answer": 0,
-    "explanation": "O Anexo III estrutura os Padrões I a IV nos níveis salariais de A a L (12 níveis), e o art. 16 atribuiu a elaboração do Regulamento de Promoções e de Avaliação de Desempenho a uma Comissão Paritária (representantes do Sindicato e da Fundação), ratificado pelo Diretor Executivo e regulamentado por decreto em até 90 dias da publicação. Subsidiariamente, aplica-se a CLT e os princípios gerais da Administração Pública (art. 17), e os atos devem conter a flexão de gênero do ocupante (art. 18).\n\n---\n\n## Estatuto da Fundação Liberato — Decreto RS nº 18.446/1967 alt. pelo Decreto RS nº 52.101/2014 (Q121–Q135)",
+    "explanation": "O Anexo III estrutura os Padrões I a IV nos níveis salariais de A a L (12 níveis), e o art. 16 atribuiu a elaboração do Regulamento de Promoções e de Avaliação de Desempenho a uma Comissão Paritária (representantes do Sindicato e da Fundação), ratificado pelo Diretor Executivo e regulamentado por decreto em até 90 dias da publicação. Subsidiariamente, aplica-se a CLT e os princípios gerais da Administração Pública (art. 17), e os atos devem conter a flexão de gênero do ocupante (art. 18).",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Lei Estadual RS nº 14.498/2014 — Institui o Plano de Empregos, Funções e Salários (regime CLT, quadros permanentes e em comissão, promoções e adicionais) da Fundação Liberato.",
@@ -10238,7 +10238,7 @@ window.LIBERATO_QUESTIONS = [
       "independe de registro formal em cartório, tendo o Decreto nº 52.101/2014 mantido em vigor o Decreto nº 40.390/2000."
     ],
     "answer": 1,
-    "explanation": "Nos termos do art. 31 do Estatuto (redação do Decreto nº 52.101/2014), o Regimento Geral regula os casos omissos; o art. 2º do Decreto nº 52.101/2014 fixou prazo de 12 meses para sua elaboração e registro, e o art. 3º revogou expressamente o Decreto nº 40.390/2000 e o § 2º do art. 21 do Anexo do Decreto nº 18.446/1967.\n\n---\n\n## Lei Estadual RS nº 13.694/2011 — Estatuto Estadual da Igualdade Racial e Combate à Intolerância Religiosa (Q136–Q150)",
+    "explanation": "Nos termos do art. 31 do Estatuto (redação do Decreto nº 52.101/2014), o Regimento Geral regula os casos omissos; o art. 2º do Decreto nº 52.101/2014 fixou prazo de 12 meses para sua elaboração e registro, e o art. 3º revogou expressamente o Decreto nº 40.390/2000 e o § 2º do art. 21 do Anexo do Decreto nº 18.446/1967.",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
@@ -10753,7 +10753,7 @@ window.LIBERATO_QUESTIONS = [
       "nenhuma escola pública conseguiu articular cultura e tecnologia antes da criação da Rede Federal."
     ],
     "answer": 3,
-    "explanation": "Pressuposto é uma informação implicitada por marcas linguísticas: só se pode *superar* uma *histórica* dualidade se ela já existia previamente na trajetória educacional brasileira.\n\n---\n\n## Texto Base II (para as questões 109 a 117)\n\n> Para Pierre Bourdieu, a escola frequentemente apresenta como \"mérito natural\" o que, na verdade, é resultado do capital cultural herdado na família. Estudantes familiarizados com a linguagem culta, livros e museus adaptam-se com mais facilidade às exigências escolares, enquanto outros enfrentam barreiras simbólicas invisíveis. Portanto, reconhecer essa desigualdade de partida não significa desistir da escola pública, mas transformá-la para que democratize o saber sistematizado.",
+    "explanation": "Pressuposto é uma informação implicitada por marcas linguísticas: só se pode *superar* uma *histórica* dualidade se ela já existia previamente na trajetória educacional brasileira.",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "pt_20_conjuncoes_p2"
@@ -10942,7 +10942,7 @@ window.LIBERATO_QUESTIONS = [
       "separar o sujeito composto do predicado verbal por exigência de ênfase estilística."
     ],
     "answer": 3,
-    "explanation": "A vírgula separa os núcleos coordenados que complementam o adjetivo *\"familiarizados\"* (*linguagem culta, livros e museus*), formando uma enumeração.\n\n---\n\n## Texto Base III (para as questões 118 a 125)\n\n> Do Taylorismo ao Toyotismo, a organização do trabalho passou da esteira rígida para a produção enxuta e flexível. Hoje, com a \"uberização\", plataformas digitais prometem autonomia total ao trabalhador, mas mantêm controle rígido por meio de algoritmos e metas invisíveis. Embora o discurso oficial fale em empreendedorismo, a realidade revela jornadas extensas e perda de direitos previstos na CLT.",
+    "explanation": "A vírgula separa os núcleos coordenados que complementam o adjetivo *\"familiarizados\"* (*linguagem culta, livros e museus*), formando uma enumeração.",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "pt_19_pontuacao_p2"
@@ -11110,7 +11110,7 @@ window.LIBERATO_QUESTIONS = [
       "A esteira rígida da indústria clássica oferecia maior liberdade de horários do que a produção enxuta."
     ],
     "answer": 3,
-    "explanation": "Ao contrapor o *\"discurso oficial\"* de empreendedorismo ao controle algorítmico e à perda de direitos da CLT, o texto permite inferir que tal discurso mascara a precarização e a subordinação.\n\n---\n\n## Léxico, Parônimos, Homônimos, Ortografia, Acentuação e Fonemas (Q126–Q150)",
+    "explanation": "Ao contrapor o *\"discurso oficial\"* de empreendedorismo ao controle algorítmico e à perda de direitos da CLT, o texto permite inferir que tal discurso mascara a precarização e a subordinação.",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "pt_14_ortografia_p2"
@@ -12160,7 +12160,7 @@ window.LIBERATO_QUESTIONS = [
       "\"Os documentos comprobatórios foram **suspendidos** temporariamente até a validação pela comissão examinadora.\""
     ],
     "answer": 2,
-    "explanation": "Com os auxiliares *ter* e *haver* na voz ativa, usam-se os particípios regulares (*tinha entregado, havia aceitado*); na voz passiva com *ser*, empregam-se os irregulares (*foram entregues, haviam sido aceitos, tinham sido impressas, foram suspensos*).\n\n---\n\n## Concordância Verbal e Nominal (Q176–Q200)",
+    "explanation": "Com os auxiliares *ter* e *haver* na voz ativa, usam-se os particípios regulares (*tinha entregado, havia aceitado*); na voz passiva com *ser*, empregam-se os irregulares (*foram entregues, haviam sido aceitos, tinham sido impressas, foram suspensos*).",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "pt_16_vozes_p2"
@@ -13210,7 +13210,7 @@ window.LIBERATO_QUESTIONS = [
       "A direção escolar notificou ao Conselho Tutelar sobre o excesso de faltas injustificadas no semestre."
     ],
     "answer": 2,
-    "explanation": "*Visar*, no sentido de \"dar visto, autenticar\", é transitivo direto (*visou **o** passaporte*). Os verbos *informar*, *notificar* e *avisar* exigem um complemento direto e outro indireto com *a* ou *de/sobre*, sendo incorreto construir ambos com preposição (*informou aos... pela*, *notificou ao... sobre*, *avisou aos... sobre*).\n\n---\n\n## Pontuação, Conjunções e Pronomes Relativos (Q226–Q250)",
+    "explanation": "*Visar*, no sentido de \"dar visto, autenticar\", é transitivo direto (*visou **o** passaporte*). Os verbos *informar*, *notificar* e *avisar* exigem um complemento direto e outro indireto com *a* ou *de/sobre*, sendo incorreto construir ambos com preposição (*informou aos... pela*, *notificou ao... sobre*, *avisou aos... sobre*).",
     "difficulty": 3,
     "baseRating": 1400,
     "lessonId": "pt_08_regencia_crase"
@@ -13917,7 +13917,7 @@ window.LIBERATO_QUESTIONS = [
       "Serve de base de cálculo irrestrita para todas as vantagens pecuniárias permanentes e eventuais da folha de pagamento, incluindo o adicional de insalubridade, o auxílio-alimentação e a verba de representação comissionada."
     ],
     "answer": 2,
-    "explanation": "O Art. 11, §§ 1º a 3º, da Lei RS nº 14.498/2014 dispõe que o adicional é devido a partir da data de protocolo do certificado reconhecido pelo MEC, após avaliação da relação direta pela Comissão Permanente de Recursos Humanos referendada pelo Diretor Executivo; tem natureza salarial e serve de base exclusivamente para 13º salário, férias, adicional de tempo de serviço, FGTS, horas extras, aviso prévio e adicional de periculosidade.\n\n---\n\n## Bloco 2 — Constituição Federal de 1988: Art. 37 e Arts. 205 a 214 (Q159–Q164)",
+    "explanation": "O Art. 11, §§ 1º a 3º, da Lei RS nº 14.498/2014 dispõe que o adicional é devido a partir da data de protocolo do certificado reconhecido pelo MEC, após avaliação da relação direta pela Comissão Permanente de Recursos Humanos referendada pelo Diretor Executivo; tem natureza salarial e serve de base exclusivamente para 13º salário, férias, adicional de tempo de serviço, FGTS, horas extras, aviso prévio e adicional de periculosidade.",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Lei Estadual RS nº 14.498/2014 — Institui o Plano de Empregos, Funções e Salários (regime CLT, quadros permanentes e em comissão, promoções e adicionais) da Fundação Liberato.",
@@ -14055,7 +14055,7 @@ window.LIBERATO_QUESTIONS = [
       "A fiscalização da frequência escolar dos estudantes matriculados no ensino fundamental é atribuição do Conselho Tutelar, desobrigando os pais de acompanhar a assiduidade."
     ],
     "answer": 2,
-    "explanation": "Conforme o Art. 208, §§ 1º a 3º, da CF/88, o acesso ao ensino obrigatório e gratuito é direito público subjetivo (§ 1º); seu não oferecimento ou oferta irregular pelo Poder Público importa responsabilidade da autoridade competente (§ 2º); e compete ao Poder Público recensear os educandos no ensino fundamental, fazer-lhes a chamada e zelar, junto aos pais ou responsáveis, pela frequência à escola (§ 3º).\n\n---\n\n## Bloco 3 — CLT (Decreto-Lei nº 5.452/1943) e Reforma Trabalhista (Lei nº 13.467/2017) (Q165–Q170)",
+    "explanation": "Conforme o Art. 208, §§ 1º a 3º, da CF/88, o acesso ao ensino obrigatório e gratuito é direito público subjetivo (§ 1º); seu não oferecimento ou oferta irregular pelo Poder Público importa responsabilidade da autoridade competente (§ 2º); e compete ao Poder Público recensear os educandos no ensino fundamental, fazer-lhes a chamada e zelar, junto aos pais ou responsáveis, pela frequência à escola (§ 3º).",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
@@ -14193,7 +14193,7 @@ window.LIBERATO_QUESTIONS = [
       "Verbalmente ou por mensagem eletrônica informal, com antecedência mínima de quarenta e oito horas antes do início do gozo do descanso anual, dispensada a assinatura de recibo pelo trabalhador."
     ],
     "answer": 1,
-    "explanation": "Conforme o Art. 135, caput, da CLT, a concessão das férias será participada, por escrito, ao empregado, com antecedência de, no mínimo, 30 dias, e dessa participação o interessado dará recibo. (O pagamento da remuneração das férias ocorre até 2 dias antes do início do respectivo período, conforme Art. 145).\n\n---\n\n## Bloco 4 — LDB (Lei nº 9.394/1996), Leis nº 14.533/2023 e nº 14.811/2024 e PNEPT (Decreto nº 12.603/2025) (Q171–Q178)",
+    "explanation": "Conforme o Art. 135, caput, da CLT, a concessão das férias será participada, por escrito, ao empregado, com antecedência de, no mínimo, 30 dias, e dessa participação o interessado dará recibo. (O pagamento da remuneração das férias ocorre até 2 dias antes do início do respectivo período, conforme Art. 145).",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
@@ -14377,7 +14377,7 @@ window.LIBERATO_QUESTIONS = [
       "Compete exclusivamente às secretarias estaduais de fazenda definir a operacionalização do SINAEPT, vedada a utilização de recursos provenientes do Programa de Pleno Pagamento de Dívidas dos Estados (Propag) nessa política."
     ],
     "answer": 1,
-    "explanation": "Nos termos dos Arts. 15 a 23 do Decreto nº 12.603/2025: a CTPP é instituída por ato do Ministro da Educação; o SINAEPT é implementado em regime de colaboração e coordenado pelo Inep considerando 5 dimensões (incluindo acompanhamento de egressos); o custeio admite recursos do Propag (LC nº 212/2025); e a PNEPT será avaliada periodicamente em ciclos de até 4 anos.\n\n---\n\n## Bloco 5 — Maria da Penha, LBI, LGPD, Igualdade Racial e ECA (Q179–Q190)",
+    "explanation": "Nos termos dos Arts. 15 a 23 do Decreto nº 12.603/2025: a CTPP é instituída por ato do Ministro da Educação; o SINAEPT é implementado em regime de colaboração e coordenado pelo Inep considerando 5 dimensões (incluindo acompanhamento de egressos); o custeio admite recursos do Propag (LC nº 212/2025); e a PNEPT será avaliada periodicamente em ciclos de até 4 anos.",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
@@ -14760,7 +14760,7 @@ window.LIBERATO_QUESTIONS = [
       "As diretrizes educacionais brasileiras priorizam a memorização passiva como meta do ensino médio."
     ],
     "answer": 0,
-    "explanation": "Só faz sentido exigir *\"ultrapassar\"* a mera transmissão vertical porque essa prática existe na realidade escolar e mostra-se insuficiente para o objetivo crítico pretendido.\n\n---\n\n### Texto Base II (para as questões 256 a 260)\n\n> Ao analisar a transição do trabalho escravo para a ordem social competitiva no Brasil, Florestan Fernandes desmontou o mito da democracia racial, evidenciando que a abolição formal não garantiu a integração igualitária da população negra na sociedade de classes. Décadas depois, o Estatuto da Igualdade Racial (Lei nº 12.288/2010) e a legislação estadual gaúcha (Lei RS nº 13.694/2011) institucionalizaram políticas de ações afirmativas para reparar desigualdades históricas, e não para criar privilégios. De modo convergente, a Lei Brasileira de Inclusão (Lei nº 13.146/2015) deslocou o foco da deficiência como limitação individual para as barreiras sociais e atitudinais que restringem a plena participação cidadã.",
+    "explanation": "Só faz sentido exigir *\"ultrapassar\"* a mera transmissão vertical porque essa prática existe na realidade escolar e mostra-se insuficiente para o objetivo crítico pretendido.",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "pt_11_interpretacao_p2"
@@ -14865,7 +14865,7 @@ window.LIBERATO_QUESTIONS = [
       "As relações étnico-raciais no Brasil são determinadas exclusivamente por diferenças religiosas, sem qualquer vínculo com a formação da sociedade de classes."
     ],
     "answer": 0,
-    "explanation": "O texto explicita que Florestan Fernandes *\"desmontou o mito da democracia racial\"* ao demonstrar que a abolição formal não garantiu integração igualitária na sociedade de classes.\n\n---\n\n### Texto Base III (para as questões 261 a 265)\n\n> Na teoria crítica de Theodor Adorno e Max Horkheimer, a indústria cultural padroniza bens simbólicos como mercadorias, convertendo o entretenimento em mecanismo de conformismo. Hoje, nas plataformas digitais, algoritmos personalizam fluxos informacionais em tempo real, o que cria a ilusão de escolha absoluta enquanto aprofunda bolhas de opinião e facilita práticas de *cyberbullying*. Diante desse cenário, a sociedade contemporânea recorre a marcos regulatórios — como a LGPD (Lei nº 13.709/2018), a Política Nacional de Educação Digital (Lei nº 14.533/2023) e a Lei nº 14.811/2024 — para proteger dados pessoais e assegurar ambientes escolares seguros contra violências digitais.",
+    "explanation": "O texto explicita que Florestan Fernandes *\"desmontou o mito da democracia racial\"* ao demonstrar que a abolição formal não garantiu integração igualitária na sociedade de classes.",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "pt_11_interpretacao_p2"
@@ -14970,7 +14970,7 @@ window.LIBERATO_QUESTIONS = [
       "Temporalidade pretérita remota, indicando que a aprovação da LGPD e da Lei nº 14.811/2024 precedeu historicamente o surgimento da televisão e do rádio de massa."
     ],
     "answer": 3,
-    "explanation": "*\"Diante desse cenário\"* retoma a situação problemática descrita antes (bolhas algorítmicas e *cyberbullying*) para motivar a resposta normativa apresentada em seguida.\n\n---\n\n## Bloco 2 — Léxico e Ortografia (Q266–Q280)",
+    "explanation": "*\"Diante desse cenário\"* retoma a situação problemática descrita antes (bolhas algorítmicas e *cyberbullying*) para motivar a resposta normativa apresentada em seguida.",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "pt_14_ortografia_p2"
@@ -15285,7 +15285,7 @@ window.LIBERATO_QUESTIONS = [
       "Os diretores fizeram uma baita reformulação no currículo técnico para dar conta das competências previstas na Base Nacional Comum."
     ],
     "answer": 2,
-    "explanation": "A alternativa A segue a norma-padrão formal. Os distratores contêm marcas de coloquialidade ou desvios gramaticais (*a gente*, gerundismo *vai estar sendo pago*, *baita*, *dar conta*, *onde que*, *para mim analisar*).\n\n---\n\n## Bloco 3 — Morfossintaxe, Vozes Verbais e Concordância (Q281–Q297)",
+    "explanation": "A alternativa A segue a norma-padrão formal. Os distratores contêm marcas de coloquialidade ou desvios gramaticais (*a gente*, gerundismo *vai estar sendo pago*, *baita*, *dar conta*, *onde que*, *para mim analisar*).",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "pt_17_concordancia_p2"
@@ -15642,7 +15642,7 @@ window.LIBERATO_QUESTIONS = [
       "Predicativo do sujeito, atribuindo uma qualidade jurídica permanente ao sujeito simples posicionado no início do período."
     ],
     "answer": 1,
-    "explanation": "*Obediência* é substantivo abstrato derivado do verbo *obedecer*, e *às normas da CLT* recebe a ação de ser obedecida (valor paciente), configurando complemento nominal.\n\n---\n\n## Bloco 4 — Regência, Crase, Pontuação, Conjunções e Pronomes Relativos (Q298–Q315)",
+    "explanation": "*Obediência* é substantivo abstrato derivado do verbo *obedecer*, e *às normas da CLT* recebe a ação de ser obedecida (valor paciente), configurando complemento nominal.",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "pt_18_crase_p2"
@@ -16146,7 +16146,7 @@ window.LIBERATO_QUESTIONS = [
       "A obrigatoriedade de eleições diretas pela comunidade escolar para escolha dos diretores das escolas públicas primárias e secundárias, vinculada à gestão democrática participativa prevista em lei complementar."
     ],
     "answer": 2,
-    "explanation": "A Constituição de 1934 incorporou demandas escolanovistas (como a competência da União para fixar o Plano Nacional de Educação, o ensino primário integral gratuito e obrigatório e a vinculação orçamentária mínima: 10% da União/Municípios e 20% dos Estados/DF) e, simultaneamente, atendeu aos católicos ao prever o ensino religioso facultativo nas escolas públicas conforme a confissão dos alunos.\n\n---\n\n## Tópico `b` — Elementos da prática pedagógica, metodologias ativas, currículo e avaliação (Q247–Q252)",
+    "explanation": "A Constituição de 1934 incorporou demandas escolanovistas (como a competência da União para fixar o Plano Nacional de Educação, o ensino primário integral gratuito e obrigatório e a vinculação orçamentária mínima: 10% da União/Municípios e 20% dos Estados/DF) e, simultaneamente, atendeu aos católicos ao prever o ensino religioso facultativo nas escolas públicas conforme a confissão dos alunos.",
     "difficulty": 3,
     "baseRating": 1400,
     "lessonId": "esp_13_didatica_a_p2"
@@ -16272,7 +16272,7 @@ window.LIBERATO_QUESTIONS = [
       "O planejamento articulado entre objetivos, conteúdos e procedimentos metodológicos, uma vez que o conhecimento acadêmico deve ser reproduzido literalmente na íntegra sem qualquer mediação didática."
     ],
     "answer": 2,
-    "explanation": "Na transposição didática, o saber passa de \"saber sábio\" (produzido na academia/ciência) a \"saber a ensinar\" (selecionado nos currículos e livros didáticos) e a \"saber ensinado\" (efetivamente trabalhado pelo professor). Chevallard alerta que esse processo necessário pode gerar desgaste, dogmatização ou perda de sentido científico caso falte vigilância epistemológica.\n\n---\n\n## Tópico `c` — Teorias do conhecimento/aprendizagem, interdisciplinaridade, estágios cognitivos, inteligências múltiplas e lúdico (Q253–Q258)",
+    "explanation": "Na transposição didática, o saber passa de \"saber sábio\" (produzido na academia/ciência) a \"saber a ensinar\" (selecionado nos currículos e livros didáticos) e a \"saber ensinado\" (efetivamente trabalhado pelo professor). Chevallard alerta que esse processo necessário pode gerar desgaste, dogmatização ou perda de sentido científico caso falte vigilância epistemológica.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "esp_14_didatica_b_p2"
@@ -16398,7 +16398,7 @@ window.LIBERATO_QUESTIONS = [
       "A função lúdica (prazer, voluntariedade e liberdade) e a função educativa (apropriação intencional de saberes e habilidades)."
     ],
     "answer": 4,
-    "explanation": "Kishimoto destaca que o jogo educativo deve equilibrar a **função lúdica** (diversão, escolha e envolvimento livre) e a **função educativa** (ensino de conhecimentos e habilidades): se a dimensão escolarizada anula o prazer e a liberdade, deixa de ser jogo e vira mero exercício didático; se o lúdico suprime toda intencionalidade pedagógica, perde sua função educativa específica.\n\n---\n\n## Tópico `d` — Fundamentos e surgimento da Sociologia e métodos de investigação (Q259–Q264)",
+    "explanation": "Kishimoto destaca que o jogo educativo deve equilibrar a **função lúdica** (diversão, escolha e envolvimento livre) e a **função educativa** (ensino de conhecimentos e habilidades): se a dimensão escolarizada anula o prazer e a liberdade, deixa de ser jogo e vira mero exercício didático; se o lúdico suprime toda intencionalidade pedagógica, perde sua função educativa específica.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "esp_15_didatica_c_p2"
@@ -16524,7 +16524,7 @@ window.LIBERATO_QUESTIONS = [
       "A elaboração exclusiva de sistemas filosóficos totalizantes capazes de explicar de uma só vez todas as leis universais da evolução humana desde a Antiguidade até a contemporaneidade."
     ],
     "answer": 0,
-    "explanation": "Robert K. Merton defendeu as teorias de médio alcance justamente para evitar tanto especulações abstratas inverificáveis quanto a mera acumulação empírica ateórica, articulando hipóteses empiricamente verificáveis sobre fenômenos delimitados (como anomia/estrutura de oportunidades, grupos de referência, profecias autorrealizáveis) com o avanço cumulativo da teoria sociológica.\n\n---\n\n## Tópico `e` — Teorias sociológicas clássicas e contemporâneas (Q265–Q270)",
+    "explanation": "Robert K. Merton defendeu as teorias de médio alcance justamente para evitar tanto especulações abstratas inverificáveis quanto a mera acumulação empírica ateórica, articulando hipóteses empiricamente verificáveis sobre fenômenos delimitados (como anomia/estrutura de oportunidades, grupos de referência, profecias autorrealizáveis) com o avanço cumulativo da teoria sociológica.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "esp_16_soc_d_p2"
@@ -16650,7 +16650,7 @@ window.LIBERATO_QUESTIONS = [
       "Promover a emancipação dos sujeitos modernos diante dos saberes psiquiátricos, demográficos e criminológicos, tidos como neutros."
     ],
     "answer": 3,
-    "explanation": "Para Foucault, enquanto o poder soberano exercia o direito de vida e morte (\"fazer morrer e deixar viver\"), a modernidade desenvolveu dois polos articulados de poder sobre a vida: a anátomo-política do corpo humano (disciplinas em escolas, fábricas, quartéis, prisões) e a **biopolítica da população** (regulação estatística e sanitária da vida coletiva — \"fazer viver e deixar morrer\").\n\n---\n\n## Tópico `f` — Antropologia, cultura, ideologia, mídia/redes sociais, consumo e alienação (Q271–Q276)",
+    "explanation": "Para Foucault, enquanto o poder soberano exercia o direito de vida e morte (\"fazer morrer e deixar viver\"), a modernidade desenvolveu dois polos articulados de poder sobre a vida: a anátomo-política do corpo humano (disciplinas em escolas, fábricas, quartéis, prisões) e a **biopolítica da população** (regulação estatística e sanitária da vida coletiva — \"fazer viver e deixar morrer\").",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "esp_18_soc_e2_p2"
@@ -16776,7 +16776,7 @@ window.LIBERATO_QUESTIONS = [
       "A xenofobia consiste na análise metodológica de costumes estranhos segundo os valores internos do próprio grupo observado, coincidindo conceitualmente com o exercício da alteridade."
     ],
     "answer": 3,
-    "explanation": "Enquanto o **etnocentrismo** julga outras culturas pelos parâmetros da própria e a **xenofobia** expressa aversão/hostilidade a estrangeiros, a **apropriação cultural** refere-se a relações assimétricas de poder em que grupos dominantes mercantilizam ou incorporam símbolos de grupos subalternizados apagando sua história, sentido sagrado/identitário e protagonismo econômico (diferente de troca cultural recíproca).\n\n---\n\n## Tópico `g` — Estrutura, dinâmica social, desigualdades, movimentos sociais e violência (Q277–Q282)",
+    "explanation": "Enquanto o **etnocentrismo** julga outras culturas pelos parâmetros da própria e a **xenofobia** expressa aversão/hostilidade a estrangeiros, a **apropriação cultural** refere-se a relações assimétricas de poder em que grupos dominantes mercantilizam ou incorporam símbolos de grupos subalternizados apagando sua história, sentido sagrado/identitário e protagonismo econômico (diferente de troca cultural recíproca).",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "esp_19_soc_f_p2"
@@ -16902,7 +16902,7 @@ window.LIBERATO_QUESTIONS = [
       "O trabalho de cuidado é majoritariamente desempenhado de forma remunerada e altamente valorizada por homens em profissões técnicas industriais, explicando a concentração feminina apenas nos cargos executivos de topo."
     ],
     "answer": 3,
-    "explanation": "A economia do cuidado revela que a reprodução social cotidiana (limpeza, alimentação, criação de filhos, cuidado de idosos/enfermos) é majoritariamente assumida por mulheres — sem remuneração no âmbito familiar ou em empregos precarizados e fortemente racializados (como o trabalho doméstico) —, limitando seu tempo disponível para ascensão profissional e perpetuando assimetrias salariais e ocupacionais.\n\n---\n\n## Tópico `h` — Estado, política, globalização, democracia, cidadania e Direitos Humanos (Q283–Q288)",
+    "explanation": "A economia do cuidado revela que a reprodução social cotidiana (limpeza, alimentação, criação de filhos, cuidado de idosos/enfermos) é majoritariamente assumida por mulheres — sem remuneração no âmbito familiar ou em empregos precarizados e fortemente racializados (como o trabalho doméstico) —, limitando seu tempo disponível para ascensão profissional e perpetuando assimetrias salariais e ocupacionais.",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "esp_20_soc_g_p2"
@@ -17028,7 +17028,7 @@ window.LIBERATO_QUESTIONS = [
       "O plebiscito é convocado antes do ato legislativo (autorização prévia), enquanto o referendo é convocado depois (ratificação ou rejeição da norma)."
     ],
     "answer": 4,
-    "explanation": "Conforme a Constituição de 1988 e a Lei nº 9.709/1998, ambos são convocados pelo Congresso Nacional (Art. 49, XV): o **plebiscito** é uma consulta prévia à população antes da edição da lei ou ato (ex.: plebiscito de 1993 sobre forma e sistema de governo); o **referendo** ocorre posteriormente para confirmar ou rejeitar ato legislativo/administrativo já editado (ex.: referendo de 2005 sobre a comercialização de armas de fogo).\n\n---\n\n## Tópico `i` — Trabalho (Taylorismo, Fordismo, Toyotismo) e meio ambiente/tecnologia no Brasil (Q289–Q294)",
+    "explanation": "Conforme a Constituição de 1988 e a Lei nº 9.709/1998, ambos são convocados pelo Congresso Nacional (Art. 49, XV): o **plebiscito** é uma consulta prévia à população antes da edição da lei ou ato (ex.: plebiscito de 1993 sobre forma e sistema de governo); o **referendo** ocorre posteriormente para confirmar ou rejeitar ato legislativo/administrativo já editado (ex.: referendo de 2005 sobre a comercialização de armas de fogo).",
     "difficulty": 3,
     "baseRating": 1400,
     "lessonId": "esp_21_soc_h_p2"
@@ -17154,7 +17154,7 @@ window.LIBERATO_QUESTIONS = [
       "A monocultura extensiva de commodities para exportação responde pela produção dos alimentos básicos da dieta brasileira, tornando secundária a agricultura familiar."
     ],
     "answer": 1,
-    "explanation": "Embora o agronegócio concentre grande parcela das terras, do crédito e das exportações de commodities (soja, milho, carne, cana), a agricultura familiar ocupa área proporcionalmente menor e responde por parcela expressiva do trabalho rural e de alimentos básicos do mercado interno; a agroecologia integra saberes tradicionais e ciência ecológica para superar a dependência química, a erosão genética e a concentração fundiária.\n\n---\n\n## Tópico `j` — Sociologia no Brasil, Sociologia da Educação, relações étnico-raciais e ensino de Sociologia (Q295–Q300)",
+    "explanation": "Embora o agronegócio concentre grande parcela das terras, do crédito e das exportações de commodities (soja, milho, carne, cana), a agricultura familiar ocupa área proporcionalmente menor e responde por parcela expressiva do trabalho rural e de alimentos básicos do mercado interno; a agroecologia integra saberes tradicionais e ciência ecológica para superar a dependência química, a erosão genética e a concentração fundiária.",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "esp_22_soc_i_p2"
@@ -17761,7 +17761,7 @@ window.LIBERATO_QUESTIONS = [
       "Prosopopeia, visto que atribui à instituição educacional vontade própria e consciência deliberada para manipular o comportamento moral dos sujeitos em sociedade."
     ],
     "answer": 3,
-    "explanation": "Há metáfora porque o termo \"cimento simbólico\" estabelece uma comparação implícita entre a função agregadora do cimento na construção e o papel integrador da educação na coesão social descrita por Durkheim.\n\n---",
+    "explanation": "Há metáfora porque o termo \"cimento simbólico\" estabelece uma comparação implícita entre a função agregadora do cimento na construção e o papel integrador da educação na coesão social descrita por Durkheim.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "pt_01_interpretacao"
@@ -17782,7 +17782,7 @@ window.LIBERATO_QUESTIONS = [
       "Hipérbole, uma vez que distorce de modo inverossímil a distribuição de recursos urbanos ao negar qualquer presença de serviços públicos nas regiões periféricas."
     ],
     "answer": 1,
-    "explanation": "\"Abundância\" e \"escassez\" são termos de sentidos opostos aproximados no mesmo enunciado para destacar o contraste social e espacial, configurando antítese.\n\n---",
+    "explanation": "\"Abundância\" e \"escassez\" são termos de sentidos opostos aproximados no mesmo enunciado para destacar o contraste social e espacial, configurando antítese.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "pt_20_conjuncoes_p2"
@@ -17803,7 +17803,7 @@ window.LIBERATO_QUESTIONS = [
       "Estabelecer uma metáfora topográfica que compara a hierarquia das normas jurídicas previstas na Constituição Federal à altitude física dos planaltos brasileiros."
     ],
     "answer": 1,
-    "explanation": "O uso de \"o Planalto\" (lugar/sede do Poder Executivo federal) para referir-se ao Presidente da República ou ao Governo Federal é um caso clássico de metonímia (continente pelo conteúdo / lugar pela instituição).\n\n---",
+    "explanation": "O uso de \"o Planalto\" (lugar/sede do Poder Executivo federal) para referir-se ao Presidente da República ou ao Governo Federal é um caso clássico de metonímia (continente pelo conteúdo / lugar pela instituição).",
     "difficulty": 3,
     "baseRating": 1400,
     "lessonId": "pt_12_coesao_p2"
@@ -17824,7 +17824,7 @@ window.LIBERATO_QUESTIONS = [
       "Hipérbole, porque amplia de maneira desproporcional o número de trabalhadores atingidos para pressionar os representantes sindicais durante a negociação salarial."
     ],
     "answer": 2,
-    "explanation": "\"Programa de transição de carreira\" atenua e mascara uma expressão socialmente dura (demissão em massa), caracterizando o eufemismo.\n\n---",
+    "explanation": "\"Programa de transição de carreira\" atenua e mascara uma expressão socialmente dura (demissão em massa), caracterizando o eufemismo.",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "pt_01_interpretacao"
@@ -17845,7 +17845,7 @@ window.LIBERATO_QUESTIONS = [
       "Antítese mitigadora, porque busca conciliar de maneira harmônica as metas do Plano Nacional de Educação com as restrições fiscais impostas aos entes federados."
     ],
     "answer": 1,
-    "explanation": "O elogio aparente (\"Que admirável eficiência...\") contrasta com os fatos relatados na sequência, invertendo o sentido literal para criticar a distância entre a lei escrita e a realidade social — traço típico da ironia.\n\n---",
+    "explanation": "O elogio aparente (\"Que admirável eficiência...\") contrasta com os fatos relatados na sequência, invertendo o sentido literal para criticar a distância entre a lei escrita e a realidade social — traço típico da ironia.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "pt_12_coesao_p2"
@@ -17866,7 +17866,7 @@ window.LIBERATO_QUESTIONS = [
       "Paradoxo, tendo em vista que um documento escrito não pode proteger direitos individuais e simultaneamente impor deveres de abstenção ao próprio Poder Público."
     ],
     "answer": 2,
-    "explanation": "\"Vigiar\" e \"recusar o silêncio\" são ações próprias de seres animados/humanos atribuídas a um ente inanimado (a Constituição), caracterizando prosopopeia (ou personificação).\n\n---",
+    "explanation": "\"Vigiar\" e \"recusar o silêncio\" são ações próprias de seres animados/humanos atribuídas a um ente inanimado (a Constituição), caracterizando prosopopeia (ou personificação).",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "pt_11_interpretacao_p2"
@@ -17887,7 +17887,7 @@ window.LIBERATO_QUESTIONS = [
       "Pleonasmo, já que os dois vocábulos reforçam o mesmo campo semântico ligado à universalização progressiva do ensino médio prevista na Constituição Federal."
     ],
     "answer": 2,
-    "explanation": "\"Inclusão excludente\" funde conceitos aparentemente inconciliáveis (incluir e excluir no mesmo movimento) para expressar uma verdade sociológica crítica, configurando paradoxo (ou oxímoro).\n\n---",
+    "explanation": "\"Inclusão excludente\" funde conceitos aparentemente inconciliáveis (incluir e excluir no mesmo movimento) para expressar uma verdade sociológica crítica, configurando paradoxo (ou oxímoro).",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "pt_11_interpretacao_p2"
@@ -17908,7 +17908,7 @@ window.LIBERATO_QUESTIONS = [
       "Hipérbole, pelo exagero intencional que enfatiza a morosidade extrema do trâmite administrativo."
     ],
     "answer": 4,
-    "explanation": "\"Uma eternidade burocrática\" exagera propositalmente a duração da espera para intensificar a crítica à lentidão do atendimento público, o que configura hipérbole.\n\n---",
+    "explanation": "\"Uma eternidade burocrática\" exagera propositalmente a duração da espera para intensificar a crítica à lentidão do atendimento público, o que configura hipérbole.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "pt_11_interpretacao_p2"
@@ -17929,7 +17929,7 @@ window.LIBERATO_QUESTIONS = [
       "Paradoxo sintático, pois um mesmo termo oracional exerce simultaneamente as funções incompatíveis de sujeito agente e de complemento verbal passivo da oração principal."
     ],
     "answer": 0,
-    "explanation": "A retomada de um termo preposicionado anteposto (\"Aos conselhos escolares e à comunidade local\") pelo pronome átono (\"lhes\") é um pleonasmo sintático/estilístico aceito na língua culta com valor enfático.\n\n---",
+    "explanation": "A retomada de um termo preposicionado anteposto (\"Aos conselhos escolares e à comunidade local\") pelo pronome átono (\"lhes\") é um pleonasmo sintático/estilístico aceito na língua culta com valor enfático.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "pt_12_coesao_p2"
@@ -17950,7 +17950,7 @@ window.LIBERATO_QUESTIONS = [
       "Criticar o ensino vertical e passivo ao compará-lo a uma operação mecânica de depósito financeiro."
     ],
     "answer": 4,
-    "explanation": "A metáfora \"educação bancária\" aproxima a prática pedagógica transmissiva de depósitos em um banco, evidenciando a passividade imposta ao educando e a ausência de dialogicidade crítica.\n\n---",
+    "explanation": "A metáfora \"educação bancária\" aproxima a prática pedagógica transmissiva de depósitos em um banco, evidenciando a passividade imposta ao educando e a ausência de dialogicidade crítica.",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "pt_01_interpretacao"
@@ -17971,7 +17971,7 @@ window.LIBERATO_QUESTIONS = [
       "Metonímia institucional, porque os substantivos abstratos designam, respectivamente, o Conselho Nacional de Educação e as secretarias estaduais de educação pública."
     ],
     "answer": 2,
-    "explanation": "\"Autonomia\" (diversidade/independência relativa) e \"unidade\" (padronização/convergência) são ideias contrárias colocadas lado a lado sem gerar absurdo lógico, configurando antítese.\n\n---",
+    "explanation": "\"Autonomia\" (diversidade/independência relativa) e \"unidade\" (padronização/convergência) são ideias contrárias colocadas lado a lado sem gerar absurdo lógico, configurando antítese.",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "pt_12_coesao_p2"
@@ -17992,7 +17992,7 @@ window.LIBERATO_QUESTIONS = [
       "Exagerar o poder de decisão dos tribunais superiores ao sugerir que as vestes talares substituem a obrigatoriedade de fundamentação jurídica das sentenças judiciais."
     ],
     "answer": 0,
-    "explanation": "O uso de \"a toga\" (vestimenta característica do juiz) para designar os próprios magistrados ou o Judiciário é uma metonímia (símbolo/instrumento pela pessoa ou instituição).\n\n---",
+    "explanation": "O uso de \"a toga\" (vestimenta característica do juiz) para designar os próprios magistrados ou o Judiciário é uma metonímia (símbolo/instrumento pela pessoa ou instituição).",
     "difficulty": 3,
     "baseRating": 1400,
     "lessonId": "pt_15_pronomes_p2"
@@ -18013,7 +18013,7 @@ window.LIBERATO_QUESTIONS = [
       "Atenua custos de infraestrutura escolar ao classificar a compra de equipamentos como gasto menor."
     ],
     "answer": 0,
-    "explanation": "Chamar de \"fórmula perfeita da democratização\" uma medida materialmente excludente inverte o sentido literal das palavras para expor uma crítica social — traço característico da ironia.\n\n---",
+    "explanation": "Chamar de \"fórmula perfeita da democratização\" uma medida materialmente excludente inverte o sentido literal das palavras para expor uma crítica social — traço característico da ironia.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "pt_01_interpretacao"
@@ -18034,7 +18034,7 @@ window.LIBERATO_QUESTIONS = [
       "Paradoxo, uma vez que associa o conceito contábil de custeio permanente à ideia contraditória de ampliação imediata das bolsas de permanência universitária."
     ],
     "answer": 3,
-    "explanation": "\"Recalibração prudencial dos fluxos de custeio\" reveste um corte drástico de verbas de termos técnicos suaves e neutros para reduzir o impacto negativo da informação, caracterizando eufemismo.\n\n---",
+    "explanation": "\"Recalibração prudencial dos fluxos de custeio\" reveste um corte drástico de verbas de termos técnicos suaves e neutros para reduzir o impacto negativo da informação, caracterizando eufemismo.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "pt_02_coesao_implicitos"
@@ -18055,7 +18055,7 @@ window.LIBERATO_QUESTIONS = [
       "Empregar hipérbole para enfatizar a exaustão e a sobrecarga extrema impostas ao trabalhador."
     ],
     "answer": 4,
-    "explanation": "Como o dia tem apenas 24 horas, \"trabalhar vinte e cinco horas por dia\" é um exagero intencional (hipérbole) que reforça a ideia de sobrecarga e precarização extrema do trabalho.\n\n---",
+    "explanation": "Como o dia tem apenas 24 horas, \"trabalhar vinte e cinco horas por dia\" é um exagero intencional (hipérbole) que reforça a ideia de sobrecarga e precarização extrema do trabalho.",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "pt_01_interpretacao"
@@ -18076,7 +18076,7 @@ window.LIBERATO_QUESTIONS = [
       "Ironia discursiva, uma vez que o autor elogia secretamente a submissão integral dos currículos escolares às demandas imediatas do setor produtivo e financeiro."
     ],
     "answer": 3,
-    "explanation": "\"Ditar\" e \"silenciar\" são ações humanas atribuídas a um ente abstrato (\"o mercado\"), o que caracteriza prosopopeia (ou personificação).\n\n---",
+    "explanation": "\"Ditar\" e \"silenciar\" são ações humanas atribuídas a um ente abstrato (\"o mercado\"), o que caracteriza prosopopeia (ou personificação).",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "pt_12_coesao_p2"
@@ -18097,7 +18097,7 @@ window.LIBERATO_QUESTIONS = [
       "Paradoxo, ao unir termos logicamente opostos para denunciar efeitos contraditórios da racionalização."
     ],
     "answer": 4,
-    "explanation": "Associar \"irracionalidade\" à própria \"razão\" cria um aparente contrassenso lógico que sintetiza uma crítica sociológica profunda (paradoxo/oxímoro): meios tecnicamente racionais podem gerar fins socialmente irracionais.\n\n---",
+    "explanation": "Associar \"irracionalidade\" à própria \"razão\" cria um aparente contrassenso lógico que sintetiza uma crítica sociológica profunda (paradoxo/oxímoro): meios tecnicamente racionais podem gerar fins socialmente irracionais.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "pt_13_lexico_p2"
@@ -18118,7 +18118,7 @@ window.LIBERATO_QUESTIONS = [
       "Ironia, visto que o plano de curso sugere a impossibilidade prática de os estudantes do ensino médio compreenderem textos acadêmicos clássicos sem mediação universitária."
     ],
     "answer": 0,
-    "explanation": "\"Ler Florestan Fernandes e Darcy Ribeiro\" substitui a obra pelo autor, constituindo um exemplo clássico de metonímia.\n\n---",
+    "explanation": "\"Ler Florestan Fernandes e Darcy Ribeiro\" substitui a obra pelo autor, constituindo um exemplo clássico de metonímia.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "pt_15_pronomes_p2"
@@ -18139,7 +18139,7 @@ window.LIBERATO_QUESTIONS = [
       "Metáfora inadequada ao gênero jurídico-administrativo, uma vez que transfere para o espaço escolar uma terminologia restrita exclusivamente às artes cênicas e ao teatro."
     ],
     "answer": 1,
-    "explanation": "\"Protagonismo\" já significa papel de destaque/principal; acrescentar o adjetivo \"principal\" gera redundância semântica sem valor expressivo, configurando pleonasmo vicioso.\n\n---",
+    "explanation": "\"Protagonismo\" já significa papel de destaque/principal; acrescentar o adjetivo \"principal\" gera redundância semântica sem valor expressivo, configurando pleonasmo vicioso.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "pt_01_interpretacao"
@@ -18618,7 +18618,7 @@ window.LIBERATO_QUESTIONS = [
       "Analista Educacional e Analista Técnico compartilham o Padrão Salarial IV com mesmo salário básico inicial no nível A, e as funções em comissão variam do padrão FC I a FC V."
     ],
     "answer": 4,
-    "explanation": "Conforme o Anexo III da Lei RS nº 14.498/2014, tanto Analista Técnico quanto Analista Educacional integram o Padrão Salarial IV (com salário inicial idêntico de R$ 4.946,68 no nível A, progredindo até o nível L). No Anexo IV, as Funções em Comissão variam de FC I (Diretor) a FC V (Encarregado de Serviço II), estando Coordenador de Curso II no FC III e Coordenador de Curso III no FC IV.\n\n---\n\n## Bloco 2 — Estatuto da Fundação Liberato: Decretos RS nº 18.446/1967 e nº 52.101/2014 (Q231–Q250)",
+    "explanation": "Conforme o Anexo III da Lei RS nº 14.498/2014, tanto Analista Técnico quanto Analista Educacional integram o Padrão Salarial IV (com salário inicial idêntico de R$ 4.946,68 no nível A, progredindo até o nível L). No Anexo IV, as Funções em Comissão variam de FC I (Diretor) a FC V (Encarregado de Serviço II), estando Coordenador de Curso II no FC III e Coordenador de Curso III no FC IV.",
     "difficulty": 2,
     "baseRating": 1200,
     "lawFootnote": "Lei Estadual RS nº 14.498/2014 — Institui o Plano de Empregos, Funções e Salários (regime CLT, quadros permanentes e em comissão, promoções e adicionais) da Fundação Liberato.",
@@ -19078,7 +19078,7 @@ window.LIBERATO_QUESTIONS = [
       "A admissão de professores e pessoal técnico é regida pelo Estatuto dos Servidores Públicos Civis do Estado, sendo proibida à Escola aceitar encomendas remuneradas de terceiros."
     ],
     "answer": 1,
-    "explanation": "Conforme o Estatuto, os bens, rendas e serviços da Fundação são isentos de impostos estaduais de qualquer espécie; seus membros não respondem subsidiariamente pelas obrigações da entidade; eventual extinção (por impossibilidade de manutenção, deliberada pelo CTD e ratificada pelo Governador) incorpora seus bens e direitos ao patrimônio do Estado do RS. Além disso, a escola pode aceitar encomendas de terceiros por alunos/ex-alunos, os empregados regem-se pela CLT, a reforma estatutária exige oitiva do MP e aprovação do Governador, o Regimento Geral teve prazo de 12 meses e o Decreto nº 40.390/2000 foi revogado.\n\n---\n\n## Bloco 3 — Constituição Federal de 1988: Art. 37 e Arts. 205 a 214 (Q251–Q265)",
+    "explanation": "Conforme o Estatuto, os bens, rendas e serviços da Fundação são isentos de impostos estaduais de qualquer espécie; seus membros não respondem subsidiariamente pelas obrigações da entidade; eventual extinção (por impossibilidade de manutenção, deliberada pelo CTD e ratificada pelo Governador) incorpora seus bens e direitos ao patrimônio do Estado do RS. Além disso, a escola pode aceitar encomendas de terceiros por alunos/ex-alunos, os empregados regem-se pela CLT, a reforma estatutária exige oitiva do MP e aprovação do Governador, o Regimento Geral teve prazo de 12 meses e o Decreto nº 40.390/2000 foi revogado.",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
@@ -19423,7 +19423,7 @@ window.LIBERATO_QUESTIONS = [
       "As bolsas de estudo custeadas com recursos públicos para o ensino fundamental e médio independem da falta de vagas na rede pública local e afastam o dever estatal de expansão."
     ],
     "answer": 2,
-    "explanation": "Conforme o Art. 213 da CF/88, recursos públicos podem ser dirigidos a escolas comunitárias, confessionais ou filantrópicas definidas em lei que comprovem finalidade não lucrativa, apliquem excedentes em educação e destinem seu patrimônio a congênere ou ao Poder Público no encerramento; o § 2º (EC nº 85/2015) permite apoio financeiro do Poder Público a pesquisa, extensão e estímulo/fomento à inovação realizadas por universidades e/ou instituições de educação profissional e tecnológica. O Art. 214 prevê PNE **decenal** com meta de recursos públicos como proporção do PIB.\n\n---\n\n## Bloco 4 — CLT e Lei nº 13.467/2017: Jornada, Descanso e Férias (Q266–Q280)",
+    "explanation": "Conforme o Art. 213 da CF/88, recursos públicos podem ser dirigidos a escolas comunitárias, confessionais ou filantrópicas definidas em lei que comprovem finalidade não lucrativa, apliquem excedentes em educação e destinem seu patrimônio a congênere ou ao Poder Público no encerramento; o § 2º (EC nº 85/2015) permite apoio financeiro do Poder Público a pesquisa, extensão e estímulo/fomento à inovação realizadas por universidades e/ou instituições de educação profissional e tecnológica. O Art. 214 prevê PNE **decenal** com meta de recursos públicos como proporção do PIB.",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
@@ -20090,7 +20090,7 @@ window.LIBERATO_QUESTIONS = [
       "As Ouvidorias Permanentes são instituídas no âmbito da Defensoria Pública da União, não alcançando os Poderes Legislativo e Executivo federais."
     ],
     "answer": 1,
-    "explanation": "Nos termos dos arts. 51 e 52 da Lei nº 12.288/2010, o poder público federal instituirá, no âmbito dos Poderes Legislativo e Executivo, Ouvidorias Permanentes em Defesa da Igualdade Racial, assegurando-se às vítimas de discriminação acesso direto a esses órgãos, à Defensoria Pública, ao Ministério Público e ao Poder Judiciário.\n\n## Lei Estadual RS nº 13.694/2011 — Estatuto Estadual da Igualdade Racial e de Combate à Intolerância Religiosa",
+    "explanation": "Nos termos dos arts. 51 e 52 da Lei nº 12.288/2010, o poder público federal instituirá, no âmbito dos Poderes Legislativo e Executivo, Ouvidorias Permanentes em Defesa da Igualdade Racial, assegurando-se às vítimas de discriminação acesso direto a esses órgãos, à Defensoria Pública, ao Ministério Público e ao Poder Judiciário.",
     "difficulty": 1,
     "baseRating": 1000,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
@@ -20412,7 +20412,7 @@ window.LIBERATO_QUESTIONS = [
       "A Lei Estadual RS nº 13.694/2011 entrou em vigor na data imediata de sua publicação no Diário Oficial do Estado, sem previsão de período de vacância legal para adequação administrativa."
     ],
     "answer": 0,
-    "explanation": "O art. 20 estabelece que as peças publicitárias veiculadas pelo Poder Público observem percentual de artistas, modelos e trabalhadores afrodescendentes equivalente ao percentual de afro-brasileiros no RS segundo o censo do IBGE; o art. 22, parágrafo único, ressalva obras que abordem especificidades de outros grupos étnicos determinados; e o art. 24 fixou a entrada em vigor em 120 dias após a publicação.\n\n## Lei nº 11.340/2006 — Lei Maria da Penha",
+    "explanation": "O art. 20 estabelece que as peças publicitárias veiculadas pelo Poder Público observem percentual de artistas, modelos e trabalhadores afrodescendentes equivalente ao percentual de afro-brasileiros no RS segundo o censo do IBGE; o art. 22, parágrafo único, ressalva obras que abordem especificidades de outros grupos étnicos determinados; e o art. 24 fixou a entrada em vigor em 120 dias após a publicação.",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
@@ -20734,7 +20734,7 @@ window.LIBERATO_QUESTIONS = [
       "Nos processos regidos pela Lei Maria da Penha, aplica-se subsidiariamente o procedimento sumaríssimo da Lei nº 9.099/1995 para permitir a composição civil extintiva da punibilidade."
     ],
     "answer": 1,
-    "explanation": "Nos termos dos arts. 14 e 25 da Lei nº 11.340/2006, os Juizados de Violência Doméstica e Familiar contra a Mulher poderão ser criados com competência cível e criminal para o processo, o julgamento e a execução das causas decorrentes da prática de violência doméstica e familiar, e o Ministério Público intervirá, quando não for parte, nas causas cíveis e criminais decorrentes de violência doméstica e familiar contra a mulher (sendo vedada a aplicação da Lei nº 9.099/1995 pelo art. 41).\n\n## Lei nº 13.146/2015 — Lei Brasileira de Inclusão da Pessoa com Deficiência (LBI)",
+    "explanation": "Nos termos dos arts. 14 e 25 da Lei nº 11.340/2006, os Juizados de Violência Doméstica e Familiar contra a Mulher poderão ser criados com competência cível e criminal para o processo, o julgamento e a execução das causas decorrentes da prática de violência doméstica e familiar, e o Ministério Público intervirá, quando não for parte, nas causas cíveis e criminais decorrentes de violência doméstica e familiar contra a mulher (sendo vedada a aplicação da Lei nº 9.099/1995 pelo art. 41).",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 11.340/2006 (Lei Maria da Penha) — Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher (5 formas de violência e medidas protetivas).",
@@ -21056,7 +21056,7 @@ window.LIBERATO_QUESTIONS = [
       "O abandono de pessoa com deficiência em hospitais ou entidades de abrigamento configura infração administrativa sujeita à pena pecuniária de multa aplicada pelo órgão municipal competente."
     ],
     "answer": 2,
-    "explanation": "O art. 91 da Lei nº 13.146/2015 tipifica como crime reter ou utilizar cartão magnético, qualquer meio eletrônico ou documento de pessoa com deficiência destinados ao recebimento de benefícios, proventos, pensões ou remuneração ou à realização de operações financeiras, com o fim de obter vantagem indevida para si ou para outrem, com pena de detenção, de 6 (seis) meses a 2 (dois) anos, e multa, aumentada de 1/3 se cometido por tutor ou curador.\n\n## Lei nº 13.709/2018 — Lei Geral de Proteção de Dados Pessoais (LGPD)",
+    "explanation": "O art. 91 da Lei nº 13.146/2015 tipifica como crime reter ou utilizar cartão magnético, qualquer meio eletrônico ou documento de pessoa com deficiência destinados ao recebimento de benefícios, proventos, pensões ou remuneração ou à realização de operações financeiras, com o fim de obter vantagem indevida para si ou para outrem, com pena de detenção, de 6 (seis) meses a 2 (dois) anos, e multa, aumentada de 1/3 se cometido por tutor ou curador.",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
@@ -21838,7 +21838,7 @@ window.LIBERATO_QUESTIONS = [
       "Substituiu a tipificação criminal da posse e difusão de material de abuso sexual infantojuvenil prevista no ECA por simples infração administrativa sujeita à aplicação de multa pelo Conselho Tutelar municipal."
     ],
     "answer": 0,
-    "explanation": "A Lei nº 14.811/2024 alterou a Lei nº 8.072/1990 para incluir entre os crimes hediondos o induzimento, instigação ou auxílio a suicídio ou a automutilação realizados por meio da rede de computadores, de rede social ou transmitidos em tempo real; o sequestro e cárcere privado cometido contra menor de 18 anos; o tráfico de pessoas cometido contra criança ou adolescente; além de delitos de pornografia infantil/exploração sexual do ECA (arts. 240 § 1º e 241-C). Também inseriu no ECA o Art. 244-A, tipificando a omissão **dolosa** do pai, mãe ou responsável legal em comunicar à autoridade pública o desaparecimento de criança ou adolescente (pena de reclusão de 2 a 4 anos e multa).\n\n---\n\n## Bloco 2 — Decreto Federal nº 12.603/2025: PNEPT e SINAEPT (Q371–Q385)",
+    "explanation": "A Lei nº 14.811/2024 alterou a Lei nº 8.072/1990 para incluir entre os crimes hediondos o induzimento, instigação ou auxílio a suicídio ou a automutilação realizados por meio da rede de computadores, de rede social ou transmitidos em tempo real; o sequestro e cárcere privado cometido contra menor de 18 anos; o tráfico de pessoas cometido contra criança ou adolescente; além de delitos de pornografia infantil/exploração sexual do ECA (arts. 240 § 1º e 241-C). Também inseriu no ECA o Art. 244-A, tipificando a omissão **dolosa** do pai, mãe ou responsável legal em comunicar à autoridade pública o desaparecimento de criança ou adolescente (pena de reclusão de 2 a 4 anos e multa).",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
@@ -22183,7 +22183,7 @@ window.LIBERATO_QUESTIONS = [
       "A participação de recursos internacionais ou de doações de pessoas jurídicas de direito privado no apoio às ações da PNEPT é expressamente proibida pelo Art. 21 do decreto em nome da soberania pedagógica nacional."
     ],
     "answer": 3,
-    "explanation": "Conforme o Art. 21 do Decreto nº 12.603/2025, a PNEPT será custeada por dotações orçamentárias da União, recursos dos Estados, do Distrito Federal e dos Municípios (com possibilidade de inclusão de recursos do Programa de Pleno Pagamento de Dívidas dos Estados — Propag, nos termos da Lei Complementar nº 212/2025), doações e outras fontes compatíveis, nacionais ou internacionais. Pelo Art. 23, a política será avaliada periodicamente em ciclos de **até quatro anos**, segundo critérios e indicadores estabelecidos pelo MEC.\n\n---\n\n## Bloco 3 — BNCC: Etapa Ensino Médio e EPT (Q386–Q400)",
+    "explanation": "Conforme o Art. 21 do Decreto nº 12.603/2025, a PNEPT será custeada por dotações orçamentárias da União, recursos dos Estados, do Distrito Federal e dos Municípios (com possibilidade de inclusão de recursos do Programa de Pleno Pagamento de Dívidas dos Estados — Propag, nos termos da Lei Complementar nº 212/2025), doações e outras fontes compatíveis, nacionais ou internacionais. Pelo Art. 23, a política será avaliada periodicamente em ciclos de **até quatro anos**, segundo critérios e indicadores estabelecidos pelo MEC.",
     "difficulty": 3,
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
@@ -22528,7 +22528,7 @@ window.LIBERATO_QUESTIONS = [
       "Investigação Científica aprofunda métodos investigativos e Mediação Sociocultural mobiliza saberes para intervir em desafios do território."
     ],
     "answer": 4,
-    "explanation": "Pela Portaria MEC nº 1.432/2018, os quatro eixos estruturantes possuem foco formativo amplo e crítico: a **Investigação Científica** aprofunda conceitos e procedimentos científicos para investigar, interpretar e propor intervenções na realidade; **Processos Criativos** mobiliza saberes artísticos, científicos e tecnológicos para criar e prototipar soluções; **Mediação e Intervenção Sociocultural** prepara os jovens para atuar no território buscando soluções para problemas sociais e ambientais; e **Empreendedorismo** articula iniciativa, planejamento, autoconhecimento, projeto de vida e impacto produtivo ou social.\n\n---\n\n## Bloco 4 — ECA: Estatuto da Criança e do Adolescente — Lei nº 8.069/1990 (Q401–Q420)",
+    "explanation": "Pela Portaria MEC nº 1.432/2018, os quatro eixos estruturantes possuem foco formativo amplo e crítico: a **Investigação Científica** aprofunda conceitos e procedimentos científicos para investigar, interpretar e propor intervenções na realidade; **Processos Criativos** mobiliza saberes artísticos, científicos e tecnológicos para criar e prototipar soluções; **Mediação e Intervenção Sociocultural** prepara os jovens para atuar no território buscando soluções para problemas sociais e ambientais; e **Empreendedorismo** articula iniciativa, planejamento, autoconhecimento, projeto de vida e impacto produtivo ou social.",
     "difficulty": 1,
     "baseRating": 1000,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
@@ -23305,7 +23305,7 @@ window.LIBERATO_QUESTIONS = [
       "alerta crítico sobre a possibilidade real de esvaziamento da proposta pedagógica na ausência de suporte material."
     ],
     "answer": 4,
-    "explanation": "A locução \"corre o risco de\" sinaliza uma advertência condicional fundada em evidência argumentativa: sem condições materiais e autonomia, a formação integral pode perder substância prática.\n\n---\n\n## Texto Base II (para as questões 351 a 365)\n\n> À primeira vista, a expansão das plataformas digitais parece ter concretizado a promessa iluminista de uma esfera pública universal, na qual qualquer indivíduo participa horizontalmente do debate coletivo. Entretanto, sob a aparência de neutralidade técnica, os algoritmos de recomendação operam segundo métricas de engajamento que privilegiam a polarização afetiva e a velocidade reativa em detrimento da escuta argumentada. Em vez de ampliar o horizonte comum, esses mecanismos frequentemente encerram os usuários em câmaras de eco que reforçam convicções prévias e fragilizam o reconhecimento da alteridade.\n>\n> Do ponto de vista sociológico, essa arquitetura informacional também reconfigura o mundo do trabalho e a estratificação social. Como analisou Manuel Castells acerca da sociedade em rede, a conectividade não elimina assimetrias preexistentes; antes, redefine critérios de inclusão e exclusão a partir do domínio desigual de infraestrutura, letramento midiático e capital cultural. Nas ocupações mediadas por aplicativos, por exemplo, a retórica do empreendedorismo autônomo oculta formas sofisticadas de controle algorítmico da jornada, transferindo riscos econômicos aos trabalhadores sob o verniz de flexibilidade.\n>\n> Superar os impasses da cultura digital exige, portanto, recusar tanto o otimismo ingênuo quanto a recusa nostálgica das tecnologias. A construção de uma cidadania digital efetiva passa por regulação democrática das plataformas, políticas de inclusão socioinformacional e educação crítica capaz de desnaturalizar os códigos que mediam a sociabilidade contemporânea. Afinal, a técnica nunca é apenas instrumento inerte: ela cristaliza escolhas políticas que podem aprofundar desigualdades ou ampliar a autonomia coletiva.",
+    "explanation": "A locução \"corre o risco de\" sinaliza uma advertência condicional fundada em evidência argumentativa: sem condições materiais e autonomia, a formação integral pode perder substância prática.",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "pt_10_conjuncoes_relativos"
@@ -23620,7 +23620,7 @@ window.LIBERATO_QUESTIONS = [
       "da substituição completa da educação escolar formal pelo consumo autônomo de conteúdos em redes sociais de alto engajamento."
     ],
     "answer": 2,
-    "explanation": "O texto conclui que a técnica cristaliza escolhas políticas capazes de aprofundar desigualdades ou ampliar a autonomia, dependendo de regulação democrática, inclusão socioinformacional e educação crítica.\n\n---\n\n## Bloco Temático — Coesão, Coerência, Pressupostos, Subentendidos e Figuras de Linguagem (Q366–Q390)",
+    "explanation": "O texto conclui que a técnica cristaliza escolhas políticas capazes de aprofundar desigualdades ou ampliar a autonomia, dependendo de regulação democrática, inclusão socioinformacional e educação crítica.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "pt_11_interpretacao_p2"
@@ -28030,7 +28030,7 @@ window.LIBERATO_QUESTIONS = [
       "Mesmo obedecendo as diretrizes da LDB, a comissão preferiu mais a leitura ampliada do que a interpretação restritiva."
     ],
     "answer": 0,
-    "explanation": "A reescrita em C preserva a regência indireta de *obedecer* (*às regras*) e a estrutura comparativa própria de *preferir* (*a leitura ampla à restrita*). Em E e C, omitiu-se a preposição em *obedecer* e acrescentaram-se termos incompatíveis (*mais... do que*, *antes*); em B, *em detrimento* exige *de*; em D, *respeitar* é transitivo direto (*as normas*) e *preferiu... do que* é incorreto.\n\n## Bloco 2 — Regência Nominal e Pronomes Relativos (Q576–Q587)",
+    "explanation": "A reescrita em C preserva a regência indireta de *obedecer* (*às regras*) e a estrutura comparativa própria de *preferir* (*a leitura ampla à restrita*). Em E e C, omitiu-se a preposição em *obedecer* e acrescentaram-se termos incompatíveis (*mais... do que*, *antes*); em B, *em detrimento* exige *de*; em D, *respeitar* é transitivo direto (*as normas*) e *preferiu... do que* é incorreto.",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "pt_08_regencia_crase"
@@ -28282,7 +28282,7 @@ window.LIBERATO_QUESTIONS = [
       "A propensão dos jovens trabalhadores por vínculos informais decorre da retração do emprego industrial formal."
     ],
     "answer": 1,
-    "explanation": "*Apego* exige a preposição *a* (*às tradições*) e *busca* rege *de* (*de novas práticas*). Em C, não ocorre crase após a preposição *perante*; em D, *desrespeito* exige *a* ou *por* (não *contra*); em A, a correlação correta é *entre X e Y* (não *com*); em E, *propensão* exige *a* ou *para* (não *por*).\n\n## Bloco 3 — Crase: Obrigatória, Proibida e Casos Especiais (Q588–Q610)",
+    "explanation": "*Apego* exige a preposição *a* (*às tradições*) e *busca* rege *de* (*de novas práticas*). Em C, não ocorre crase após a preposição *perante*; em D, *desrespeito* exige *a* ou *por* (não *contra*); em A, a correlação correta é *entre X e Y* (não *com*); em E, *propensão* exige *a* ou *para* (não *por*).",
     "difficulty": 3,
     "baseRating": 1400,
     "lessonId": "pt_18_crase_p2"
@@ -29185,7 +29185,7 @@ window.LIBERATO_QUESTIONS = [
       "Para garantir a inclusão escolar de estudantes com deficiência, a lei prevê: atendimento educacional especializado; formação continuada de professores e; adaptação curricular."
     ],
     "answer": 0,
-    "explanation": "Em A, os dois-pontos introduzem a enumeração das três formas de capital, e o ponto e vírgula separa adequadamente os itens enumerados que já contêm vírgula interna (orações/termos explicativos reduzidos). Em B, D, E e C, há uso indevido de ponto e vírgula ou vírgula antes de objeto direto ou após *como* e *e*.\n\n---\n\n## Bloco 2 — Conjunções (Q631–Q650)",
+    "explanation": "Em A, os dois-pontos introduzem a enumeração das três formas de capital, e o ponto e vírgula separa adequadamente os itens enumerados que já contêm vírgula interna (orações/termos explicativos reduzidos). Em B, D, E e C, há uso indevido de ponto e vírgula ou vírgula antes de objeto direto ou após *como* e *e*.",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "pt_09_pontuacao"
@@ -29605,7 +29605,7 @@ window.LIBERATO_QUESTIONS = [
       "Em ambos os períodos, a locução *ao passo que* estabelece estritamente relação temporal de anterioridade entre as ações verbais."
     ],
     "answer": 1,
-    "explanation": "A locução **ao passo que** é polissêmica na norma culta: quando contrapõe realidades divergentes (como em I, universalização vs. disparidades), assume valor de **oposição/contraste** (equivalente a *enquanto / mas*); quando relaciona processos que variam concomitantemente em grau (como em II, elevação da qualificação e ampliação de projetos), equivale a *à medida que*, expressando **proporção**.\n\n---\n\n## Bloco 3 — Pronomes Relativos (Q651–Q670)",
+    "explanation": "A locução **ao passo que** é polissêmica na norma culta: quando contrapõe realidades divergentes (como em I, universalização vs. disparidades), assume valor de **oposição/contraste** (equivalente a *enquanto / mas*); quando relaciona processos que variam concomitantemente em grau (como em II, elevação da qualificação e ampliação de projetos), equivale a *à medida que*, expressando **proporção**.",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "pt_20_conjuncoes_p2"
@@ -30655,7 +30655,7 @@ window.LIBERATO_QUESTIONS = [
       "Conscientização dialógica, pela qual os estudantes subalternos desconstroem coletivamente os códigos linguísticos eruditos impostos pelo currículo oficial."
     ],
     "answer": 0,
-    "explanation": "Para Bourdieu e Passeron, a ação pedagógica exerce violência simbólica ao impor como legítimo o arbítrio cultural das classes dominantes; quem herda esse capital cultural familiar é premiado como \"talentoso\", naturalizando a exclusão social.\n\n## Tópico b: Prática Pedagógica, Currículo, Metodologias Ativas e Avaliação",
+    "explanation": "Para Bourdieu e Passeron, a ação pedagógica exerce violência simbólica ao impor como legítimo o arbítrio cultural das classes dominantes; quem herda esse capital cultural familiar é premiado como \"talentoso\", naturalizando a exclusão social.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "esp_13_didatica_a_p2"
@@ -33805,7 +33805,7 @@ window.LIBERATO_QUESTIONS = [
       "Validação do consentimento genérico firmado na admissão contratual como base legal suficiente para coleta contínua de dados sensíveis e avaliação preditiva."
     ],
     "answer": 1,
-    "explanation": "A LGPD e os princípios trabalhistas impõem limites à vigilância patronal excessiva, exigindo adequação, necessidade, transparência e proteção reforçada a dados sensíveis (como biometria, saúde e convicções sindicais ou políticas) contra decisões automatizadas discriminatórias.\n\n---\n\n## Tópico j — Sociologia no Brasil, Pensamento Negro, Sociologia da Educação e Ensino de Sociologia/OCEM (Q571 a Q600)",
+    "explanation": "A LGPD e os princípios trabalhistas impõem limites à vigilância patronal excessiva, exigindo adequação, necessidade, transparência e proteção reforçada a dados sensíveis (como biometria, saúde e convicções sindicais ou políticas) contra decisões automatizadas discriminatórias.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "esp_10_soc_trabalho_ambiente"

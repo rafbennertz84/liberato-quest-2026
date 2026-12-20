@@ -355,7 +355,13 @@
 
   function renderResumeBanner() {
     const saved = loadActiveSession();
-    if (!saved || !resumeBanner) {
+    if (
+      !saved ||
+      !resumeBanner ||
+      (saved.answeredCount || 0) >= (saved.totalTarget || 10) ||
+      (saved.hearts !== null && saved.hearts <= 0)
+    ) {
+      if (saved) clearActiveSession();
       if (resumeBanner) resumeBanner.hidden = true;
       return;
     }
@@ -365,7 +371,15 @@
 
   function resumeSavedSession() {
     const saved = loadActiveSession();
-    if (!saved) return;
+    if (
+      !saved ||
+      (saved.answeredCount || 0) >= (saved.totalTarget || 10) ||
+      (saved.hearts !== null && saved.hearts <= 0)
+    ) {
+      clearActiveSession();
+      renderResumeBanner();
+      return;
+    }
     const byId = new Map(ALL_QUESTIONS.map((q) => [q.id, q]));
     const sourceLesson = saved.sourceLessonId
       ? ALL_LESSONS.find((l) => l.id === saved.sourceLessonId) || null
@@ -701,25 +715,43 @@
     reviewCountBadge.textContent = `${reviewPending} pendente${reviewPending === 1 ? "" : "s"}`;
     btnStartReview.disabled = reviewPending === 0;
 
-    // Mastery by module
+    const SKILL_LABELS = {
+      interpretacao_coesao: "Português • Interpretação e Coesão",
+      conjuncoes: "Português • Conjunções",
+      pronomes_relativos: "Português • Que, Onde e Cujo",
+      pronomes_classes: "Português • Pronomes e Classes",
+      lexico_paronimos: "Português • Léxico e Parônimos",
+      concordancia: "Português • Concordância",
+      ortografia_acentuacao: "Português • Ortografia e Acentuação",
+      regencia: "Português • Regência",
+      crase: "Português • Crase",
+      vozes_verbais: "Português • Vozes Verbais",
+      virgula_pontuacao: "Português • Vírgula e Pontuação",
+      leg_liberato: "Legislação • Fundação Liberato",
+      leg_clt: "Legislação • CLT e Reforma",
+      leg_educacao: "Legislação • LDB, PNEPT, BNCC e ECA",
+      leg_direitos_cf: "Legislação • CF/88, Igualdade, Maria da Penha, LBI e LGPD",
+      didatica_pedagogia: "Específicas • Didática e Pedagogia",
+      sociologia_eixos: "Específicas • Sociologia"
+    };
+
+    // Mastery by skill/content
     let totalMastered = 0;
     masteryList.innerHTML = "";
-    for (const mod of MODULES) {
-      const modQs = ALL_QUESTIONS.filter((q) => q.module === mod);
-      const mastered = modQs.filter(
+    for (const [skillKey, skillLabel] of Object.entries(SKILL_LABELS)) {
+      const skillQs = ALL_QUESTIONS.filter((q) => q.skillTag === skillKey);
+      const mastered = skillQs.filter(
         (q) => (state.qStats[q.id]?.correct || 0) >= 1 && !state.qStats[q.id]?.needsReview
       ).length;
       totalMastered += mastered;
-      const pct = modQs.length ? Math.round((mastered / modQs.length) * 100) : 0;
-      const mRating = Math.round(state.moduleRating[mod] || 1150);
-      const tier = ratingTierLabel(mRating);
+      const pct = skillQs.length ? Math.round((mastered / skillQs.length) * 100) : 0;
 
       const item = document.createElement("div");
       item.className = "mastery-item";
       item.innerHTML = `
         <div class="mastery-top">
-          <span>${mod} <small class="muted">(Elo ${mRating} • ${tier})</small></span>
-          <span>${mastered}/${modQs.length} (${pct}%)</span>
+          <span>${escapeHtml(skillLabel)}</span>
+          <span>${mastered}/${skillQs.length} (${pct}%)</span>
         </div>
         <div class="progress-wrap">
           <div class="progress-fill" style="width: ${pct}%"></div>
@@ -1141,6 +1173,65 @@
       .replace(/\*([^*]+?)\*/g, "<em>$1</em>");
   }
 
+  const GRAMMAR_PLAIN_GLOSSARY = [
+    ["locução conjuntiva", "expressão de 2+ palavras que liga duas ideias (ex.: 'à medida que', 'mesmo que')"],
+    ["proporcional", "indica duas coisas acontecendo ao mesmo tempo e na mesma medida ('quanto mais..., mais...')"],
+    ["causal", "indica o motivo ou a razão ('porque', 'já que')"],
+    ["concessiva", "indica uma ideia contrária que não impede a outra ('embora', 'mesmo que')"],
+    ["adversativa", "indica oposição direta ('mas', 'porém')"],
+    ["consecutiva", "indica consequência/resultado ('tão... que')"],
+    ["condicional", "indica condição ('se', 'caso')"],
+    ["acento grave", "é o sinal da crase (`) apontado para a esquerda"],
+    ["próclise", "pronome antes do verbo ('não me diga')"],
+    ["ênclise", "pronome depois do verbo ('diga-me')"],
+    ["mesóclise", "pronome no meio do verbo no futuro ('dir-te-ei')"],
+    ["adjunto adverbial", "parte da frase que indica tempo, lugar ou modo ('Ontem', 'Na escola')"],
+    ["objeto direto", "complemento do verbo sem preposição ('ler o livro')"],
+    ["objeto indireto", "complemento do verbo com preposição ('gostar de música')"],
+    ["transitivo direto", "verbo que pede complemento sem preposição"],
+    ["transitivo indireto", "verbo que pede complemento com preposição ('a', 'de', 'em')"],
+    ["anafórico", "palavra que aponta para algo já dito antes no texto"],
+    ["catafórico", "palavra que anuncia algo que ainda vai ser dito"],
+    ["metonímia", "trocar o nome pela marca, autor pela obra etc. ('ler Machado')"],
+    ["zeugma", "pular uma palavra que já foi dita antes para não repetir"],
+    ["proparoxítona", "palavra cuja sílaba mais forte é a antepenúltima (sempre tem acento: 'médico')"],
+    ["paroxítona", "palavra cuja sílaba mais forte é a penúltima ('mesa')"],
+    ["oxítona", "palavra cuja sílaba mais forte é a última ('café')"],
+    ["hiato", "duas vogais juntas que ficam em sílabas separadas ('sa-ú-de')"],
+    ["ditongo", "duas vogais juntas na mesma sílaba ('pai')"],
+    ["dígrafo", "duas letras que fazem um único som ('ch', 'lh', 'nh', 'rr', 'ss')"],
+    ["regência", "qual preposição ('a', 'de', 'em') o verbo ou nome exige"],
+    ["concordância", "fazer o verbo ou adjetivo combinar em singular/plural com o dono da ação"],
+    ["sujeito", "quem pratica ou sofre a ação da frase"],
+    ["predicativo", "qualidade ou estado ligado ao sujeito ou objeto"],
+    ["aposto", "explicação extra sobre um termo, geralmente entre vírgulas"],
+    ["vocativo", "chamamento ('João, venha cá!')"],
+    ["voz passiva", "quando o sujeito recebe a ação ('A prova foi aplicada')"],
+    ["particípio", "forma do verbo terminada em -ado/-ido ('feito', 'aplicado')"],
+    ["subjuntivo", "modo do verbo que indica dúvida, desejo ou hipótese ('se ele fizer')"]
+  ];
+
+  function buildPlainPortugueseBox(raw, explanation) {
+    if (!raw || raw.subject !== "portugues") return "";
+    const low = String(explanation || "").toLowerCase();
+    const hits = [];
+    for (const [term, plain] of GRAMMAR_PLAIN_GLOSSARY) {
+      if (low.includes(term)) {
+        hits.push(`<li><strong>${escapeHtml(term)}:</strong> ${escapeHtml(plain)}</li>`);
+        if (hits.length >= 3) break;
+      }
+    }
+    const guideRule = SKILL_DEEP_GUIDES[raw.skillTag]?.rule;
+    if (!hits.length && !guideRule) return "";
+    return `
+      <div class="plain-tip-box">
+        <strong>💬 Em português simples (sem jargão):</strong>
+        ${hits.length ? `<ul style="margin:0.35rem 0 0;padding-left:1.2rem;">${hits.join("")}</ul>` : ""}
+        ${guideRule ? `<p style="margin:0.35rem 0 0;">${escapeHtml(guideRule)}</p>` : ""}
+      </div>
+    `;
+  }
+
   function handleAnswer(chosenIdx) {
     if (!session || session.awaitingNext || !session.currentRendered) return;
     session.awaitingNext = true;
@@ -1284,7 +1375,7 @@
     saveActiveSession();
 
     renderHearts();
-    feedbackExplanation.innerHTML = formatInlineMarkdown(explanation);
+    feedbackExplanation.innerHTML = formatInlineMarkdown(explanation) + buildPlainPortugueseBox(raw, explanation);
     if (btnOpenRelatedLesson) {
       const relatedLesson = resolveLessonForQuestion(raw);
       btnOpenRelatedLesson.hidden = !relatedLesson;
