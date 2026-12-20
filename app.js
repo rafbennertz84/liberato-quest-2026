@@ -17,70 +17,70 @@
 
   const SKILL_DEEP_GUIDES = {
     crase: {
-      title: "Regra prática da Crase (sem decorar listas)",
-      rule: "Troque a palavra feminina por uma masculina equivalente. Se aparecer 'ao', tem crase ('à'). Se aparecer só 'a' ou 'o', não tem.",
-      example: "Dedica-se à formação técnica → Dedica-se ao ensino técnico (tem crase!).",
-      trap: "Nunca use crase antes de verbo (a partir, a fazer), palavra masculina (a prazo), pronome (a ela) ou 'a' no singular antes de plural (a obras)."
+      title: "Crase: o truque de trocar por palavra masculina",
+      rule: "Você NÃO precisa decorar nomes difíceis. Troque a palavra feminina por uma palavra masculina parecida (por exemplo, troque 'escola' por 'colégio', ou 'aula' por 'curso'). Se na troca aparecer 'AO', então tem crase ('à'). Se aparecer só 'A' ou 'O', não tem crase.",
+      example: "1) 'Vou à escola' → 'Vou AO colégio' (apareceu AO = TEM crase!). 2) 'Entreguei a carta a ela' → 'Entreguei a carta A ele' (não apareceu AO = SEM crase).",
+      trap: "Nunca existe crase antes de: verbo ('a partir, a fazer'), palavra masculina ('a prazo, a lápis') ou 'a' no singular antes de palavra no plural ('alusão a obras')."
     },
     virgula_pontuacao: {
-      title: "Regra de ouro da Vírgula",
-      rule: "NUNCA separe o sujeito do verbo com uma única vírgula. Use vírgula para listas, explicações intercaladas, termos deslocados para o início e antes de 'mas/porém/pois'.",
-      example: "Em 2027, farei a prova (tempo deslocado = vírgula). Os alunos, portanto, estudaram (conjunção no meio = entre vírgulas).",
-      trap: "A Legalle adora colocar uma vírgula logo depois do sujeito longo para confundir."
+      title: "Vírgula: quem faz a ação nunca se separa da ação",
+      rule: "Imagine uma frase simples: 'Os alunos estudaram muito'. Quem fez a ação? 'Os alunos'. Qual foi a ação? 'estudaram'. Regra número 1: NUNCA coloque uma vírgula sozinha separando quem faz a ação da ação ('Os alunos, estudaram' = ERRADO).",
+      example: "Use vírgula para: 1) listas ('comprei pão, leite e café'); 2) explicações no meio da frase ('A escola, que fica no centro, abriu'); 3) quando o tempo ou lugar vem no começo ('Em 2027, farei a prova').",
+      trap: "A banca coloca frases compridas e enfia uma vírgula bem antes do verbo para tentar enganar você."
     },
     concordancia: {
-      title: "Concordância Verbal e Nominal",
-      rule: "Ache o sujeito real (pergunte 'quem?' antes do verbo) e ignore o que está entre vírgulas. Lembre-se: 'haver' (existir) e 'fazer' (tempo) ficam sempre no singular.",
-      example: "Há muitas vagas (singular). Existem muitas vagas (plural). Faz dois anos (singular).",
-      trap: "Trocar 'Há' por 'Hão' ou 'Faz' por 'Fazem' é a pegadinha clássica."
+      title: "Concordância: fazer o verbo combinar com o dono da ação",
+      rule: "Se quem faz a ação está no plural, o verbo vai para o plural. Se está no singular, o verbo fica no singular. Se houver uma explicação entre vírgulas no meio, pule ela e leia direto: 'Os candidatos [pule o meio] entregaram a prova'.",
+      example: "Atenção a 2 verbos especiais que NUNCA vão para o plural: 1) 'HAVER' quando significa existir ('Há muitas vagas', nunca 'Hão'); 2) 'FAZER' contando tempo ('Faz dois anos', nunca 'Fazem'). Já 'EXISTIR' vai para o plural normal ('Existem muitas vagas').",
+      trap: "Trocar 'Faz dois anos' por 'Fazem dois anos' ou 'Há vagas' por 'Hão vagas'."
     },
     regencia: {
-      title: "Regência Verbal e Nominal",
-      rule: "Verifique qual preposição o verbo pede: assistir (ver) pede 'a'; obedecer pede 'a'; preferir pede 'a' (nunca 'do que'); esquecer-se pede 'de'.",
-      example: "Assisti ao documentário. Prefiro estudar por questões a ler resumos soltos.",
-      trap: "Cuidado com 'esqueci do livro' (errado na norma culta): sem pronome, é 'esqueci o livro'; com pronome, 'esqueci-me do livro'."
+      title: "Regência: qual palavrinha (a, de, em) o verbo pede",
+      rule: "Alguns verbos pedem uma palavrinha de ligação específica. Você aprende os 4 campeões de prova: 1) Assistir (no sentido de VER) pede 'a' ('assisti AO filme'); 2) Obedecer pede 'a' ('obedeça ÀS regras'); 3) Preferir pede 'a' (nunca 'do que': 'prefiro café A chá'); 4) Chegar pede 'a' ('cheguei À escola', e não 'na escola').",
+      example: "Com 'esquecer' e 'lembrar': se NÃO tiver 'me/se/nos', NÃO use 'de' ('Esqueci o livro'). Se TIVER 'me/se/nos', USE 'de' ('Esqueci-me DO livro').",
+      trap: "Na fala do dia a dia dizemos 'esqueci do livro' e 'prefiro isso do que aquilo', mas na prova isso é considerado erro."
     },
     vozes_verbais: {
-      title: "Vozes Verbais (Ativa ↔ Passiva)",
-      rule: "Na conversão, o tempo do verbo NUNCA muda. Na passiva sintética (verbo + se), o verbo concorda com o sujeito que recebe a ação.",
-      example: "Aprovou a lei (passado) → A lei foi aprovada (passado). Analisam-se os fatos sociais (plural).",
-      trap: "Se houver preposição depois do 'se' (Trata-se de...), o verbo fica sempre no singular."
+      title: "Vozes Verbais: quem faz vs. quem recebe a ação",
+      rule: "Voz ativa é quando o sujeito FAZ a ação ('O professor aplicou a prova'). Voz passiva é quando a coisa RECEBE a ação ('A prova foi aplicada pelo professor'). Regra de ouro: o tempo (passado, presente, futuro) NUNCA muda na troca!",
+      example: "Passado: 'aplicou' → 'foi aplicada'. Futuro: 'aplicará' → 'será aplicada'. Na forma curta com 'se' ('Vendem-se casas'), pergunte: 'Casas são vendidas' (plural → Vendem-se!). Se tiver 'DE' ('Precisa-se de professores'), fica sempre no singular.",
+      trap: "Mudar o tempo do verbo na resposta (ex.: trocar 'aplicou' por 'era aplicada' ou 'será aplicada')."
     },
     conjuncoes: {
-      title: "Valor das Conjunções (Conectivos)",
-      rule: "Não decore nomes difíceis; foque no sentido: oposição (mas, porém, contudo, embora), conclusão (portanto, logo), causa (porque, visto que), proporção (à medida que).",
-      example: "Embora fosse difícil (obstáculo), conseguiu (concessão). Estudou muito, portanto passou (conclusão).",
-      trap: "Confundir 'portanto' (conclusão) com 'contudo' (oposição)."
+      title: "Conjunções: as placas de trânsito da frase",
+      rule: "Conjunções são palavras que ligam duas ideias e mostram o sentido entre elas. Não precisa decorar nomes difíceis — traduza pela palavra mais simples que você já conhece:",
+      example: "• Oposição (ideia contrária): mas, porém, contudo, todavia, entretanto, embora (= mesmo que).\n• Conclusão (resultado): portanto, logo, assim (= então/por isso).\n• Causa (motivo): porque, visto que, já que.\n• Condição: se, caso.",
+      trap: "Confundir 'portanto' (conclusão = então) com 'contudo' (oposição = mas)."
     },
     pronomes_relativos: {
-      title: "Pronomes Relativos (Que, Onde, Cujo)",
-      rule: "'Onde' só serve para lugar físico. 'Cujo/cuja' indica posse e NUNCA leva artigo (o, a) depois dele.",
-      example: "A escola onde estudo (lugar). O autor cuja obra li (sem 'a' depois de cuja).",
-      trap: "Usar 'onde' para tempo/situação ('época onde...') ou escrever 'cujo o livro'."
+      title: "Que, Onde e Cujo: sem mistério",
+      rule: "1) 'ONDE' só pode ser usado para LUGAR FÍSICO ('A escola onde estudo'). Nunca use 'onde' para tempo ('a época onde...') ou situação ('a lei onde...').\n2) 'CUJO / CUJA' mostra que algo pertence a alguém e NUNCA aceita 'o' ou 'a' depois dele.",
+      example: "Certo: 'O autor cuja obra li' (sem 'a' depois de cuja). Errado: 'O autor cuja a obra li'.",
+      trap: "Usar 'onde' para falar de um livro, uma reunião ou um ano, ou colocar 'cujo o / cuja a'."
     },
     pronomes_classes: {
-      title: "Pronomes e Classes Gramaticais",
-      rule: "Antes de verbo no infinitivo, use 'eu' (para eu ler), nunca 'mim'. Advérbios (muito, pouco, meio, bastante modificando verbo/adjetivo) não vão para o plural.",
-      example: "O texto ficou para eu resumir. A proposta ficou meio confusa (nunca 'meia').",
-      trap: "Colocar pronome oblíquo no início da frase ('Me entregue...') — na norma culta é proibido."
+      title: "Eu vs. Mim e palavras que nunca vão para o plural",
+      rule: "1) Antes de um verbo ('___ ler', '___ fazer'), use sempre EU ('para eu ler'). 'Mim' não faz ação! Só use MIM quando não tiver verbo depois ('entre mim e você').\n2) Palavras como 'muito, pouco, meio' quando acompanham um verbo ou qualidade NÃO vão para o plural.",
+      example: "Certo: 'A porta ficou meio aberta' (meio = um pouco; nunca 'meia aberta'). 'Eles falaram muito' (nunca 'muitos').",
+      trap: "Começar frase com 'Me', 'Te' ou 'Se' ('Me dê o livro'). Na escrita formal da prova, comece com o verbo: 'Dê-me o livro'."
     },
     ortografia_acentuacao: {
-      title: "Ortografia, Acentuação e Fonemas",
-      rule: "Toda proparoxítona tem acento (sociólogo, público). Ditongos abertos em paroxítonas (ideia, assembleia) e 'voo/leem' perderam o acento. Hífen: letras iguais separam (micro-ondas), diferentes juntam (infraestrutura), vogal+R/S dobra (antirracista).",
-      example: "Homem: 5 letras e 3 fonemas (H não tem som; EM é dígrafo nasal).",
-      trap: "Esquecer que H inicial não conta como fonema e X em 'táxi' vale por 2 sons (ks)."
+      title: "Acentuação, Hífen e Contagem de Sons",
+      rule: "1) Acento: se a sílaba mais forte for a antepenúltima (pás-sa-ro, mé-di-co, so-ci-ó-lo-go), SEMPRE tem acento. Palavras como 'ideia, assembleia, voo, leem' perderam o acento.\n2) Hífen: letras iguais separam (micro-ondas); diferentes juntam (autoescola); vogal + R/S dobra a letra (antirracista).",
+      example: "Letras vs. Sons (fonemas): a letra 'H' no começo não tem som ('hoje' = 4 letras, 3 sons). O 'X' em 'táxi' tem som de 'ks' (4 letras, 5 sons).",
+      trap: "Contar o H inicial como som ou esquecer que RR, SS, CH, LH, NH fazem 1 som só."
     },
     lexico_paronimos: {
-      title: "Léxico, Parônimos e Homônimos",
-      rule: "Teste a palavra dentro da frase. Ratificar = confirmar; Retificar = corrigir. Iminente = imediato; Eminente = ilustre. Censo = pesquisa; Senso = juízo.",
-      example: "A banca retificou (corrigiu) o gabarito e ratificou (confirmou) a data da prova.",
-      trap: "Trocar 'discriminar' (tratar com preconceito) por 'descriminar' (inocentar de crime)."
+      title: "Palavras parecidas que mudam o sentido",
+      rule: "Não tente adivinhar a palavra sozinha: leia a frase inteira colocando a palavra da alternativa no lugar e veja se faz sentido. Decore os 4 pares campeões:",
+      example: "• rAtificar = confirmar / rEtificar = corrigir.\n• Iminente = vai acontecer já / Eminente = pessoa importante.\n• Censo = pesquisa do IBGE / Senso = juízo.\n• Discriminar = excluir / Descriminar = inocentar.",
+      trap: "Trocar 'ratificar' (confirmar) por 'retificar' (corrigir) em frases sobre editais e leis."
     },
     interpretacao_coesao: {
-      title: "Interpretação, Coesão e Implícitos",
-      rule: "Sempre que um pronome ('ele, isso') ou conectivo aparecer, volte uma frase antes e pergunte: 'Isso retoma ou liga o quê?'. Pressuposto está marcado por uma palavra (ex.: 'parou' = fazia antes).",
-      example: "Superar a histórica dualidade pressupõe que ela existiu antes.",
-      trap: "Marcar alternativa que extrapola o texto ou inverte causa e consequência."
+      title: "Leitura e Entrelinhas sem cair em pegadinha",
+      rule: "1) Leia a pergunta ANTES do texto para saber o que procurar.\n2) Sempre que aparecer 'ele', 'isso' ou '-la', volte uma frase antes e descubra a quem se refere.\n3) Responda APENAS com o que o texto diz, sem inventar coisas de fora.",
+      example: "Pressuposto é uma pista escondida numa palavra: 'João parou de fumar' → a palavra 'parou' entrega que antes ele fumava.",
+      trap: "Alternativas que trazem uma verdade geral (que você concorda na vida real), mas que NÃO foi dita pelo autor do texto."
     },
     leg_liberato: {
       title: "Legislação da Fundação Liberato",
@@ -146,6 +146,14 @@
       moduleSkill,
       moduleRating,
       completedLessons: {},
+      arenaRecords: {
+        bestFlowScore: 0,
+        bestFlowSec: 0,
+        bestSuddenDeath: 0,
+        bestSprintAcc: 0,
+        bestOfficialScore: 0
+      },
+      medals: [],
       dailyChallenges: {
         date: null,
         completedIds: [],
@@ -170,6 +178,8 @@
         moduleSkill: { ...base.moduleSkill, ...(parsed.moduleSkill || {}) },
         moduleRating: { ...base.moduleRating, ...(parsed.moduleRating || {}) },
         completedLessons: parsed.completedLessons || {},
+        arenaRecords: { ...base.arenaRecords, ...(parsed.arenaRecords || {}) },
+        medals: Array.isArray(parsed.medals) ? parsed.medals : [],
         dailyChallenges: { ...base.dailyChallenges, ...(parsed.dailyChallenges || {}) },
         qStats: parsed.qStats || {}
       };
@@ -219,11 +229,17 @@
   // DOM refs
   const views = {
     home: document.getElementById("view-home"),
+    arena: document.getElementById("view-arena"),
     academy: document.getElementById("view-academy"),
     reader: document.getElementById("view-reader"),
     lesson: document.getElementById("view-lesson"),
     summary: document.getElementById("view-summary")
   };
+
+  const medalsList = document.getElementById("medals-list");
+  const medalsCount = document.getElementById("medals-count");
+  const lessonFlowHud = document.getElementById("lesson-flow-hud");
+  const qLawFootnote = document.getElementById("q-law-footnote");
 
   const academyList = document.getElementById("academy-list");
   const challengesList = document.getElementById("challenges-list");
@@ -403,8 +419,13 @@
       done: Boolean(state.completedLessons[lesson.id])
     }));
 
-    // Prioritize high-error/needsReview themes at the top!
-    enriched.sort((a, b) => b.priorityScore - a.priorityScore);
+    // When filtering by Português, sort in progressive learning path order (pt_01 -> pt_20)
+    // Otherwise prioritize high-error/needsReview themes at the top!
+    if (filterArea === "Português") {
+      enriched.sort((a, b) => a.lesson.id.localeCompare(b.lesson.id));
+    } else {
+      enriched.sort((a, b) => b.priorityScore - a.priorityScore);
+    }
 
     const filtered = enriched.filter((item) => {
       if (filterArea === "all") return true;
@@ -418,13 +439,16 @@
       return;
     }
 
-    for (const item of filtered) {
+    filtered.forEach((item, idx) => {
       const { lesson, isPriority, reviewCount, done } = item;
       const card = document.createElement("article");
       card.className = `lesson-card${isPriority ? " is-priority" : ""}`;
+      const stepBadge = filterArea === "Português"
+        ? `<span class="tag-pill">Passo ${idx + 1}/${filtered.length}</span>`
+        : `<span class="tag-pill">${escapeHtml(lesson.area)}</span>`;
       card.innerHTML = `
         <div class="lesson-card-meta">
-          <span class="tag-pill">${escapeHtml(lesson.area)}</span>
+          ${stepBadge}
           ${isPriority ? `<span class="priority-pill">🔥 Prioridade (${reviewCount} erro${reviewCount === 1 ? "" : "s"})</span>` : ""}
           ${done ? `<span class="done-pill">✅ Concluída</span>` : ""}
         </div>
@@ -434,7 +458,7 @@
       `;
       card.querySelector("button").addEventListener("click", () => openReader(lesson, isPriority));
       academyList.appendChild(card);
-    }
+    });
   }
 
   function openReader(lesson, isPriority = false) {
@@ -538,7 +562,45 @@
       masteryList.appendChild(item);
     }
     renderChallenges();
+    renderExamStatus();
     masteryOverallText.textContent = `${totalMastered} de ${ALL_QUESTIONS.length} dominadas`;
+  }
+
+  function renderExamStatus() {
+    const examDate = new Date("2027-03-07T09:00:00-03:00");
+    const now = new Date();
+    const diffDays = Math.max(0, Math.ceil((examDate - now) / 86400000));
+    const daysEl = document.getElementById("exam-days-left");
+    if (daysEl) daysEl.textContent = diffDays;
+
+    // Estimate projected score out of 90 based on module Elo ratings (900..1650 -> 30%..100%)
+    const ratingToAcc = (r) => Math.max(0.25, Math.min(1.0, (r - 850) / 700));
+    const ptAcc = (
+      ratingToAcc(state.moduleRating["Português A"] || 1150) +
+      ratingToAcc(state.moduleRating["Português B"] || 1150) +
+      ratingToAcc(state.moduleRating["Português C1"] || 1150) +
+      ratingToAcc(state.moduleRating["Português C2"] || 1150) +
+      ratingToAcc(state.moduleRating["Português Integrado"] || 1150)
+    ) / 5;
+    const legAcc = ratingToAcc(state.moduleRating["Legislação"] || 1150);
+    const espAcc = (
+      ratingToAcc(state.moduleRating["Didática"] || 1150) +
+      ratingToAcc(state.moduleRating["Sociologia"] || 1150)
+    ) / 2;
+
+    const projPts = state.totalAnswered === 0
+      ? 0
+      : Number((ptAcc * 10 + legAcc * 10 + espAcc * 70).toFixed(1));
+    const gabaritoChance = state.totalAnswered === 0
+      ? 0
+      : Math.min(99, Math.max(1, Math.round(Math.pow(projPts / 90, 2.4) * 100)));
+
+    const projScoreEl = document.getElementById("proj-score");
+    const projBadgeEl = document.getElementById("proj-chance-badge");
+    const projBarEl = document.getElementById("proj-progress-bar");
+    if (projScoreEl) projScoreEl.textContent = `${projPts.toFixed(1)} / 90 pts`;
+    if (projBadgeEl) projBadgeEl.textContent = `${gabaritoChance}% chance de gabaritar`;
+    if (projBarEl) projBarEl.style.width = `${Math.round((projPts / 90) * 100)}%`;
   }
 
   function shuffleArray(arr) {
@@ -622,16 +684,62 @@
     return { q: scored[0].q, isFollowUp: false };
   }
 
+  const MEDAL_DEFS = [
+    { id: "m_first", title: "Primeira Vitória", desc: "Conclua 1 lição ou desafio" },
+    { id: "m_flow_500", title: "Em Estado de Flow", desc: "Faça 500+ pts na Corrida em Flow" },
+    { id: "m_sudden_10", title: "Mão Firme", desc: "10+ acertos na Morte Súbita" },
+    { id: "m_official_pass", title: "Aprovado no Simulado", desc: "Atingir mínimos e ≥45/90 no Simulado 60q" },
+    { id: "m_lessons_10", title: "Maratonista de Aulas", desc: "Concluir 10 micro-aulas" },
+    { id: "m_xp_1000", title: "Rumo ao Gabarito", desc: "Acumular 1.000+ XP" }
+  ];
+
+  function unlockMedal(id) {
+    if (!state.medals.includes(id)) state.medals.push(id);
+  }
+
+  function renderArena() {
+    const ar = state.arenaRecords;
+    document.getElementById("rec-flow").textContent = `Recorde: ${ar.bestFlowScore} pts (${ar.bestFlowSec}s)`;
+    document.getElementById("rec-sudden").textContent = `Recorde: ${ar.bestSuddenDeath} acertos`;
+    document.getElementById("rec-sprint").textContent = `Melhor: ${ar.bestSprintAcc}%`;
+    document.getElementById("rec-official").textContent = `Melhor: ${ar.bestOfficialScore}/90`;
+
+    const pendingRev = ALL_QUESTIONS.filter((q) => state.qStats[q.id]?.needsReview).length;
+    const btnCaca = document.getElementById("btn-caca-erros");
+    if (btnCaca) btnCaca.disabled = pendingRev === 0;
+
+    medalsList.innerHTML = "";
+    let unlockedCount = 0;
+    for (const m of MEDAL_DEFS) {
+      const ok = state.medals.includes(m.id);
+      if (ok) unlockedCount += 1;
+      const div = document.createElement("div");
+      div.className = `medal-badge${ok ? " unlocked" : ""}`;
+      div.innerHTML = `<strong>${ok ? "🏅" : "🔒"} ${m.title}</strong><br><span class="muted">${m.desc}</span>`;
+      medalsList.appendChild(div);
+    }
+    medalsCount.textContent = `${unlockedCount} de ${MEDAL_DEFS.length} desbloqueadas`;
+  }
+
   function buildSessionQueue(mode) {
-    if (mode === "review") {
+    if (mode === "review" || mode === "caca_erros") {
       const pending = ALL_QUESTIONS.filter((q) => state.qStats[q.id]?.needsReview);
-      return shuffleArray(pending).slice(0, 15);
+      return shuffleArray(pending).slice(0, mode === "caca_erros" ? 10 : 15);
     }
     if (mode === "simulado") {
       const pt = shuffleArray(ALL_QUESTIONS.filter((q) => q.subject === "portugues")).slice(0, 5);
       const leg = shuffleArray(ALL_QUESTIONS.filter((q) => q.subject === "legislacao")).slice(0, 5);
       const esp = shuffleArray(ALL_QUESTIONS.filter((q) => q.subject === "especificas")).slice(0, 20);
       return [...pt, ...leg, ...esp];
+    }
+    if (mode === "simulado_oficial") {
+      const pt = shuffleArray(ALL_QUESTIONS.filter((q) => q.subject === "portugues")).slice(0, 10);
+      const leg = shuffleArray(ALL_QUESTIONS.filter((q) => q.subject === "legislacao")).slice(0, 10);
+      const esp = shuffleArray(ALL_QUESTIONS.filter((q) => q.subject === "especificas")).slice(0, 40);
+      return [...pt, ...leg, ...esp];
+    }
+    if (mode === "maratona_leis") {
+      return shuffleArray(ALL_QUESTIONS.filter((q) => q.subject === "legislacao")).slice(0, 26);
     }
     return []; // adaptive modes pick dynamically
   }
@@ -645,7 +753,17 @@
       if (mode === "especificas") pool = ALL_QUESTIONS.filter((q) => q.subject === "especificas");
     }
 
-    const targetCount = customCount || (mode === "simulado" ? 30 : mode === "review" ? Math.min(15, ALL_QUESTIONS.filter((q) => state.qStats[q.id]?.needsReview).length) : 10);
+    const isTimedCountdown = mode === "flow_rush" || mode === "sprint_15";
+    const isUnlimited = mode === "flow_rush" || mode === "sudden_death";
+    const targetCount = customCount || (
+      mode === "simulado_oficial" ? 60 :
+      mode === "simulado" ? 30 :
+      mode === "maratona_leis" ? 26 :
+      mode === "sprint_15" ? 15 :
+      mode === "caca_erros" ? Math.min(10, ALL_QUESTIONS.filter((q) => state.qStats[q.id]?.needsReview).length) :
+      mode === "review" ? Math.min(15, ALL_QUESTIONS.filter((q) => state.qStats[q.id]?.needsReview).length) :
+      isUnlimited ? 999 : 10
+    );
     if (targetCount === 0) return;
 
     session = {
@@ -659,9 +777,14 @@
       totalTarget: targetCount,
       answeredCount: 0,
       correctCount: 0,
+      subjectCorrect: { portugues: 0, legislacao: 0, especificas: 0 },
       combo: 0,
       xpEarned: 0,
-      hearts: mode === "simulado" ? Infinity : 5,
+      hearts: mode === "sudden_death" ? 1 : (mode === "simulado" || mode === "simulado_oficial" || mode === "flow_rush" || mode === "sprint_15" || mode === "maratona_leis") ? Infinity : 5,
+      timeLeftSec: mode === "flow_rush" ? 45 : mode === "sprint_15" ? 180 : 0,
+      flowStreakSec: 0,
+      maxFlowStreakSec: 0,
+      flowPoints: 0,
       mistakes: [],
       startedAt: Date.now(),
       currentRendered: null,
@@ -670,14 +793,32 @@
     };
 
     if (timerInterval) clearInterval(timerInterval);
-    if (mode === "simulado") {
+    lessonFlowHud.hidden = mode !== "flow_rush";
+    if (mode === "simulado" || mode === "simulado_oficial" || isTimedCountdown) {
       lessonTimer.hidden = false;
-      lessonHearts.hidden = true;
-      timerInterval = setInterval(updateTimerDisplay, 1000);
+      lessonHearts.hidden = session.hearts === Infinity;
+      timerInterval = setInterval(() => {
+        if (!session) return;
+        if (isTimedCountdown) {
+          session.timeLeftSec = Math.max(0, session.timeLeftSec - 1);
+          if (session.mode === "flow_rush" && !session.awaitingNext) {
+            session.flowStreakSec += 1;
+            if (session.flowStreakSec > session.maxFlowStreakSec) {
+              session.maxFlowStreakSec = session.flowStreakSec;
+            }
+          }
+          updateTimerDisplay();
+          if (session.timeLeftSec <= 0) {
+            finishLesson();
+          }
+        } else {
+          updateTimerDisplay();
+        }
+      }, 1000);
       updateTimerDisplay();
     } else {
       lessonTimer.hidden = true;
-      lessonHearts.hidden = false;
+      lessonHearts.hidden = session.hearts === Infinity;
     }
 
     showView("lesson");
@@ -686,10 +827,16 @@
 
   function updateTimerDisplay() {
     if (!session) return;
-    const sec = Math.floor((Date.now() - session.startedAt) / 1000);
+    const isCountdown = session.mode === "flow_rush" || session.mode === "sprint_15";
+    const sec = isCountdown
+      ? Math.max(0, session.timeLeftSec)
+      : Math.floor((Date.now() - session.startedAt) / 1000);
     const m = String(Math.floor(sec / 60)).padStart(2, "0");
     const s = String(sec % 60).padStart(2, "0");
     lessonTimer.textContent = `${m}:${s}`;
+    if (session.mode === "flow_rush") {
+      lessonFlowHud.textContent = `🌊 Flow: ${session.flowStreakSec}s • ⭐ ${session.flowPoints} pts`;
+    }
   }
 
   function renderHearts() {
@@ -786,6 +933,13 @@
     }
 
     qPrompt.textContent = q.prompt;
+    if (q.lawFootnote && !q.footnoteSpoilerGuard) {
+      qLawFootnote.innerHTML = `📌 <strong>Referência Legal:</strong> ${escapeHtml(q.lawFootnote)}`;
+      qLawFootnote.hidden = false;
+    } else {
+      qLawFootnote.hidden = true;
+      qLawFootnote.innerHTML = "";
+    }
     qOptions.innerHTML = "";
     shuffledOptions.forEach((optText, idx) => {
       const btn = document.createElement("button");
@@ -865,9 +1019,21 @@
 
       state.totalCorrect += 1;
       session.correctCount += 1;
+      if (session.subjectCorrect[raw.subject] !== undefined) {
+        session.subjectCorrect[raw.subject] += 1;
+      }
       session.combo += 1;
       if (session.combo > state.dailyChallenges.bestComboToday) {
         state.dailyChallenges.bestComboToday = session.combo;
+      }
+
+      if (session.mode === "flow_rush") {
+        const bonusSec = session.combo >= 3 ? 10 : 8;
+        session.timeLeftSec += bonusSec;
+        const mult = Math.min(4, 1 + Math.floor(session.combo / 3));
+        const pts = Math.round((25 + session.flowStreakSec * 1.5) * mult);
+        session.flowPoints += pts;
+        updateTimerDisplay();
       }
 
       const gained = 10 + Math.min(10, session.combo * 2);
@@ -898,6 +1064,12 @@
       session.lastWasWrong = true;
       if (session.hearts !== Infinity) session.hearts -= 1;
 
+      if (session.mode === "flow_rush") {
+        session.timeLeftSec = Math.max(0, session.timeLeftSec - 7);
+        session.flowStreakSec = 0;
+        updateTimerDisplay();
+      }
+
       playerRating = Math.max(900, Math.round(playerRating - 36 * expected));
       qst.qRating = Math.min(1650, Math.round(qRating + 45 * expected + 15));
       qst.calibrated = true;
@@ -926,6 +1098,10 @@
 
     state.moduleRating[mod] = playerRating;
     state.moduleSkill[mod] = Number(skill.toFixed(2));
+    if (raw.lawFootnote && qLawFootnote.hidden) {
+      qLawFootnote.innerHTML = `📌 <strong>Referência Legal:</strong> ${escapeHtml(raw.lawFootnote)}`;
+      qLawFootnote.hidden = false;
+    }
     evaluateChallenges();
     updateStreakOnActivity();
     saveState();
@@ -947,7 +1123,40 @@
       ? Math.round((session.correctCount / session.answeredCount) * 100)
       : 0;
 
-    if (session.hearts <= 0) {
+    if (session.mode === "flow_rush") {
+      summaryEmoji.textContent = "🌊";
+      summaryHeading.textContent = `Corrida em Flow: ${session.flowPoints} pts!`;
+      summarySubtitle.textContent = `Você acertou ${session.correctCount} questões e manteve ${session.maxFlowStreakSec}s seguidos em Flow.`;
+      if (session.flowPoints > state.arenaRecords.bestFlowScore) state.arenaRecords.bestFlowScore = session.flowPoints;
+      if (session.maxFlowStreakSec > state.arenaRecords.bestFlowSec) state.arenaRecords.bestFlowSec = session.maxFlowStreakSec;
+      if (session.flowPoints >= 500) unlockMedal("m_flow_500");
+    } else if (session.mode === "sudden_death") {
+      summaryEmoji.textContent = "💀";
+      summaryHeading.textContent = `Morte Súbita: ${session.correctCount} acertos!`;
+      summarySubtitle.textContent = "Sequência encerrada no primeiro erro.";
+      if (session.correctCount > state.arenaRecords.bestSuddenDeath) state.arenaRecords.bestSuddenDeath = session.correctCount;
+      if (session.correctCount >= 10) unlockMedal("m_sudden_10");
+    } else if (session.mode === "sprint_15") {
+      summaryEmoji.textContent = "⚡";
+      summaryHeading.textContent = "Sprint Concluído!";
+      summarySubtitle.textContent = `${session.correctCount} de ${session.answeredCount} acertos (${acc}%).`;
+      if (acc > state.arenaRecords.bestSprintAcc) state.arenaRecords.bestSprintAcc = acc;
+    } else if (session.mode === "simulado_oficial") {
+      const sc = session.subjectCorrect;
+      const pts = Number((sc.portugues * 1 + sc.legislacao * 1 + sc.especificas * 1.75).toFixed(2));
+      const passed = sc.portugues >= 5 && sc.legislacao >= 5 && sc.especificas >= 20 && pts >= 45;
+      summaryEmoji.textContent = passed ? "🏆" : "📋";
+      summaryHeading.textContent = passed ? `Aprovado no Simulado: ${pts}/90 pts!` : `Simulado 60q: ${pts}/90 pts`;
+      summarySubtitle.textContent = `PT: ${sc.portugues}/10 (mín 5) • LEG: ${sc.legislacao}/10 (mín 5) • ESP: ${sc.especificas}/40 (mín 20)`;
+      if (pts > state.arenaRecords.bestOfficialScore) state.arenaRecords.bestOfficialScore = pts;
+      if (passed) unlockMedal("m_official_pass");
+    } else if (session.mode === "caca_erros" && acc >= 80 && session.answeredCount > 0) {
+      state.xp += 150;
+      session.xpEarned += 150;
+      summaryEmoji.textContent = "🎯";
+      summaryHeading.textContent = "Caça-Erros Concluído! +150 XP Bônus";
+      summarySubtitle.textContent = `Precisão de ${acc}% na revisão de erros.`;
+    } else if (session.hearts <= 0) {
       summaryEmoji.textContent = "💪";
       summaryHeading.textContent = "Sem vidas restantes!";
       summarySubtitle.textContent = "Cada erro foi salvo na Revisão de Erros para você dominar o conteúdo.";
@@ -956,6 +1165,11 @@
       summaryHeading.textContent = acc >= 80 ? "Excelente desempenho!" : "Lição concluída!";
       summarySubtitle.textContent = `Você concluiu ${session.answeredCount} questões no modo ${session.mode}.`;
     }
+
+    unlockMedal("m_first");
+    if (Object.keys(state.completedLessons).length >= 10) unlockMedal("m_lessons_10");
+    if (state.xp >= 1000) unlockMedal("m_xp_1000");
+    saveState();
 
     sumXp.textContent = `+${session.xpEarned}`;
     sumAcc.textContent = `${acc}%`;
@@ -986,6 +1200,17 @@
   }
 
   // Event listeners
+  document.getElementById("btn-open-arena").addEventListener("click", () => {
+    renderArena();
+    showView("arena");
+  });
+  document.getElementById("btn-arena-back").addEventListener("click", () => {
+    renderHudAndHome();
+    showView("home");
+  });
+  document.querySelectorAll("[data-challenge]").forEach((btn) => {
+    btn.addEventListener("click", () => startLesson(btn.dataset.challenge));
+  });
   document.getElementById("btn-open-academy").addEventListener("click", () => {
     renderAcademy(currentAcademyFilter);
     showView("academy");

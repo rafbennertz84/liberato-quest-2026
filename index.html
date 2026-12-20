@@ -61,6 +61,25 @@
   <main class="container">
     <!-- TELA INICIAL: MAPA DE TRILHAS -->
     <section id="view-home" class="view active" aria-labelledby="home-heading">
+      <div class="exam-status-bar" aria-label="Contagem regressiva e chance de gabaritar">
+        <div class="exam-countdown">
+          <span class="exam-days" id="exam-days-left">--</span>
+          <div>
+            <strong>dias para a prova</strong>
+            <span class="muted" style="display:block;font-size:0.8rem;">07/03/2027 • Novo Hamburgo/RS</span>
+          </div>
+        </div>
+        <div class="exam-projection">
+          <div class="projection-top">
+            <span>Projeção: <strong id="proj-score">0,0 / 90 pts</strong></span>
+            <span id="proj-chance-badge" class="chance-pill">0% chance de gabaritar</span>
+          </div>
+          <div class="progress-wrap" style="height:8px;">
+            <div id="proj-progress-bar" class="progress-fill" style="width:0%"></div>
+          </div>
+        </div>
+      </div>
+
       <div class="hero-card">
         <div>
           <span class="tag-pill">Modo Duolingo Adaptativo</span>
@@ -76,13 +95,18 @@
 
       <section class="academy-cta-card" aria-label="Aulas por tema">
         <div>
-          <span class="tag-pill">Estudo Guiado • 35 Aulas Completas (1 por Lei + Todo o Edital)</span>
+          <span class="tag-pill">Estudo Guiado • 70 Aulas Completas (Parte 1 + Parte 2)</span>
           <h3>Aulas Curtas + Bateria Dinâmica de 10 Questões</h3>
           <p class="muted">Leia em blocos curtos e teste na hora. Os temas em que você tem mais dificuldade sobem automaticamente para o topo como prioridade.</p>
         </div>
-        <button id="btn-open-academy" class="btn-secondary btn-lg" type="button">
-          📚 Abrir Aulas por Tema
-        </button>
+        <div style="display:flex;flex-wrap:wrap;gap:0.6rem;">
+          <button id="btn-open-arena" class="btn-primary btn-lg" type="button">
+            ⚡ Arena de Desafios
+          </button>
+          <button id="btn-open-academy" class="btn-secondary btn-lg" type="button">
+            📚 Abrir Aulas (70)
+          </button>
+        </div>
       </section>
 
       <section class="challenges-panel" aria-labelledby="challenges-heading">
@@ -97,7 +121,7 @@
         <article class="mode-card">
           <div class="mode-head">
             <span class="mode-icon" aria-hidden="true">📘</span>
-            <span class="mode-badge">315 questões</span>
+            <span class="mode-badge">670 questões</span>
           </div>
           <h3>Foco em Português</h3>
           <p>Superar a maior barreira da prova: interpretação, crase, concordância, vírgula e conjunções sem jargão.</p>
@@ -107,7 +131,7 @@
         <article class="mode-card">
           <div class="mode-head">
             <span class="mode-icon" aria-hidden="true">🧩</span>
-            <span class="mode-badge">215 questões</span>
+            <span class="mode-badge">570 questões</span>
           </div>
           <h3>Português Integrado</h3>
           <p>Regras de Português aplicadas em frases reais de Sociologia do edital e das 13 leis da prova.</p>
@@ -117,17 +141,17 @@
         <article class="mode-card">
           <div class="mode-head">
             <span class="mode-icon" aria-hidden="true">🎓</span>
-            <span class="mode-badge">300 questões • 77,8%</span>
+            <span class="mode-badge">735 questões • 77,8%</span>
           </div>
           <h3>Foco em Específicas</h3>
-          <p>300 questões nos 10 eixos do edital: Didática, Clássicos, Bourdieu, Frankfurt, Trabalho e Sociologia no Brasil.</p>
+          <p>735 questões nos 10 eixos do edital: Didática, Clássicos, Bourdieu, Frankfurt, Trabalho e Sociologia no Brasil.</p>
           <button class="btn-secondary" type="button" data-mode="especificas">Treinar Específicas</button>
         </article>
 
         <article class="mode-card">
           <div class="mode-head">
             <span class="mode-icon" aria-hidden="true">⚖️</span>
-            <span class="mode-badge">190 questões • 11,1%</span>
+            <span class="mode-badge">420 questões • 11,1%</span>
           </div>
           <h3>Foco em Legislação</h3>
           <p>Todas as 13 normas do edital: Liberato, CF/88, CLT, LDB, PNEPT 2025, BNCC, LGPD, LBI, ECA e Igualdade Racial.</p>
@@ -158,9 +182,90 @@
       <section class="mastery-panel" aria-labelledby="mastery-heading">
         <div class="panel-header">
           <h2 id="mastery-heading">Domínio por Módulo (Rumo ao Gabarito)</h2>
-          <span id="mastery-overall-text" class="muted">0 de 805 dominadas</span>
+          <span id="mastery-overall-text" class="muted">0 de 1735 dominadas</span>
         </div>
         <div id="mastery-list" class="mastery-list"></div>
+      </section>
+    </section>
+
+    <!-- TELA DA ARENA DE DESAFIOS -->
+    <section id="view-arena" class="view" aria-labelledby="arena-heading" hidden>
+      <div class="academy-topbar">
+        <button id="btn-arena-back" class="btn-ghost" type="button">← Voltar ao Mapa</button>
+        <div>
+          <h2 id="arena-heading" style="margin:0;">⚡ Arena de Desafios &amp; Simulados</h2>
+          <p class="muted" style="margin:0;">Desafios reais para testar velocidade, precisão em Flow e resistência de prova.</p>
+        </div>
+      </div>
+
+      <div class="arena-grid">
+        <article class="arena-card arena-highlight">
+          <div class="mode-head">
+            <span class="mode-icon" aria-hidden="true">🌊</span>
+            <span id="rec-flow" class="arena-record">Recorde: 0 pts</span>
+          </div>
+          <h3>Corrida em Flow (Relógio Vivo)</h3>
+          <p>Começa com <strong>45s</strong>. Cada acerto soma <strong>+8s</strong> (+10s em combo); cada erro tira <strong>-7s</strong>. Pontuação multiplica pelo tempo contínuo em Flow!</p>
+          <button class="btn-primary" type="button" data-challenge="flow_rush">Iniciar Corrida em Flow</button>
+        </article>
+
+        <article class="arena-card">
+          <div class="mode-head">
+            <span class="mode-icon" aria-hidden="true">💀</span>
+            <span id="rec-sudden" class="arena-record">Recorde: 0 acertos</span>
+          </div>
+          <h3>Morte Súbita</h3>
+          <p>1 única vida. Responda sem parar até cometer o primeiro erro. Ideal para testar consistência absoluta.</p>
+          <button class="btn-secondary" type="button" data-challenge="sudden_death">Iniciar Morte Súbita</button>
+        </article>
+
+        <article class="arena-card">
+          <div class="mode-head">
+            <span class="mode-icon" aria-hidden="true">⚡</span>
+            <span id="rec-sprint" class="arena-record">Melhor: 0%</span>
+          </div>
+          <h3>Sprint Relâmpago (15q / 3 min)</h3>
+          <p>15 questões mistas com cronômetro regressivo de 3 minutos para treinar leitura rápida.</p>
+          <button class="btn-secondary" type="button" data-challenge="sprint_15">Iniciar Sprint</button>
+        </article>
+
+        <article class="arena-card">
+          <div class="mode-head">
+            <span class="mode-icon" aria-hidden="true">🏆</span>
+            <span id="rec-official" class="arena-record">Melhor: 0/90</span>
+          </div>
+          <h3>Simulado Oficial Liberato (60q)</h3>
+          <p>10 Português + 10 Legislação + 40 Específicas (90 pts), verificando os mínimos eliminatórios do Edital nº 001/2026.</p>
+          <button class="btn-secondary" type="button" data-challenge="simulado_oficial">Iniciar Simulado 60q</button>
+        </article>
+
+        <article class="arena-card">
+          <div class="mode-head">
+            <span class="mode-icon" aria-hidden="true">⚖️</span>
+            <span class="arena-record">26 questões</span>
+          </div>
+          <h3>Maratona das 13 Leis</h3>
+          <p>2 questões de cada uma das 13 normas do edital com nota de rodapé legal para fixar nomes e números.</p>
+          <button class="btn-secondary" type="button" data-challenge="maratona_leis">Iniciar Maratona</button>
+        </article>
+
+        <article class="arena-card">
+          <div class="mode-head">
+            <span class="mode-icon" aria-hidden="true">🎯</span>
+            <span class="arena-record">+150 XP Bônus</span>
+          </div>
+          <h3>Caça-Erros Intensivo</h3>
+          <p>Até 10 questões pendentes de revisão. Acerte ≥ 80% para ganhar +150 XP extras.</p>
+          <button id="btn-caca-erros" class="btn-secondary" type="button" data-challenge="caca_erros">Iniciar Caça-Erros</button>
+        </article>
+      </div>
+
+      <section class="mastery-panel" style="margin-top:1.25rem;" aria-labelledby="medals-heading">
+        <div class="panel-header">
+          <h2 id="medals-heading">🏅 Medalhas &amp; Conquistas</h2>
+          <span id="medals-count" class="muted">0 desbloqueadas</span>
+        </div>
+        <div id="medals-list" class="medals-grid"></div>
       </section>
     </section>
 
@@ -175,11 +280,11 @@
       </div>
 
       <div class="academy-filters" role="group" aria-label="Filtrar aulas por área">
-        <button class="filter-chip active" type="button" data-area="all">Todas (35)</button>
+        <button class="filter-chip active" type="button" data-area="all">Todas (70)</button>
         <button class="filter-chip" type="button" data-area="priority">🔥 Prioritárias</button>
-        <button class="filter-chip" type="button" data-area="Português">Português (10)</button>
-        <button class="filter-chip" type="button" data-area="Legislação">Legislação (13)</button>
-        <button class="filter-chip" type="button" data-area="Específicas">Específicas (12)</button>
+        <button class="filter-chip" type="button" data-area="Português">Português (20)</button>
+        <button class="filter-chip" type="button" data-area="Legislação">Legislação (26)</button>
+        <button class="filter-chip" type="button" data-area="Específicas">Específicas (24)</button>
       </div>
 
       <div id="academy-list" class="lesson-card-grid"></div>
@@ -233,6 +338,7 @@
           <div id="lesson-progress-bar" class="progress-fill" style="width: 0%"></div>
         </div>
         <div class="lesson-stats">
+          <span id="lesson-flow-hud" class="flow-hud" hidden></span>
           <span id="lesson-hearts" class="hearts" title="Vidas restantes">❤️❤️❤️❤️❤️</span>
           <span id="lesson-timer" class="timer" hidden>00:00</span>
         </div>
@@ -251,6 +357,7 @@
         <h2 id="q-prompt" class="q-prompt"></h2>
 
         <div id="q-options" class="options-list" role="radiogroup" aria-labelledby="q-prompt"></div>
+        <aside id="q-law-footnote" class="law-footnote" hidden></aside>
       </article>
 
       <div id="feedback-banner" class="feedback-banner" aria-live="polite" hidden>
@@ -337,7 +444,9 @@
 
   <script src="questions_data.js"></script>
   <script src="lessons_data.js"></script>
+  <script src="lessons_data_part2.js"></script>
   <script src="lessons_extras.js"></script>
+  <script src="lessons_extras_part2.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
