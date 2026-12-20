@@ -287,6 +287,7 @@
   const feedbackTitle = document.getElementById("feedback-title");
   const feedbackExplanation = document.getElementById("feedback-explanation");
   const deepExplanationBox = document.getElementById("deep-explanation-box");
+  const btnOpenRelatedLesson = document.getElementById("btn-open-related-lesson");
   const btnDeepExplain = document.getElementById("btn-deep-explain");
   const btnNextQuestion = document.getElementById("btn-next-question");
 
@@ -1251,6 +1252,13 @@
 
     renderHearts();
     feedbackExplanation.textContent = explanation;
+    if (btnOpenRelatedLesson) {
+      btnOpenRelatedLesson.hidden = !raw.lessonId;
+      btnOpenRelatedLesson.onclick = () => {
+        const l = (window.LIBERATO_LESSONS || []).find((x) => x.id === raw.lessonId);
+        if (l && typeof openMicroLesson === "function") openMicroLesson(l);
+      };
+    }
     feedbackBanner.hidden = false;
     btnNextQuestion.focus();
   }
