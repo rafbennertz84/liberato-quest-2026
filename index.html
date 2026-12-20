@@ -74,6 +74,25 @@
         </button>
       </div>
 
+      <section class="academy-cta-card" aria-label="Aulas por tema">
+        <div>
+          <span class="tag-pill">Estudo Guiado • 18 Micro-Aulas</span>
+          <h3>Aulas Curtas + Bateria Dinâmica de 10 Questões</h3>
+          <p class="muted">Leia em blocos curtos e teste na hora. Os temas em que você tem mais dificuldade sobem automaticamente para o topo como prioridade.</p>
+        </div>
+        <button id="btn-open-academy" class="btn-secondary btn-lg" type="button">
+          📚 Abrir Aulas por Tema
+        </button>
+      </section>
+
+      <section class="challenges-panel" aria-labelledby="challenges-heading">
+        <div class="panel-header">
+          <h2 id="challenges-heading">🏆 Desafios de Hoje</h2>
+          <span id="challenges-progress-text" class="muted">0 de 4 concluídos</span>
+        </div>
+        <div id="challenges-list" class="challenges-grid"></div>
+      </section>
+
       <div class="modes-grid">
         <article class="mode-card">
           <div class="mode-head">
@@ -143,6 +162,60 @@
         </div>
         <div id="mastery-list" class="mastery-list"></div>
       </section>
+    </section>
+
+    <!-- TELA DE AULAS POR TEMA (ACADEMY) -->
+    <section id="view-academy" class="view" aria-labelledby="academy-heading" hidden>
+      <div class="academy-topbar">
+        <button id="btn-academy-back" class="btn-ghost" type="button">← Voltar ao Mapa</button>
+        <div>
+          <h2 id="academy-heading" style="margin:0;">Aulas por Tema (100% do Edital)</h2>
+          <p class="muted" style="margin:0;">Temas com maior taxa de erro ou menor Elo aparecem primeiro.</p>
+        </div>
+      </div>
+
+      <div class="academy-filters" role="group" aria-label="Filtrar aulas por área">
+        <button class="filter-chip active" type="button" data-area="all">Todas (18)</button>
+        <button class="filter-chip" type="button" data-area="priority">🔥 Prioritárias</button>
+        <button class="filter-chip" type="button" data-area="Português">Português (6)</button>
+        <button class="filter-chip" type="button" data-area="Legislação">Legislação (4)</button>
+        <button class="filter-chip" type="button" data-area="Específicas">Específicas (8)</button>
+      </div>
+
+      <div id="academy-list" class="lesson-card-grid"></div>
+    </section>
+
+    <!-- TELA DO LEITOR FRAGMENTADO DE AULA -->
+    <section id="view-reader" class="view" aria-label="Leitura da micro-aula" hidden>
+      <div class="lesson-topbar">
+        <button id="btn-reader-back" class="btn-ghost" type="button">← Voltar às Aulas</button>
+        <div class="progress-wrap" aria-label="Progresso da leitura">
+          <div id="reader-progress-bar" class="progress-fill" style="width: 25%"></div>
+        </div>
+        <span id="reader-step-label" class="muted" style="font-weight:700;">Bloco 1 de 4</span>
+      </div>
+
+      <div class="lesson-meta">
+        <span id="reader-area-badge" class="tag-pill">Área</span>
+        <span id="reader-priority-badge" class="priority-pill" hidden>🔥 Tema Prioritário</span>
+      </div>
+
+      <article class="reader-card">
+        <h2 id="reader-lesson-title" class="reader-title"></h2>
+        <p id="reader-lesson-subtitle" class="muted" style="margin-top:0;"></p>
+        <div class="reader-block">
+          <h3 id="reader-card-heading"></h3>
+          <p id="reader-card-body"></p>
+        </div>
+      </article>
+
+      <div class="reader-nav">
+        <button id="btn-reader-prev" class="btn-secondary" type="button">← Anterior</button>
+        <button id="btn-reader-next" class="btn-primary" type="button">Próximo bloco →</button>
+        <button id="btn-reader-start-quiz" class="btn-primary btn-lg" type="button" hidden>
+          🚀 Fazer Bateria de 10 Questões Dinâmicas
+        </button>
+      </div>
     </section>
 
     <!-- TELA DE JOGO (LIÇÃO) -->
@@ -256,6 +329,7 @@
   </dialog>
 
   <script src="questions_data.js"></script>
+  <script src="lessons_data.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

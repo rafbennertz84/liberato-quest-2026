@@ -124,6 +124,10 @@
     ? window.LIBERATO_QUESTIONS
     : [];
 
+  const ALL_LESSONS = Array.isArray(window.LIBERATO_LESSONS)
+    ? window.LIBERATO_LESSONS
+    : [];
+
   function defaultState() {
     const moduleSkill = {};
     const moduleRating = {};
@@ -139,6 +143,15 @@
       totalCorrect: 0,
       moduleSkill,
       moduleRating,
+      completedLessons: {},
+      dailyChallenges: {
+        date: null,
+        completedIds: [],
+        answeredToday: 0,
+        reviewClearedToday: 0,
+        bestComboToday: 0,
+        lessonsDoneToday: 0
+      },
       qStats: {} // id -> { seen, correct, wrong, needsReview, streak, qRating, calibrated }
     };
   }
@@ -154,6 +167,8 @@
         ...parsed,
         moduleSkill: { ...base.moduleSkill, ...(parsed.moduleSkill || {}) },
         moduleRating: { ...base.moduleRating, ...(parsed.moduleRating || {}) },
+        completedLessons: parsed.completedLessons || {},
+        dailyChallenges: { ...base.dailyChallenges, ...(parsed.dailyChallenges || {}) },
         qStats: parsed.qStats || {}
       };
     } catch {
@@ -202,9 +217,27 @@
   // DOM refs
   const views = {
     home: document.getElementById("view-home"),
+    academy: document.getElementById("view-academy"),
+    reader: document.getElementById("view-reader"),
     lesson: document.getElementById("view-lesson"),
     summary: document.getElementById("view-summary")
   };
+
+  const academyList = document.getElementById("academy-list");
+  const challengesList = document.getElementById("challenges-list");
+  const challengesProgressText = document.getElementById("challenges-progress-text");
+
+  const readerProgressBar = document.getElementById("reader-progress-bar");
+  const readerStepLabel = document.getElementById("reader-step-label");
+  const readerAreaBadge = document.getElementById("reader-area-badge");
+  const readerPriorityBadge = document.getElementById("reader-priority-badge");
+  const readerLessonTitle = document.getElementById("reader-lesson-title");
+  const readerLessonSubtitle = document.getElementById("reader-lesson-subtitle");
+  const readerCardHeading = document.getElementById("reader-card-heading");
+  const readerCardBody = document.getElementById("reader-card-body");
+  const btnReaderPrev = document.getElementById("btn-reader-prev");
+  const btnReaderNext = document.getElementById("btn-reader-next");
+  const btnReaderStartQuiz = document.getElementById("btn-reader-start-quiz");
 
   const hudStreak = document.getElementById("hud-streak");
   const hudXp = document.getElementById("hud-xp");
@@ -248,6 +281,181 @@
   // Active session
   let session = null;
   let timerInterval = null;
+  let currentAcademyFilter = "all";
+  let readerState = { lesson: null, cardIdx: 0 };
+
+  function ensureTodayChallenges() {
+    const today = todayStr();
+    if (state.dailyChallenges.date !== today) {
+      state.dailyChallenges = {
+        date: today,
+        completedIds: [],
+        answeredToday: 0,
+        reviewClearedToday: 0,
+        bestComboToday: 0,
+        lessonsDoneToday: 0
+      };
+      saveState();
+    }
+  }
+
+  function getDailyChallengesDef() {
+    const dc = state.dailyChallenges;
+    return [
+      { id: "c_ans_15", title: "Aquecimento Diário", desc: "Responder 15 questões hoje", cur: dc.answeredToday, goal: 15, xp: 40 },
+      { id: "c_combo_4", title: "Embalado (Flow)", desc: "Fazer Combo x4 seguido", cur: dc.bestComboToday, goal: 4, xp: 50 },
+      { id: "c_lesson_1", title: "Estudo Guiado", desc: "Concluir 1 micro-aula + bateria", cur: dc.lessonsDoneToday, goal: 1, xp: 60 },
+      { id: "c_rev_2", title: "Zerando Erros", desc: "Superar 2 questões erradas", cur: dc.reviewClearedToday, goal: 2, xp: 50 }
+    ];
+  }
+
+  function evaluateChallenges() {
+    ensureTodayChallenges();
+    const defs = getDailyChallengesDef();
+    for (const ch of defs) {
+      if (ch.cur >= ch.goal && !state.dailyChallenges.completedIds.includes(ch.id)) {
+        state.dailyChallenges.completedIds.push(ch.id);
+        state.xp += ch.xp;
+      }
+    }
+  }
+
+  function renderChallenges() {
+    ensureTodayChallenges();
+    const defs = getDailyChallengesDef();
+    challengesList.innerHTML = "";
+    let doneCount = 0;
+    for (const ch of defs) {
+      const isDone = state.dailyChallenges.completedIds.includes(ch.id) || ch.cur >= ch.goal;
+      if (isDone) doneCount += 1;
+      const pct = Math.min(100, Math.round((ch.cur / ch.goal) * 100));
+      const div = document.createElement("div");
+      div.className = `challenge-item${isDone ? " done" : ""}`;
+      div.innerHTML = `
+        <div class="challenge-top">
+          <span>${isDone ? "✅" : "🎯"} ${ch.title}</span>
+          <span>+${ch.xp} XP</span>
+        </div>
+        <div class="muted" style="font-size:0.82rem;margin-bottom:0.35rem;">${ch.desc} (${Math.min(ch.cur, ch.goal)}/${ch.goal})</div>
+        <div class="progress-wrap" style="height:8px;">
+          <div class="progress-fill" style="width:${pct}%"></div>
+        </div>
+      `;
+      challengesList.appendChild(div);
+    }
+    challengesProgressText.textContent = `${doneCount} de ${defs.length} concluídos`;
+  }
+
+  function getLessonQuestions(lesson) {
+    const f = lesson.filter || {};
+    let pool = ALL_QUESTIONS.filter((q) => {
+      if (f.skillTags && !f.skillTags.includes(q.skillTag)) return false;
+      if (f.modules && !f.modules.includes(q.module)) return false;
+      if (f.topicKeywords && !f.topicKeywords.some((kw) => q.topic.includes(kw))) return false;
+      return true;
+    });
+    if (pool.length < 10 && f.fallbackModule) {
+      const extra = ALL_QUESTIONS.filter((q) => q.module === f.fallbackModule && !pool.some((p) => p.id === q.id));
+      pool = [...pool, ...extra];
+    }
+    return pool;
+  }
+
+  function computeLessonPriority(lesson) {
+    const pool = getLessonQuestions(lesson);
+    let wrongCount = 0;
+    let seenCount = 0;
+    let reviewCount = 0;
+    let ratingSum = 0;
+    for (const q of pool) {
+      const st = state.qStats[q.id];
+      const r = st?.qRating ?? q.baseRating ?? 1200;
+      ratingSum += r;
+      if (st) {
+        seenCount += st.seen || 0;
+        wrongCount += st.wrong || 0;
+        if (st.needsReview) reviewCount += 1;
+      }
+    }
+    const avgRating = pool.length ? ratingSum / pool.length : 1200;
+    const errorRate = seenCount > 0 ? wrongCount / seenCount : 0;
+    const priorityScore = reviewCount * 20 + errorRate * 100 + (avgRating - 1150) / 10;
+    const isPriority = reviewCount > 0 || errorRate >= 0.35;
+    return { priorityScore, isPriority, reviewCount, errorRate };
+  }
+
+  function renderAcademy(filterArea = currentAcademyFilter) {
+    currentAcademyFilter = filterArea;
+    const enriched = ALL_LESSONS.map((lesson) => ({
+      lesson,
+      ...computeLessonPriority(lesson),
+      done: Boolean(state.completedLessons[lesson.id])
+    }));
+
+    // Prioritize high-error/needsReview themes at the top!
+    enriched.sort((a, b) => b.priorityScore - a.priorityScore);
+
+    const filtered = enriched.filter((item) => {
+      if (filterArea === "all") return true;
+      if (filterArea === "priority") return item.isPriority;
+      return item.lesson.area === filterArea;
+    });
+
+    academyList.innerHTML = "";
+    if (!filtered.length) {
+      academyList.innerHTML = `<p class="muted">Nenhuma aula marcada como prioritária ainda — continue treinando que o sistema identifica seus pontos fracos automaticamente!</p>`;
+      return;
+    }
+
+    for (const item of filtered) {
+      const { lesson, isPriority, reviewCount, done } = item;
+      const card = document.createElement("article");
+      card.className = `lesson-card${isPriority ? " is-priority" : ""}`;
+      card.innerHTML = `
+        <div class="lesson-card-meta">
+          <span class="tag-pill">${escapeHtml(lesson.area)}</span>
+          ${isPriority ? `<span class="priority-pill">🔥 Prioridade (${reviewCount} erro${reviewCount === 1 ? "" : "s"})</span>` : ""}
+          ${done ? `<span class="done-pill">✅ Concluída</span>` : ""}
+        </div>
+        <h3 style="margin:0;font-size:1.05rem;">${escapeHtml(lesson.title)}</h3>
+        <p class="muted" style="margin:0;font-size:0.88rem;flex:1;">${escapeHtml(lesson.subtitle)}</p>
+        <button class="btn-secondary" type="button">Estudar Aula (4 blocos + 10q)</button>
+      `;
+      card.querySelector("button").addEventListener("click", () => openReader(lesson, isPriority));
+      academyList.appendChild(card);
+    }
+  }
+
+  function openReader(lesson, isPriority = false) {
+    readerState = { lesson, cardIdx: 0, isPriority };
+    readerAreaBadge.textContent = lesson.area;
+    readerPriorityBadge.hidden = !isPriority;
+    readerLessonTitle.textContent = lesson.title;
+    readerLessonSubtitle.textContent = lesson.subtitle;
+    renderReaderCard();
+    showView("reader");
+  }
+
+  function renderReaderCard() {
+    const { lesson, cardIdx } = readerState;
+    const total = lesson.cards.length;
+    const card = lesson.cards[cardIdx];
+    const pct = Math.round(((cardIdx + 1) / total) * 100);
+    readerProgressBar.style.width = `${pct}%`;
+    readerStepLabel.textContent = `Bloco ${cardIdx + 1} de ${total}`;
+    readerCardHeading.textContent = card.heading;
+    readerCardBody.textContent = card.body;
+
+    btnReaderPrev.disabled = cardIdx === 0;
+    const isLast = cardIdx === total - 1;
+    btnReaderNext.hidden = isLast;
+    btnReaderStartQuiz.hidden = !isLast;
+  }
+
+  function startLessonQuiz(lesson) {
+    const pool = getLessonQuestions(lesson);
+    startLesson("academy_quiz", pool, lesson);
+  }
 
   function showView(name) {
     for (const [k, el] of Object.entries(views)) {
@@ -298,6 +506,7 @@
       `;
       masteryList.appendChild(item);
     }
+    renderChallenges();
     masteryOverallText.textContent = `${totalMastered} de ${ALL_QUESTIONS.length} dominadas`;
   }
 
@@ -396,18 +605,21 @@
     return []; // adaptive modes pick dynamically
   }
 
-  function startLesson(mode) {
-    let pool = ALL_QUESTIONS;
-    if (mode === "portugues") pool = ALL_QUESTIONS.filter((q) => q.subject === "portugues");
-    if (mode === "pt_integrado") pool = ALL_QUESTIONS.filter((q) => q.module === "Português Integrado");
-    if (mode === "legislacao") pool = ALL_QUESTIONS.filter((q) => q.subject === "legislacao");
-    if (mode === "especificas") pool = ALL_QUESTIONS.filter((q) => q.subject === "especificas");
+  function startLesson(mode, customPool = null, sourceLesson = null) {
+    let pool = customPool || ALL_QUESTIONS;
+    if (!customPool) {
+      if (mode === "portugues") pool = ALL_QUESTIONS.filter((q) => q.subject === "portugues");
+      if (mode === "pt_integrado") pool = ALL_QUESTIONS.filter((q) => q.module === "Português Integrado");
+      if (mode === "legislacao") pool = ALL_QUESTIONS.filter((q) => q.subject === "legislacao");
+      if (mode === "especificas") pool = ALL_QUESTIONS.filter((q) => q.subject === "especificas");
+    }
 
     const targetCount = mode === "simulado" ? 30 : mode === "review" ? Math.min(15, ALL_QUESTIONS.filter((q) => state.qStats[q.id]?.needsReview).length) : 10;
     if (targetCount === 0) return;
 
     session = {
       mode,
+      sourceLesson,
       pool,
       queue: buildSessionQueue(mode),
       usedIds: new Set(),
@@ -608,14 +820,24 @@
     const expected = 1 / (1 + Math.pow(10, (qRating - playerRating) / 400));
     const responseSec = Math.max(1, (Date.now() - (session.questionShownAt || Date.now())) / 1000);
 
+    ensureTodayChallenges();
+    state.dailyChallenges.answeredToday += 1;
+
     if (isCorrect) {
+      const wasReview = Boolean(qst.needsReview);
       qst.correct += 1;
       qst.streak = (qst.streak || 0) + 1;
-      if (qst.streak >= 2) qst.needsReview = false;
+      if (qst.streak >= 2) {
+        qst.needsReview = false;
+        if (wasReview) state.dailyChallenges.reviewClearedToday += 1;
+      }
 
       state.totalCorrect += 1;
       session.correctCount += 1;
       session.combo += 1;
+      if (session.combo > state.dailyChallenges.bestComboToday) {
+        state.dailyChallenges.bestComboToday = session.combo;
+      }
 
       const gained = 10 + Math.min(10, session.combo * 2);
       session.xpEarned += gained;
@@ -673,6 +895,7 @@
 
     state.moduleRating[mod] = playerRating;
     state.moduleSkill[mod] = Number(skill.toFixed(2));
+    evaluateChallenges();
     updateStreakOnActivity();
     saveState();
 
@@ -719,11 +942,54 @@
       summaryMistakesWrap.hidden = true;
     }
 
+    if (session.sourceLesson && session.answeredCount >= session.totalTarget) {
+      state.completedLessons[session.sourceLesson.id] = true;
+      ensureTodayChallenges();
+      state.dailyChallenges.lessonsDoneToday += 1;
+      evaluateChallenges();
+      saveState();
+    }
+
     renderHudAndHome();
     showView("summary");
   }
 
   // Event listeners
+  document.getElementById("btn-open-academy").addEventListener("click", () => {
+    renderAcademy(currentAcademyFilter);
+    showView("academy");
+  });
+  document.getElementById("btn-academy-back").addEventListener("click", () => {
+    renderHudAndHome();
+    showView("home");
+  });
+  document.querySelectorAll(".filter-chip").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      document.querySelectorAll(".filter-chip").forEach((c) => c.classList.remove("active"));
+      chip.classList.add("active");
+      renderAcademy(chip.dataset.area);
+    });
+  });
+  document.getElementById("btn-reader-back").addEventListener("click", () => {
+    renderAcademy(currentAcademyFilter);
+    showView("academy");
+  });
+  btnReaderPrev.addEventListener("click", () => {
+    if (readerState.cardIdx > 0) {
+      readerState.cardIdx -= 1;
+      renderReaderCard();
+    }
+  });
+  btnReaderNext.addEventListener("click", () => {
+    if (readerState.lesson && readerState.cardIdx < readerState.lesson.cards.length - 1) {
+      readerState.cardIdx += 1;
+      renderReaderCard();
+    }
+  });
+  btnReaderStartQuiz.addEventListener("click", () => {
+    if (readerState.lesson) startLessonQuiz(readerState.lesson);
+  });
+
   document.getElementById("btn-start-adaptive").addEventListener("click", () => startLesson("adaptive"));
   document.querySelectorAll("[data-mode]").forEach((btn) => {
     btn.addEventListener("click", () => startLesson(btn.dataset.mode));

@@ -1,10 +1,11 @@
-const CACHE_NAME = "liberato-quest-v5";
+const CACHE_NAME = "liberato-quest-v6";
 const ASSETS = [
   "./",
   "./index.html",
   "./styles.css",
   "./app.js",
   "./questions_data.js",
+  "./lessons_data.js",
   "./manifest.webmanifest",
   "./icon.svg",
   "./icon-192.png",
