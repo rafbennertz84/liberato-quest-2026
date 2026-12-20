@@ -126,7 +126,11 @@
 
   function defaultState() {
     const moduleSkill = {};
-    for (const m of MODULES) moduleSkill[m] = 1.4;
+    const moduleRating = {};
+    for (const m of MODULES) {
+      moduleSkill[m] = 1.4;
+      moduleRating[m] = 1150;
+    }
     return {
       xp: 0,
       streak: 0,
@@ -134,7 +138,8 @@
       totalAnswered: 0,
       totalCorrect: 0,
       moduleSkill,
-      qStats: {} // id -> { seen, correct, wrong, needsReview, streak }
+      moduleRating,
+      qStats: {} // id -> { seen, correct, wrong, needsReview, streak, qRating, calibrated }
     };
   }
 
@@ -148,11 +153,24 @@
         ...base,
         ...parsed,
         moduleSkill: { ...base.moduleSkill, ...(parsed.moduleSkill || {}) },
+        moduleRating: { ...base.moduleRating, ...(parsed.moduleRating || {}) },
         qStats: parsed.qStats || {}
       };
     } catch {
       return defaultState();
     }
+  }
+
+  function ratingToLevel(rating) {
+    if (rating < 1110) return 1;
+    if (rating <= 1310) return 2;
+    return 3;
+  }
+
+  function ratingTierLabel(rating) {
+    if (rating < 1110) return "Base";
+    if (rating <= 1310) return "Padrão Prova";
+    return "Nível Gabarito";
   }
 
   let state = loadState();
@@ -264,13 +282,14 @@
       ).length;
       totalMastered += mastered;
       const pct = modQs.length ? Math.round((mastered / modQs.length) * 100) : 0;
-      const skill = (state.moduleSkill[mod] || 1.4).toFixed(1);
+      const mRating = Math.round(state.moduleRating[mod] || 1150);
+      const tier = ratingTierLabel(mRating);
 
       const item = document.createElement("div");
       item.className = "mastery-item";
       item.innerHTML = `
         <div class="mastery-top">
-          <span>${mod} <small class="muted">(Nv. ${skill})</small></span>
+          <span>${mod} <small class="muted">(Elo ${mRating} • ${tier})</small></span>
           <span>${mastered}/${modQs.length} (${pct}%)</span>
         </div>
         <div class="progress-wrap">
@@ -298,7 +317,7 @@
     );
   }
 
-  function pickAdaptiveQuestion(pool, usedIds, recentIds, followUpTarget) {
+  function pickAdaptiveQuestion(pool, usedIds, recentIds, followUpTarget, sessionRef) {
     // 1) If there is a thematic follow-up after a mistake, pick a DIFFERENT question with same skillTag (or same module)
     if (followUpTarget) {
       let candidates = pool.filter(
@@ -316,7 +335,11 @@
         );
       }
       if (candidates.length) {
-        candidates.sort((a, b) => a.difficulty - b.difficulty);
+        candidates.sort((a, b) => {
+          const ra = state.qStats[a.id]?.qRating ?? a.baseRating ?? 1200;
+          const rb = state.qStats[b.id]?.qRating ?? b.baseRating ?? 1200;
+          return ra - rb;
+        });
         return { q: candidates[0], isFollowUp: true };
       }
     }
@@ -329,14 +352,29 @@
       available = pool;
     }
 
+    // Flow Curve by lesson position (Q1-Q2: warm-up/flow; Q3-Q7: exam standard; Q8-Q10: challenge)
+    const pos = sessionRef ? sessionRef.answeredCount : 0;
+    const partialAcc = sessionRef && sessionRef.answeredCount > 0
+      ? sessionRef.correctCount / sessionRef.answeredCount
+      : 1;
+
     const scored = available.map((q) => {
       const st = state.qStats[q.id];
-      const skill = state.moduleSkill[q.module] || 1.4;
-      const diffGap = Math.abs(q.difficulty - Math.round(skill));
-      let score = 10 - diffGap * 3;
-      if (!st || st.seen === 0) score += 4;
-      if (st?.needsReview) score += 5;
-      score += Math.random() * 2;
+      const playerRating = state.moduleRating[q.module] || 1150;
+      const qRating = st?.qRating ?? q.baseRating ?? 1200;
+
+      let targetRating = playerRating + 10;
+      if (pos < 2) {
+        targetRating = playerRating - 120;
+      } else if (pos >= 7 && partialAcc >= 0.65) {
+        targetRating = playerRating + 150;
+      }
+
+      const ratingGap = Math.abs(qRating - targetRating);
+      let score = 12 - ratingGap / 85;
+      if (!st || st.seen === 0) score += 3.5;
+      if (st?.needsReview) score += 4.5;
+      score += Math.random() * 1.8;
       return { q, score };
     });
 
@@ -435,7 +473,8 @@
         session.pool,
         session.usedIds,
         session.recentIds,
-        session.followUpTarget
+        session.followUpTarget,
+        session
       );
       q = picked?.q || null;
       isFollowUp = Boolean(picked?.isFollowUp);
@@ -452,6 +491,7 @@
     if (session.recentIds.length > 5) session.recentIds.shift();
     session.awaitingNext = false;
     session.lastWasWrong = false;
+    session.questionShownAt = Date.now();
 
     // Dynamic option shuffling to prevent letter memorization
     const indices = shuffleArray([0, 1, 2, 3, 4]);
@@ -477,9 +517,13 @@
     renderHearts();
 
     qModuleBadge.textContent = q.module;
-    const diffLabels = { 1: "Nível 1 • Base", 2: "Nível 2 • Médio", 3: "Nível 3 • Difícil" };
-    qDiffBadge.textContent = diffLabels[q.difficulty] || "Nível 1 • Base";
-    qDiffBadge.className = `diff-pill diff-${q.difficulty}`;
+    const qStat = state.qStats[q.id];
+    const currentQRating = qStat?.qRating ?? q.baseRating ?? 1200;
+    const dynLevel = ratingToLevel(currentQRating);
+    const diffLabels = { 1: "Nível 1 • Base", 2: "Nível 2 • Padrão Prova", 3: "Nível 3 • Difícil" };
+    const recalTag = qStat?.calibrated ? " • Recalibrada" : "";
+    qDiffBadge.textContent = (diffLabels[dynLevel] || "Nível 2 • Padrão Prova") + recalTag;
+    qDiffBadge.className = `diff-pill diff-${dynLevel}`;
 
     if (session.combo >= 2) {
       qComboBadge.hidden = false;
@@ -539,17 +583,30 @@
       else if (idx === chosenIdx && !isCorrect) btn.classList.add("is-wrong");
     });
 
-    // Update stats & adaptive skill
+    // Update stats & Elo/IRT continuous calibration
     if (!state.qStats[raw.id]) {
-      state.qStats[raw.id] = { seen: 0, correct: 0, wrong: 0, needsReview: false, streak: 0 };
+      state.qStats[raw.id] = {
+        seen: 0,
+        correct: 0,
+        wrong: 0,
+        needsReview: false,
+        streak: 0,
+        qRating: raw.baseRating || 1200,
+        calibrated: false
+      };
     }
     const qst = state.qStats[raw.id];
+    if (typeof qst.qRating !== "number") qst.qRating = raw.baseRating || 1200;
     qst.seen += 1;
     state.totalAnswered += 1;
     session.answeredCount += 1;
 
     const mod = raw.module;
     let skill = state.moduleSkill[mod] || 1.4;
+    let playerRating = state.moduleRating[mod] || 1150;
+    const qRating = qst.qRating;
+    const expected = 1 / (1 + Math.pow(10, (qRating - playerRating) / 400));
+    const responseSec = Math.max(1, (Date.now() - (session.questionShownAt || Date.now())) / 1000);
 
     if (isCorrect) {
       qst.correct += 1;
@@ -563,6 +620,11 @@
       const gained = 10 + Math.min(10, session.combo * 2);
       session.xpEarned += gained;
       state.xp += gained;
+
+      const speedBonus = responseSec <= 12 ? 1.15 : responseSec >= 35 ? 0.85 : 1.0;
+      playerRating = Math.min(1650, Math.round(playerRating + 32 * (1 - expected) * speedBonus));
+      qst.qRating = Math.max(900, Math.round(qRating - 28 * (1 - expected)));
+      qst.calibrated = true;
 
       if (session.combo >= 2) {
         skill = Math.min(3.0, skill + 0.35);
@@ -582,6 +644,10 @@
       session.combo = 0;
       session.lastWasWrong = true;
       if (session.hearts !== Infinity) session.hearts -= 1;
+
+      playerRating = Math.max(900, Math.round(playerRating - 36 * expected));
+      qst.qRating = Math.min(1650, Math.round(qRating + 45 * expected + 15));
+      qst.calibrated = true;
 
       skill = Math.max(1.0, skill - 0.45);
       session.mistakes.push({
@@ -605,6 +671,7 @@
       btnNextQuestion.textContent = "Seguir para próxima questão (mesmo tema) →";
     }
 
+    state.moduleRating[mod] = playerRating;
     state.moduleSkill[mod] = Number(skill.toFixed(2));
     updateStreakOnActivity();
     saveState();

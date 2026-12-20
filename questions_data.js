@@ -17,7 +17,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Paulo Freire chama de *educação bancária* a prática em que o professor \"deposita\" conteúdos no aluno passivo, opondo-a à *educação problematizadora/libertadora* baseada no diálogo.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_02",
@@ -36,7 +37,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "O movimento da Escola Nova no Brasil (1932) reivindicava a modernização do ensino com foco na escola pública, gratuita, laica, obrigatória e aberta a ambos os sexos (coeducação).",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_01_03",
@@ -55,7 +57,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Durkheim define a educação como a ação exercida pelas gerações adultas sobre as mais jovens, garantindo a coesão social por meio da socialização metódica.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_04",
@@ -74,7 +77,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "A Constituição de 1937 (art. 129) estabeleceu exatamente o oposto: o ensino pré-vocacional e profissional destinado às classes menos favorecidas era o *primeiro dever do Estado* em matéria de educação.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "ESP_01_05",
@@ -93,7 +97,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Os cinco passos da Pedagogia Histórico-Crítica de Saviani são: prática social inicial, problematização, instrumentalização (apropriação do saber científico), catarse e prática social final.\n\n---\n\n## Tópico `b` — Elementos da prática pedagógica, metodologias ativas, currículo e avaliação",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_06",
@@ -112,7 +117,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "O PPP é o instrumento central de planejamento participativo da escola, articulando a dimensão política (formação cidadã) e pedagógica (organização do ensino).",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_01_07",
@@ -131,7 +137,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "A avaliação formativa/mediadora tem função diagnóstica e contínua, orientando professor e estudante durante o percurso, e não apenas ao final para aprovar ou reprovar.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_01_08",
@@ -150,7 +157,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Na sala de aula invertida, a exposição teórica ocorre antes do encontro presencial, otimizando o tempo em sala para interação ativa e mediação docente.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_09",
@@ -169,7 +177,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "O currículo oculto engloba aprendizagens não explicitadas no currículo formal (como hierarquia, pontualidade, papéis de gênero e conformismo) reproduzidas pelo ambiente escolar.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_10",
@@ -188,7 +197,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Todo planejamento pedagógico é flexível e aberto a ajustes conforme o diagnóstico contínuo da turma; rigidez absoluta contraria a prática docente.\n\n---\n\n## Tópico `c` — Teorias do conhecimento/aprendizagem, interdisciplinaridade, estágios cognitivos, inteligências múltiplas e lúdico",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "ESP_01_11",
@@ -207,7 +217,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "A ZDP é o conceito central de Vygotsky para explicar como a mediação do professor ou de colegas mais experientes impulsiona a aprendizagem.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_12",
@@ -226,7 +237,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "O estágio operatório formal (a partir de ~11–12 anos) marca o surgimento do pensamento abstrato e hipotético-dedutivo, essencial para o ensino de Sociologia no Ensino Médio.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_13",
@@ -245,7 +257,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Na multidisciplinaridade há apenas justaposição de disciplinas sem integração; na *interdisciplinaridade* há diálogo, reciprocidade e articulação entre os saberes.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_14",
@@ -264,7 +277,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Gardner propôs inteligências como linguística, lógico-matemática, espacial, musical, corporal-cinestésica, interpessoal, intrapessoal e naturalista — não existe \"inteligência dogmático-burocrática\".",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "ESP_01_15",
@@ -283,7 +297,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "O lúdico, quando articulado a objetivos pedagógicos claros (como júris simulados ou jogos de papéis em Sociologia), potencializa a compreensão crítica e o engajamento.\n\n---\n\n## Tópico `d` — Fundamentos e surgimento da Sociologia e métodos de investigação",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_16",
@@ -302,7 +317,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "A Revolução Industrial (mudanças econômicas, urbanização, classe operária) e a Revolução Francesa (mudanças políticas, queda do Antigo Regime) criaram a necessidade de explicar a nova ordem social.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_01_17",
@@ -321,7 +337,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "O Positivismo comtiano propunha uma \"física social\" baseada na observação objetiva dos fenômenos, visando à ordem e ao progresso.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_18",
@@ -340,7 +357,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "A observação participante, consolidada na Antropologia e utilizada na Sociologia, permite compreender sentidos e práticas sociais no próprio contexto em que ocorrem.",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_01_19",
@@ -359,7 +377,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Ambas são científicas e complementares: a quantitativa mede frequências e correlações estatísticas; a qualitativa interpreta sentidos, valores e processos sociais.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_20",
@@ -378,7 +397,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "A Ciência Política concentra-se no poder, Estado e instituições políticas; a Antropologia, na cultura e diversidade humana; a Sociologia, nas estruturas, relações e processos sociais.\n\n---\n\n## Tópico `e` — Teorias sociológicas clássicas e contemporâneas",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_01_21",
@@ -397,7 +417,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Na obra *As Regras do Método Sociológico*, Durkheim define o fato social como exterior ao indivíduo, coercitivo (impõe-se) e geral (repete-se na maioria dos indivíduos).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_22",
@@ -416,7 +437,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Weber parte do indivíduo e do sentido que este atribui à sua ação em relação aos demais (ação racional com relação a fins, a valores, afetiva e tradicional).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_23",
@@ -435,7 +457,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "No materialismo histórico-dialético de Marx, as contradições entre forças produtivas e relações de produção expressam-se na luta de classes.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_24",
@@ -454,7 +477,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Bourdieu demonstra que o *capital cultural* (incorporado, objetivado e institucionalizado) é convertido em sucesso escolar, mascarando a reprodução social.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_25",
@@ -473,7 +497,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Para Adorno e Horkheimer, a Indústria Cultural submete a arte e a cultura à lógica capitalista da mercadoria, padronizando gostos e reduzindo a capacidade crítica.\n\n---\n\n## Tópico `f` — Antropologia, cultura, ideologia, mídia/redes sociais, consumo e alienação",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_01_26",
@@ -492,7 +517,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "O relativismo cultural opõe-se ao etnocentrismo, defendendo que as culturas são diferentes entre si, mas não superiores ou inferiores.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_27",
@@ -511,7 +537,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Desde Edward Tylor até a Antropologia moderna, cultura é tudo o que é aprendido e compartilhado em sociedade, incluindo hábitos cotidianos, língua, religião e técnicas.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_28",
@@ -530,7 +557,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "A ideologia funciona como um conjunto de ideias que mascara a realidade social e legitima a dominação ao naturalizar relações históricas.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_29",
@@ -549,7 +577,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Algoritmos orientados por engajamento tendem a agrupar usuários por afinidade, reforçando bolhas e facilitando a viralização de conteúdos polarizados.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_01_30",
@@ -568,7 +597,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Bauman mostra que na sociedade de consumidores, o desejo é constantemente renovado pela obsolescência e pela busca de identidade via mercado.\n\n---\n\n## Tópico `g` — Estrutura, dinâmica social, desigualdades, movimentos sociais e violência",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_31",
@@ -587,7 +617,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "O sistema de castas (tradicionalmente associado à Índia) é fechado e hereditário, com rígida separação endogâmica.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_32",
@@ -606,7 +637,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Os chamados \"novos movimentos sociais\" ampliam a pauta para além da esfera estritamente sindical, incorporando identidade, reconhecimento e direitos humanos.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_01_33",
@@ -625,7 +657,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Violência estrutural designa os danos e privações causados pela organização desigual da sociedade, que impede grupos inteiros de acessar condições dignas de vida.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_34",
@@ -644,7 +677,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "O conceito de gênero evidencia que papéis, comportamentos e hierarquias atribuídos a homens e mulheres são construções sociais, e não destinos biológicos.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_35",
@@ -663,7 +697,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "O racismo estrutural entende que as práticas racistas não são exceções individuais, mas parte da engrenagem histórica, econômica e institucional da sociedade.\n\n---\n\n## Tópico `h` — Estado, política, globalização, democracia, cidadania e Direitos Humanos",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_36",
@@ -682,7 +717,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Para Weber (*Política como Vocação*), o Estado é a comunidade humana que reivindica com êxito o monopólio do uso legítimo da violência física em um território.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_37",
@@ -701,7 +737,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Marshall descreve a evolução da cidadania nos séculos XVIII (civis), XIX (políticos) e XX (sociais), embora no Brasil essa ordem tenha sido historicamente invertida em alguns períodos.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_01_38",
@@ -720,7 +757,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "A globalização é assimétrica: facilita a circulação de capitais e informações, tensionando a soberania estatal, mas mantém barreiras rígidas para fluxos migratórios.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_39",
@@ -739,7 +777,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Proclamada em 10 de dezembro de 1948, a DUDH buscou estabelecer um padrão comum de dignidade humana após os horrores da Segunda Guerra Mundial.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_40",
@@ -758,7 +797,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "A democracia representativa é a forma predominante nos Estados modernos populosos, podendo ser combinada com mecanismos de democracia semidireta (plebiscito, referendo, iniciativa popular).\n\n---\n\n## Tópico `i` — Trabalho (Taylorismo, Fordismo, Toyotismo) e meio ambiente/tecnologia no Brasil",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_41",
@@ -777,7 +817,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "O Taylorismo (\"administração científica\") fragmentou tarefas, cronometrou movimentos e separou quem pensa o processo (gerência) de quem executa (operário).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_42",
@@ -796,7 +837,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Henry Ford combinou a esteira rolante (produção em série) com salários que permitissem aos próprios operários consumirem os bens padronizados.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_43",
@@ -815,7 +857,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "O Toyotismo responde à crise do Fordismo com flexibilidade produtiva, redução de estoques (*just in time*), terceirização e polivalência da força de trabalho.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_44",
@@ -834,7 +877,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Estudos contemporâneos (como os de Ricardo Antunes) mostram que a plataformização mascara relações de subordinação algorítmica sob a retórica do \"empreendedor de si\".",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_45",
@@ -853,7 +897,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "O desenvolvimento sustentável busca equilibrar crescimento econômico, justiça social e preservação ambiental.\n\n---\n\n## Tópico `j` — Sociologia no Brasil, Sociologia da Educação, relações étnico-raciais e ensino de Sociologia",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_01_46",
@@ -872,7 +917,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Caio Prado Jr. escreveu *Formação do Brasil Contemporâneo* (1942); Gilberto Freyre é autor de *Casa-Grande & Senzala* (1933); e Sérgio Buarque de Holanda escreveu *Raízes do Brasil* (1936).",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_01_47",
@@ -891,7 +937,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "\"Cordial\" vem de *cor* (coração): significa agir movido por afetos pessoais (simpatia ou inimizade), confundindo o público e o privado.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_48",
@@ -910,7 +957,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Em *A Integração do Negro na Sociedade de Classes*, Florestan Fernandes desmonta o mito da democracia racial ao evidenciar a marginalização socioeconômica pós-abolição.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_49",
@@ -929,7 +977,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "A Lei nº 11.684/2008 garantiu a obrigatoriedade da Sociologia e da Filosofia no Ensino Médio após décadas de intermitência (como na ditadura militar).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_01_50",
@@ -948,7 +997,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "O *estranhamento* e a *desnaturalização* são os eixos metodológicos clássicos do ensino de Sociologia na educação básica para desenvolver a imaginação sociológica dos estudantes.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_02_01",
@@ -967,7 +1017,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Todo o texto gira em torno da função da escola técnica pública (qualificar para o trabalho + formar cidadãos críticos + gerar desenvolvimento regional).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_02_02",
@@ -986,7 +1037,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "A ideia central está logo na primeira frase e é reforçada no contraste final (\"quando integra ciência, tecnologia e humanidades, forma cidadãos capazes de inovar e questionar\").",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_02_03",
@@ -1005,7 +1057,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "É uma ideia secundária (evidência empírica/argumento de autoridade) usada para sustentar a afirmação anterior de que investir em educação profissional gera desenvolvimento.",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_02_04",
@@ -1024,7 +1077,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "\"Ela\" substitui \"A escola técnica pública\" para evitar repetição (coesão referencial).",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_02_05",
@@ -1043,7 +1097,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "\"Porém\" contrasta dois modelos: o ensino limitado ao treinamento mecânico versus o ensino que integra ciência, tecnologia e humanidades.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_02_06",
@@ -1062,7 +1117,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "\"Nesse sentido\" é um elo de coesão que retoma a linha de raciocínio anterior para avançar para a consequência (desenvolvimento regional).",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_02_07",
@@ -1081,7 +1137,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Citar \"estudos recentes\" traz respaldo objetivo (argumento de prova/autoridade científica) para convencer o leitor.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_02_08",
@@ -1100,7 +1157,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Está diretamente alinhado ao final do primeiro parágrafo (\"quando integra ciência, tecnologia e humanidades, forma cidadãos capazes de inovar e questionar\").\n\n---\n\n## Texto Base II (para as questões 09 a 15)\n\n> Na era das redes sociais, muitos acreditam que estar conectado o tempo todo significa estar bem informado. No entanto, a velocidade com que as mensagens circulam nem sempre permite verificar os fatos. Assim, a leitura atenta tornou-se um ato de resistência: parar, checar a fonte e comparar versões é o que separa o cidadão crítico do mero replicador de boatos.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_02_09",
@@ -1119,7 +1177,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "O texto contrapõe a ilusão de estar bem informado pela simples conexão à necessidade de leitura atenta e checagem.",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_02_10",
@@ -1138,7 +1197,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "\"No entanto\" indica oposição; \"todavia\" tem exatamente o mesmo valor adversativo.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_02_11",
@@ -1157,7 +1217,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Como a velocidade não permite verificar fatos, *assim* (portanto/dessa forma), a leitura atenta torna-se resistência.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_02_12",
@@ -1176,7 +1237,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Há uma comparação implícita (metáfora) entre ler com atenção e resistir politicamente/culturalmente à pressa digital.",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_02_13",
@@ -1195,7 +1257,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "É uma estratégia argumentativa clássica: apresentar o senso comum para logo em seguida refutá-lo com \"No entanto...\".",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_02_14",
@@ -1214,7 +1277,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "O verbo **\"tornou-se\"** pressupõe mudança de estado: antes não era, passou a ser.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_02_15",
@@ -1233,7 +1297,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "A palavra \"mero\" (simples, apenas) somada a \"replicador de boatos\" marca crítica a uma postura passiva e irresponsável.\n\n---\n\n## Questões 16 a 25 — Figuras de linguagem, pressupostos, subentendidos e coerência",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_02_16",
@@ -1252,7 +1317,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "\"Partiu desta para melhor\" suaviza a palavra \"morreu\" (eufemismo). A é hipérbole; B é personificação; C é ironia; D é paradoxo/personificação.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_02_17",
@@ -1271,7 +1337,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "O falante elogia (\"Parabéns pela pontualidade\") querendo dizer exatamente o oposto, já que houve atraso de duas horas.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_02_18",
@@ -1290,7 +1357,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "\"Ainda não\" pressupõe que algo não aconteceu até agora, mas está em aberto para acontecer.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_02_19",
@@ -1309,7 +1377,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "O subentendido é uma insinuação dependente do contexto: ao reclamar do vento frio olhando a janela, sugere-se que ela seja fechada.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_02_20",
@@ -1328,7 +1397,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Comparação implícita (sem \"como\") entre o conhecimento do professor e uma enciclopédia.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_02_21",
@@ -1347,7 +1417,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "\"Certo/errado\" e \"claro/escuro\" são pares de opostos colocados lado a lado (antítese).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_02_22",
@@ -1366,7 +1437,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Ninguém lê a pessoa física Machado de Assis, mas sim *a obra* dele (autor pela obra = metonímia).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_02_23",
@@ -1385,7 +1457,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "\"Embora\" indica concessão/contraste (mesmo estudando pouco, conseguiu); \"portanto\" indica conclusão.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_02_24",
@@ -1404,7 +1477,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "É contraditório dizer que chegou *atrasado* \"dez minutos *antes* do horário\".",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_02_25",
@@ -1423,7 +1497,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "\"Eles\" concorda com ambos os substantivos masculinos plurais (\"estudantes\" e \"trabalhos\"), gerando dupla interpretação (ambiguidade).",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_03_26",
@@ -1442,7 +1517,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "*Ratificar* = confirmar. Não confunda com *retificar* = corrigir.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_03_27",
@@ -1461,7 +1537,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "*Retificar* significa corrigir, consertar algo que estava errado.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_03_28",
@@ -1480,7 +1557,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "*Comprimento* = tamanho/extensão. *Cumprimento* = saudação (ou ato de cumprir).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_03_29",
@@ -1499,7 +1577,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "*Seção* = parte/departamento (de biblioteca, jornal, loja). *Sessão* = reunião/espetáculo com tempo de duração. *Cessão* = ato de ceder.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_03_30",
@@ -1518,7 +1597,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "*Iminente* = prestes a acontecer. Não confunda com *eminente* = ilustre, elevado, importante.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_03_31",
@@ -1537,7 +1617,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "*Efêmero* significa aquilo que dura pouco, passageiro. O antônimo seria *duradouro* ou *permanente*.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_03_32",
@@ -1556,7 +1637,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "*Escasso* (pouco) e *abundante* (muito) têm sentidos opostos (antônimos). Os demais pares são sinônimos.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_03_33",
@@ -1575,7 +1657,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "*Discriminar* = diferenciar, excluir, tratar com preconceito. *Descriminar* = inocentar, tirar a culpa de crime.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_03_34",
@@ -1594,7 +1677,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "*Des-* (prefixo) + *fazer*. \"Felizmente\", \"livraria\" e \"pedreiro\" têm sufixo no final; \"planalto\" é composição (plano + alto).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_03_35",
@@ -1613,7 +1697,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "*Gira + sol* = girassol (composição por aglutinação/justaposição de duas palavras).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_03_36",
@@ -1632,7 +1717,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Todas as **proparoxítonas** (*médico, lâmpada, sociólogo*) mantiveram o acento. Ditongos abertos em paroxítonas (*ideia, assembleia, heroico, jiboia*), hiatos *oo/ee* (*voo, enjoo, leem*) e acentos diferenciais (*para, pelo, polo*) perderam o acento.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_03_37",
@@ -1651,7 +1737,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "*Pás-sa-ro*, *pú-bli-co*, *téc-ni-co* têm a antepenúltima sílaba tônica.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_03_38",
@@ -1670,7 +1757,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Regra prática: letras diferentes **juntam** (*autoescola, infraestrutura*); vogal + R/S **dobra a letra** (*antissocial*); letras iguais **separam com hífen** (*micro-ondas, anti-inflamatório*).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_03_39",
@@ -1689,7 +1777,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "A grafia oficial é *exceção* (com ç), *analisar* (com s), *pesquisa* (com s) e *privilégio* (com pri-).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_03_40",
@@ -1708,7 +1797,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "*O porquê* (junto e com acento) funciona como substantivo (\"o motivo\"), sempre acompanhado de artigo (*o*). Em A, seria *porque* (explicação); em B, *Por que* (início de pergunta); em C, *por quê?* (final de frase).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_03_41",
@@ -1727,7 +1817,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Teste prático: troque por *bom/bem*. *\"Bom humor\"* → então é **mau** humor (e não *mal* humor).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_03_42",
@@ -1746,7 +1837,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "*Mas* = porém (oposição). *Mais* = quantidade/intensidade (oposto de *menos*).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_03_43",
@@ -1765,7 +1857,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "*H-O-J-E* tem 4 letras, mas o **H** inicial não tem som em português; portanto, ouvem-se apenas 3 sons (/o-j-e/) = 3 fonemas.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_03_44",
@@ -1784,7 +1877,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "A letra **X** em *táxi* tem som duplo de **ks** (/t-a-k-s-i/), gerando 5 fonemas em 4 letras.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_03_45",
@@ -1803,7 +1897,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Em *chuva*, **ch** representa um único som (/x/). Nas demais (*pr, bl, pl, fl*), cada consoante é pronunciada separadamente (encontro consonantal).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_03_46",
@@ -1822,7 +1917,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Quando **m** ou **n** aparecem no final da sílaba apenas para dar som nasal à vogal (*campo, tempo, ontem*), formam um dígrafo vocálico.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_03_47",
@@ -1841,7 +1937,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "*Pais* (plural de pai) é um ditongo (*ai* na mesma sílaba), não se acentua. Já *país* (pa-ís) tem hiato com *i* tônico sozinho na sílaba, por isso leva acento.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_03_48",
@@ -1860,7 +1957,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "*Censo* e *senso* são homônimos homófonos (mesmo som, grafia e sentido diferentes).",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_03_49",
@@ -1879,7 +1977,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Quem vai, vai **a** algum lugar → *aonde*. Quem mora, deixa ou estuda, está **em** algum lugar → *onde*.",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_03_50",
@@ -1898,7 +1997,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "A expressão proporcional correta é **à medida que** (com crase). Não confunda com *na medida em que* (que indica causa e não leva crase).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_04_51",
@@ -1917,7 +2017,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Antes de verbo no infinitivo (*revisar*), quem pratica a ação é sujeito → usa-se **eu** (\"para eu revisar\"). Entre preposição sem verbo (\"para mim\", \"entre mim e você\"), usa-se *mim*.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_04_52",
@@ -1936,7 +2037,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Advérbio modificando verbo (*falaram muito*, *leram pouco*) **nunca vai para o plural**.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_04_53",
@@ -1955,7 +2057,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Em \"meio aberta\", *meio* significa \"um pouco aberta\" (advérbio = invariável). Nunca diga \"meia aberta\".",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_04_54",
@@ -1974,7 +2077,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "*Anexo* concorda com o substantivo (*as declarações → anexas*). Em C, com artigo (*a entrada*), deveria ser *é proibida*; em D, *ela mesma*; em E, *muito obrigada*.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_04_55",
@@ -1993,7 +2097,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Regra clássica: *É proibido entrada* (sem artigo) × *É proibida **a** entrada* (com artigo).",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_04_56",
@@ -2012,7 +2117,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "O verbo *publicou* está no pretérito perfeito (passado concluído). Na passiva, o tempo deve ser mantido: **foi publicado**.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_04_57",
@@ -2031,7 +2137,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "*Corrigirão* (futuro do presente) → **serão corrigidas** (mantendo o futuro do presente).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_04_58",
@@ -2050,7 +2157,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Na passiva sintética, o termo que recebe a ação é o sujeito (*casas são vendidas* → **Vendem-se casas**). Em A, D e E, o verbo deveria estar no plural (*Alugam-se, Consertam-se, Fazem-se*).",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_04_59",
@@ -2069,7 +2177,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Quando há preposição (*precisa-se **de**..., trata-se **de**..., confia-se **em**...*), o verbo fica **sempre no singular**.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_04_60",
@@ -2088,7 +2197,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "O verbo **haver** no sentido de \"existir\" é impessoal: fica **sempre no singular** (*Há muitas vagas*, *Havia muitos candidatos*, *Deve haver soluções*).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_04_61",
@@ -2107,7 +2217,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "*Fazer* indicando tempo decorrido é impessoal: fica **sempre no singular** (*Faz três semanas*, *Deve fazer dois meses*).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_04_62",
@@ -2126,7 +2237,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Com expressões partitivas (*a maioria de + plural*), o verbo pode ficar no singular (*aprovou*) ou no plural (*aprovaram*). Em B, com artigo plural (*Os* EUA), o verbo vai para o plural (*ficam*); em E, *Faltaram dois diretores*; em C, *Mais de um candidato se inscreveu*; em A, *Alugam-se*.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_04_63",
@@ -2145,7 +2257,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "O sujeito é **Os alunos** (plural). O que está entre vírgulas (*apesar das dificuldades iniciais*) não altera a concordância do verbo.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_04_64",
@@ -2164,7 +2277,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Ao contrário de *haver*, o verbo **existir** tem sujeito e **concorda normalmente** com ele (*Existem várias teorias*, *Podem existir soluções*).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_04_65",
@@ -2183,7 +2297,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Com verbos que indicam horas (*bater, dar, soar*), o verbo concorda com o número de horas (*Bateu uma hora* / *Bateram três horas*).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_04_66",
@@ -2202,7 +2317,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Com o pronome relativo **que**, o verbo concorda com o antecedente (*eu* → **fiz**). Se fosse *quem* (\"Fui eu quem...\"), aceitaria *fez* (3ª pessoa) ou *fiz*.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_04_67",
@@ -2221,7 +2337,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Não se inicia frase com pronome oblíquo (*Me, Te, Se*). E palavras negativas (*não, ninguém, nunca*) atraem o pronome para antes do verbo (*Ninguém **se** lembrou*).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_04_68",
@@ -2240,7 +2357,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "*Os certificados* é objeto direto masculino plural → substitui-se por **os** (*entregou-os*). *Lhes* substitui objeto indireto (*aos alunos*).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_04_69",
@@ -2259,7 +2377,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Futuro do subjuntivo após *se* combinando com futuro do presente (*evitará*): *\"Se você **ler**..., evitará...\"*.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_04_70",
@@ -2278,7 +2397,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Futuro do subjuntivo de **vir** é **vier** (*Se ele vier*). Futuro do subjuntivo de **ver** é **vir** (*Quando você vir*).",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_04_71",
@@ -2297,7 +2417,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "*Guarda* (verbo = invariável) + *chuva* (substantivo = varia) → **guarda-chuvas**. Em C, *sextas-feiras*; em D, *pés de moleque*; em E, *mãos de obra*.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_04_72",
@@ -2316,7 +2437,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Teste prático: troque por *muito/muitos*. \"Muito satisfeita\" (singular) → *bastante*. \"Muitos livros\" (plural) → *bastantes*.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_04_73",
@@ -2335,7 +2457,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "*Fazer* indicando tempo decorrido não vai para o plural: o correto é **\"Faz dois meses...\"**.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_04_74",
@@ -2354,7 +2477,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "O núcleo do sujeito é **grupo** (singular), por isso o verbo fica no singular (*apresentou*).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_04_75",
@@ -2373,7 +2497,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "*A cal*, *a alface*, *o champanha* e *a omoplata* estão corretos. Em B, é *o dó* (pena) e *o grama* (peso).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_05_76",
@@ -2392,7 +2517,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Teste prático: troque *palestra* por *debate* → *\"Assisti **ao** debate\"* (virou *ao*, tem crase!). Não se usa crase antes de masculino (*a pé, a prazo*), pronome (*a ela*) ou verbo (*a partir*).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_05_77",
@@ -2411,7 +2537,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "*Tempo* é palavra masculina → *\"a tempo\"* (sem crase).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_05_78",
@@ -2430,7 +2557,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Regra prática para cidades: *\"Vou a, volto **da** → crase há! Vou a, volto **de** → crase pra quê?\"* (Volto *de* Porto Alegre = sem crase). Com adjetivo (*encantadora Gramado*), ganha artigo e leva crase.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_05_79",
@@ -2449,7 +2577,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "*Aspirar* (no sentido de desejar/almejar) pede preposição **a**. Em A, *assisti ao filme*; em C, *prefiro... a...*; em D, *obedeça aos sinais*; em B, *cheguei à escola*.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_05_80",
@@ -2468,7 +2597,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Regra prática: **sem** pronome, **sem** preposição (*Esqueci o caderno*). **Com** pronome, **com** preposição (*Esqueci-me **do** caderno*).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_05_81",
@@ -2487,7 +2617,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "**Nunca** se separa o sujeito (*Os candidatos*) do verbo (*entregaram*) com uma única vírgula.",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_05_82",
@@ -2506,7 +2637,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Oração explicativa (com vírgulas) generaliza para todo o grupo; oração restritiva (sem vírgulas) delimita apenas uma parte do grupo.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_05_83",
@@ -2525,7 +2657,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Usa-se vírgula antes do **e** quando os sujeitos das duas orações são **diferentes** (*Maria* ≠ *João*).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_05_84",
@@ -2544,7 +2677,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Conjunções explicativas (*pois, porque, porquanto*) e adversativas (*mas, porém, contudo*) são precedidas de vírgula.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_05_85",
@@ -2563,7 +2697,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "**Onde** só pode ser usado para **lugar físico** (*a escola*). Para época, reunião, livro ou motivo, use *em que* ou *na qual/no qual*.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_05_86",
@@ -2582,7 +2717,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "*Cujo/cuja* indica posse e **nunca** leva artigo (*o, a, os, as*) depois dele. Além disso, concorda com o que vem depois (*obra* → *cuja obra*).",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_05_87",
@@ -2601,7 +2737,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Posse (*ideias do professor*) → **cujas** ideias. Quem recorre, recorre **a** alguém → **a quem** recorro.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_05_88",
@@ -2620,7 +2757,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "*Contudo* equivale a *mas, porém, entretanto, todavia* (oposição).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_05_89",
@@ -2639,7 +2777,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "*Portanto* e *logo* são conjunções conclusivas.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_05_90",
@@ -2658,7 +2797,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "*Embora* (assim como *apesar de, mesmo que, ainda que*) é conjunção concessiva.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_05_91",
@@ -2677,7 +2817,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "*Visto que* equivale a *porque, já que, uma vez que* (causa).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_05_92",
@@ -2696,7 +2837,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "A estrutura *tão... que* (ou *tanto... que*) introduz uma **consequência**.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_05_93",
@@ -2715,7 +2857,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "*Caso* equivale a *se, desde que, contanto que* (condição).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_05_94",
@@ -2734,7 +2877,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "*Para que* (ou *a fim de que*) indica **finalidade**.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_05_95",
@@ -2753,7 +2897,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "*Ou... ou...* (assim como *ora... ora...*, *quer... quer...*) indica alternância/escolha.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_05_96",
@@ -2772,7 +2917,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "*À medida que* e *à proporção que* indicam **proporção**.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_05_97",
@@ -2791,7 +2937,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Quem tem preferência, tem preferência por algo **a** outra coisa (ou *em relação a*), nunca *\"do que\"*! (As demais C, A, B e E estão corretas).",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_05_98",
@@ -2810,7 +2957,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "*Alusão **a** obras* (preposição *a* no singular antes de palavra feminina no plural *obras* → **sem crase** e **sem s**).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_05_99",
@@ -2829,7 +2977,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "A crase é **facultativa** em três casos: 1) antes de **nome próprio feminino** (*à Maria* ou *a Maria*); 2) antes de **pronome possessivo feminino** (*à minha mãe* ou *a minha mãe*); 3) depois da preposição **até** (*até à escola* ou *até a escola*).",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_05_100",
@@ -2848,7 +2997,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Conjunções deslocadas para o meio da frase (*os candidatos, **portanto**, já podem...*) ficam sempre entre vírgulas.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "LEG_06_01",
@@ -2867,7 +3017,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "A Lei RS nº 14.498/2014 instituiu o Plano de Empregos, Funções e Salários sob o regime da **CLT** para os empregados da Fundação Liberato.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "LEG_06_02",
@@ -2886,7 +3037,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Na estrutura da Lei nº 14.498/2014 (e no próprio Edital nº 001/2026), os professores integram a categoria de **Analista Educacional**.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "LEG_06_03",
@@ -2905,7 +3057,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "A Fundação Liberato é fundação pública estadual com sede em Novo Hamburgo/RS, voltada à educação profissional técnica, pesquisa e extensão.",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "LEG_06_04",
@@ -2924,7 +3077,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "A Lei nº 14.498/2014 (regulamentada pelo Decreto nº 51.869/2014) vincula a evolução na carreira à avaliação de desempenho e ao tempo de serviço.\n\n---\n\n## Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214)",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_06_05",
@@ -2943,7 +3097,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Os cinco princípios constitucionais expressos no caput do Art. 37 são: **L**egalidade, **I**mpessoalidade, **M**oralidade, **P**ublicidade e **E**ficiência.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_06_06",
@@ -2962,7 +3117,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "A CF/88 (art. 37, XVI) permite acumular, com compatibilidade de horários: dois cargos de professor; um de professor com outro técnico ou científico; ou dois cargos/empregos privativos de profissionais de saúde.",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_06_07",
@@ -2981,7 +3137,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "O Art. 206, IV, da CF/88 garante a **gratuidade do ensino público** em estabelecimentos oficiais, sendo vedada cobrança de mensalidade.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_06_08",
@@ -3000,7 +3157,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "O Art. 214 da CF/88 estabelece que a lei estabelecerá o PNE, de duração **decenal** (10 anos).\n\n---\n\n## CLT (Decreto-Lei nº 5.452/1943 com alterações da Lei nº 13.467/2017 — Jornada, Descanso e Férias)",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_06_09",
@@ -3019,7 +3177,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Regra geral da CF/88 (art. 7º, XIII) e CLT (art. 58): 8 horas diárias e 44 horas semanais.",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_06_10",
@@ -3038,7 +3197,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "O intervalo mínimo entre o fim de uma jornada e o início da seguinte é de **11 horas consecutivas** (além do descanso semanal de 24h).",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_06_11",
@@ -3057,7 +3217,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Art. 134, § 1º, da CLT (redação da Lei nº 13.467/2017): até 3 períodos, sendo **1 ≥ 14 dias corridos** e os demais **≥ 5 dias corridos** cada.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_06_12",
@@ -3076,7 +3237,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Até 5 faltas injustificadas = **30 dias corridos** de férias. De 6 a 14 faltas = 24 dias; de 15 a 23 = 18 dias; de 24 a 32 = 12 dias.\n\n---\n\n## Igualdade Racial (Lei Federal nº 12.288/2010 e Lei Estadual RS nº 13.694/2011)",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_06_13",
@@ -3095,7 +3257,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Art. 1º, parágrafo único, VI, da Lei nº 12.288/2010 define ações afirmativas como medidas especiais para corrigir desigualdades raciais e promover igualdade de oportunidades.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_06_14",
@@ -3114,7 +3277,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "A Lei nº 12.288/2010 reforça a obrigatoriedade (já prevista na LDB pela Lei nº 10.639/2003) do ensino da história da África e da população negra no Brasil.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "LEG_06_15",
@@ -3133,7 +3297,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "A Lei RS nº 13.694/2011 cria o Estatuto Estadual da Igualdade Racial, visando corrigir desigualdades raciais e combater a intolerância religiosa no RS.\n\n---\n\n## Lei Maria da Penha (Lei Federal nº 11.340/2006)",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "LEG_06_16",
@@ -3152,7 +3317,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "O Art. 7º da Lei nº 11.340/2006 lista expressamente as 5 formas: **física, psicológica, sexual, patrimonial e moral**.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_06_17",
@@ -3171,7 +3337,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Art. 7º, V: a **violência moral** é entendida como qualquer conduta que configure calúnia, difamação ou injúria.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_06_18",
@@ -3190,7 +3357,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Art. 19, § 1º: as medidas protetivas podem ser concedidas de imediato pelo juiz para proteger a vítima com urgência.\n\n---\n\n## Lei Brasileira de Inclusão — LBI (Lei Federal nº 13.146/2015)",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_06_19",
@@ -3209,7 +3377,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Art. 2º, § 1º, da LBI: a avaliação da deficiência é **biopsicossocial**, considerando impedimentos nas funções/estruturas do corpo, fatores socioambientais, psicológicos e pessoais.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_06_20",
@@ -3228,7 +3397,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Art. 28, § 1º, da LBI: às instituições privadas é **vedada a cobrança de valores adicionais** de qualquer natureza para garantir acessibilidade e inclusão.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_06_21",
@@ -3247,7 +3417,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Art. 3º, II, da LBI define desenho universal como a concepção acessível a todas as pessoas desde a origem.\n\n---\n\n## LGPD (Lei Federal nº 13.709/2018)",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_06_22",
@@ -3266,7 +3437,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Art. 5º, II, da LGPD define dado pessoal sensível como aquele sobre origem racial/étnica, convicção religiosa, opinião política, filiação sindical, saúde, vida sexual, dado genético ou biométrico.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_06_23",
@@ -3285,7 +3457,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Art. 14 da LGPD protege crianças e adolescentes, exigindo o melhor interesse e consentimento específico de pelo menos um dos pais/responsável no caso de crianças.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_06_24",
@@ -3304,7 +3477,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Art. 6º, III, da LGPD: **necessidade** significa limitação do tratamento ao mínimo necessário para atingir a finalidade.\n\n---\n\n## LDB (Lei nº 9.394/1996 + atualizações das Leis nº 14.533/2023 e nº 14.811/2024)",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_06_25",
@@ -3323,7 +3497,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Art. 21, I, da LDB: a educação básica compõe-se de **educação infantil, ensino fundamental e ensino médio**.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_06_26",
@@ -3342,7 +3517,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "A PNED (Lei nº 14.533/2023) estrutura-se em quatro eixos: Inclusão Digital, Educação Digital Escolar, Capacitação/Especialização Digital e P&D em TICs.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "LEG_06_27",
@@ -3361,7 +3537,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "A Lei nº 14.811/2024 criminalizou o *bullying* e o *cyberbullying* no Código Penal e reforçou políticas de prevenção e proteção contra violência nas escolas.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "LEG_06_28",
@@ -3380,7 +3557,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Na educação básica (ensino fundamental e médio), exige-se frequência mínima de **75%** do total de horas letivas.\n\n---\n\n## Decreto Federal nº 12.603/2025 (Política Nacional de Educação Profissional e Tecnológica — PNEPT)",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_06_29",
@@ -3399,7 +3577,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "O Decreto nº 12.603/2025 institui a **PNEPT** (regulamentando o art. 4º da Lei nº 14.645/2023), articulada com o PNE.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_06_30",
@@ -3418,7 +3597,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "O Decreto nº 12.603/2025 instituiu o **SINAEPT** para avaliar e monitorar a qualidade e os resultados da Educação Profissional e Tecnológica.",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_06_31",
@@ -3437,7 +3617,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "A PNEPT busca expansão, democratização, equidade, permanência e formação integral e cidadã na EPT.\n\n---\n\n## BNCC (Etapa Ensino Médio e Educação Profissional Técnica)",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_06_32",
@@ -3456,7 +3637,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Na BNCC do Ensino Médio, História, Geografia, Filosofia e Sociologia compõem a área de **Ciências Humanas e Sociais Aplicadas**.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "LEG_06_33",
@@ -3475,7 +3657,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "A BNCC define **10 Competências Gerais** da Educação Básica (conhecimento, pensamento científico/crítico, repertório cultural, comunicação, cultura digital, trabalho e projeto de vida, argumentação, autoconhecimento, empatia/cooperação e responsabilidade/cidadania).\n\n---\n\n## ECA (Lei Federal nº 8.069/1990)",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "LEG_06_34",
@@ -3494,7 +3677,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Art. 2º do ECA: criança = até **12** anos incompletos; adolescente = entre **12 e 18** anos de idade.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_06_35",
@@ -3513,7 +3697,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "O Art. 56 do ECA lista exatamente três situações de comunicação obrigatória ao Conselho Tutelar: maus-tratos, reiteração de faltas injustificadas/evasão (após esgotar recursos escolares) e elevados níveis de repetência.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "ESP_07_51",
@@ -3532,7 +3717,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Comenius propôs a universalização do ensino (\"ensinar tudo a todos\") com método sistemático e respeito ao desenvolvimento do estudante.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_52",
@@ -3551,7 +3737,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Dewey defendia que a escola não é apenas preparação para a vida, mas a própria vida em comunidade democrática, aprendendo pela ação e investigação.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_53",
@@ -3570,7 +3757,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "A escola unitária gramsciana busca romper a divisão entre escola clássica (para dirigentes) e escola profissionalizante mecânica (para subalternos).",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_07_54",
@@ -3589,7 +3777,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Saviani chama de *crítico-reprodutivistas* as teorias que criticam a escola mostrando como ela reproduz a sociedade de classes, mas sem propor uma saída transformadora dentro dela.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_55",
@@ -3608,7 +3797,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Para Libâneo, as tendências progressistas (Libertadora, Libertária e Crítico-Social dos Conteúdos) partem da análise crítica das realidades sociais e visam à transformação social.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_07_56",
@@ -3627,7 +3817,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "A politecnia/formação omnilateral integra ciência, tecnologia, cultura e trabalho para formar cidadãos autônomos e críticos.",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_07_57",
@@ -3646,7 +3837,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Rousseau inaugura o olhar moderno sobre a infância, defendendo o respeito às etapas naturais de desenvolvimento e à autonomia da criança.\n\n---\n\n## Tópico `b` — Elementos da prática pedagógica, metodologias ativas, currículo e avaliação (Q58–Q64)",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_58",
@@ -3665,7 +3857,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "No PBL, o problema real mobiliza a investigação colaborativa e a aplicação de conceitos, colocando o estudante como protagonista.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_59",
@@ -3684,7 +3877,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Gamificar não é apenas \"jogar\", mas usar lógica de jogos (desafios progressivos, feedback, metas) para potencializar a aprendizagem.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_60",
@@ -3703,7 +3897,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "O currículo real é o currículo vivido na prática docente diária, com suas adaptações, escolhas e interações concretas.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_61",
@@ -3722,7 +3917,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "A avaliação diagnóstica mapeia o ponto de partida da turma antes ou durante o processo, permitindo ajustar estratégias de ensino.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_62",
@@ -3741,7 +3937,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "O planejamento ocorre em níveis: PPP (escola) → Plano de Ensino (disciplina no ano/semestre) → Plano de Aula (encontro específico).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_63",
@@ -3760,7 +3957,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "O Regimento Escolar estabelece as normas de funcionamento, convivência, avaliação e gestão interna da escola, em consonância com a legislação vigente.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_64",
@@ -3779,7 +3977,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Tecnologia sem intencionalidade pedagógica apenas reproduz aulas tradicionais em tela; o diferencial está na mediação crítica e ativa.\n\n---\n\n## Tópico `c` — Teorias da aprendizagem, interdisciplinaridade, estágios cognitivos e tipos de conhecimento (Q65–Q71)",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_07_65",
@@ -3798,7 +3997,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Para Piaget, o desenvolvimento cognitivo resulta do equilíbrio dinâmico entre **assimilação** (encaixar o novo no esquema existente) e **acomodação** (ajustar o esquema ao novo).",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_07_66",
@@ -3817,7 +4017,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Vygotsky destaca a **linguagem** como sistema simbólico central na mediação entre o sujeito, os outros e a cultura, estruturando as funções psicológicas superiores.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_07_67",
@@ -3836,7 +4037,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Wallon integra afetividade, motricidade, cognição e pessoa, mostrando que emoção e cognição são inseparáveis na aprendizagem.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_07_68",
@@ -3855,7 +4057,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Ausubel chama de *subsunçor* o conhecimento prévio específico que serve de âncora para dar significado ao novo conteúdo.",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_07_69",
@@ -3874,7 +4077,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Skinner formulou o condicionamento operante, base histórica do ensino tecnicista e da instrução programada.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_70",
@@ -3893,7 +4097,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "A transdisciplinaridade representa o grau máximo de integração, atravessando as fronteiras disciplinares para compreender fenômenos complexos.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_71",
@@ -3912,7 +4117,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "O conhecimento científico distingue-se pelo rigor metodológico, verificabilidade, sistematicidade e falibilidade (capacidade de ser testado e revisado).\n\n---\n\n## Tópico `d` — Fundamentos e surgimento da Sociologia e métodos de investigação (Q72–Q78)",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_07_72",
@@ -3931,7 +4137,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Para Comte, a humanidade passa do estado teológico ao metafísico e atinge a maturidade no estado positivo (científico).",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_07_73",
@@ -3950,7 +4157,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "O tipo ideal weberiano não é um ideal ético, mas uma \"régua conceitual\" pura para medir e compreender a realidade empírica.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_74",
@@ -3969,7 +4177,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Weber distingue a *relação aos valores* (na escolha do objeto) da *neutralidade axiológica* (na condução rigorosa da explicação científica).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_75",
@@ -3988,7 +4197,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "A imaginação sociológica permite perceber como fenômenos aparentemente individuais (como desemprego ou evasão escolar) estão ligados a estruturas sociais e históricas.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_76",
@@ -4007,7 +4217,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "A entrevista semiestruturada combina um guia prévio de tópicos com abertura para explorar sentidos e relatos do entrevistado.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "ESP_07_77",
@@ -4026,7 +4237,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "A triangulação cruza múltiplas fontes/métodos para reduzir vieses e compreender o fenômeno social sob mais de um ângulo.",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "ESP_07_78",
@@ -4045,7 +4257,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Em *As Regras do Método Sociológico*, Durkheim propõe tratar os fatos sociais como \"coisas\" (objetos externos passíveis de observação científica).\n\n---\n\n## Tópico `e` — Teorias sociológicas clássicas e contemporâneas (Q79–Q85)",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_79",
@@ -4064,7 +4277,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Na solidariedade orgânica, os indivíduos são diferentes e especializados, dependendo uns dos outros como os órgãos de um corpo.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_07_80",
@@ -4083,7 +4297,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Anomia significa literalmente \"ausência ou enfraquecimento de normas\", podendo elevar, por exemplo, as taxas de suicídio anômico.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_81",
@@ -4102,7 +4317,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Os três tipos weberianos são: *tradicional* (costumes), *carismática* (dons pessoais do líder) e *racional-legal* (leis impessoais e burocracia).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_82",
@@ -4121,7 +4337,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "O fetichismo da mercadoria faz com que o produto pareça ter valor por si mesmo, apagando o trabalho humano e as relações sociais que o criaram.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "ESP_07_83",
@@ -4140,7 +4357,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "A violência simbólica opera por meio da cultura, da linguagem e da escola, obtendo a adesão dos dominados sem necessidade de força física.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_84",
@@ -4159,7 +4377,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Horkheimer e Adorno mostram como a razão iluminista se converteu em razão instrumental voltada ao controle técnico e à dominação.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_85",
@@ -4178,7 +4397,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Castells descreve o informacionalismo e a sociedade em rede como a morfologia social dominante da era digital globalizada.\n\n---\n\n## Tópico `f` — Antropologia, cultura, ideologia e mídia (Q86–Q92)",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_07_86",
@@ -4197,7 +4417,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Boas consolidou o relativismo cultural e a pesquisa de campo detalhada, refutando o determinismo biológico e o evolucionismo linear.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_87",
@@ -4216,7 +4437,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Geertz define a cultura como sistema simbólico compartilhado de significados, cabendo ao antropólogo a *descrição densa* dos sentidos das ações.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_88",
@@ -4235,7 +4457,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Lévi-Strauss analisou mitos, parentesco e pensamento selvagem para mostrar que todas as culturas operam com lógicas estruturais igualmente complexas.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_89",
@@ -4254,7 +4477,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Althusser distingue os Aparelhos Repressivos (polícia, exército, tribunais) dos **Aparelhos Ideológicos do Estado** (escola, mídia, religião).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_90",
@@ -4273,7 +4497,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Hegemonia em Gramsci é direção intelectual e moral + consenso ativo, articulando sociedade civil e Estado.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_91",
@@ -4292,7 +4517,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Na pós-verdade, a confirmação emocional de vieses prevalece sobre a verificação factual.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_92",
@@ -4311,7 +4537,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "O hibridismo mostra que as culturas contemporâneas não são isoladas, mas se transformam continuamente no encontro entre o local e o global.\n\n---\n\n## Tópico `g` — Estrutura social, desigualdades, movimentos e violência (Q93–Q99)",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_93",
@@ -4330,7 +4557,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "A *socialização primária* acontece na infância (família); a *secundária* ocorre ao longo da vida em instituições específicas (escola, trabalho, igreja).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_94",
@@ -4349,7 +4577,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "A interseccionalidade mostra que opressões de raça, classe e gênero não atuam isoladamente, mas se sobrepõem e interagem.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_95",
@@ -4368,7 +4597,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "A gentrificação (\"enobrecimento\" urbano) substitui populações tradicionais/populares por grupos de maior renda devido à especulação imobiliária.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_96",
@@ -4387,7 +4617,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Mobilidade *vertical* muda o estrato/classe (sobe ou desce); mobilidade *horizontal* muda de função ou lugar sem alterar o estrato social.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_97",
@@ -4406,7 +4637,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Democracias garantem alternância de poder, liberdades civis, imprensa livre e controle institucional, enquanto regimes autoritários concentram poder e suprimem oposição.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_98",
@@ -4425,7 +4657,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Helena Hirata e Danièle Kergoat demonstram como a divisão sexual do trabalho hierarquiza tarefas e gera desigualdades salariais e de tempo livre.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_99",
@@ -4444,7 +4677,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "A redemocratização e a Constituição Cidadã de 1988 incorporaram demandas históricas articuladas por movimentos sociais organizados.\n\n---\n\n## Tópico `h` — Estado, política, cidadania e Direitos Humanos (Q100–Q106)",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_07_100",
@@ -4463,7 +4697,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Hobbes justifica um Estado forte (o Leviatã) como condição necessária para evitar o caos do estado de natureza.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_101",
@@ -4482,7 +4717,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "\"Só o poder freia o poder\": a separação em três funções independentes e harmônicas protege as liberdades individuais contra a tirania.",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_07_102",
@@ -4501,7 +4737,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "O Estado de Bem-Estar Social (pós-1945) expandiu direitos sociais, enquanto a virada neoliberal (a partir dos anos 1970–80) priorizou o livre mercado e a redução estatal.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_103",
@@ -4520,7 +4757,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Na *cidadania regulada*, quem estava fora do mercado formal urbano (como trabalhadores rurais e informais) ficava excluído da proteção social.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "ESP_07_104",
@@ -4539,7 +4777,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "1ª geração = liberdades (civis/políticos); 2ª geração = igualdade material (sociais/econômicos/culturais); 3ª geração = fraternidade/solidariedade (meio ambiente, paz, consumidor).",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_07_105",
@@ -4558,7 +4797,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Os conselhos gestores materializam o princípio constitucional da gestão democrática e do controle social.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_07_106",
@@ -4577,7 +4817,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Carvalho mostra que a cidadania brasileira teve trajetória sinuosa, marcada pela escravidão, pelo coronelismo e pela concessão estatal de direitos sociais sob regimes autoritários.\n\n---\n\n## Tópico `i` — Trabalho e meio ambiente (Q107–Q113)",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_07_107",
@@ -4596,7 +4837,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "O desemprego *conjuntural* é temporário (crises econômicas passageiras); o *estrutural* decorre da reestruturação produtiva e tecnológica.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_108",
@@ -4615,7 +4857,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "A Indústria 4.0 integra sistemas ciberfísicos e dados, transformando perfis profissionais e exigindo formação crítica na EPT.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_109",
@@ -4634,7 +4877,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "O conceito de racismo/injustiça ambiental mostra que o ônus ecológico recai sobre territórios vulnerabilizados e racializados.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "ESP_07_110",
@@ -4653,7 +4897,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "A obsolescência programada (e a perceptiva/psicológica) acelera o descarte e agrava a crise socioambiental.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_111",
@@ -4672,7 +4917,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Estudos sobre reestruturação produtiva apontam que a terceirização reduz custos trabalhistas às custas da precarização e fragmentação coletiva.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_112",
@@ -4691,7 +4937,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "A questão ambiental no Brasil é profundamente social e política, envolvendo disputas territoriais, modelo agroexportador e justiça climática.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_07_113",
@@ -4710,7 +4957,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Marx mostra como a divisão técnica na manufatura/grande indústria submete o trabalhador a uma única operação repetitiva.\n\n---\n\n## Tópico `j` — Sociologia no Brasil, Sociologia da Educação e ensino (Q114–Q120)",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_07_114",
@@ -4729,7 +4977,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Faoro retoma o conceito weberiano de *patrimonialismo* para explicar como o Estado brasileiro se sobrepôs à sociedade civil, confundindo público e privado.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "ESP_07_115",
@@ -4748,7 +4997,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Darcy Ribeiro combina análise histórica e antropológica para mostrar tanto a violência da formação colonial (\"moinho de gastar gente\") quanto a singularidade do povo brasileiro.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_07_116",
@@ -4767,7 +5017,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Milton Santos distingue a globalização como fábula (discurso), como perversidade (realidade excludente) e como possibilidade (outro uso das técnicas).",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_07_117",
@@ -4786,7 +5037,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Lélia Gonzalez antecipou debates interseccionais ao articular raça, gênero e classe na realidade latino-americana (\"Améfrica Ladina\").",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_07_118",
@@ -4805,7 +5057,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "A Lei 10.639/2003 incluiu história e cultura afro-brasileira/africana, e a Lei 11.645/2008 acrescentou a história e cultura **indígena**.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_07_119",
@@ -4824,7 +5077,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Esse contraste é clássico em provas de Sociologia da Educação: coesão/socialização (Durkheim) versus reprodução/capital cultural (Bourdieu).",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_07_120",
@@ -4843,7 +5097,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Na EPT, a Sociologia como componente curricular ajuda o futuro técnico a compreender as dimensões sociais, éticas, políticas e ambientais de sua profissão.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "LEG_08_36",
@@ -4862,7 +5117,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "A Lei RS nº 14.498/2014 cria os empregos permanentes e também os empregos e funções em comissão da Fundação Liberato.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "LEG_08_37",
@@ -4881,7 +5137,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Mesmo sob regime celetista (emprego público), a Constituição Federal (art. 37, II) e a Lei nº 14.498/2014 exigem concurso público para ingresso no quadro permanente.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_38",
@@ -4900,7 +5157,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "A Fundação Liberato é referência estadual em Educação Profissional e Tecnológica (EPT), pesquisa aplicada e extensão.",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "LEG_08_39",
@@ -4919,7 +5177,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "O Edital nº 001/2026 oferta a vaga de Professor de Sociologia em regime de **40 horas semanais**, conforme previsão do plano de empregos.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "LEG_08_40",
@@ -4938,7 +5197,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "A Lei nº 14.498/2014 disciplinou a transição do plano anterior para as novas matrizes salariais sem prejuízo aos direitos adquiridos.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "LEG_08_41",
@@ -4957,7 +5217,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "A Fundação Liberato integra a administração pública indireta do Estado do Rio Grande do Sul.\n\n---\n\n## Constituição Federal de 1988 — Art. 37 e Arts. 205 a 214 (Q42–Q50)",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_42",
@@ -4976,7 +5237,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Art. 37, III, da CF/88: validade de até **2 anos**, prorrogável **uma vez**, por igual período.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_43",
@@ -4995,7 +5257,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "O princípio da impessoalidade proíbe que a publicidade oficial sirva para promoção pessoal de autoridades.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_44",
@@ -5014,7 +5277,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "O Art. 206, VIII, prevê exatamente a **garantia de piso salarial profissional nacional** para os profissionais da educação escolar pública.",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_45",
@@ -5033,7 +5297,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Art. 207 da CF/88 consagra a autonomia universitária (didático-científica, administrativa e de gestão financeira/patrimonial) e a indissociabilidade ensino-pesquisa-extensão.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_46",
@@ -5052,7 +5317,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Regra clássica de prova: **União ≥ 18%**; **Estados, DF e Municípios ≥ 25%** da receita de impostos.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_47",
@@ -5071,7 +5337,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Art. 213, I e II, da CF/88 permite repasse a comunitárias/confessionais/filantrópicas apenas se não tiverem fins lucrativos e cumprirem tais requisitos.",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_48",
@@ -5090,7 +5357,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Art. 208, § 1º: o acesso ao ensino obrigatório e gratuito é **direito público subjetivo** (pode ser exigido judicialmente).",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_49",
@@ -5109,7 +5377,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "O teto remuneratório geral do serviço público brasileiro é o subsídio dos Ministros do STF (respeitados os subtetos estaduais/municipais).",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_50",
@@ -5128,7 +5397,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Art. 210, § 1º, da CF/88: ensino religioso é disciplina dos horários normais no ensino fundamental público, mas de **matrícula facultativa**.\n\n---\n\n## CLT + Reforma Trabalhista (Lei nº 13.467/2017) — Jornada, Descanso e Férias (Q51–Q59)",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_51",
@@ -5147,7 +5417,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Limite legal ordinário: até **2 horas extras** por dia, com adicional mínimo de **50%** sobre a hora normal.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_52",
@@ -5166,7 +5437,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Art. 59, § 5º, da CLT: banco de horas por **acordo individual escrito** = compensação em até **6 meses** (por acordo/convenção coletiva, até 1 ano).",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_53",
@@ -5185,7 +5457,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Jornada > 6h = intervalo de **1h a 2h** (podendo ser reduzido até 30 min por acordo/convenção coletiva). Jornada entre 4h e 6h = 15 minutos.",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_54",
@@ -5204,7 +5477,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Trabalho noturno urbano = **22h às 5h**, hora reduzida de **52min30s** e adicional de **20%**.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_55",
@@ -5223,7 +5497,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Regra nova da Reforma Trabalhista muito cobrada: as férias **não podem começar nos 2 dias que antecedem feriado ou DSR**.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_56",
@@ -5242,7 +5517,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Art. 143, § 1º, da CLT: o requerimento do abono pecuniário deve ser feito até **15 dias antes do término do período aquisitivo**.",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_57",
@@ -5261,7 +5537,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Férias vencidas (concedidas fora do período concessivo de 12 meses) geram pagamento **em dobro** da remuneração.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_58",
@@ -5280,7 +5557,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Acima de 32 faltas injustificadas no período aquisitivo, o trabalhador perde o direito às férias daquele período.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_59",
@@ -5299,7 +5577,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Art. 67 da CLT: DSR de **24 horas consecutivas**, preferencialmente aos domingos.\n\n---\n\n## Igualdade Racial — Lei nº 12.288/2010 e Lei RS nº 13.694/2011 (Q60–Q65)",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_60",
@@ -5318,7 +5597,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Art. 1º, parágrafo único, IV, da Lei nº 12.288/2010 adota o critério do IBGE: população negra = **pretos + pardos**.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_61",
@@ -5337,7 +5617,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "O SINAPIR articula União, Estados, DF e Municípios na implementação de políticas de promoção da igualdade racial.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "LEG_08_62",
@@ -5356,7 +5637,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Arts. 23 a 26 do Estatuto da Igualdade Racial protegem expressamente os cultos de matriz africana contra intolerância e discriminação.",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "LEG_08_63",
@@ -5375,7 +5657,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Ambas as normas destacam o enfrentamento à anemia/doença falciforme e atenção à saúde da população negra e quilombola.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "LEG_08_64",
@@ -5394,7 +5677,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "A Lei RS nº 13.694/2011 coíbe o discurso de ódio e a incitação à intolerância religiosa nos meios de comunicação e espaços públicos.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "LEG_08_65",
@@ -5413,7 +5697,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "O Estatuto trata a igualdade racial de forma transversal em todas as políticas públicas sociais.\n\n---\n\n## Lei Maria da Penha — Lei nº 11.340/2006 (Q66–Q71)",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "LEG_08_66",
@@ -5432,7 +5717,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Art. 5º, III: aplica-se a ex-namorados, ex-maridos ou parceiros **independentemente de coabitação**.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_67",
@@ -5451,7 +5737,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Art. 7º, IV: **violência patrimonial** é qualquer conduta que configure retenção, subtração, destruição parcial ou total de seus objetos, instrumentos de trabalho, documentos, bens ou recursos econômicos.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_68",
@@ -5470,7 +5757,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Art. 17: proíbe \"pagar cesta básica\" ou multa isolada para evitar a banalização da violência doméstica.",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_69",
@@ -5489,7 +5777,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Art. 9º, § 2º, II: garantia de manutenção do vínculo trabalhista por até **6 meses** quando houver necessidade de afastamento.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_70",
@@ -5508,7 +5797,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Art. 5º, parágrafo único: as relações pessoais enunciadas independem de orientação sexual.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_71",
@@ -5527,7 +5817,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Art. 7º, II, da Lei nº 11.340/2006 detalha as formas de violência psicológica (humilhação, isolamento, controle, perseguição, chantagem).\n\n---\n\n## LBI — Lei Brasileira de Inclusão (Lei nº 13.146/2015) (Q72–Q77)",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_72",
@@ -5546,7 +5837,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Barreiras *atitudinais* são preconceitos e comportamentos sociais; as demais citadas são arquitetônicas, comunicacionais, urbanísticas e tecnológicas.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_73",
@@ -5565,7 +5857,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Art. 3º, XIII, define o profissional de apoio escolar (apoio a alimentação, higiene, locomoção e atividades escolares), sem substituir o professor nem exercer atos médicos.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_74",
@@ -5584,7 +5877,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Art. 30 da LBI garante acessibilidade integral em vestibulares e processos seletivos (inclusive dilação de tempo e recursos de acessibilidade).",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_75",
@@ -5603,7 +5897,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Art. 3º, III, da LBI define tecnologia assistiva de forma ampla (recursos, equipamentos, softwares, metodologias para autonomia).",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_76",
@@ -5622,7 +5917,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Art. 27, parágrafo único: é dever do Estado, da família, da comunidade escolar e da sociedade assegurar educação de qualidade e livre de violência/discriminação.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_77",
@@ -5641,7 +5937,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Art. 3º, VI, da LBI define adaptações razoáveis como ajustes proporcionais para garantir igualdade de oportunidades.\n\n---\n\n## LGPD — Lei Geral de Proteção de Dados (Lei nº 13.709/2018) (Q78–Q83)",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_78",
@@ -5660,7 +5957,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Quando o dado é efetivamente anonimizado (impossível identificar o titular por meios razoáveis), a LGPD em regra não se aplica a ele (salvo se houver reversão).",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_79",
@@ -5679,7 +5977,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Art. 5º, VI e VII: **controlador** toma as decisões sobre o tratamento; **operador** realiza o tratamento em nome do controlador.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_80",
@@ -5698,7 +5997,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Art. 5º, VIII, e Art. 41: o encarregado recebe reclamações/comunicações dos titulares e da ANPD e orienta funcionários sobre proteção de dados.",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_81",
@@ -5717,7 +6017,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "O Art. 18 garante acesso, correção, anonimização/bloqueio/eliminação, portabilidade e revogação do consentimento — nunca apropriação de bens físicos.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_82",
@@ -5736,7 +6037,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "A **ANPD** é a autoridade reguladora e fiscalizadora da LGPD no Brasil.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "LEG_08_83",
@@ -5755,7 +6057,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Art. 7º, II e III: cumprimento de obrigação legal e execução de políticas públicas dispensam consentimento, mas exigem respeito aos princípios da LGPD.\n\n---\n\n## LDB — Lei nº 9.394/1996 + Leis nº 14.533/2023 e nº 14.811/2024 (Q84–Q92)",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_84",
@@ -5774,7 +6077,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Regra clássica da LDB: **800 horas** e **200 dias** de efetivo trabalho escolar (excluindo exames finais).",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_85",
@@ -5793,7 +6097,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Art. 13 lista as 6 incumbências docentes (PPP, plano de trabalho, zelar pela aprendizagem, recuperação, dias letivos/planejamento e colaboração com famílias/comunidade).",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_86",
@@ -5812,7 +6117,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Art. 36-D e 36-C da LDB: a EPT de nível médio pode ser **articulada** (integrada ou concomitante) ou **subsequente** (para quem já concluiu o Ensino Médio).",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_87",
@@ -5831,7 +6137,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Idades mínimas para exames de EJA na LDB: **15 anos** (Ensino Fundamental) e **18 anos** (Ensino Médio).",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_88",
@@ -5850,7 +6157,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "A Lei nº 14.533/2023 insere a educação digital escolar com foco em pensamento computacional, mundo digital e cultura digital.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "LEG_08_89",
@@ -5869,7 +6177,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "A Lei nº 14.811/2024 reforçou a proteção escolar com prevenção ao *bullying*/*cyberbullying* e exigência de certidões de antecedentes criminais para quem trabalha com menores.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "LEG_08_90",
@@ -5888,7 +6197,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Art. 26, § 4º, da LDB: matrizes **indígena, africana e europeia**.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_91",
@@ -5907,7 +6217,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Art. 12, VIII, da LDB (incluído pela Lei nº 13.803/2019): notificar quando as faltas ultrapassarem **30%** do percentual permitido em lei.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_92",
@@ -5926,7 +6237,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Art. 3º da LDB reproduz e amplia os princípios constitucionais da educação nacional.\n\n---\n\n## Decreto Federal nº 12.603/2025 (PNEPT) (Q93–Q96)",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_93",
@@ -5945,7 +6257,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "O Decreto nº 12.603/2025 regulamenta o art. 4º da Lei nº 14.645/2023 ao instituir a **PNEPT**.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_94",
@@ -5964,7 +6277,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "O Decreto nº 12.603/2025 prevê expressamente a articulação da PNEPT com o **Plano Nacional de Educação (PNE)**.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_95",
@@ -5983,7 +6297,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "O SINAEPT é o Sistema Nacional de Avaliação da Educação Profissional e Tecnológica.",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_96",
@@ -6002,7 +6317,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Equidade, permanência, democratização e formação integral são pilares expressos da PNEPT.\n\n---\n\n## BNCC — Etapa Ensino Médio e EPT (Q97–Q100)",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_97",
@@ -6021,7 +6337,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "A BNCC é **normativa** (define aprendizagens essenciais), mas não é currículo pronto — os currículos locais (e o PPP) são construídos a partir dela.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "LEG_08_98",
@@ -6040,7 +6357,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Definição literal da BNCC: competência = conhecimentos + habilidades + atitudes + valores mobilizados na prática cidadã e no trabalho.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "LEG_08_99",
@@ -6059,7 +6377,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "A BNCC e a legislação da EPT orientam a articulação entre formação geral básica e formação técnica para atuação cidadã e profissional.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "LEG_08_100",
@@ -6078,7 +6397,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "As competências específicas de Ciências Humanas na BNCC articulam análise crítica de tempo/espaço, trabalho, poder, cultura, ética e Direitos Humanos.\n\n---\n\n## ECA — Estatuto da Criança e do Adolescente (Lei nº 8.069/1990) (Q101–Q105)",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "LEG_08_101",
@@ -6097,7 +6417,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Art. 4º, parágrafo único, do ECA detalha o que significa a prioridade absoluta (socorro, atendimento público, políticas públicas e destinação privilegiada de recursos).",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_102",
@@ -6116,7 +6437,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Art. 53, III, do ECA garante expressamente o **direito de contestar critérios avaliativos** e recorrer às instâncias escolares superiores.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_103",
@@ -6135,7 +6457,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Regra constitucional e do ECA: proibido trabalho a menores de **16 anos**, salvo **aprendiz a partir dos 14 anos** (e proibido trabalho noturno, perigoso ou insalubre a menores de 18).",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_104",
@@ -6154,7 +6477,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "O parágrafo único do Art. 53 do ECA assegura aos pais/responsáveis ciência do processo pedagógico e participação na definição das propostas educacionais.",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_08_105",
@@ -6173,7 +6497,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "O ECA (inclusive com a Lei Menino Bernardo e a Lei 14.811/2024) proíbe castigos físicos e tratamentos cruéis ou degradantes, exigindo respeito à dignidade do estudante.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "ESP_09_121",
@@ -6192,7 +6517,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "O *Ratio Studiorum* (1599) sistematizou a pedagogia jesuítica em todo o império português, inclusive no Brasil colonial.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_09_122",
@@ -6211,7 +6537,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Com a expulsão dos jesuítas, o Marquês de Pombal criou as *aulas régias*, marcando o início do ensino público estatal, embora precário e fragmentado.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_123",
@@ -6230,7 +6557,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "A Escola-Parque (1950) articulava instrução regular com atividades artísticas, esportivas e oficinas em tempo integral.",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_09_124",
@@ -6249,7 +6577,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "A Lei 5.692/1971 impôs a profissionalização universal e compulsória no 2º grau (revogada posteriormente pela Lei 7.044/1982).",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_09_125",
@@ -6268,7 +6597,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Na tendência progressista libertária, o grupo se autogere e aprende pela vivência livre e solidária.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_09_126",
@@ -6287,7 +6617,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Freinet valorizava o trabalho cooperativo, a expressão livre e a conexão da escola com a vida real da comunidade.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_127",
@@ -6306,7 +6637,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "O método montessoriano promove a autoeducação por meio de ambiente preparado e materiais concretos manipuláveis.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_128",
@@ -6325,7 +6657,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Pestalozzi propunha desenvolver simultaneamente as dimensões intelectual, moral/afetiva e prática do ser humano.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_09_129",
@@ -6344,7 +6677,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "A dualidade estrutural reproduz a divisão social entre trabalho intelectual (dirigentes) e trabalho manual (executores).",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_09_130",
@@ -6363,7 +6697,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Nos círculos de cultura, a alfabetização e a formação crítica partem da leitura de mundo dos participantes.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_131",
@@ -6382,7 +6717,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "A Lei 4.024/1961 foi a primeira LDB do país, após 13 anos de tramitação e disputas ideológicas no Congresso.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_132",
@@ -6401,7 +6737,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Para Libâneo, a democratização do saber sistematizado é condição para a emancipação das classes populares.\n\n---\n\n## Tópico `b` — Prática pedagógica, currículo, avaliação e metodologias ativas (Q133–Q144)",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_133",
@@ -6420,7 +6757,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "A ABP envolve investigação prolongada, colaboração e entrega de um produto concreto conectado ao mundo real.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_134",
@@ -6439,7 +6777,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "O *Peer Instruction* usa o debate entre colegas para consolidar conceitos e corrigir equívocos em tempo real.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_135",
@@ -6458,7 +6797,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "A rotação por estações diversifica linguagens e ritmos de aprendizagem dentro da mesma aula.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_136",
@@ -6477,7 +6817,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Rubricas dão clareza ao estudante sobre o que será avaliado e facilitam a autoavaliação e o feedback formativo.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_137",
@@ -6496,7 +6837,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Quando orientadas por critérios claros, autoavaliação e coavaliação fortalecem o protagonismo discente.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_138",
@@ -6515,7 +6857,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Teorias tradicionais focam técnica/organização; críticas focam classe/ideologia/poder; pós-críticas incorporam identidade, diferença, gênero, raça e multiculturalismo.",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_09_139",
@@ -6534,7 +6877,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Gandin defende o planejamento como instrumento político-pedagógico coletivo e transformador.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_140",
@@ -6553,7 +6897,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "A recuperação paralela ocorre durante o processo, evitando o acúmulo de defasagens até o final do ano.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_141",
@@ -6572,7 +6917,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "O currículo integrado supera a fragmentação entre teoria e prática, formando o cidadão-trabalhador de modo integral.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_142",
@@ -6591,7 +6937,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "O *Design Thinking* estimula criatividade, empatia e experimentação prática na solução de desafios sociais ou técnicos.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_143",
@@ -6610,7 +6957,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Diagnóstica = início (mapear); Formativa = durante (orientar); Somativa = final (certificar/registrar resultados).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_144",
@@ -6629,7 +6977,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Mediar não é simplificar ao senso comum nem impor conteúdo pronto, mas construir pontes cognitivas e críticas.\n\n---\n\n## Tópico `c` — Teorias da aprendizagem, cognição, interdisciplinaridade e lúdico (Q145–Q156)",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_145",
@@ -6648,7 +6997,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "O interacionismo supera o determinismo biológico (inatismo) e a passividade do sujeito (empirismo).",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_09_146",
@@ -6667,7 +7017,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "No operatório concreto a criança já realiza operações lógicas (conservação, seriação, classificação) sobre o mundo concreto.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_147",
@@ -6686,7 +7037,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Vygotsky mostrou que a fala externa vai se internalizando e se torna instrumento do pensamento.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_148",
@@ -6705,7 +7057,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Wallon mostra que na adolescência as questões afetivas, identitárias e de oposição/pertencimento ganham centralidade.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_09_149",
@@ -6724,7 +7077,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Decorar definições apenas para a prova e esquecer depois é o exemplo clássico de aprendizagem mecânica.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_09_150",
@@ -6743,7 +7097,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Mapas conceituais explicitam relações entre conceitos, facilitando a ancoragem cognitiva.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_151",
@@ -6762,7 +7117,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Metacognição é \"aprender a aprender\", tomando consciência dos próprios processos cognitivos.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_152",
@@ -6781,7 +7137,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "*Interpessoal* = relação com os outros; *Intrapessoal* = autoconhecimento.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_09_153",
@@ -6800,7 +7157,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Morin critica a \"inteligência cega\" da fragmentação, e Fazenda propõe o diálogo interdisciplinar para religar os saberes.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_154",
@@ -6819,7 +7177,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "A Filosofia problematiza criticamente os fundamentos do ser, do conhecer e do agir, superando a espontaneidade acrítica do senso comum.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_155",
@@ -6838,7 +7197,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "O lúdico estruturado em simulações coloca o estudante para argumentar e vivenciar dilemas sociais concretos.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_156",
@@ -6857,7 +7217,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "A equilibração majorante é o motor do desenvolvimento cognitivo piagetiano, levando a estruturas mentais mais avançadas.\n\n---\n\n## Tópico `d` — Fundamentos, surgimento e métodos das Ciências Sociais (Q157–Q168)",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "ESP_09_157",
@@ -6876,7 +7237,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Saint-Simon foi mentor de Comte e um dos precursores da Sociologia ao analisar a emergência da sociedade industrial.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_09_158",
@@ -6895,7 +7257,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Ao dessacralizar a ordem social, o Iluminismo abriu caminho para o estudo racional da sociedade.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_159",
@@ -6914,7 +7277,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Para Marx, não é a consciência que determina a vida material, mas a vida material e histórica que condiciona as formas de consciência.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_160",
@@ -6933,7 +7297,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "*Verstehen* é a compreensão interpretativa dos motivos e sentidos das ações humanas.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_161",
@@ -6952,7 +7317,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Como não é possível fazer experimentos laboratoriais com sociedades inteiras, a comparação histórica e social é central na Sociologia.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_162",
@@ -6971,7 +7337,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "O estudo de caso sacrifica a amplitude estatística em favor da profundidade contextual.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_163",
@@ -6990,7 +7357,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "O grupo focal gera dados a partir da interação e do debate coletivo mediado pelo pesquisador.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_164",
@@ -7009,7 +7377,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "A história oral dá voz a sujeitos cujas experiências raramente aparecem nos arquivos oficiais.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_165",
@@ -7028,7 +7397,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Embora próximas, a análise de conteúdo foca categorização sistemática de mensagens, enquanto a análise de discurso foca a relação entre língua, ideologia e sujeito.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_166",
@@ -7047,7 +7417,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "A amostragem probabilística evita vieses de seleção e fundamenta a inferência estatística.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_167",
@@ -7066,7 +7437,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "As resoluções do CNS (como a 510/2016 para Ciências Humanas e Sociais) garantem autonomia, anonimato e proteção aos participantes.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_168",
@@ -7085,7 +7457,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "A Sociologia rompe com o senso comum ao investigar causas estruturais e históricas dos fenômenos sociais.\n\n---\n\n## Tópico `e` — Teorias sociológicas clássicas e contemporâneas (Q169–Q180)",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_169",
@@ -7104,7 +7477,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Durkheim classifica: *egoísta* (baixa integração), *altruísta* (integração excessiva, ex.: soldados/mártires) e *anômico* (baixa regulação normativa).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_170",
@@ -7123,7 +7497,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "O direito restitutivo busca restaurar o equilíbrio das relações sociais e funcionais na sociedade complexa.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_09_171",
@@ -7142,7 +7517,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Weber mostra a \"afinidade eletiva\" entre a ética protestante ascética e o espírito racional do capitalismo.",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_09_172",
@@ -7161,7 +7537,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "O desencantamento do mundo marca a perda da magia pela racionalização crescente da vida moderna.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_173",
@@ -7180,7 +7557,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "*Mais-valia absoluta* = prolongamento da jornada; *mais-valia relativa* = aumento da produtividade/intensidade via tecnologia.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "ESP_09_174",
@@ -7199,7 +7577,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "O *habitus* funciona como \"estrutura estruturada e estruturante\", mediando a posição social do agente e suas práticas cotidianas.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_175",
@@ -7218,7 +7597,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "A escola transforma desigualdades sociais herdadas em \"mérito\" escolar aparentemente natural.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_176",
@@ -7237,7 +7617,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "A semiformação substitui a experiência formativa autônoma pelo consumo rápido e acrítico de bens culturais massificados.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "ESP_09_177",
@@ -7256,7 +7637,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Habermas aposta na racionalidade comunicativa e na esfera pública democrática como contraponto à colonização do mundo da vida pelo mercado e pela burocracia.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_178",
@@ -7275,7 +7657,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Na sociedade de risco, os perigos são fabricados pelo próprio desenvolvimento industrial e exigem decisões políticas globais.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_179",
@@ -7294,7 +7677,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Han mostra que a autoexploração voluntária sob o discurso da positividade e do desempenho é mais eficiente e adoecedora do que a coerção externa.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_09_180",
@@ -7313,7 +7697,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Giddens supera o dilema objetivismo vs subjetivismo ao mostrar que estrutura e agência se constituem mutuamente.",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "ESP_10_181",
@@ -7332,7 +7717,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Malinowski revolucionou a etnografia ao transformar a imersão prolongada em campo no padrão da Antropologia moderna.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_182",
@@ -7351,7 +7737,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "A definição de Tylor destacou o caráter **aprendido e compartilhado** da cultura, rompendo com explicações biológicas.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_183",
@@ -7370,7 +7757,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Alteridade é o exercício antropológico de se colocar diante do diferente sem hierarquizá-lo.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_184",
@@ -7389,7 +7777,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Exemplos brasileiros de patrimônio imaterial incluem o samba de roda, a capoeira, o ofício das baianas de acarajé e o frevo.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_185",
@@ -7408,7 +7797,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "A cultura de massa segue a lógica da Indústria Cultural (padronização e mercado), diferindo das expressões populares tradicionais e da alta cultura erudita.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_186",
@@ -7427,7 +7817,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Na sociedade do espetáculo, \"tudo o que era vivido diretamente tornou-se uma representação\", subordinando a vida social à lógica da mercadoria-imagem.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_187",
@@ -7446,7 +7837,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "No capitalismo de vigilância, a experiência humana vira matéria-prima gratuita convertida em dados preditivos lucrativos.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "ESP_10_188",
@@ -7465,7 +7857,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "O consumo conspícuo usa marcas e bens de luxo como sinalizadores de posição social.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_189",
@@ -7484,7 +7877,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Nos *Manuscritos Econômico-Filosóficos*, Marx descreve a alienação em relação ao produto, ao ato da produção, ao gênero humano e aos outros trabalhadores.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_190",
@@ -7503,7 +7897,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Quanto mais tempo o usuário permanece conectado, maior a coleta de dados e a receita publicitária da plataforma.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_191",
@@ -7522,7 +7917,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "O sincretismo (como na Umbanda ou em festas populares) revela a dinâmica de encontros, resistências e trocas culturais na formação brasileira.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_192",
@@ -7541,7 +7937,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Gramsci propõe partir do senso comum para superá-lo criticamente rumo a uma consciência histórica autônoma.\n\n---\n\n## Tópico `g` — Estrutura social, desigualdades, movimentos sociais e violência (Q193–Q204)",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_193",
@@ -7560,7 +7957,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Cada posição social (status) traz expectativas de comportamento (papéis sociais).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_194",
@@ -7579,7 +7977,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "A abordagem multidimensional de Weber mostra que prestígio social (status) e poder político (partido) não se reduzem automaticamente à riqueza econômica.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_10_195",
@@ -7598,7 +7997,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Quanto mais próximo de **1** (ou 100), maior a concentração de renda; quanto mais próximo de **0**, menor a desigualdade.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_196",
@@ -7617,7 +8017,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "A pobreza relativa evidencia que a exclusão social depende também do padrão histórico de consumo e direitos de cada sociedade.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_197",
@@ -7636,7 +8037,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Os repertórios variam conforme o período histórico e as oportunidades políticas disponíveis.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_198",
@@ -7655,7 +8057,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "O direito à cidade opõe o valor de uso (vida urbana democrática) ao valor de troca (segregação e especulação).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_199",
@@ -7674,7 +8077,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "A questão agrária brasileira tem raízes históricas na concentração de terras desde as capitanias hereditárias e a Lei de Terras de 1850.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_10_200",
@@ -7693,7 +8097,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "O controle social atua tanto pela coerção legal quanto pela socialização e sanções morais cotidianas.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_201",
@@ -7712,7 +8117,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "O racismo institucional mostra como organizações reproduzem desigualdades raciais em seus procedimentos cotidianos.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_202",
@@ -7731,7 +8137,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Dados do Atlas da Violência confirmam a vulnerabilidade desproporcional de jovens negros periféricos e a necessidade de políticas integradas.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_10_203",
@@ -7750,7 +8157,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "O patriarcado estrutura desigualdades políticas, econômicas e simbólicas baseadas no gênero.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_204",
@@ -7769,7 +8177,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Identidade de gênero (como a pessoa se reconhece) não se confunde com orientação sexual (por quem sente atração) nem com sexo biológico.\n\n---\n\n## Tópico `h` — Estado, política, globalização, democracia, cidadania e Direitos Humanos (Q205–Q216)",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_205",
@@ -7788,7 +8197,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Locke é o fundador do liberalismo político, defendendo governo limitado, divisão de poderes e direito de resistência.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_206",
@@ -7807,7 +8217,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Rousseau fundamenta a democracia radical/participativa na soberania popular e na vontade geral.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_207",
@@ -7826,7 +8237,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Maquiavel separa a lógica da ação política estatal da moral religiosa tradicional.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_208",
@@ -7845,7 +8257,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Essa distinção clássica explica a dinâmica entre Executivo e Legislativo em cada sistema.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_209",
@@ -7864,7 +8277,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "No sistema *majoritário*, vence quem obtém mais votos; no *proporcional*, as cadeiras são distribuídas proporcionalmente aos votos dos partidos/federações.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_210",
@@ -7883,7 +8297,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "O Orçamento Participativo tornou-se referência internacional de gestão democrática local.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_211",
@@ -7902,7 +8317,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "A Conferência de Viena (1993) consagrou a universalidade, indivisibilidade e interdependência dos Direitos Humanos.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_212",
@@ -7921,7 +8337,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "O autoritarismo competitivo/erosão democrática usa meios aparentemente legais para enfraquecer freios e contrapesos.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_213",
@@ -7940,7 +8357,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Trata-se de uma das principais contradições da globalização assimétrica.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_214",
@@ -7959,7 +8377,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Essas agências produzem convenções e recomendações internacionais (como as da OIT sobre trabalho decente).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_215",
@@ -7978,7 +8397,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Sindicatos, associações empresariais e ONGs podem atuar como grupos de pressão junto ao Legislativo e Executivo.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_216",
@@ -7997,7 +8417,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Cidadania digital articula acesso, direitos (privacidade/segurança) e responsabilidade pública no ambiente online.\n\n---\n\n## Tópico `i` — Trabalho e meio ambiente (Q217–Q228)",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_217",
@@ -8016,7 +8437,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Marx distingue a *prévia ideação* humana (projetar na mente antes de executar) do instinto animal, mostrando o trabalho como base da sociabilidade.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_218",
@@ -8035,7 +8457,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "A transição para o capitalismo inverteu o significado cultural do trabalho, convertendo-o em valor moral central e mercadoria.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_10_219",
@@ -8054,7 +8477,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "David Harvey denomina esse processo de *acumulação flexível*, marcada por precariedade e desregulamentação.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_220",
@@ -8073,7 +8497,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Na economia informacional, o trabalho intelectual, comunicacional e afetivo ganha peso crescente na geração de valor.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_221",
@@ -8092,7 +8517,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "O conceito brasileiro de trabalho análogo à escravidão é referência internacional por abranger condições degradantes e jornadas exaustivas.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "ESP_10_222",
@@ -8111,7 +8537,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "A organização sindical equilibra a assimetria de poder entre o trabalhador individual e o empregador.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_223",
@@ -8130,7 +8557,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "A EPT crítica prepara o estudante para compreender os impactos sociais e éticos da tecnologia, e não apenas operá-la passivamente.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_10_224",
@@ -8149,7 +8577,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "O Antropoceno (ou *Capitaloceno*, para críticos como Jason Moore) conecta crise ecológica e modelo econômico-industrial.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_225",
@@ -8168,7 +8597,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "A economia circular busca fechar ciclos produtivos e reduzir a extração predatória de recursos naturais.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_226",
@@ -8187,7 +8617,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "A ecologia política analisa como poder econômico e Estado distribuem riscos e benefícios ambientais de forma desigual.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_10_227",
@@ -8206,7 +8637,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "A informalidade estrutural marca historicamente o mercado de trabalho brasileiro e latino-americano.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_228",
@@ -8225,7 +8657,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Justiça climática articula crise ambiental, direitos humanos e desigualdade global/local.\n\n---\n\n## Tópico `j` — Sociologia no Brasil, Sociologia da Educação, relações étnico-raciais e ensino (Q229–Q240)",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_229",
@@ -8244,7 +8677,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Os anos 1930 marcam a profissionalização e institucionalização científica das Ciências Sociais no Brasil (com nomes como Roger Bastide, Lévi-Strauss e depois Florestan Fernandes).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_230",
@@ -8263,7 +8697,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "A tríade *latifúndio, monocultura e escravidão* voltada para fora explica as raízes da desigualdade brasileira segundo Caio Prado Jr.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_10_231",
@@ -8282,7 +8717,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "A ética da aventura ajuda a explicar o desinteresse pelo trabalho manual metódico e a valorização do prestígio rápido na herança colonial.",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "ESP_10_232",
@@ -8301,7 +8737,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Florestan mostra que a modernização capitalista brasileira ocorreu \"por cima\", preservando desigualdades estruturais e exclusão política.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_233",
@@ -8320,7 +8757,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Desenvolvimento dos países centrais e subdesenvolvimento dos periféricos são faces da mesma moeda no sistema capitalista global.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_234",
@@ -8339,7 +8777,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Guerreiro Ramos foi pioneiro ao criticar o \"colonialismo mental\" nas Ciências Sociais brasileiras.",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "ESP_10_235",
@@ -8358,7 +8797,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Abdias Nascimento é referência fundamental do pensamento negro brasileiro e da luta antirracista.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_236",
@@ -8377,7 +8817,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "A política de cotas é uma das principais ações afirmativas educacionais do Brasil contemporâneo, reduzindo barreiras históricas de acesso.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_237",
@@ -8396,7 +8837,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Articular temas próximos dos jovens, conceitos sociológicos precisos e teorias fundamentadas evita tanto o teoricismo árido quanto o senso comum.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_238",
@@ -8415,7 +8857,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "O efeito-escola mostra que, apesar das desigualdades estruturais (Bourdieu), boas escolas públicas fazem diferença real na trajetória dos estudantes.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_239",
@@ -8434,7 +8877,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Recursos culturais e estatísticos concretizam conceitos abstratos e conectam a teoria à experiência dos estudantes.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "ESP_10_240",
@@ -8453,7 +8897,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Na EPT, a Sociologia integra a formação humana integral, preparando técnicos conscientes de seu papel social e ético.",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "LEG_11_106",
@@ -8472,7 +8917,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Art. 2º da Lei nº 14.498/2014: I - Quadro de Empregos Permanentes; II - Quadro de Empregos e de Funções em Comissão.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_107",
@@ -8491,7 +8937,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Analista Educacional e Analista Técnico pertencem ao **Padrão IV** (nível superior); Agente Educacional = Padrão III; Agente Técnico = Padrão II; Agente Administrativo = Padrão I.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_108",
@@ -8510,7 +8957,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "A jornada padrão é de **40 horas semanais**, admitindo redução excepcional para 30h ou 20h com proporcional redução salarial (ex.: Assistente Social tem previsão de 30h no Anexo I).",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_109",
@@ -8529,7 +8977,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "As promoções ocorrem anualmente no mês de **novembro**, alternadamente por antiguidade e por merecimento.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "LEG_11_110",
@@ -8548,7 +8997,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "A promoção abrange **30%** do quantitativo de cada emprego (15% por antiguidade e 15% por merecimento).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "LEG_11_111",
@@ -8567,7 +9017,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Exige-se interstício mínimo de **730 dias** de efetivo exercício no nível salarial.",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_112",
@@ -8586,7 +9037,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Art. 11: para Analista Educacional/Técnico, Especialização (≥360h) = **10%**, Mestrado = **17%**, Doutorado = **27%** (não cumulativos).",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_113",
@@ -8605,7 +9057,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Art. 11: conclusão de Nível Superior para Agente Educacional, Técnico ou Administrativo concede **15%**.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_114",
@@ -8624,7 +9077,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "O Anexo III estrutura a matriz salarial permanente nos padrões I a IV, com níveis de **A a L**.",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "LEG_11_115",
@@ -8643,7 +9097,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "O total de Analista Educacional é 380, sendo **330** de Professor, 10 de Técnico em Educação, 20 de Orientador Educacional e 20 de Supervisor Escolar.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_116",
@@ -8662,7 +9117,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Diretor = **FC I**; Coordenador de Centro / Coordenador de Curso I = FC II; Coordenador de Curso II / Coordenador de Serviço = FC III; Coordenador de Curso III / Encarregado de Serviço I = FC IV; Encarregado de Serviço II = FC V.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "LEG_11_117",
@@ -8681,7 +9137,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "A lei previu prazos de **90/120 dias** para opção pelo novo enquadramento salarial, mantendo os não optantes na matriz em extinção (Anexo V).",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_118",
@@ -8700,7 +9157,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "O **Decreto nº 51.869/2014** regulamenta a avaliação do desempenho funcional prevista na Lei nº 14.498/2014.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "LEG_11_119",
@@ -8719,7 +9177,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Todos integram a categoria de **Analista Educacional** (Padrão IV).",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "LEG_11_120",
@@ -8738,7 +9197,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Auxiliar de Ensino (100 vagas) integra a categoria **Agente Educacional** (Padrão III).\n\n---\n\n## Estatuto da Fundação Liberato — Decreto RS nº 18.446/1967 alt. pelo Decreto RS nº 52.101/2014 (Q121–Q135)",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "LEG_11_121",
@@ -8757,7 +9217,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Cap. IV do Estatuto: Conselho Técnico Deliberativo (CTD), Diretoria Executiva e Conselho de Curadores.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "LEG_11_122",
@@ -8776,7 +9237,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Art. 3º, alíneas *a* e *g* (redação do Decreto nº 52.101/2014): educação profissional e tecnológica nos níveis **básico, médio, técnico e superior**, além de pesquisa básica ou aplicada.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_123",
@@ -8795,7 +9257,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Art. 5º, §§ 2º e 3º: entidade sem fins lucrativos, com aplicação integral no território nacional e vedação de distribuição de resultados/patrimônio.",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_124",
@@ -8814,7 +9277,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Art. 7º (Decreto 52.101/2014): SEDUC, MEC, 3 especialistas do Executivo, FIERGS, 2 discentes e 1 do CONSINOS, todos maiores de 18 anos.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_125",
@@ -8833,7 +9297,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Art. 6º, § 2º: os conselheiros não são remunerados pelo CTD.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_126",
@@ -8852,7 +9317,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Art. 11: perda de mandato por **3 ausências consecutivas injustificadas**.",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_127",
@@ -8871,7 +9337,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Art. 15 caput: mandato de **3 anos**, permitida **1 recondução** por igual período.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_128",
@@ -8890,7 +9357,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Art. 16: o Diretor Executivo participa do CTD na condição de consultor, sem voto e sem remuneração pelo conselho.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_129",
@@ -8909,7 +9377,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Art. 31: o **Regimento Geral** regula os casos omissos.",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_130",
@@ -8928,7 +9397,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Art. 2º do Decreto nº 52.101/2014: prazo de **12 meses** para elaboração e registro do Regimento Geral.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_131",
@@ -8947,7 +9417,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Cap. I do Estatuto: a Fundação tem duração **indeterminada**, com sede e foro em Novo Hamburgo/RS.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "LEG_11_132",
@@ -8966,7 +9437,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "O Estatuto atualizado articula a gestão democrática com a participação da comunidade escolar na indicação diretiva.",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_133",
@@ -8985,7 +9457,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Art. 3º do Decreto nº 52.101/2014 revoga expressamente o Decreto nº 40.390/2000 e o § 2º do art. 21 do Anexo do Decreto nº 18.446/1967.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_134",
@@ -9004,7 +9477,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Art. 1º: rege-se pelo Estatuto, Regimento Geral e Resoluções do CTD.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_135",
@@ -9023,7 +9497,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Art. 6º, § 3º, remete expressamente à Lei Federal nº 12.101/2009 para fins de manutenção da filantropia/isenção.\n\n---\n\n## Lei Estadual RS nº 13.694/2011 — Estatuto Estadual da Igualdade Racial e Combate à Intolerância Religiosa (Q136–Q150)",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_136",
@@ -9042,7 +9517,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Art. 1º, § 3º: adota-se o critério da **autodeclaração**.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_137",
@@ -9061,7 +9537,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Art. 8º lista expressamente doença falciforme/hemoglobinopatias, lúpus, hipertensão, diabetes e miomas.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_138",
@@ -9080,7 +9557,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Art. 14 prevê expressamente o incentivo à **capoeira** nas escolas, além do cumprimento das Leis Federais 9.394/1996 e 12.288/2010 (Art. 15).",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_139",
@@ -9099,7 +9577,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Art. 16 da Lei RS nº 13.694/2011 valoriza expressamente a **cultura Hip-Hop**.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_140",
@@ -9118,7 +9597,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Art. 18 torna obrigatório o **quesito raça por autoclassificação** nos registros administrativos de empregadores e trabalhadores públicos e privados.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_141",
@@ -9137,7 +9617,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Art. 19 remete expressamente ao **Art. 68 do ADCT** e à **Lei RS nº 11.731/2002**.",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_142",
@@ -9156,7 +9637,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Art. 20 vincula a participação proporcional aos dados demográficos do **IBGE**.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_143",
@@ -9175,7 +9657,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Art. 24: \"Esta Lei entra em vigor **120 (cento e vinte) dias** após a data de sua publicação.\"",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_144",
@@ -9194,7 +9677,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "O Cap. I prevê monitoramento focalizado por **cor, etnia e gênero**.",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "LEG_11_145",
@@ -9213,7 +9697,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Art. 9º determina a promoção de políticas de ações afirmativas no ensino público.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_146",
@@ -9232,7 +9717,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Art. 15 cita expressamente o cumprimento das Leis Federais **9.394/1996** e **12.288/2010**.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_147",
@@ -9251,7 +9737,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Art. 1º, § 4º, define ações afirmativas como medidas reparatórias/compensatórias para superar desigualdades históricas.",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_148",
@@ -9270,7 +9757,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Art. 17 abrange o setor público e o estímulo à igualdade de oportunidades na iniciativa privada.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_149",
@@ -9289,7 +9777,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Art. 11 integra datas cívicas e memória negra ao calendário cultural e educacional.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "LEG_11_150",
@@ -9308,7 +9797,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Na ficha oficial da ALRS da Lei nº 13.694/2011 constam os Decretos nº 49.854/2012 e nº 52.223/2014.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_101",
@@ -9327,7 +9817,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "O texto contrapõe o adestramento mecânico à formação integral na EPT, que supera a dualidade estrutural e forma cidadãos autônomos.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_12_102",
@@ -9346,7 +9837,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "\"Ele\" substitui \"o técnico cidadão\" (coesão referencial), evitando repetir a expressão na mesma frase.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_12_103",
@@ -9365,7 +9857,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "\"Assim\" (equivalente a *portanto, dessa forma*) conclui a argumentação iniciada nas frases anteriores.",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_12_104",
@@ -9384,7 +9877,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Travessões duplos funcionam como vírgulas ou parênteses para destacar uma explicação/exemplo no meio do período.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_12_105",
@@ -9403,7 +9897,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "\"Adestramento\" carrega carga crítica ao contrapor o treinamento mecânico à educação humana integral.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_12_106",
@@ -9422,7 +9917,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "\"Quando\" situa temporalmente/condicionalmente o momento em que a escola supera a dualidade.",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_12_107",
@@ -9441,7 +9937,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Citar um decreto oficial vigente reforça a legitimidade da afirmação sobre a EPT.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_12_108",
@@ -9460,7 +9957,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Só é possível *superar* algo que existia antes; logo, \"histórica dualidade\" pressupõe sua existência prévia.\n\n---\n\n## Texto Base II (para as questões 109 a 117)\n\n> Para Pierre Bourdieu, a escola frequentemente apresenta como \"mérito natural\" o que, na verdade, é resultado do capital cultural herdado na família. Estudantes familiarizados com a linguagem culta, livros e museus adaptam-se com mais facilidade às exigências escolares, enquanto outros enfrentam barreiras simbólicas invisíveis. Portanto, reconhecer essa desigualdade de partida não significa desistir da escola pública, mas transformá-la para que democratize o saber sistematizado.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_109",
@@ -9479,7 +9977,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "O texto explica a crítica de Bourdieu (capital cultural) e conclui que isso deve impulsionar a democratização da escola pública.",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_12_110",
@@ -9498,7 +9997,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "\"Enquanto\" aqui contrapõe quem tem capital cultural familiar a quem enfrenta barreiras simbólicas.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_12_111",
@@ -9517,7 +10017,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "\"Não X, mas Y\" usa conjunção adversativa (*porém, contudo, todavia*) para corrigir/opor uma ideia à outra.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_112",
@@ -9536,7 +10037,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "\"Transformar + a (a escola pública)\" → o *r* cai e o *a* vira **-la** (*transformá-la*).",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_12_113",
@@ -9555,7 +10057,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Barreiras simbólicas não são muros físicos; é uma comparação implícita (metáfora) para dificuldades culturais.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_12_114",
@@ -9574,7 +10077,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Aspas com valor irônico/crítico sinalizam que o conceito é questionado pela teoria de Bourdieu.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_12_115",
@@ -9593,7 +10097,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "\"Portanto\" é conjunção conclusiva clássica (*logo, por isso*).",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_12_116",
@@ -9612,7 +10117,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "O texto afirma exatamente o oposto: *\"não significa desistir da escola pública, mas transformá-la\"*.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_117",
@@ -9631,7 +10137,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Trata-se de uma lista de elementos (*linguagem culta, livros e museus*).\n\n---\n\n## Texto Base III (para as questões 118 a 125)\n\n> Do Taylorismo ao Toyotismo, a organização do trabalho passou da esteira rígida para a produção enxuta e flexível. Hoje, com a \"uberização\", plataformas digitais prometem autonomia total ao trabalhador, mas mantêm controle rígido por meio de algoritmos e metas invisíveis. Embora o discurso oficial fale em empreendedorismo, a realidade revela jornadas extensas e perda de direitos previstos na CLT.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_118",
@@ -9650,7 +10157,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "O texto traça a linha histórica do trabalho industrial até as plataformas digitais atuais e seus impactos nos direitos trabalhistas.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_119",
@@ -9669,7 +10177,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "\"Embora\" introduz um fato real que contrasta com a ideia anterior (concessão).",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_12_120",
@@ -9688,7 +10197,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "\"Mas\" opõe a promessa de autonomia ao controle algorítmico real.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_121",
@@ -9707,7 +10217,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "No contexto, *revela* significa mostra, deixa evidente.",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_12_122",
@@ -9726,7 +10237,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "\"Invisíveis\" funciona metaforicamente para expressar falta de transparência dos algoritmos.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_12_123",
@@ -9745,7 +10257,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "O pretérito perfeito (*passou*) marca um processo histórico concluído na transição produtiva.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_12_124",
@@ -9764,7 +10277,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Quem promete, promete algo (*autonomia total*) **a alguém** (*ao trabalhador*).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_125",
@@ -9783,7 +10297,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Ao contrapor \"discurso oficial de empreendedorismo\" a \"jornadas extensas e perda de direitos\", o texto insinua que o discurso mascara a precarização.\n\n---\n\n## Léxico, Parônimos, Homônimos, Ortografia, Acentuação e Fonemas (Q126–Q150)",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_126",
@@ -9802,7 +10317,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "*Ratificar* = confirmar. *Retificar* = corrigir.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_12_127",
@@ -9821,7 +10337,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "*Retificar* significa corrigir, consertar algo que estava errado (como um edital de retificação).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_128",
@@ -9840,7 +10357,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "*Censo* (com B) = levantamento estatístico; *senso* (com S) = juízo, percepção crítica.",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_12_129",
@@ -9859,7 +10377,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "*Sessão* = reunião/evento; *seção* = parte/departamento; *cessão* = ato de ceder.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_130",
@@ -9878,7 +10397,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "*Discriminar* = diferenciar, excluir com preconceito. *Descriminar* = absolver de crime.",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_12_131",
@@ -9897,7 +10417,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "*Iminente* = prestes a acontecer. *Eminente* = ilustre, elevado (ex.: *\"um eminente sociólogo\"*).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_132",
@@ -9916,7 +10437,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "*Eminente* qualifica pessoa ou posição notável, ilustre.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_133",
@@ -9935,7 +10457,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "*Efêmero* = passageiro; seu antônimo é *duradouro* ou *permanente*.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_134",
@@ -9954,7 +10477,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "*Des-* é prefixo de negação/inversão: desnaturalizar é desfazer o que parecia \"natural\".",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_135",
@@ -9973,7 +10497,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "*Inter-* (prefixo = entre) + *disciplina* + *-ar* + *-idade* (sufixos).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_136",
@@ -9992,7 +10517,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Todas as **proparoxítonas** (*sociólogo, público, técnico, ética*) são obrigatoriamente acentuadas.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_137",
@@ -10011,7 +10537,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Compostos com hífen (*sócio-histórico, étnico-racial, afro-brasileiro, político-pedagógico*) mantêm o hífen. Já *antirracista* dobra o R, e *infraestrutura* / *autoescola* juntam sem hífen.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_138",
@@ -10030,7 +10557,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Vogal + R dobra a letra (**antirracista**); letras diferentes juntam sem hífen (**infraestrutura**).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_139",
@@ -10049,7 +10577,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "*Exceção* (ç), *pesquisa* (s), *privilégio* (pri-) e *análise* (s).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_140",
@@ -10068,7 +10597,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "*O porquê* (junto e com acento) é substantivo (= \"o motivo\"). Em D, início de pergunta = *Por que*; em B, final de frase = *por quê?*; em A, *por que* (= pelo qual).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_141",
@@ -10087,7 +10617,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Troque por *bom/bem*: *\"O **bom** uso\"* → então é **mau** uso. Em D, *\"foi **bem**\"* → *mal*; em E, *\"Logo que\"* → *Mal*.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_142",
@@ -10106,7 +10637,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "*Mas* = porém (oposição). *Mais* = quantidade/intensidade.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_143",
@@ -10125,7 +10657,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Em *H-O-M-E-M*: o **H** inicial não tem som; o **M** final apenas nasaliza o *e* (dígrafo vocálico *em*). Sobram 3 sons: /o-m-ẽ/ = 3 fonemas!",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_144",
@@ -10144,7 +10677,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "*LH, NH, CH, RR, SS* são dígrafos: duas letras representando um único fonema.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_145",
@@ -10163,7 +10697,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Em *ci-da-dão*, o *ã* e o *o* (com som de *u*) ficam juntos na mesma sílaba formando um ditongo nasal.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_146",
@@ -10182,7 +10717,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "*A fim de* (separado) = finalidade. *Afim* (junto) = afinidade (*\"ciências afins\"*).",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_12_147",
@@ -10201,7 +10737,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Quem chega, chega **a** algum lugar → **aonde** (movimento). Quem fica ou trabalha, está **em** algum lugar → *onde*.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_12_148",
@@ -10220,7 +10757,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "*Tráfico* (ilegal) ≠ *tráfego* (trânsito/circulação).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_149",
@@ -10239,7 +10777,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Verbos com *d/nd/clud* formam substantivos com **s**: *incluir → inclusão*, *excluir → exclusão*, *compreender → compreensão*.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_12_150",
@@ -10258,7 +10797,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Um único **S** entre duas vogais (*pe**s**quisa* — após ditongo/vogal, *análi**s**e*) tem som de /z/.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_13_151",
@@ -10277,7 +10817,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Antes de verbo no infinitivo (*resumir*), usa-se **eu** (sujeito da ação). Em C, após preposição sem verbo, o padrão culto exige *\"entre mim e o diretor\"*.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_152",
@@ -10296,7 +10837,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Troque por *muito*: *\"observaram muito\"* (singular) → **bastante** (invariável).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_153",
@@ -10315,7 +10857,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "*\"Muitos motivos\"* → **bastantes motivos** (pronome indefinido concorda com o substantivo).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_154",
@@ -10334,7 +10877,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "*Meio* = \"um pouco\" (advérbio) nunca varia (*meio confusa*, *meio cansada*).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_155",
@@ -10353,7 +10897,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "*Aprovou* (pretérito perfeito) → **foi aprovada** (mantendo o mesmo tempo verbal).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_156",
@@ -10372,7 +10917,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "*Aplicará* (futuro do presente) → **serão aplicadas** (futuro do presente).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_157",
@@ -10391,7 +10937,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Passiva sintética = verbo no mesmo tempo (*formulou*) + **se** + sujeito paciente (*o conceito de ação social*, singular) → **Formulou-se**.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_13_158",
@@ -10410,7 +10957,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "*Os fatos sociais são analisados* → **Analisam-se os fatos sociais** (verbo no plural combinando com o sujeito plural).",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_13_159",
@@ -10429,7 +10977,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Verbo + **se** + preposição (*trata-se de, precisa-se de, obedece-se a*) → verbo **sempre no singular**.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_160",
@@ -10448,7 +10997,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "*Os direitos sociais* é objeto direto masculino plural → **os** (*garantiu-os*).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_161",
@@ -10467,7 +11017,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Quem protege, protege *alguém* (objeto direto, sem preposição) → **a** (*protege-a* / *a protege*). *Lhe* só substitui objeto indireto (com preposição).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_162",
@@ -10486,7 +11037,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Não se inicia frase com pronome oblíquo (*Me, Se*). Palavras negativas (*não, ninguém, nunca*) atraem o pronome para antes do verbo (*Ninguém **se** opôs*).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_163",
@@ -10505,7 +11057,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Futuro do subjuntivo após *se* combinando com futuro do presente (*responderá*): **ler**.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_13_164",
@@ -10524,7 +11077,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Futuro do subjuntivo de **vir** = **vier**. Futuro do subjuntivo de **ver** = **vir**.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_13_165",
@@ -10543,7 +11097,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "*Ele tem / mantém* (agudo no derivado); *eles têm / mantêm* (circunflexo no plural).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_166",
@@ -10562,7 +11117,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Se *vir* no passado é *veio*, então *intervir* é **interveio** (nunca *\"interviu\"*).",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_13_167",
@@ -10581,7 +11137,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "*A inclusão* e *a equidade* nomeiam conceitos/ações (substantivos precedidos de artigo).",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_13_168",
@@ -10600,7 +11157,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "*Sociológica* e *científico* qualificam e concordam com os substantivos.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_169",
@@ -10619,7 +11177,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Em adjetivos compostos (*político-pedagógico, étnico-racial*), apenas o **último** elemento vai para o plural: *projetos político-pedagógicos*, *relações étnico-raciais*.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_170",
@@ -10638,7 +11197,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Modificando substantivo (*texto claro*) = adjetivo. Modificando verbo (*falaram claro* = claramente) = advérbio invariável.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_13_171",
@@ -10657,7 +11217,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "*Férias* é substantivo feminino plural → *anuais remuneradas*.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_172",
@@ -10676,7 +11237,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "*O* (antes de *relatório*) é artigo; *o qual* retoma *relatório* (pronome relativo).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_173",
@@ -10695,7 +11257,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Estruturas como *\"É preciso que, é necessário que, espero que\"* pedem o modo subjuntivo.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_13_174",
@@ -10714,7 +11277,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "*O dado tem* (singular, sem acento) × *Os dados têm* (plural, com circunflexo).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_175",
@@ -10733,7 +11297,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "*Foram defendidas* (pretérito perfeito) → na ativa vira **defendeu** (pretérito perfeito), mantendo o agente como sujeito (*Florestan Fernandes*).\n\n---\n\n## Concordância Verbal e Nominal (Q176–Q200)",
-    "difficulty": 1
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_13_176",
@@ -10752,7 +11317,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "*Haver* = existir é impessoal: fica **sempre no singular** (*Há diversas teorias*, *Houve mudanças*, *Deve haver vagas*).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_177",
@@ -10771,7 +11337,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Diferente de *haver*, o verbo **existir** concorda normalmente com o sujeito (*Existem cinco formas*).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_178",
@@ -10790,7 +11357,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "*Fazer* indicando tempo decorrido é impessoal e fica **sempre no singular** (*Faz mais de dez anos*).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_179",
@@ -10809,7 +11377,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "O núcleo do sujeito é **conjunto** (singular), por isso o verbo fica no singular (*garante*).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_180",
@@ -10828,7 +11397,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "O sujeito é **Os empregados** (plural); o trecho entre vírgulas não altera a concordância (*concorrem*).",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_13_181",
@@ -10847,7 +11417,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Com *a maioria de + plural*, o verbo aceita tanto o singular (*analisa*) quanto o plural (*analisam*). Nas demais há erros de concordância nominal/verbal.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_182",
@@ -10866,7 +11437,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "A expressão *Mais de um* leva o verbo para o **singular** (*estudou*), salvo se houver ideia de reciprocidade (*\"Mais de um pesquisador se abraçaram\"*).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_183",
@@ -10885,7 +11457,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "*Anexo* concorda com o substantivo a que se refere (*a declaração → anexa*).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_184",
@@ -10904,7 +11477,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Com artigo (*a cobrança*), o adjetivo concorda no feminino (**é proibida a**). Sem artigo (*entrada, paciência, leitura*), fica no masculino (*é proibido entrada*).",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_13_185",
@@ -10923,7 +11497,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "*Mesmo* no sentido de \"próprio\" concorda em gênero e número com o termo (*As próprias professoras **mesmas***).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_186",
@@ -10942,7 +11517,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "*Mesmos* concorda com *eles* (os dados pessoais sensíveis).",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_13_187",
@@ -10961,7 +11537,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Com porcentagem + substantivo, o verbo pode concordar com o número (*25% → devem ser aplicados*) ou com o substantivo (*da receita → deve ser aplicada*). Em C, 1% é singular (*passou*).",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_13_188",
@@ -10980,7 +11557,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Com *quem*, aceita-se 3ª pessoa (*resolveu*) ou concordância com o antecedente (*resolvi*). Com *que*, concorda só com o antecedente (*Fui eu que resolvi*).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_189",
@@ -10999,7 +11577,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "O sujeito de *faltar* é **estudos** (plural) → *\"Não **podem** faltar estudos...\"*.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_190",
@@ -11018,7 +11597,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Mesmo quando o sujeito vem depois do verbo (*vinte questões*), o verbo concorda com ele (**Restam**).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_191",
@@ -11037,7 +11617,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Sujeito composto anteposto ao verbo leva o verbo para o **plural** (*permanecem*).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_192",
@@ -11056,7 +11637,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Como se trata das três formas distintas (*violência física, [violência] psicológica e [violência] moral*), o verbo vai para o plural (*estão previstas*).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_193",
@@ -11075,7 +11657,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Com sujeito no singular (*O principal problema*) e predicativo no plural (*as desigualdades*), o verbo **ser** concorda no plural (**são**).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_194",
@@ -11094,7 +11677,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Sujeito singular (*A Fundação Liberato*) → verbo no singular (**fica**).",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_13_195",
@@ -11113,7 +11697,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "A palavra *\"menas\"* **não existe** em português; use sempre **menos** (invariável).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_196",
@@ -11132,7 +11717,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Sujeito composto (*O Estado e a família*) → verbo no plural (**têm**, com acento circunflexo).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_197",
@@ -11151,7 +11737,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Com *nem um nem outro*, o verbo fica preferencialmente no singular (*apresentou*). Em B, *cada um* exige singular (*recebeu*); em E, *os dois lados* exige plural (*têm*).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_198",
@@ -11170,7 +11757,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Com *a maior parte de + plural*, tanto o singular (*vai*) quanto o plural (*vão*) são aceitos.",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_13_199",
@@ -11189,7 +11777,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Pronomes de tratamento (*Vossa Excelência, Vossa Senhoria, Você*) levam o verbo sempre para a **3ª pessoa**.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_13_200",
@@ -11208,7 +11797,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "*As normas referentes* — concorda no plural com *normas*.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_201",
@@ -11227,7 +11817,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Teste prático: *\"dedica-se **ao** ensino e **ao** estudo\"* (virou *ao*, tem crase!). Nunca use crase antes de verbo (*a formar, a partir*), pronome (*a ela*) ou masculino (*a prazo*).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_202",
@@ -11246,7 +11837,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "*Direitos* é palavra masculina plural — nunca há crase antes de palavra masculina (*a direitos*).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_203",
@@ -11265,7 +11857,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "*A* (singular, preposição) + *obras* (feminino plural, sem artigo *as*) → **sem crase** e **sem s** (*referência **a** obras*).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_204",
@@ -11284,7 +11877,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Quem obedece, obedece **a** algo → *obedecemos a + aquela* = **àquela**. Quem lê, compra, visita ou conhece, faz isso sem preposição *a* (*li aquela, visitei aquela*).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_205",
@@ -11303,7 +11897,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "*Assistir* (ver/presenciar) exige preposição **a**: *assistir **ao** documentário*, *assistir **à** palestra*.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_206",
@@ -11322,7 +11917,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Na norma-padrão, quem prefere, prefere **uma coisa a outra** (nunca *\"do que\"* nem *\"mais... do que\"*).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_207",
@@ -11341,7 +11937,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "*Aspirar* (almejar/desejar) pede preposição **a** (*aspira **a** uma vaga* / *aspira **ao** cargo*).",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_14_208",
@@ -11360,7 +11957,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Regra prática: **com** pronome (*me, se, nos*), **com** preposição (*Lembrei-me **da** regra*, *Esqueci-me **do** prazo*). **Sem** pronome, **sem** preposição (*Esqueci o prazo*, *Lembrei a regra*).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_209",
@@ -11379,7 +11977,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Quem chega, chega **a** algum lugar (não *em*): *cheguei **à** escola*, *fui **ao** portal*.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_210",
@@ -11398,7 +11997,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "*Apto* rege preposição **a** ou *para* (*apto ao exercício*). Em B, nunca use crase depois de outra preposição (*com, para, de, em*).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_211",
@@ -11417,7 +12017,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "*Visar* (objetivar/ter por fim) pede preposição **a** (*visa **à** proteção*).",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_14_212",
@@ -11436,7 +12037,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "*Responder* (dar resposta) pede preposição **a**; antes de pronome indefinido (*todas*), **não há crase** (*a todas*).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_213",
@@ -11455,7 +12057,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "*Garante a + os cidadãos = **aos***; *garante a + as cidadãs = **às***.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_214",
@@ -11474,7 +12077,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "*Lápis* é palavra masculina → *\"a lápis\"* (crase **nunca** antes de masculino!).",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_14_215",
@@ -11493,7 +12097,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Entre palavras repetidas (*dia a dia, cara a cara, passo a passo*), **nunca** ocorre crase.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_216",
@@ -11512,7 +12117,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Antes de pronome possessivo feminino (*minha, sua, nossa*), a crase é **opcional**.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_217",
@@ -11531,7 +12137,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Regra prática: paga/perdoa **a coisa** (sem preposição: *pagou o salário, perdoou a dívida*) e paga/perdoa **ao ser humano** (com preposição *a*: *pagou **ao** professor*).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_218",
@@ -11550,7 +12157,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "*Assiste* (presencia) pede preposição **a** + artigo **as** (*transformações*) = **às**.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_219",
@@ -11569,7 +12177,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "*Obedecer* pede preposição **a** + *as orientações* = **às**.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_220",
@@ -11588,7 +12197,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "*Aplica-se a + o tratamento* = **ao** (*tratamento* é masculino).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_221",
@@ -11607,7 +12217,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Regra: *\"Volto **da** França → vou **à** França!\"* (Porto Alegre, Novo Hamburgo, Brasília e Santa Catarina: volto *de*, então vou *a*, sem crase).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_222",
@@ -11626,7 +12237,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "A elipse (omissão) de *leis* mantém o artigo feminino plural *as* + preposição *a* = **às**.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_223",
@@ -11645,7 +12257,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Depois da preposição **até** (antes de palavra feminina), a crase é **facultativa**.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_14_224",
@@ -11664,7 +12277,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "*Inerente* pede preposição **a** + *a pessoa* = **à**.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_225",
@@ -11683,7 +12297,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "*Visar* no sentido de \"mirar\" ou \"dar visto/assinar\" é direto (sem preposição): *visou **o** passaporte*. No sentido de \"objetivar\" pede *a*.\n\n---\n\n## Pontuação, Conjunções e Pronomes Relativos (Q226–Q250)",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_14_226",
@@ -11702,7 +12317,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "**Nunca** se separa o sujeito (*Os estudantes de Sociologia*) do verbo (*analisaram*) com vírgula.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_14_227",
@@ -11721,7 +12337,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Oração adjetiva explicativa (entre vírgulas) generaliza; restritiva (sem vírgulas) delimita o grupo.",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_14_228",
@@ -11740,7 +12357,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "Quando o **e** liga orações com sujeitos distintos, a vírgula antes dele é recomendada para clareza.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_229",
@@ -11759,7 +12377,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Conjunções explicativas (*pois, porque*) e adversativas (*mas, porém*) levam vírgula antes.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_230",
@@ -11778,7 +12397,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Conjunções conclusivas (*portanto, logo, pois*) deslocadas para o meio da frase ficam sempre entre vírgulas.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_231",
@@ -11797,7 +12417,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "**Onde** só se usa para **lugar físico** (*a sala*). Para lei, período, conceito ou ponto, use *em que* ou *no qual/na qual*.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_232",
@@ -11816,7 +12437,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "*Cujo/cuja* indica posse e **nunca** aceita artigo (*o, a, os, as*) depois dele.",
-    "difficulty": 2
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_14_233",
@@ -11835,7 +12457,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Quem recorre, recorre **a** algo (*a cuja obra* = à obra dele); quem debate, debate algo (*cujas teses*).",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_234",
@@ -11854,7 +12477,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "*Embora* (= *apesar de, ainda que, mesmo que*) é conjunção concessiva.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_235",
@@ -11873,7 +12497,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "*Contudo, todavia, entretanto, porém, mas* têm o mesmo valor adversativo (oposição).",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_236",
@@ -11892,7 +12517,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "*Visto que* equivale a *porque, já que, uma vez que* (causa).",
-    "difficulty": 3
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_14_237",
@@ -11911,7 +12537,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "*Tão... que* (ou *tanto... que*) introduz uma **consequência**.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_238",
@@ -11930,7 +12557,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "*Caso* (= *se, desde que*) introduz uma **condição**.",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_14_239",
@@ -11949,7 +12577,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "*A fim de que* (= *para que*) indica **finalidade**.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_240",
@@ -11968,7 +12597,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "*À medida que* (= *à proporção que*) indica **proporção** e leva crase.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_241",
@@ -11987,7 +12617,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Os dois-pontos anunciam corretamente a enumeração explicativa que vem logo depois.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_242",
@@ -12006,7 +12637,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "Expressões intercaladas (*segundo Weber, conforme a LDB*) ficam isoladas entre vírgulas.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_243",
@@ -12025,7 +12657,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 3,
     "explanation": "*Ou... ou...* é conjunção coordenativa alternativa.",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_244",
@@ -12044,7 +12677,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "Teste rápido: se puder trocar *\"que + resto da frase\"* por **isso**, é conjunção integrante.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_245",
@@ -12063,7 +12697,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "Teste rápido: se puder trocar por *o qual / a qual*, é **pronome relativo**.",
-    "difficulty": 3
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_246",
@@ -12082,7 +12717,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "O ponto e vírgula organiza itens paralelos de uma enumeração que já contém vírgulas internas (como as vírgulas de elipse).",
-    "difficulty": 1
+    "difficulty": 1,
+    "baseRating": 1000
   },
   {
     "id": "PT_14_247",
@@ -12101,7 +12737,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "*Não obstante* é conectivo adversativo/concessivo (= *contudo, apesar disso*).",
-    "difficulty": 2
+    "difficulty": 2,
+    "baseRating": 1200
   },
   {
     "id": "PT_14_248",
@@ -12120,7 +12757,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 0,
     "explanation": "*O qual* (masculino singular) retoma *o Decreto nº 12.603/2025*.",
-    "difficulty": 3
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_14_249",
@@ -12139,7 +12777,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 4,
     "explanation": "*Cujo/cuja/cujos/cujas* concorda sempre com a coisa possuída (*projetos*) e nunca recebe artigo depois.",
-    "difficulty": 1
+    "difficulty": 3,
+    "baseRating": 1400
   },
   {
     "id": "PT_14_250",
@@ -12158,6 +12797,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "answer": 2,
     "explanation": "Adjunto adverbial longo deslocado para o início da frase (*Na sociedade em rede descrita por Manuel Castells,*) é separado por vírgula antes do sujeito.",
-    "difficulty": 2
+    "difficulty": 1,
+    "baseRating": 1000
   }
 ];
