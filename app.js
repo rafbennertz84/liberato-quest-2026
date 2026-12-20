@@ -1692,7 +1692,24 @@
 
     if (deepExplanationBox.hidden) {
       if (linkedLesson) {
-        const firstCard = linkedLesson.cards?.[0];
+        const qTokens = new Set(
+          `${raw.prompt} ${raw.explanation}`
+            .toLowerCase()
+            .normalize("NFD")
+            .replace(/[\u0300-\u036f]/g, "")
+            .replace(/[^a-z0-9\s]/g, " ")
+            .split(/\s+/)
+            .filter((w) => w.length >= 4)
+        );
+        const cards = linkedLesson.cards || [];
+        let firstCard = cards[0];
+        let bestHits = -1;
+        for (const c of cards) {
+          const cText = `${c.heading} ${c.body}`.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+          let hits = 0;
+          for (const w of qTokens) if (cText.includes(w)) hits++;
+          if (hits > bestHits) { bestHits = hits; firstCard = c; }
+        }
         const parts = [
           `<p><strong>📖 ${escapeHtml(linkedLesson.title)}</strong></p>`
         ];
