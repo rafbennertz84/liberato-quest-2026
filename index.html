@@ -78,11 +78,21 @@
         <article class="mode-card">
           <div class="mode-head">
             <span class="mode-icon" aria-hidden="true">📘</span>
-            <span class="mode-badge">100 questões</span>
+            <span class="mode-badge">250 questões</span>
           </div>
           <h3>Foco em Português</h3>
           <p>Superar a maior barreira da prova: interpretação, crase, concordância, vírgula e conjunções sem jargão.</p>
           <button class="btn-secondary" type="button" data-mode="portugues">Treinar Português</button>
+        </article>
+
+        <article class="mode-card">
+          <div class="mode-head">
+            <span class="mode-icon" aria-hidden="true">🧩</span>
+            <span class="mode-badge">150 questões</span>
+          </div>
+          <h3>Português Integrado</h3>
+          <p>Regras de Português aplicadas em frases reais de Sociologia do edital e das 13 leis da prova.</p>
+          <button class="btn-secondary" type="button" data-mode="pt_integrado">Treinar Integrado</button>
         </article>
 
         <article class="mode-card">
@@ -129,7 +139,7 @@
       <section class="mastery-panel" aria-labelledby="mastery-heading">
         <div class="panel-header">
           <h2 id="mastery-heading">Domínio por Módulo (Rumo ao Gabarito)</h2>
-          <span id="mastery-overall-text" class="muted">0 de 490 dominadas</span>
+          <span id="mastery-overall-text" class="muted">0 de 640 dominadas</span>
         </div>
         <div id="mastery-list" class="mastery-list"></div>
       </section>
@@ -151,6 +161,7 @@
       <div class="lesson-meta">
         <span id="q-module-badge" class="tag-pill">Módulo</span>
         <span id="q-diff-badge" class="diff-pill diff-1">Nível 1 • Base</span>
+        <span id="q-followup-badge" class="followup-pill" hidden>🎯 Reforço do mesmo tema</span>
         <span id="q-combo-badge" class="combo-pill" hidden>🔥 Combo x2</span>
       </div>
 
@@ -166,8 +177,12 @@
         <div class="feedback-content">
           <strong id="feedback-title"></strong>
           <p id="feedback-explanation"></p>
+          <div id="deep-explanation-box" class="deep-explanation-box" hidden></div>
         </div>
-        <button id="btn-next-question" class="btn-primary" type="button">Continuar (Enter)</button>
+        <div class="feedback-actions">
+          <button id="btn-deep-explain" class="btn-secondary" type="button" hidden>🔍 Aprofundar explicação</button>
+          <button id="btn-next-question" class="btn-primary" type="button">Continuar (Enter)</button>
+        </div>
       </div>
     </section>
 

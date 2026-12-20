@@ -9,10 +9,116 @@
     "Português B",
     "Português C1",
     "Português C2",
+    "Português Integrado",
     "Legislação",
     "Didática",
     "Sociologia"
   ];
+
+  const SKILL_DEEP_GUIDES = {
+    crase: {
+      title: "Regra prática da Crase (sem decorar listas)",
+      rule: "Troque a palavra feminina por uma masculina equivalente. Se aparecer 'ao', tem crase ('à'). Se aparecer só 'a' ou 'o', não tem.",
+      example: "Dedica-se à formação técnica → Dedica-se ao ensino técnico (tem crase!).",
+      trap: "Nunca use crase antes de verbo (a partir, a fazer), palavra masculina (a prazo), pronome (a ela) ou 'a' no singular antes de plural (a obras)."
+    },
+    virgula_pontuacao: {
+      title: "Regra de ouro da Vírgula",
+      rule: "NUNCA separe o sujeito do verbo com uma única vírgula. Use vírgula para listas, explicações intercaladas, termos deslocados para o início e antes de 'mas/porém/pois'.",
+      example: "Em 2027, farei a prova (tempo deslocado = vírgula). Os alunos, portanto, estudaram (conjunção no meio = entre vírgulas).",
+      trap: "A Legalle adora colocar uma vírgula logo depois do sujeito longo para confundir."
+    },
+    concordancia: {
+      title: "Concordância Verbal e Nominal",
+      rule: "Ache o sujeito real (pergunte 'quem?' antes do verbo) e ignore o que está entre vírgulas. Lembre-se: 'haver' (existir) e 'fazer' (tempo) ficam sempre no singular.",
+      example: "Há muitas vagas (singular). Existem muitas vagas (plural). Faz dois anos (singular).",
+      trap: "Trocar 'Há' por 'Hão' ou 'Faz' por 'Fazem' é a pegadinha clássica."
+    },
+    regencia: {
+      title: "Regência Verbal e Nominal",
+      rule: "Verifique qual preposição o verbo pede: assistir (ver) pede 'a'; obedecer pede 'a'; preferir pede 'a' (nunca 'do que'); esquecer-se pede 'de'.",
+      example: "Assisti ao documentário. Prefiro estudar por questões a ler resumos soltos.",
+      trap: "Cuidado com 'esqueci do livro' (errado na norma culta): sem pronome, é 'esqueci o livro'; com pronome, 'esqueci-me do livro'."
+    },
+    vozes_verbais: {
+      title: "Vozes Verbais (Ativa ↔ Passiva)",
+      rule: "Na conversão, o tempo do verbo NUNCA muda. Na passiva sintética (verbo + se), o verbo concorda com o sujeito que recebe a ação.",
+      example: "Aprovou a lei (passado) → A lei foi aprovada (passado). Analisam-se os fatos sociais (plural).",
+      trap: "Se houver preposição depois do 'se' (Trata-se de...), o verbo fica sempre no singular."
+    },
+    conjuncoes: {
+      title: "Valor das Conjunções (Conectivos)",
+      rule: "Não decore nomes difíceis; foque no sentido: oposição (mas, porém, contudo, embora), conclusão (portanto, logo), causa (porque, visto que), proporção (à medida que).",
+      example: "Embora fosse difícil (obstáculo), conseguiu (concessão). Estudou muito, portanto passou (conclusão).",
+      trap: "Confundir 'portanto' (conclusão) com 'contudo' (oposição)."
+    },
+    pronomes_relativos: {
+      title: "Pronomes Relativos (Que, Onde, Cujo)",
+      rule: "'Onde' só serve para lugar físico. 'Cujo/cuja' indica posse e NUNCA leva artigo (o, a) depois dele.",
+      example: "A escola onde estudo (lugar). O autor cuja obra li (sem 'a' depois de cuja).",
+      trap: "Usar 'onde' para tempo/situação ('época onde...') ou escrever 'cujo o livro'."
+    },
+    pronomes_classes: {
+      title: "Pronomes e Classes Gramaticais",
+      rule: "Antes de verbo no infinitivo, use 'eu' (para eu ler), nunca 'mim'. Advérbios (muito, pouco, meio, bastante modificando verbo/adjetivo) não vão para o plural.",
+      example: "O texto ficou para eu resumir. A proposta ficou meio confusa (nunca 'meia').",
+      trap: "Colocar pronome oblíquo no início da frase ('Me entregue...') — na norma culta é proibido."
+    },
+    ortografia_acentuacao: {
+      title: "Ortografia, Acentuação e Fonemas",
+      rule: "Toda proparoxítona tem acento (sociólogo, público). Ditongos abertos em paroxítonas (ideia, assembleia) e 'voo/leem' perderam o acento. Hífen: letras iguais separam (micro-ondas), diferentes juntam (infraestrutura), vogal+R/S dobra (antirracista).",
+      example: "Homem: 5 letras e 3 fonemas (H não tem som; EM é dígrafo nasal).",
+      trap: "Esquecer que H inicial não conta como fonema e X em 'táxi' vale por 2 sons (ks)."
+    },
+    lexico_paronimos: {
+      title: "Léxico, Parônimos e Homônimos",
+      rule: "Teste a palavra dentro da frase. Ratificar = confirmar; Retificar = corrigir. Iminente = imediato; Eminente = ilustre. Censo = pesquisa; Senso = juízo.",
+      example: "A banca retificou (corrigiu) o gabarito e ratificou (confirmou) a data da prova.",
+      trap: "Trocar 'discriminar' (tratar com preconceito) por 'descriminar' (inocentar de crime)."
+    },
+    interpretacao_coesao: {
+      title: "Interpretação, Coesão e Implícitos",
+      rule: "Sempre que um pronome ('ele, isso') ou conectivo aparecer, volte uma frase antes e pergunte: 'Isso retoma ou liga o quê?'. Pressuposto está marcado por uma palavra (ex.: 'parou' = fazia antes).",
+      example: "Superar a histórica dualidade pressupõe que ela existiu antes.",
+      trap: "Marcar alternativa que extrapola o texto ou inverte causa e consequência."
+    },
+    leg_liberato: {
+      title: "Legislação da Fundação Liberato",
+      rule: "Lei RS 14.498/2014: regime CLT, promoções em novembro (30%: 15% antiguidade + 15% merecimento, interstício 730 dias), capacitação Analista (10% Esp., 17% Mest., 27% Dout.). Estatuto (Dec. 52.101/2014): Diretor Executivo 3 anos (1 recondução), CTD perde mandato com 3 faltas injustificadas.",
+      example: "Professor = Analista Educacional (Padrão IV), jornada padrão 40h.",
+      trap: "A Legalle costuma trocar prazos (730 dias vs 365) ou percentuais de capacitação."
+    },
+    leg_clt: {
+      title: "CLT + Reforma Trabalhista (Lei 13.467/2017)",
+      rule: "Jornada 8h/44h; interjornada 11h; intrajornada (>6h: 1h–2h); férias 30 dias (até 5 faltas), fracionamento em até 3 períodos (1 ≥ 14 dias, demais ≥ 5 dias), proibido iniciar 2 dias antes de feriado/DSR.",
+      example: "Banco de horas individual = até 6 meses; coletivo = até 1 ano.",
+      trap: "Inverter os mínimos do fracionamento de férias (14 e 5 dias)."
+    },
+    leg_educacao: {
+      title: "LDB, PNEPT (Dec. 12.603/2025), BNCC e ECA",
+      rule: "LDB: 800h e 200 dias letivos; frequência mínima 75%; EJA (15 fund. / 18 médio). Dec. 12.603/2025 cria PNEPT e SINAEPT. ECA: criança até 12 incompletos, adolescente 12–18; trabalho proibido <16 (salvo aprendiz ≥14).",
+      example: "Art. 56 do ECA: comunicar ao Conselho Tutelar maus-tratos, faltas reiteradas/evasão e repetência elevada.",
+      trap: "Confundir idade do ECA (12 incompletos) ou duração do PNE (decenal = 10 anos)."
+    },
+    leg_direitos_cf: {
+      title: "CF/88, Igualdade Racial, Maria da Penha, LBI e LGPD",
+      rule: "CF/88: LIMPE, concurso 2 anos (+2), União ≥18% / Estados-Municípios ≥25%. Maria da Penha: 5 violências (física, psicológica, sexual, patrimonial, moral), proibido cesta básica. LBI: avaliação biopsicossocial, vedada taxa extra. LGPD: dados sensíveis (raça, saúde, opinião).",
+      example: "Lei RS 13.694/2011: autodeclaração, capoeira nas escolas, Hip-Hop, quesito raça nos registros.",
+      trap: "Dizer que Maria da Penha exige coabitação (falso: independe de coabitação)."
+    },
+    didatica_pedagogia: {
+      title: "Didática, Currículo e Teorias da Aprendizagem",
+      rule: "Avaliação: diagnóstica (início), formativa/mediadora (durante), somativa (final). Vygotsky: ZDP e linguagem. Piaget: assimilação, acomodação, operatório formal. Freire: educação problematizadora vs bancária.",
+      example: "Currículo integrado articula formação geral e técnica tendo o trabalho como princípio educativo.",
+      trap: "Confundir multidisciplinaridade (sem diálogo) com interdisciplinaridade (troca mútua)."
+    },
+    sociologia_eixos: {
+      title: "Sociologia Clássica, Contemporânea e Brasil",
+      rule: "Durkheim: fato social (coercitivo, exterior, geral) e anomia. Weber: ação social com sentido e dominação legítima. Marx: luta de classes e mais-valia. Bourdieu: capital cultural e habitus. Trabalho: Taylorismo (tempos), Fordismo (esteira), Toyotismo (just in time).",
+      example: "OCEM de Sociologia: estranhamento e desnaturalização.",
+      trap: "Confundir 'homem cordial' (Sérgio Buarque: afeto/patrimonialismo) com 'pacifismo'."
+    }
+  };
 
   const ALL_QUESTIONS = Array.isArray(window.LIBERATO_QUESTIONS)
     ? window.LIBERATO_QUESTIONS
@@ -96,6 +202,7 @@
   const lessonTimer = document.getElementById("lesson-timer");
   const qModuleBadge = document.getElementById("q-module-badge");
   const qDiffBadge = document.getElementById("q-diff-badge");
+  const qFollowupBadge = document.getElementById("q-followup-badge");
   const qComboBadge = document.getElementById("q-combo-badge");
   const qTopic = document.getElementById("q-topic");
   const qPassage = document.getElementById("q-passage");
@@ -104,6 +211,8 @@
   const feedbackBanner = document.getElementById("feedback-banner");
   const feedbackTitle = document.getElementById("feedback-title");
   const feedbackExplanation = document.getElementById("feedback-explanation");
+  const deepExplanationBox = document.getElementById("deep-explanation-box");
+  const btnDeepExplain = document.getElementById("btn-deep-explain");
   const btnNextQuestion = document.getElementById("btn-next-question");
 
   const summaryEmoji = document.getElementById("summary-emoji");
@@ -189,14 +298,37 @@
     );
   }
 
-  function pickAdaptiveQuestion(pool, usedIds) {
-    const available = pool.filter((q) => !usedIds.has(q.id));
-    if (!available.length) return null;
+  function pickAdaptiveQuestion(pool, usedIds, recentIds, followUpTarget) {
+    // 1) If there is a thematic follow-up after a mistake, pick a DIFFERENT question with same skillTag (or same module)
+    if (followUpTarget) {
+      let candidates = pool.filter(
+        (q) =>
+          q.id !== followUpTarget.excludeId &&
+          !recentIds.includes(q.id) &&
+          q.skillTag === followUpTarget.skillTag
+      );
+      if (!candidates.length) {
+        candidates = pool.filter(
+          (q) =>
+            q.id !== followUpTarget.excludeId &&
+            !recentIds.includes(q.id) &&
+            q.module === followUpTarget.module
+        );
+      }
+      if (candidates.length) {
+        candidates.sort((a, b) => a.difficulty - b.difficulty);
+        return { q: candidates[0], isFollowUp: true };
+      }
+    }
 
-    // Score each candidate based on:
-    // 1) match with current moduleSkill
-    // 2) needsReview priority
-    // 3) unseen priority
+    let available = pool.filter((q) => !usedIds.has(q.id) && !recentIds.includes(q.id));
+    if (!available.length) {
+      available = pool.filter((q) => !recentIds.includes(q.id));
+    }
+    if (!available.length) {
+      available = pool;
+    }
+
     const scored = available.map((q) => {
       const st = state.qStats[q.id];
       const skill = state.moduleSkill[q.module] || 1.4;
@@ -209,7 +341,7 @@
     });
 
     scored.sort((a, b) => b.score - a.score);
-    return scored[0].q;
+    return { q: scored[0].q, isFollowUp: false };
   }
 
   function buildSessionQueue(mode) {
@@ -229,6 +361,7 @@
   function startLesson(mode) {
     let pool = ALL_QUESTIONS;
     if (mode === "portugues") pool = ALL_QUESTIONS.filter((q) => q.subject === "portugues");
+    if (mode === "pt_integrado") pool = ALL_QUESTIONS.filter((q) => q.module === "Português Integrado");
     if (mode === "legislacao") pool = ALL_QUESTIONS.filter((q) => q.subject === "legislacao");
     if (mode === "especificas") pool = ALL_QUESTIONS.filter((q) => q.subject === "especificas");
 
@@ -240,6 +373,8 @@
       pool,
       queue: buildSessionQueue(mode),
       usedIds: new Set(),
+      recentIds: [],
+      followUpTarget: null,
       totalTarget: targetCount,
       answeredCount: 0,
       correctCount: 0,
@@ -249,7 +384,8 @@
       mistakes: [],
       startedAt: Date.now(),
       currentRendered: null,
-      awaitingNext: false
+      awaitingNext: false,
+      lastWasWrong: false
     };
 
     if (timerInterval) clearInterval(timerInterval);
@@ -291,14 +427,19 @@
     }
 
     let q = null;
-    if (session.queue.length > 0) {
+    let isFollowUp = false;
+    if (session.queue.length > 0 && !session.followUpTarget) {
       q = session.queue.shift();
     } else {
-      q = pickAdaptiveQuestion(session.pool, session.usedIds);
-      if (!q) {
-        session.usedIds.clear();
-        q = pickAdaptiveQuestion(session.pool, session.usedIds);
-      }
+      const picked = pickAdaptiveQuestion(
+        session.pool,
+        session.usedIds,
+        session.recentIds,
+        session.followUpTarget
+      );
+      q = picked?.q || null;
+      isFollowUp = Boolean(picked?.isFollowUp);
+      session.followUpTarget = null;
     }
 
     if (!q) {
@@ -307,7 +448,10 @@
     }
 
     session.usedIds.add(q.id);
+    session.recentIds.push(q.id);
+    if (session.recentIds.length > 5) session.recentIds.shift();
     session.awaitingNext = false;
+    session.lastWasWrong = false;
 
     // Dynamic option shuffling to prevent letter memorization
     const indices = shuffleArray([0, 1, 2, 3, 4]);
@@ -343,6 +487,7 @@
     } else {
       qComboBadge.hidden = true;
     }
+    qFollowupBadge.hidden = !isFollowUp;
 
     qTopic.textContent = q.topic;
     if (q.passage) {
@@ -367,6 +512,10 @@
 
     feedbackBanner.hidden = true;
     feedbackBanner.className = "feedback-banner";
+    deepExplanationBox.hidden = true;
+    deepExplanationBox.innerHTML = "";
+    btnDeepExplain.hidden = true;
+    btnNextQuestion.textContent = "Continuar (Enter)";
   }
 
   function escapeHtml(str) {
@@ -423,12 +572,15 @@
 
       feedbackBanner.className = "feedback-banner ok";
       feedbackTitle.textContent = `Correto! +${gained} XP`;
+      btnDeepExplain.hidden = true;
+      btnNextQuestion.textContent = "Continuar (Enter)";
     } else {
       qst.wrong += 1;
       qst.streak = 0;
       qst.needsReview = true;
 
       session.combo = 0;
+      session.lastWasWrong = true;
       if (session.hearts !== Infinity) session.hearts -= 1;
 
       skill = Math.max(1.0, skill - 0.45);
@@ -439,13 +591,18 @@
         explanation
       });
 
-      // Requeue at the end if still has hearts and not simulado
-      if (session.mode !== "simulado" && session.hearts > 0 && session.answeredCount < session.totalTarget) {
-        session.queue.push(raw);
-      }
+      // Schedule thematic follow-up with ANOTHER question of the same skillTag (never repeat same question immediately)
+      session.followUpTarget = {
+        module: raw.module,
+        skillTag: raw.skillTag || raw.module,
+        excludeId: raw.id
+      };
 
       feedbackBanner.className = "feedback-banner err";
       feedbackTitle.textContent = `Ops! A resposta certa é ${LETTERS[answer]}`;
+      btnDeepExplain.hidden = false;
+      btnDeepExplain.textContent = "🔍 Aprofundar explicação";
+      btnNextQuestion.textContent = "Seguir para próxima questão (mesmo tema) →";
     }
 
     state.moduleSkill[mod] = Number(skill.toFixed(2));
@@ -512,6 +669,31 @@
     showView("home");
   });
 
+  btnDeepExplain.addEventListener("click", () => {
+    if (!session?.currentRendered) return;
+    const raw = session.currentRendered.raw;
+    const guide = SKILL_DEEP_GUIDES[raw.skillTag] || {
+      title: `Aprofundamento — ${raw.module}`,
+      rule: "Releia o enunciado identificando a palavra-chave central e compare com a alternativa correta.",
+      example: session.currentRendered.explanation,
+      trap: "A banca Legalle costuma inverter termos ou trocar exceções."
+    };
+
+    if (deepExplanationBox.hidden) {
+      deepExplanationBox.innerHTML = `
+        <p><strong>📘 ${escapeHtml(guide.title)}</strong></p>
+        <p><strong>Regra prática:</strong> ${escapeHtml(guide.rule)}</p>
+        <p><strong>Exemplo:</strong> ${escapeHtml(guide.example)}</p>
+        <p><strong>Pegadinha da banca:</strong> ${escapeHtml(guide.trap)}</p>
+      `;
+      deepExplanationBox.hidden = false;
+      btnDeepExplain.textContent = "🔼 Ocultar aprofundamento";
+    } else {
+      deepExplanationBox.hidden = true;
+      btnDeepExplain.textContent = "🔍 Aprofundar explicação";
+    }
+  });
+
   btnNextQuestion.addEventListener("click", nextQuestion);
 
   document.getElementById("btn-summary-home").addEventListener("click", () => {
@@ -530,7 +712,7 @@
     if (settingsDialog.open) return;
 
     if (session.awaitingNext) {
-      if (e.key === "Enter" || e.key === " ") {
+      if (!session.lastWasWrong && (e.key === "Enter" || e.key === " ")) {
         e.preventDefault();
         nextQuestion();
       }

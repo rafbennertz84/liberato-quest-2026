@@ -403,11 +403,17 @@ body {
 }
 
 .diff-pill,
-.combo-pill {
+.combo-pill,
+.followup-pill {
   font-size: 0.78rem;
   font-weight: 700;
   padding: 0.25rem 0.65rem;
   border-radius: 999px;
+}
+
+.followup-pill {
+  background: var(--blue-soft);
+  color: var(--blue);
 }
 
 .diff-1 {
@@ -566,6 +572,31 @@ body {
 .feedback-content p {
   margin: 0;
   font-size: 0.94rem;
+}
+
+.feedback-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.deep-explanation-box {
+  margin-top: 0.75rem;
+  padding: 0.85rem 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.deep-explanation-box p {
+  margin: 0 0 0.45rem;
+}
+
+.deep-explanation-box p:last-child {
+  margin-bottom: 0;
 }
 
 /* SUMMARY */
