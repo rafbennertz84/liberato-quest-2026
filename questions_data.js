@@ -1,4 +1,4 @@
-// Gerado e auditado automaticamente (v12)
+// Gerado e auditado automaticamente (v13)
 window.LIBERATO_QUESTIONS = [
   {
     "id": "ESP_01_01",
@@ -15855,7 +15855,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Entre vírgulas (I), a oração adjetiva é **explicativa**, generalizando a característica a todo o conjunto (*todos cumpriram 730 dias*). Sem vírgulas (II), torna-se **restritiva**, delimitando o grupo (*somente aqueles que cumpriram 730 dias*).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "leg_01_lei14498"
+    "lessonId": "pt_08_regencia_crase"
   },
   {
     "id": "PT_16_308",
@@ -36916,7 +36916,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na terminologia behaviorista de Skinner, \"reforço\" sempre fortalece (aumenta a probabilidade de) um comportamento; \"negativo\" significa subtração/retirada de um estímulo aversivo. Assim, retirar ou evitar uma tarefa aversiva contingentemente à entrega pontual é reforço negativo, não devendo ser confundido com punição.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "leg_23_ldb_p2"
+    "lessonId": "esp_02_curriculo_planejamento"
   },
   {
     "id": "ESP_36_719",

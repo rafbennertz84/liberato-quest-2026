@@ -653,6 +653,20 @@
     readerExtraPanel.hidden = false;
   }
 
+  function resolveLessonForQuestion(q) {
+    if (!q) return null;
+    if (q.lessonId) {
+      const exact = ALL_LESSONS.find((l) => l.id === q.lessonId);
+      if (exact) return exact;
+    }
+    const bySkill = ALL_LESSONS.find((l) => l.filter?.skillTags?.includes(q.skillTag));
+    if (bySkill) return bySkill;
+    const byMod = ALL_LESSONS.find((l) => l.filter?.modules?.includes(q.module));
+    if (byMod) return byMod;
+    const areaMap = { portugues: "Português", legislacao: "Legislação", especificas: "Específicas" };
+    return ALL_LESSONS.find((l) => l.area === areaMap[q.subject]) || ALL_LESSONS[0] || null;
+  }
+
   function startLessonQuiz(lesson, count = 10) {
     const pool = getLessonQuestions(lesson);
     startLesson("academy_quiz", pool, lesson, count);
@@ -1109,6 +1123,7 @@
     deepExplanationBox.hidden = true;
     deepExplanationBox.innerHTML = "";
     btnDeepExplain.hidden = true;
+    if (btnOpenRelatedLesson) btnOpenRelatedLesson.hidden = true;
     btnNextQuestion.textContent = "Continuar (Enter)";
     saveActiveSession();
   }
@@ -1271,10 +1286,10 @@
     renderHearts();
     feedbackExplanation.innerHTML = formatInlineMarkdown(explanation);
     if (btnOpenRelatedLesson) {
-      btnOpenRelatedLesson.hidden = !raw.lessonId;
+      const relatedLesson = resolveLessonForQuestion(raw);
+      btnOpenRelatedLesson.hidden = !relatedLesson;
       btnOpenRelatedLesson.onclick = () => {
-        const l = ALL_LESSONS.find((x) => x.id === raw.lessonId);
-        if (l) openReader(l, false, "lesson");
+        if (relatedLesson) openReader(relatedLesson, false, "lesson");
       };
     }
     feedbackBanner.hidden = false;
@@ -1461,7 +1476,7 @@
   btnDeepExplain.addEventListener("click", () => {
     if (!session?.currentRendered) return;
     const raw = session.currentRendered.raw;
-    const linkedLesson = raw.lessonId ? ALL_LESSONS.find((l) => l.id === raw.lessonId) : null;
+    const linkedLesson = resolveLessonForQuestion(raw);
     const extras = linkedLesson ? LESSON_EXTRAS[linkedLesson.id] : null;
 
     if (deepExplanationBox.hidden) {
@@ -1606,6 +1621,18 @@
       location.hostname === "localhost" ||
       location.hostname === "127.0.0.1")
   ) {
-    navigator.serviceWorker.register("./sw.js").catch(() => {});
+    let swReloaded = false;
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (!swReloaded) {
+        swReloaded = true;
+        window.location.reload();
+      }
+    });
+    navigator.serviceWorker
+      .register("./sw.js")
+      .then((reg) => {
+        if (reg && typeof reg.update === "function") reg.update().catch(() => {});
+      })
+      .catch(() => {});
   }
 })();
