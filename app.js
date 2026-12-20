@@ -6,6 +6,7 @@
   const THEME_KEY = "liberato_color_scheme";
   const LETTERS = ["A", "B", "C", "D", "E"];
   const MODULES = [
+    "Base de Gramática",
     "Português A",
     "Português B",
     "Português C1",
@@ -322,6 +323,8 @@
         answeredCount: session.answeredCount,
         correctCount: session.correctCount,
         subjectCorrect: session.subjectCorrect,
+      subjectServed: session.subjectServed,
+      reviewOriginMap: session.reviewOriginMap,
         combo: session.combo,
         xpEarned: session.xpEarned,
         hearts: session.hearts === Infinity ? null : session.hearts,
@@ -387,10 +390,12 @@
 
     let pool = ALL_QUESTIONS;
     if (sourceLesson) pool = getLessonQuestions(sourceLesson);
-    else if (saved.mode === "portugues") pool = ALL_QUESTIONS.filter((q) => q.subject === "portugues");
+    else if (saved.mode === "gramatica_base") pool = ALL_QUESTIONS.filter((q) => q.isFormativeBase);
+    else if (saved.mode === "portugues") pool = ALL_QUESTIONS.filter((q) => q.subject === "portugues" && !q.isFormativeBase);
     else if (saved.mode === "pt_integrado") pool = ALL_QUESTIONS.filter((q) => q.module === "Português Integrado");
     else if (saved.mode === "legislacao") pool = ALL_QUESTIONS.filter((q) => q.subject === "legislacao");
     else if (saved.mode === "especificas") pool = ALL_QUESTIONS.filter((q) => q.subject === "especificas");
+    else pool = ALL_QUESTIONS.filter((q) => !q.isFormativeBase);
 
     const queue = (saved.queueIds || []).map((id) => byId.get(id)).filter(Boolean);
     const currentQ = saved.currentQuestionId ? byId.get(saved.currentQuestionId) : null;
@@ -410,6 +415,8 @@
       answeredCount: saved.answeredCount || 0,
       correctCount: saved.correctCount || 0,
       subjectCorrect: saved.subjectCorrect || { portugues: 0, legislacao: 0, especificas: 0 },
+      subjectServed: saved.subjectServed || { portugues: 0, legislacao: 0, especificas: 0 },
+      reviewOriginMap: saved.reviewOriginMap || {},
       combo: saved.combo || 0,
       xpEarned: saved.xpEarned || 0,
       hearts: saved.hearts === null ? Infinity : saved.hearts,
@@ -716,6 +723,7 @@
     btnStartReview.disabled = reviewPending === 0;
 
     const SKILL_LABELS = {
+      gramatica_base: "Português • 🧱 Base de Gramática (Nível 0)",
       interpretacao_coesao: "Português • Interpretação e Coesão",
       conjuncoes: "Português • Conjunções",
       pronomes_relativos: "Português • Que, Onde e Cujo",
@@ -853,6 +861,30 @@
       available = pool;
     }
 
+    // Proportional exam-weight distribution (11.1% PT, 11.1% LEG, 77.8% ESP) for generic/adaptive modes
+    const weightedModes = ["adaptive", "flow_rush", "sudden_death", "sprint_15"];
+    if (sessionRef && weightedModes.includes(sessionRef.mode)) {
+      const weights = { portugues: 10 / 90, legislacao: 10 / 90, especificas: 70 / 90 };
+      const served = sessionRef.subjectServed || { portugues: 0, legislacao: 0, especificas: 0 };
+      const totalServed = Math.max(1, served.portugues + served.legislacao + served.especificas + 1);
+      const sortedSubjs = Object.keys(weights).sort((a, b) => {
+        const defA = weights[a] - (served[a] || 0) / totalServed;
+        const defB = weights[b] - (served[b] || 0) / totalServed;
+        return defB - defA;
+      });
+      for (const sKey of sortedSubjs) {
+        const subAvail = available.filter((q) => q.subject === sKey);
+        if (subAvail.length) {
+          available = subAvail;
+          break;
+        }
+      }
+    }
+
+    const reviewSkills = new Set(
+      ALL_QUESTIONS.filter((x) => state.qStats[x.id]?.needsReview).map((x) => x.skillTag)
+    );
+
     // Flow Curve by lesson position (Q1-Q2: warm-up/flow; Q3-Q7: exam standard; Q8-Q10: challenge)
     const pos = sessionRef ? sessionRef.answeredCount : 0;
     const partialAcc = sessionRef && sessionRef.answeredCount > 0
@@ -874,7 +906,8 @@
       const ratingGap = Math.abs(qRating - targetRating);
       let score = 12 - ratingGap / 85;
       if (!st || st.seen === 0) score += 3.5;
-      if (st?.needsReview) score += 4.5;
+      // Prioritize OTHER questions sharing a skillTag with a pending error (never repeat same question)
+      if (!st?.needsReview && reviewSkills.has(q.skillTag)) score += 3.0;
       score += Math.random() * 1.8;
       return { q, score };
     });
@@ -920,19 +953,42 @@
     medalsCount.textContent = `${unlockedCount} de ${MEDAL_DEFS.length} desbloqueadas`;
   }
 
+  function buildReviewSubstitutionQueue(limit) {
+    const pending = shuffleArray(ALL_QUESTIONS.filter((q) => state.qStats[q.id]?.needsReview)).slice(0, limit);
+    const used = new Set(pending.map((q) => q.id));
+    const queue = [];
+    const originMap = {};
+
+    for (const wrongQ of pending) {
+      const candidates = ALL_QUESTIONS.filter(
+        (c) => c.id !== wrongQ.id && !used.has(c.id) && !c.isFormativeBase && c.skillTag === wrongQ.skillTag
+      );
+      candidates.sort((a, b) => {
+        const sameLessonA = a.lessonId === wrongQ.lessonId ? 0 : 1;
+        const sameLessonB = b.lessonId === wrongQ.lessonId ? 0 : 1;
+        if (sameLessonA !== sameLessonB) return sameLessonA - sameLessonB;
+        return (state.qStats[a.id]?.seen || 0) - (state.qStats[b.id]?.seen || 0);
+      });
+      const pick = candidates[0] || wrongQ;
+      used.add(pick.id);
+      originMap[pick.id] = wrongQ.id;
+      queue.push(pick);
+    }
+    return { queue, originMap };
+  }
+
   function buildSessionQueue(mode) {
     if (mode === "review" || mode === "caca_erros") {
-      const pending = ALL_QUESTIONS.filter((q) => state.qStats[q.id]?.needsReview);
-      return shuffleArray(pending).slice(0, mode === "caca_erros" ? 10 : 15);
+      return buildReviewSubstitutionQueue(mode === "caca_erros" ? 10 : 15).queue;
     }
     if (mode === "simulado") {
-      const pt = shuffleArray(ALL_QUESTIONS.filter((q) => q.subject === "portugues")).slice(0, 5);
-      const leg = shuffleArray(ALL_QUESTIONS.filter((q) => q.subject === "legislacao")).slice(0, 5);
-      const esp = shuffleArray(ALL_QUESTIONS.filter((q) => q.subject === "especificas")).slice(0, 20);
+      const pt = shuffleArray(ALL_QUESTIONS.filter((q) => q.subject === "portugues" && !q.isFormativeBase)).slice(0, 3);
+      const leg = shuffleArray(ALL_QUESTIONS.filter((q) => q.subject === "legislacao")).slice(0, 3);
+      const esp = shuffleArray(ALL_QUESTIONS.filter((q) => q.subject === "especificas")).slice(0, 24);
       return [...pt, ...leg, ...esp];
     }
     if (mode === "simulado_oficial") {
-      const pt = shuffleArray(ALL_QUESTIONS.filter((q) => q.subject === "portugues")).slice(0, 10);
+      const pt = shuffleArray(ALL_QUESTIONS.filter((q) => q.subject === "portugues" && !q.isFormativeBase)).slice(0, 10);
       const leg = shuffleArray(ALL_QUESTIONS.filter((q) => q.subject === "legislacao")).slice(0, 10);
       const esp = shuffleArray(ALL_QUESTIONS.filter((q) => q.subject === "especificas")).slice(0, 40);
       return [...pt, ...leg, ...esp];
@@ -944,9 +1000,10 @@
   }
 
   function startLesson(mode, customPool = null, sourceLesson = null, customCount = null) {
-    let pool = customPool || ALL_QUESTIONS;
+    let pool = customPool || ALL_QUESTIONS.filter((q) => !q.isFormativeBase);
     if (!customPool) {
-      if (mode === "portugues") pool = ALL_QUESTIONS.filter((q) => q.subject === "portugues");
+      if (mode === "gramatica_base") pool = ALL_QUESTIONS.filter((q) => q.isFormativeBase);
+      if (mode === "portugues") pool = ALL_QUESTIONS.filter((q) => q.subject === "portugues" && !q.isFormativeBase);
       if (mode === "pt_integrado") pool = ALL_QUESTIONS.filter((q) => q.module === "Português Integrado");
       if (mode === "legislacao") pool = ALL_QUESTIONS.filter((q) => q.subject === "legislacao");
       if (mode === "especificas") pool = ALL_QUESTIONS.filter((q) => q.subject === "especificas");
@@ -965,11 +1022,16 @@
     );
     if (targetCount === 0) return;
 
+    const reviewData = (mode === "review" || mode === "caca_erros")
+      ? buildReviewSubstitutionQueue(mode === "caca_erros" ? 10 : 15)
+      : null;
+
     session = {
       mode,
       sourceLesson,
       pool,
-      queue: buildSessionQueue(mode),
+      queue: reviewData ? reviewData.queue : buildSessionQueue(mode),
+      reviewOriginMap: reviewData ? reviewData.originMap : {},
       usedIds: new Set(),
       recentIds: [],
       followUpTarget: null,
@@ -977,6 +1039,7 @@
       answeredCount: 0,
       correctCount: 0,
       subjectCorrect: { portugues: 0, legislacao: 0, especificas: 0 },
+      subjectServed: { portugues: 0, legislacao: 0, especificas: 0 },
       combo: 0,
       xpEarned: 0,
       hearts: mode === "sudden_death" ? 1 : (mode === "simulado" || mode === "simulado_oficial" || mode === "flow_rush" || mode === "sprint_15" || mode === "maratona_leis") ? Infinity : 5,
@@ -1174,51 +1237,94 @@
   }
 
   const GRAMMAR_PLAIN_GLOSSARY = [
-    ["locução conjuntiva", "expressão de 2+ palavras que liga duas ideias (ex.: 'à medida que', 'mesmo que')"],
-    ["proporcional", "indica duas coisas acontecendo ao mesmo tempo e na mesma medida ('quanto mais..., mais...')"],
-    ["causal", "indica o motivo ou a razão ('porque', 'já que')"],
-    ["concessiva", "indica uma ideia contrária que não impede a outra ('embora', 'mesmo que')"],
-    ["adversativa", "indica oposição direta ('mas', 'porém')"],
-    ["consecutiva", "indica consequência/resultado ('tão... que')"],
-    ["condicional", "indica condição ('se', 'caso')"],
-    ["acento grave", "é o sinal da crase (`) apontado para a esquerda"],
-    ["próclise", "pronome antes do verbo ('não me diga')"],
-    ["ênclise", "pronome depois do verbo ('diga-me')"],
-    ["mesóclise", "pronome no meio do verbo no futuro ('dir-te-ei')"],
-    ["adjunto adverbial", "parte da frase que indica tempo, lugar ou modo ('Ontem', 'Na escola')"],
-    ["objeto direto", "complemento do verbo sem preposição ('ler o livro')"],
-    ["objeto indireto", "complemento do verbo com preposição ('gostar de música')"],
-    ["transitivo direto", "verbo que pede complemento sem preposição"],
-    ["transitivo indireto", "verbo que pede complemento com preposição ('a', 'de', 'em')"],
-    ["anafórico", "palavra que aponta para algo já dito antes no texto"],
-    ["catafórico", "palavra que anuncia algo que ainda vai ser dito"],
-    ["metonímia", "trocar o nome pela marca, autor pela obra etc. ('ler Machado')"],
-    ["zeugma", "pular uma palavra que já foi dita antes para não repetir"],
-    ["proparoxítona", "palavra cuja sílaba mais forte é a antepenúltima (sempre tem acento: 'médico')"],
-    ["paroxítona", "palavra cuja sílaba mais forte é a penúltima ('mesa')"],
-    ["oxítona", "palavra cuja sílaba mais forte é a última ('café')"],
-    ["hiato", "duas vogais juntas que ficam em sílabas separadas ('sa-ú-de')"],
-    ["ditongo", "duas vogais juntas na mesma sílaba ('pai')"],
-    ["dígrafo", "duas letras que fazem um único som ('ch', 'lh', 'nh', 'rr', 'ss')"],
-    ["regência", "qual preposição ('a', 'de', 'em') o verbo ou nome exige"],
-    ["concordância", "fazer o verbo ou adjetivo combinar em singular/plural com o dono da ação"],
-    ["sujeito", "quem pratica ou sofre a ação da frase"],
-    ["predicativo", "qualidade ou estado ligado ao sujeito ou objeto"],
-    ["aposto", "explicação extra sobre um termo, geralmente entre vírgulas"],
-    ["vocativo", "chamamento ('João, venha cá!')"],
-    ["voz passiva", "quando o sujeito recebe a ação ('A prova foi aplicada')"],
-    ["particípio", "forma do verbo terminada em -ado/-ido ('feito', 'aplicado')"],
-    ["subjuntivo", "modo do verbo que indica dúvida, desejo ou hipótese ('se ele fizer')"]
+    ["futuro do pretérito do indicativo", "verbo do 'ia' (hipótese ou condição)", "Eu faria, eu estudaria"],
+    ["futuro do pretérito", "verbo do 'ia' (hipótese ou condição)", "Eu diria, seria bom"],
+    ["futuro do presente", "algo que vai acontecer com certeza depois", "Eu farei, nós iremos"],
+    ["pretérito mais-que-perfeito", "passado de outro passado (o que aconteceu antes)", "Ele já tinha saído / saíra"],
+    ["pretérito imperfeito", "passado contínuo ou hábito antigo", "Eu estudava todo dia"],
+    ["pretérito perfeito", "ação que já começou e terminou no passado", "Eu fiz, ontem choveu"],
+    ["pronome oblíquo átono", "palavrinha curta grudada no verbo sem preposição", "me, te, se, o, a, lhe, nos"],
+    ["pronome oblíquo tônico", "pronome usado depois de preposição", "para mim, com você, de ti"],
+    ["pronome relativo", "palavra que retoma o que já foi dito antes", "que, onde, cujo, o qual"],
+    ["locução conjuntiva", "expressão de 2+ palavras que liga duas ideias", "à medida que, mesmo que"],
+    ["oração subordinada", "frase que depende de outra para fazer sentido completo", "Espero [que você passe]"],
+    ["oração coordenada", "frase independente ligada por conectivo ou vírgula", "Estudei muito, mas descansei"],
+    ["transitivo direto", "verbo que pede complemento sem preposição", "ler o livro, fazer a prova"],
+    ["transitivo indireto", "verbo que pede complemento com preposição", "gostar de música, obedecer às leis"],
+    ["verbo de ligação", "verbo que liga o sujeito a uma característica", "ser, estar, parecer, ficar"],
+    ["adjunto adverbial", "parte da frase que indica tempo, lugar ou modo", "Ontem, na escola, com calma"],
+    ["adjunto adnominal", "palavra que acompanha e especifica um nome", "o livro antigo, meu caderno"],
+    ["complemento nominal", "termo com preposição que completa um nome/adjetivo", "medo de altura, útil ao aluno"],
+    ["agente da passiva", "quem pratica a ação na voz passiva (com 'por')", "A prova foi feita pelo professor"],
+    ["partícula apassivadora", "o 'se' que transforma a frase em voz passiva", "Vendem-se casas (= casas são vendidas)"],
+    ["objeto direto", "complemento do verbo sem preposição", "Comprei [um livro]"],
+    ["objeto indireto", "complemento do verbo com preposição", "Preciso [de ajuda]"],
+    ["acento grave", "sinal da crase (`) apontado para a esquerda", "Vou à escola"],
+    ["modo indicativo", "modo verbal da certeza / fato real", "Eu estudo, ele passou"],
+    ["modo subjuntivo", "modo verbal da dúvida, desejo ou condição", "Se eu estudasse, talvez passe"],
+    ["modo imperativo", "modo verbal de pedido, conselho ou ordem", "Estude! Faça a prova!"],
+    ["voz passiva", "quando o sujeito recebe a ação", "A lei foi aprovada"],
+    ["voz ativa", "quando o sujeito pratica a ação", "O professor aplicou a prova"],
+    ["proporcional", "duas coisas acontecendo na mesma medida", "quanto mais estudo, mais aprendo"],
+    ["concessiva", "ideia contrária que não impede a outra", "embora, mesmo que"],
+    ["adversativa", "oposição direta entre duas ideias", "mas, porém, contudo"],
+    ["consecutiva", "consequência ou resultado de algo", "tão alto que assustou"],
+    ["condicional", "indica condição para algo acontecer", "se, caso, desde que"],
+    ["causal", "indica o motivo ou a razão", "porque, já que, visto que"],
+    ["próclise", "pronome colocado antes do verbo", "não me diga"],
+    ["ênclise", "pronome colocado depois do verbo", "diga-me"],
+    ["mesóclise", "pronome colocado no meio do verbo no futuro", "dir-te-ei"],
+    ["substantivo", "palavra que dá nome a pessoas, coisas ou ideias", "escola, livro, justiça"],
+    ["adjetivo", "palavra que dá característica ao substantivo", "prova difícil, aluno dedicado"],
+    ["advérbio", "palavra que modifica verbo, adjetivo ou frase", "ontem, muito, não, aqui"],
+    ["preposição", "palavra-cola que liga termos", "a, de, em, para, com, por"],
+    ["conjunção", "placa de trânsito que liga duas ideias", "e, mas, porque, embora"],
+    ["artigo", "palavra que vem antes do nome definindo-o", "o, a, os, as, um, uma"],
+    ["sujeito", "quem pratica ou sofre a ação da frase", "Os alunos estudaram"],
+    ["predicativo", "qualidade ou estado ligado ao sujeito", "A aula está ótima"],
+    ["aposto", "explicação extra sobre um termo, entre vírgulas", "Freire, educador brasileiro, escreveu..."],
+    ["vocativo", "chamamento direto na frase", "Colegas, atenção!"],
+    ["infinitivo", "forma básica do verbo terminada em -r", "amar, fazer, partir"],
+    ["gerúndio", "forma do verbo terminada em -ndo (ação em curso)", "estudando, fazendo"],
+    ["particípio", "forma do verbo terminada em -ado/-ido", "feito, aprovado, lido"],
+    ["indicativo", "modo verbal da certeza / fato real", "Eu estudo, ele passou"],
+    ["subjuntivo", "modo verbal da dúvida ou hipótese", "Se ele fizer, caso venha"],
+    ["proparoxítona", "antepenúltima sílaba mais forte (sempre acentuada)", "médico, lâmpada"],
+    ["paroxítona", "penúltima sílaba mais forte", "mesa, fácil, caráter"],
+    ["oxítona", "última sílaba mais forte", "café, você, parabéns"],
+    ["regência", "qual preposição o verbo ou nome exige", "assistir ao filme, obedecer à lei"],
+    ["concordância", "fazer verbo/adjetivo combinar em singular/plural", "Os alunos estudam"],
+    ["anafórico", "aponta para algo já dito antes no texto", "João saiu; ele voltou"],
+    ["catafórico", "anuncia algo que ainda vai ser dito", "Digo isto: estude!"],
+    ["metonímia", "trocar o nome pela marca ou autor pela obra", "ler Machado de Assis"],
+    ["zeugma", "pular palavra já dita para não repetir", "Eu gosto de café; ela, de chá"],
+    ["hiato", "duas vogais juntas em sílabas separadas", "sa-ú-de, pa-ís"],
+    ["ditongo", "duas vogais juntas na mesma sílaba", "pai, caixa"],
+    ["dígrafo", "duas letras com um único som", "ch, lh, nh, rr, ss"]
   ];
+
+  const GLOSSARY_MAP = new Map(GRAMMAR_PLAIN_GLOSSARY.map(([t, p, ex]) => [t.toLowerCase(), { term: t, plain: p, example: ex }]));
+
+  function highlightGlossaryTerms(htmlStr) {
+    const termsEscaped = GRAMMAR_PLAIN_GLOSSARY.map(([t]) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+    const re = new RegExp(`(?<![A-Za-zÀ-ÿ0-9_])(${termsEscaped.join("|")})(?![A-Za-zÀ-ÿ0-9_])`, "gi");
+    return htmlStr.replace(/(<[^>]+>)|([^<]+)/g, (m, tag, text) => {
+      if (tag) return tag;
+      return text.replace(re, (match) => {
+        const key = match.toLowerCase();
+        return `<button type="button" class="glossary-term" data-term="${escapeHtml(key)}">${match}</button>`;
+      });
+    });
+  }
 
   function buildPlainPortugueseBox(raw, explanation) {
     if (!raw || raw.subject !== "portugues") return "";
     const low = String(explanation || "").toLowerCase();
     const hits = [];
-    for (const [term, plain] of GRAMMAR_PLAIN_GLOSSARY) {
+    for (const [term, plain, ex] of GRAMMAR_PLAIN_GLOSSARY) {
       if (low.includes(term)) {
-        hits.push(`<li><strong>${escapeHtml(term)}:</strong> ${escapeHtml(plain)}</li>`);
-        if (hits.length >= 3) break;
+        hits.push(`<li><strong>${escapeHtml(term)}:</strong> ${escapeHtml(plain)} <em>(ex.: ${escapeHtml(ex)})</em></li>`);
+        if (hits.length >= 4) break;
       }
     }
     const guideRule = SKILL_DEEP_GUIDES[raw.skillTag]?.rule;
@@ -1226,8 +1332,8 @@
     return `
       <div class="plain-tip-box">
         <strong>💬 Em português simples (sem jargão):</strong>
-        ${hits.length ? `<ul style="margin:0.35rem 0 0;padding-left:1.2rem;">${hits.join("")}</ul>` : ""}
         ${guideRule ? `<p style="margin:0.35rem 0 0;">${escapeHtml(guideRule)}</p>` : ""}
+        ${hits.length ? `<ul style="margin:0.35rem 0 0;padding-left:1.2rem;">${hits.join("")}</ul>` : ""}
       </div>
     `;
   }
@@ -1263,6 +1369,9 @@
     qst.seen += 1;
     state.totalAnswered += 1;
     session.answeredCount += 1;
+    if (session.subjectServed && session.subjectServed[raw.subject] !== undefined) {
+      session.subjectServed[raw.subject] += 1;
+    }
 
     const mod = raw.module;
     let skill = state.moduleSkill[mod] || 1.4;
@@ -1281,6 +1390,11 @@
       if (qst.streak >= 2) {
         qst.needsReview = false;
         if (wasReview) state.dailyChallenges.reviewClearedToday += 1;
+      }
+      const origWrongId = session.reviewOriginMap?.[raw.id];
+      if (origWrongId && state.qStats[origWrongId]?.needsReview) {
+        state.qStats[origWrongId].needsReview = false;
+        state.dailyChallenges.reviewClearedToday += 1;
       }
 
       state.totalCorrect += 1;
@@ -1375,7 +1489,13 @@
     saveActiveSession();
 
     renderHearts();
-    feedbackExplanation.innerHTML = formatInlineMarkdown(explanation) + buildPlainPortugueseBox(raw, explanation);
+    if (raw.subject === "portugues") {
+      const plainHtml = buildPlainPortugueseBox(raw, explanation);
+      const techHtml = highlightGlossaryTerms(formatInlineMarkdown(explanation));
+      feedbackExplanation.innerHTML = `${plainHtml}<div class="tech-exp-wrap">${techHtml}<span class="glossary-hint">💡 Toque em qualquer termo sublinhado para ver o significado na hora.</span></div><div id="glossary-popover" class="glossary-popover" hidden></div>`;
+    } else {
+      feedbackExplanation.innerHTML = formatInlineMarkdown(explanation);
+    }
     if (btnOpenRelatedLesson) {
       const relatedLesson = resolveLessonForQuestion(raw);
       btnOpenRelatedLesson.hidden = !relatedLesson;
@@ -1609,6 +1729,27 @@
       deepExplanationBox.hidden = true;
       btnDeepExplain.textContent = "🔍 Aprofundar explicação";
     }
+  });
+
+  feedbackExplanation.addEventListener("click", (e) => {
+    const btn = e.target.closest(".glossary-term");
+    if (!btn) return;
+    const pop = document.getElementById("glossary-popover");
+    if (!pop) return;
+    const key = btn.dataset.term;
+    const entry = GLOSSARY_MAP.get(key);
+    if (!entry) return;
+    const wasSame = !pop.hidden && pop.dataset.activeTerm === key;
+    feedbackExplanation.querySelectorAll(".glossary-term.active").forEach((b) => b.classList.remove("active"));
+    if (wasSame) {
+      pop.hidden = true;
+      pop.dataset.activeTerm = "";
+      return;
+    }
+    btn.classList.add("active");
+    pop.dataset.activeTerm = key;
+    pop.innerHTML = `<strong>📖 ${escapeHtml(entry.term)}:</strong> ${escapeHtml(entry.plain)}<br><em>Exemplo: ${escapeHtml(entry.example)}</em>`;
+    pop.hidden = false;
   });
 
   btnNextQuestion.addEventListener("click", nextQuestion);

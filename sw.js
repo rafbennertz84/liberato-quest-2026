@@ -1,4 +1,4 @@
-const CACHE_NAME = "liberato-quest-v15";
+const CACHE_NAME = "liberato-quest-v16";
 const ASSETS = [
   "./",
   "./index.html",
