@@ -61,6 +61,17 @@
   <main class="container">
     <!-- TELA INICIAL: MAPA DE TRILHAS -->
     <section id="view-home" class="view active" aria-labelledby="home-heading">
+      <div id="resume-banner" class="resume-banner" hidden>
+        <div>
+          <strong>⏸️ Partida em andamento salva</strong>
+          <p id="resume-banner-text" class="muted" style="margin:0.15rem 0 0;"></p>
+        </div>
+        <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+          <button id="btn-resume-session" class="btn-primary" type="button">▶️ Continuar</button>
+          <button id="btn-discard-session" class="btn-ghost" type="button">Descartar</button>
+        </div>
+      </div>
+
       <div class="exam-status-bar" aria-label="Contagem regressiva e chance de gabaritar">
         <div class="exam-countdown">
           <span class="exam-days" id="exam-days-left">--</span>

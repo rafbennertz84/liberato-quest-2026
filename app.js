@@ -2,6 +2,7 @@
   "use strict";
 
   const STORAGE_KEY = "liberato_quest_state_v1";
+  const SESSION_KEY = "liberato_active_session_v1";
   const THEME_KEY = "liberato_color_scheme";
   const LETTERS = ["A", "B", "C", "D", "E"];
   const MODULES = [
@@ -301,6 +302,145 @@
   const settingsDialog = document.getElementById("settings-dialog");
   const selectTheme = document.getElementById("select-theme");
 
+  const resumeBanner = document.getElementById("resume-banner");
+  const resumeBannerText = document.getElementById("resume-banner-text");
+  const btnResumeSession = document.getElementById("btn-resume-session");
+  const btnDiscardSession = document.getElementById("btn-discard-session");
+
+  function saveActiveSession() {
+    if (!session) return;
+    try {
+      const payload = {
+        mode: session.mode,
+        sourceLessonId: session.sourceLesson?.id || null,
+        queueIds: session.queue.map((q) => q.id),
+        usedIds: Array.from(session.usedIds),
+        recentIds: session.recentIds,
+        followUpTarget: session.followUpTarget,
+        totalTarget: session.totalTarget,
+        answeredCount: session.answeredCount,
+        correctCount: session.correctCount,
+        subjectCorrect: session.subjectCorrect,
+        combo: session.combo,
+        xpEarned: session.xpEarned,
+        hearts: session.hearts === Infinity ? null : session.hearts,
+        timeLeftSec: session.timeLeftSec,
+        flowStreakSec: session.flowStreakSec,
+        maxFlowStreakSec: session.maxFlowStreakSec,
+        flowPoints: session.flowPoints,
+        mistakes: session.mistakes,
+        elapsedBeforePauseSec: Math.floor((Date.now() - session.startedAt) / 1000) + (session.elapsedBeforePauseSec || 0),
+        currentQuestionId: session.currentRendered?.raw?.id || null
+      };
+      localStorage.setItem(SESSION_KEY, JSON.stringify(payload));
+    } catch (_) {}
+  }
+
+  function clearActiveSession() {
+    try {
+      localStorage.removeItem(SESSION_KEY);
+    } catch (_) {}
+  }
+
+  function loadActiveSession() {
+    try {
+      const raw = localStorage.getItem(SESSION_KEY);
+      return raw ? JSON.parse(raw) : null;
+    } catch {
+      return null;
+    }
+  }
+
+  function renderResumeBanner() {
+    const saved = loadActiveSession();
+    if (!saved || !resumeBanner) {
+      if (resumeBanner) resumeBanner.hidden = true;
+      return;
+    }
+    resumeBannerText.textContent = `Modo: ${saved.mode} • ${saved.answeredCount} de ${saved.totalTarget} questões respondidas.`;
+    resumeBanner.hidden = false;
+  }
+
+  function resumeSavedSession() {
+    const saved = loadActiveSession();
+    if (!saved) return;
+    const byId = new Map(ALL_QUESTIONS.map((q) => [q.id, q]));
+    const sourceLesson = saved.sourceLessonId
+      ? ALL_LESSONS.find((l) => l.id === saved.sourceLessonId) || null
+      : null;
+
+    let pool = ALL_QUESTIONS;
+    if (sourceLesson) pool = getLessonQuestions(sourceLesson);
+    else if (saved.mode === "portugues") pool = ALL_QUESTIONS.filter((q) => q.subject === "portugues");
+    else if (saved.mode === "pt_integrado") pool = ALL_QUESTIONS.filter((q) => q.module === "Português Integrado");
+    else if (saved.mode === "legislacao") pool = ALL_QUESTIONS.filter((q) => q.subject === "legislacao");
+    else if (saved.mode === "especificas") pool = ALL_QUESTIONS.filter((q) => q.subject === "especificas");
+
+    const queue = (saved.queueIds || []).map((id) => byId.get(id)).filter(Boolean);
+    const currentQ = saved.currentQuestionId ? byId.get(saved.currentQuestionId) : null;
+    if (currentQ && !queue.some((q) => q.id === currentQ.id)) {
+      queue.unshift(currentQ);
+    }
+
+    session = {
+      mode: saved.mode,
+      sourceLesson,
+      pool,
+      queue,
+      usedIds: new Set(saved.usedIds || []),
+      recentIds: saved.recentIds || [],
+      followUpTarget: saved.followUpTarget || null,
+      totalTarget: saved.totalTarget || 10,
+      answeredCount: saved.answeredCount || 0,
+      correctCount: saved.correctCount || 0,
+      subjectCorrect: saved.subjectCorrect || { portugues: 0, legislacao: 0, especificas: 0 },
+      combo: saved.combo || 0,
+      xpEarned: saved.xpEarned || 0,
+      hearts: saved.hearts === null ? Infinity : saved.hearts,
+      timeLeftSec: saved.timeLeftSec || 0,
+      flowStreakSec: saved.flowStreakSec || 0,
+      maxFlowStreakSec: saved.maxFlowStreakSec || 0,
+      flowPoints: saved.flowPoints || 0,
+      mistakes: saved.mistakes || [],
+      startedAt: Date.now(),
+      elapsedBeforePauseSec: saved.elapsedBeforePauseSec || 0,
+      currentRendered: null,
+      awaitingNext: false,
+      lastWasWrong: false
+    };
+
+    const isTimedCountdown = session.mode === "flow_rush" || session.mode === "sprint_15";
+    if (timerInterval) clearInterval(timerInterval);
+    lessonFlowHud.hidden = session.mode !== "flow_rush";
+    if (session.mode === "simulado" || session.mode === "simulado_oficial" || isTimedCountdown) {
+      lessonTimer.hidden = false;
+      lessonHearts.hidden = session.hearts === Infinity;
+      timerInterval = setInterval(() => {
+        if (!session) return;
+        if (isTimedCountdown) {
+          session.timeLeftSec = Math.max(0, session.timeLeftSec - 1);
+          if (session.mode === "flow_rush" && !session.awaitingNext) {
+            session.flowStreakSec += 1;
+            if (session.flowStreakSec > session.maxFlowStreakSec) {
+              session.maxFlowStreakSec = session.flowStreakSec;
+            }
+          }
+          updateTimerDisplay();
+          if (session.timeLeftSec <= 0) finishLesson();
+        } else {
+          updateTimerDisplay();
+        }
+      }, 1000);
+      updateTimerDisplay();
+    } else {
+      lessonTimer.hidden = true;
+      lessonHearts.hidden = session.hearts === Infinity;
+    }
+
+    showView("lesson");
+    nextQuestion();
+  }
+
   // Active session
   let session = null;
   let timerInterval = null;
@@ -563,6 +703,7 @@
     }
     renderChallenges();
     renderExamStatus();
+    renderResumeBanner();
     masteryOverallText.textContent = `${totalMastered} de ${ALL_QUESTIONS.length} dominadas`;
   }
 
@@ -957,6 +1098,7 @@
     deepExplanationBox.innerHTML = "";
     btnDeepExplain.hidden = true;
     btnNextQuestion.textContent = "Continuar (Enter)";
+    saveActiveSession();
   }
 
   function escapeHtml(str) {
@@ -1105,6 +1247,7 @@
     evaluateChallenges();
     updateStreakOnActivity();
     saveState();
+    saveActiveSession();
 
     renderHearts();
     feedbackExplanation.textContent = explanation;
@@ -1113,6 +1256,7 @@
   }
 
   function finishLesson() {
+    clearActiveSession();
     if (timerInterval) {
       clearInterval(timerInterval);
       timerInterval = null;
@@ -1258,10 +1402,23 @@
   });
 
   document.getElementById("btn-quit-lesson").addEventListener("click", () => {
+    clearActiveSession();
     if (timerInterval) clearInterval(timerInterval);
     session = null;
     renderHudAndHome();
     showView("home");
+  });
+
+  if (btnResumeSession) btnResumeSession.addEventListener("click", resumeSavedSession);
+  if (btnDiscardSession) {
+    btnDiscardSession.addEventListener("click", () => {
+      clearActiveSession();
+      renderResumeBanner();
+    });
+  }
+  window.addEventListener("pagehide", saveActiveSession);
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "hidden") saveActiveSession();
   });
 
   btnDeepExplain.addEventListener("click", () => {
