@@ -435,7 +435,7 @@ window.LIBERATO_LESSONS = [
   {
     id: "pt_01_interpretacao",
     area: "Português",
-    title: "Português 01/10: Assunto, Ideia Principal e Coerência",
+    title: "Português /20: Assunto, Ideia Principal e Coerência",
     subtitle: "Como identificar a tese do texto sem cair em extrapolações",
     filter: { skillTags: ["interpretacao_coesao"], fallbackModule: "Português A" },
     cards: [
@@ -449,7 +449,7 @@ window.LIBERATO_LESSONS = [
   {
     id: "pt_02_coesao_implicitos",
     area: "Português",
-    title: "Português 02/10: Coesão, Pressupostos, Subentendidos e Figuras",
+    title: "Português /20: Coesão, Pressupostos, Subentendidos e Figuras",
     subtitle: "O que está nas entrelinhas e como os pronomes ligam o texto",
     filter: { skillTags: ["interpretacao_coesao"], fallbackModule: "Português A" },
     cards: [
@@ -463,7 +463,7 @@ window.LIBERATO_LESSONS = [
   {
     id: "pt_03_lexico",
     area: "Português",
-    title: "Português 03/10: Léxico, Sinônimos, Parônimos e Homônimos",
+    title: "Português /20: Léxico, Sinônimos, Parônimos e Homônimos",
     subtitle: "Significado das palavras no contexto e pares que confundem",
     filter: { skillTags: ["lexico_paronimos"], fallbackModule: "Português B" },
     cards: [
@@ -477,7 +477,7 @@ window.LIBERATO_LESSONS = [
   {
     id: "pt_04_ortografia",
     area: "Português",
-    title: "Português 04/10: Ortografia, Acentuação, Hífen e Fonemas",
+    title: "Português /20: Ortografia, Acentuação, Hífen e Fonemas",
     subtitle: "Novo Acordo Ortográfico e contagem de letras/sons sem erro",
     filter: { skillTags: ["ortografia_acentuacao"], fallbackModule: "Português B" },
     cards: [
@@ -491,7 +491,7 @@ window.LIBERATO_LESSONS = [
   {
     id: "pt_05_classes_pronomes",
     area: "Português",
-    title: "Português 05/10: Classes Gramaticais, Eu/Mim e Colocação",
+    title: "Português /20: Classes Gramaticais, Eu/Mim e Colocação",
     subtitle: "Quando usar Eu ou Mim, advérbios invariáveis e próclise",
     filter: { skillTags: ["pronomes_classes"], fallbackModule: "Português C1" },
     cards: [
@@ -505,7 +505,7 @@ window.LIBERATO_LESSONS = [
   {
     id: "pt_06_vozes",
     area: "Português",
-    title: "Português 06/10: Vozes Verbais (Ativa, Passiva Analítica e Sintética)",
+    title: "Português /20: Vozes Verbais (Ativa, Passiva Analítica e Sintética)",
     subtitle: "Como converter frases mantendo o tempo verbal e a concordância",
     filter: { skillTags: ["vozes_verbais"], fallbackModule: "Português C1" },
     cards: [
@@ -519,7 +519,7 @@ window.LIBERATO_LESSONS = [
   {
     id: "pt_07_concordancia",
     area: "Português",
-    title: "Português 07/10: Concordância Verbal e Nominal",
+    title: "Português /20: Concordância Verbal e Nominal",
     subtitle: "Sujeito real, Haver/Existir/Fazer e Anexo/Proibido",
     filter: { skillTags: ["concordancia"], fallbackModule: "Português C1" },
     cards: [
@@ -533,7 +533,7 @@ window.LIBERATO_LESSONS = [
   {
     id: "pt_08_regencia_crase",
     area: "Português",
-    title: "Português 08/10: Regência Verbal/Nominal e Crase",
+    title: "Português /20: Regência Verbal/Nominal e Crase",
     subtitle: "O teste masculino/ao e os verbos mais cobrados pela Legalle",
     filter: { skillTags: ["crase", "regencia"], fallbackModule: "Português C2" },
     cards: [
@@ -547,7 +547,7 @@ window.LIBERATO_LESSONS = [
   {
     id: "pt_09_pontuacao",
     area: "Português",
-    title: "Português 09/10: Pontuação (Vírgula, Dois-Pontos e Ponto e Vírgula)",
+    title: "Português /20: Pontuação (Vírgula, Dois-Pontos e Ponto e Vírgula)",
     subtitle: "Onde a vírgula é proibida e como ela muda o sentido da frase",
     filter: { skillTags: ["virgula_pontuacao"], fallbackModule: "Português C2" },
     cards: [
@@ -561,7 +561,7 @@ window.LIBERATO_LESSONS = [
   {
     id: "pt_10_conjuncoes_relativos",
     area: "Português",
-    title: "Português 10/10: Conjunções e Pronomes Relativos",
+    title: "Português /20: Conjunções e Pronomes Relativos",
     subtitle: "O sentido dos conectivos e o uso correto de Onde, Cujo e Que",
     filter: { skillTags: ["conjuncoes", "pronomes_relativos"], fallbackModule: "Português C2" },
     cards: [

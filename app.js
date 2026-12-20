@@ -331,7 +331,8 @@
         flowPoints: session.flowPoints,
         mistakes: session.mistakes,
         elapsedBeforePauseSec: Math.floor((Date.now() - session.startedAt) / 1000) + (session.elapsedBeforePauseSec || 0),
-        currentQuestionId: session.currentRendered?.raw?.id || null
+        currentQuestionId: session.currentRendered?.raw?.id || null,
+        awaitingNext: Boolean(session.awaitingNext)
       };
       localStorage.setItem(SESSION_KEY, JSON.stringify(payload));
     } catch (_) {}
@@ -379,7 +380,7 @@
 
     const queue = (saved.queueIds || []).map((id) => byId.get(id)).filter(Boolean);
     const currentQ = saved.currentQuestionId ? byId.get(saved.currentQuestionId) : null;
-    if (currentQ && !queue.some((q) => q.id === currentQ.id)) {
+    if (currentQ && !saved.awaitingNext && !queue.some((q) => q.id === currentQ.id)) {
       queue.unshift(currentQ);
     }
 
@@ -602,8 +603,12 @@
     });
   }
 
-  function openReader(lesson, isPriority = false) {
-    readerState = { lesson, cardIdx: 0, isPriority };
+  function openReader(lesson, isPriority = false, returnView = "academy") {
+    readerState = { lesson, cardIdx: 0, isPriority, returnView };
+    const backBtn = document.getElementById("btn-reader-back");
+    if (backBtn) {
+      backBtn.textContent = returnView === "lesson" ? "← Voltar à questão" : "← Voltar às Aulas";
+    }
     readerAreaBadge.textContent = lesson.area;
     readerPriorityBadge.hidden = !isPriority;
     readerLessonTitle.textContent = lesson.title;
@@ -620,7 +625,7 @@
     readerProgressBar.style.width = `${pct}%`;
     readerStepLabel.textContent = `Bloco ${cardIdx + 1} de ${total}`;
     readerCardHeading.textContent = card.heading;
-    readerCardBody.textContent = card.body;
+    readerCardBody.innerHTML = formatInlineMarkdown(card.body);
 
     btnReaderPrev.disabled = cardIdx === 0;
     const isLast = cardIdx === total - 1;
@@ -657,6 +662,12 @@
     for (const [k, el] of Object.entries(views)) {
       el.hidden = k !== name;
     }
+    const navHome = document.getElementById("nav-home");
+    const navAcademy = document.getElementById("nav-academy");
+    const navArena = document.getElementById("nav-arena");
+    if (navHome) navHome.classList.toggle("active", name === "home");
+    if (navAcademy) navAcademy.classList.toggle("active", name === "academy" || name === "reader");
+    if (navArena) navArena.classList.toggle("active", name === "arena");
   }
 
   function renderHudAndHome() {
@@ -756,8 +767,8 @@
 
   function remapJustification(text, oldToNew) {
     return text.replace(
-      /(?<![A-Za-zÀ-ÿ0-9_])([A-E])(?=(?:\s*[,;:\.)]|\s+(?:é|são|está|estão|seria|faria|indica|traz|apresenta|usa|tem|e|ou)\b))/g,
-      (m, letter) => oldToNew[letter] || letter
+      /(\b(?:alternativa|letra|op[cç][aã]o|em|na)\s+|\()([A-E])(?=(?:\s*[,;:\.)]|\s+(?:é|são|está|estão|seria|faria|indica|traz|apresenta|usa|tem|e|ou)\b))/gi,
+      (m, prefix, letter) => prefix + (oldToNew[letter.toUpperCase()] || letter)
     );
   }
 
@@ -1068,13 +1079,13 @@
     qTopic.textContent = q.topic;
     if (q.passage) {
       qPassage.hidden = false;
-      qPassage.textContent = q.passage;
+      qPassage.innerHTML = formatInlineMarkdown(q.passage);
     } else {
       qPassage.hidden = true;
       qPassage.textContent = "";
     }
 
-    qPrompt.textContent = q.prompt;
+    qPrompt.innerHTML = formatInlineMarkdown(q.prompt);
     if (q.lawFootnote && !q.footnoteSpoilerGuard) {
       qLawFootnote.innerHTML = `📌 <strong>Referência Legal:</strong> ${escapeHtml(q.lawFootnote)}`;
       qLawFootnote.hidden = false;
@@ -1088,7 +1099,7 @@
       btn.type = "button";
       btn.className = "option-btn";
       btn.dataset.index = idx;
-      btn.innerHTML = `<span class="option-key">${LETTERS[idx]}</span><span>${escapeHtml(optText)}</span>`;
+      btn.innerHTML = `<span class="option-key">${LETTERS[idx]}</span><span>${formatInlineMarkdown(optText)}</span>`;
       btn.addEventListener("click", () => handleAnswer(idx));
       qOptions.appendChild(btn);
     });
@@ -1103,10 +1114,16 @@
   }
 
   function escapeHtml(str) {
-    return str
+    return String(str || "")
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;");
+  }
+
+  function formatInlineMarkdown(str) {
+    return escapeHtml(str)
+      .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+      .replace(/\*([^*]+?)\*/g, "<em>$1</em>");
   }
 
   function handleAnswer(chosenIdx) {
@@ -1196,7 +1213,8 @@
 
       feedbackBanner.className = "feedback-banner ok";
       feedbackTitle.textContent = `Correto! +${gained} XP`;
-      btnDeepExplain.hidden = true;
+      btnDeepExplain.hidden = false;
+      btnDeepExplain.textContent = "🔍 Aprofundar explicação";
       btnNextQuestion.textContent = "Continuar (Enter)";
     } else {
       qst.wrong += 1;
@@ -1251,12 +1269,12 @@
     saveActiveSession();
 
     renderHearts();
-    feedbackExplanation.textContent = explanation;
+    feedbackExplanation.innerHTML = formatInlineMarkdown(explanation);
     if (btnOpenRelatedLesson) {
       btnOpenRelatedLesson.hidden = !raw.lessonId;
       btnOpenRelatedLesson.onclick = () => {
-        const l = (window.LIBERATO_LESSONS || []).find((x) => x.id === raw.lessonId);
-        if (l && typeof openMicroLesson === "function") openMicroLesson(l);
+        const l = ALL_LESSONS.find((x) => x.id === raw.lessonId);
+        if (l) openReader(l, false, "lesson");
       };
     }
     feedbackBanner.hidden = false;
@@ -1378,9 +1396,20 @@
       renderAcademy(chip.dataset.area);
     });
   });
+  const navHome = document.getElementById("nav-home");
+  const navAcademy = document.getElementById("nav-academy");
+  const navArena = document.getElementById("nav-arena");
+  if (navHome) navHome.addEventListener("click", () => { renderHudAndHome(); showView("home"); });
+  if (navAcademy) navAcademy.addEventListener("click", () => { renderAcademy(currentAcademyFilter); showView("academy"); });
+  if (navArena) navArena.addEventListener("click", () => { renderArena(); showView("arena"); });
+
   document.getElementById("btn-reader-back").addEventListener("click", () => {
-    renderAcademy(currentAcademyFilter);
-    showView("academy");
+    if (readerState.returnView === "lesson" && session) {
+      showView("lesson");
+    } else {
+      renderAcademy(currentAcademyFilter);
+      showView("academy");
+    }
   });
   btnReaderPrev.addEventListener("click", () => {
     if (readerState.cardIdx > 0) {
@@ -1432,20 +1461,42 @@
   btnDeepExplain.addEventListener("click", () => {
     if (!session?.currentRendered) return;
     const raw = session.currentRendered.raw;
-    const guide = SKILL_DEEP_GUIDES[raw.skillTag] || {
-      title: `Aprofundamento — ${raw.module}`,
-      rule: "Releia o enunciado identificando a palavra-chave central e compare com a alternativa correta.",
-      example: session.currentRendered.explanation,
-      trap: "A banca Legalle costuma inverter termos ou trocar exceções."
-    };
+    const linkedLesson = raw.lessonId ? ALL_LESSONS.find((l) => l.id === raw.lessonId) : null;
+    const extras = linkedLesson ? LESSON_EXTRAS[linkedLesson.id] : null;
 
     if (deepExplanationBox.hidden) {
-      deepExplanationBox.innerHTML = `
-        <p><strong>📘 ${escapeHtml(guide.title)}</strong></p>
-        <p><strong>Regra prática:</strong> ${escapeHtml(guide.rule)}</p>
-        <p><strong>Exemplo:</strong> ${escapeHtml(guide.example)}</p>
-        <p><strong>Pegadinha da banca:</strong> ${escapeHtml(guide.trap)}</p>
-      `;
+      if (linkedLesson) {
+        const firstCard = linkedLesson.cards?.[0];
+        const parts = [
+          `<p><strong>📖 ${escapeHtml(linkedLesson.title)}</strong></p>`
+        ];
+        if (firstCard) {
+          parts.push(`<p><strong>${escapeHtml(firstCard.heading)}:</strong> ${formatInlineMarkdown(firstCard.body)}</p>`);
+        }
+        if (extras?.more) {
+          parts.push(`<p><strong>🔎 Saiba mais:</strong> ${formatInlineMarkdown(extras.more)}</p>`);
+        }
+        if (extras?.analogies) {
+          parts.push(`<p><strong>💡 Analogia / Exemplo:</strong> ${formatInlineMarkdown(extras.analogies)}</p>`);
+        }
+        if (raw.lawFootnote) {
+          parts.push(`<p><strong>📌 Base legal:</strong> ${escapeHtml(raw.lawFootnote)}</p>`);
+        }
+        deepExplanationBox.innerHTML = parts.join("");
+      } else {
+        const guide = SKILL_DEEP_GUIDES[raw.skillTag] || {
+          title: `Aprofundamento — ${raw.module}`,
+          rule: "Releia o enunciado identificando a palavra-chave central e compare com a alternativa correta.",
+          example: session.currentRendered.explanation,
+          trap: "A banca Legalle costuma inverter termos ou trocar exceções."
+        };
+        deepExplanationBox.innerHTML = `
+          <p><strong>📘 ${escapeHtml(guide.title)}</strong></p>
+          <p><strong>Regra prática:</strong> ${escapeHtml(guide.rule)}</p>
+          <p><strong>Exemplo:</strong> ${escapeHtml(guide.example)}</p>
+          <p><strong>Pegadinha da banca:</strong> ${escapeHtml(guide.trap)}</p>
+        `;
+      }
       deepExplanationBox.hidden = false;
       btnDeepExplain.textContent = "🔼 Ocultar aprofundamento";
     } else {
