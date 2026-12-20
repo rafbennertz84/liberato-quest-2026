@@ -97,7 +97,7 @@
         <article class="mode-card">
           <div class="mode-head">
             <span class="mode-icon" aria-hidden="true">📘</span>
-            <span class="mode-badge">250 questões</span>
+            <span class="mode-badge">315 questões</span>
           </div>
           <h3>Foco em Português</h3>
           <p>Superar a maior barreira da prova: interpretação, crase, concordância, vírgula e conjunções sem jargão.</p>
@@ -107,7 +107,7 @@
         <article class="mode-card">
           <div class="mode-head">
             <span class="mode-icon" aria-hidden="true">🧩</span>
-            <span class="mode-badge">150 questões</span>
+            <span class="mode-badge">215 questões</span>
           </div>
           <h3>Português Integrado</h3>
           <p>Regras de Português aplicadas em frases reais de Sociologia do edital e das 13 leis da prova.</p>
@@ -117,17 +117,17 @@
         <article class="mode-card">
           <div class="mode-head">
             <span class="mode-icon" aria-hidden="true">🎓</span>
-            <span class="mode-badge">240 questões • 77,8%</span>
+            <span class="mode-badge">300 questões • 77,8%</span>
           </div>
           <h3>Foco em Específicas</h3>
-          <p>240 questões nos 10 eixos do edital: Didática, Clássicos, Bourdieu, Frankfurt, Trabalho e Sociologia no Brasil.</p>
+          <p>300 questões nos 10 eixos do edital: Didática, Clássicos, Bourdieu, Frankfurt, Trabalho e Sociologia no Brasil.</p>
           <button class="btn-secondary" type="button" data-mode="especificas">Treinar Específicas</button>
         </article>
 
         <article class="mode-card">
           <div class="mode-head">
             <span class="mode-icon" aria-hidden="true">⚖️</span>
-            <span class="mode-badge">150 questões • 11,1%</span>
+            <span class="mode-badge">190 questões • 11,1%</span>
           </div>
           <h3>Foco em Legislação</h3>
           <p>Todas as 13 normas do edital: Liberato, CF/88, CLT, LDB, PNEPT 2025, BNCC, LGPD, LBI, ECA e Igualdade Racial.</p>
@@ -158,7 +158,7 @@
       <section class="mastery-panel" aria-labelledby="mastery-heading">
         <div class="panel-header">
           <h2 id="mastery-heading">Domínio por Módulo (Rumo ao Gabarito)</h2>
-          <span id="mastery-overall-text" class="muted">0 de 640 dominadas</span>
+          <span id="mastery-overall-text" class="muted">0 de 805 dominadas</span>
         </div>
         <div id="mastery-list" class="mastery-list"></div>
       </section>
@@ -207,6 +207,13 @@
           <h3 id="reader-card-heading"></h3>
           <p id="reader-card-body"></p>
         </div>
+        <div class="reader-tools-grid" role="group" aria-label="Recursos de apoio da aula">
+          <button id="btn-tool-more" class="tool-btn" type="button">🔎 Saiba mais</button>
+          <button id="btn-tool-alt" class="tool-btn" type="button">🔄 Outro jeito</button>
+          <button id="btn-tool-analogy" class="tool-btn" type="button">💡 Analogias</button>
+          <button id="btn-tool-fix3" class="tool-btn tool-btn-quiz" type="button">⚡ Fixar (3q)</button>
+        </div>
+        <div id="reader-extra-panel" class="reader-extra-panel" aria-live="polite" hidden></div>
       </article>
 
       <div class="reader-nav">
@@ -330,6 +337,7 @@
 
   <script src="questions_data.js"></script>
   <script src="lessons_data.js"></script>
+  <script src="lessons_extras.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

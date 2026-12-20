@@ -128,6 +128,8 @@
     ? window.LIBERATO_LESSONS
     : [];
 
+  const LESSON_EXTRAS = window.LIBERATO_LESSON_EXTRAS || {};
+
   function defaultState() {
     const moduleSkill = {};
     const moduleRating = {};
@@ -238,6 +240,11 @@
   const btnReaderPrev = document.getElementById("btn-reader-prev");
   const btnReaderNext = document.getElementById("btn-reader-next");
   const btnReaderStartQuiz = document.getElementById("btn-reader-start-quiz");
+  const btnToolMore = document.getElementById("btn-tool-more");
+  const btnToolAlt = document.getElementById("btn-tool-alt");
+  const btnToolAnalogy = document.getElementById("btn-tool-analogy");
+  const btnToolFix3 = document.getElementById("btn-tool-fix3");
+  const readerExtraPanel = document.getElementById("reader-extra-panel");
 
   const hudStreak = document.getElementById("hud-streak");
   const hudXp = document.getElementById("hud-xp");
@@ -454,11 +461,31 @@
     const isLast = cardIdx === total - 1;
     btnReaderNext.hidden = isLast;
     btnReaderStartQuiz.hidden = !isLast;
+    clearReaderExtra();
   }
 
-  function startLessonQuiz(lesson) {
+  function clearReaderExtra() {
+    readerExtraPanel.hidden = true;
+    readerExtraPanel.innerHTML = "";
+    [btnToolMore, btnToolAlt, btnToolAnalogy].forEach((b) => b.classList.remove("active"));
+  }
+
+  function toggleReaderExtra(kind, btnEl, label) {
+    if (!readerState.lesson) return;
+    const wasActive = btnEl.classList.contains("active");
+    clearReaderExtra();
+    if (wasActive) return;
+
+    const extras = LESSON_EXTRAS[readerState.lesson.id] || {};
+    const text = extras[kind] || "Conteúdo complementar disponível na bateria de questões desta aula.";
+    btnEl.classList.add("active");
+    readerExtraPanel.innerHTML = `<strong>${escapeHtml(label)}</strong><p style="margin:0.35rem 0 0;">${escapeHtml(text)}</p>`;
+    readerExtraPanel.hidden = false;
+  }
+
+  function startLessonQuiz(lesson, count = 10) {
     const pool = getLessonQuestions(lesson);
-    startLesson("academy_quiz", pool, lesson);
+    startLesson("academy_quiz", pool, lesson, count);
   }
 
   function showView(name) {
@@ -609,7 +636,7 @@
     return []; // adaptive modes pick dynamically
   }
 
-  function startLesson(mode, customPool = null, sourceLesson = null) {
+  function startLesson(mode, customPool = null, sourceLesson = null, customCount = null) {
     let pool = customPool || ALL_QUESTIONS;
     if (!customPool) {
       if (mode === "portugues") pool = ALL_QUESTIONS.filter((q) => q.subject === "portugues");
@@ -618,7 +645,7 @@
       if (mode === "especificas") pool = ALL_QUESTIONS.filter((q) => q.subject === "especificas");
     }
 
-    const targetCount = mode === "simulado" ? 30 : mode === "review" ? Math.min(15, ALL_QUESTIONS.filter((q) => state.qStats[q.id]?.needsReview).length) : 10;
+    const targetCount = customCount || (mode === "simulado" ? 30 : mode === "review" ? Math.min(15, ALL_QUESTIONS.filter((q) => state.qStats[q.id]?.needsReview).length) : 10);
     if (targetCount === 0) return;
 
     session = {
@@ -991,7 +1018,13 @@
     }
   });
   btnReaderStartQuiz.addEventListener("click", () => {
-    if (readerState.lesson) startLessonQuiz(readerState.lesson);
+    if (readerState.lesson) startLessonQuiz(readerState.lesson, 10);
+  });
+  btnToolMore.addEventListener("click", () => toggleReaderExtra("more", btnToolMore, "🔎 Saiba mais"));
+  btnToolAlt.addEventListener("click", () => toggleReaderExtra("altStrategy", btnToolAlt, "🔄 Outra estratégia"));
+  btnToolAnalogy.addEventListener("click", () => toggleReaderExtra("analogies", btnToolAnalogy, "💡 Exemplos e analogias"));
+  btnToolFix3.addEventListener("click", () => {
+    if (readerState.lesson) startLessonQuiz(readerState.lesson, 3);
   });
 
   document.getElementById("btn-start-adaptive").addEventListener("click", () => startLesson("adaptive"));
