@@ -352,6 +352,10 @@
       if (f.skillTags && !f.skillTags.includes(q.skillTag)) return false;
       if (f.modules && !f.modules.includes(q.module)) return false;
       if (f.topicKeywords && !f.topicKeywords.some((kw) => q.topic.includes(kw))) return false;
+      if (f.promptKeywords) {
+        const txt = `${q.topic} ${q.prompt} ${q.explanation}`.toLowerCase();
+        if (!f.promptKeywords.some((kw) => txt.includes(kw))) return false;
+      }
       return true;
     });
     if (pool.length < 10 && f.fallbackModule) {
@@ -419,7 +423,7 @@
         </div>
         <h3 style="margin:0;font-size:1.05rem;">${escapeHtml(lesson.title)}</h3>
         <p class="muted" style="margin:0;font-size:0.88rem;flex:1;">${escapeHtml(lesson.subtitle)}</p>
-        <button class="btn-secondary" type="button">Estudar Aula (4 blocos + 10q)</button>
+        <button class="btn-secondary" type="button">Estudar Aula (${lesson.cards.length} blocos + 10q)</button>
       `;
       card.querySelector("button").addEventListener("click", () => openReader(lesson, isPriority));
       academyList.appendChild(card);
