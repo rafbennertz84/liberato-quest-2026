@@ -1,28 +1,38 @@
 {
+  "id": "./",
+  "scope": "./",
   "name": "Liberato Quest 2026 — Concurso Sociologia",
   "short_name": "Liberato Quest",
-  "description": "Treino adaptativo estilo Duolingo para o concurso da Fundação Liberato 2026 (Professor de Sociologia — Legalle Concursos).",
+  "description": "Treino adaptativo para o concurso da Fundação Liberato 2026 (Professor de Sociologia — Legalle Concursos), com 110 micro-aulas e 2.155 questões.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#131f24",
-  "theme_color": "#58cc02",
+  "theme_color": "#2f7d00",
   "lang": "pt-BR",
   "icons": [
     {
       "src": "icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
       "src": "icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     },
     {
       "src": "icon.svg",
       "sizes": "any",
-      "type": "image/svg+xml"
+      "type": "image/svg+xml",
+      "purpose": "any"
     }
   ]
 }

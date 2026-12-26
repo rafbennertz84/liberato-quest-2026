@@ -1,4 +1,4 @@
-// Extras das +35 Micro-aulas avancadas
+// Recursos interativos por aula (parte 2 — v19)
 window.LIBERATO_LESSON_EXTRAS = Object.assign(window.LIBERATO_LESSON_EXTRAS || {}, {
   "leg_14_lei14498_p2": {
     "altStrategy": "Monte uma linha do tempo das promoções: 31/agosto (data de corte e contagem de 730 dias) → setembro (olha os últimos 730 dias para checar afastamentos >90d ou >180d) → novembro (concessão: 15% antiguidade + 15% merecimento). Para jornada: 20h/30h por edital não pode subir; redução voluntária dura no mínimo 1 ano e volta sozinha para 40h.",
@@ -174,5 +174,205 @@ window.LIBERATO_LESSON_EXTRAS = Object.assign(window.LIBERATO_LESSON_EXTRAS || {
     "altStrategy": "Fique atento às atualizações legislativas recentes que caem em provas de 2026: 1) Lei 14.723/2023 (Cotas: quilombolas + ≤ 1 salário mínimo + ampla concorrência primeiro); 2) Lei 14.945/2024 (FGB de 2.400h no EM e 2.100h na EPT integrada); 3) Lei 11.645/2008 = afro-brasileira + indígena em públicas E privadas.",
     "analogies": "A mudança da Lei de Cotas (Lei 14.723/2023) funciona como uma fila justa de ingresso: primeiro todos os estudantes disputam juntos as vagas da ampla concorrência por nota; só quem não entrou ali passa a disputar as vagas reservadas — evitando que um cotista com nota alta ocupe a vaga de outro cotista.",
     "more": "Na concepção de 'pesquisa como princípio educativo' (Pedro Demo, Acácia Kuenzer e OCEM), pesquisar no Ensino Médio Técnico não é formar mini-acadêmicos isolados, mas fazer o estudante formular perguntas sociológicas sobre o mundo do trabalho, tecnologia e território usando dados empíricos reais (como IBGE, IPEA e Atlas da Violência)."
+  },
+  "pt_21_verbos_modos": {
+    "more": "Os verbos terminados em -EAR ('passear', 'recear') ganham 'i' nas formas rizotônicas ('passeio, receias'); os terminados em -IAR são regulares ('anuncio'), exceto o grupo M-A-R-I-O (Mediar, Ansiar, Remediar, Incendiar, Odiar → 'medeio, anseio, odeio').",
+    "altStrategy": "Não confunda: Futuro do Subjuntivo de VER ('quando eu vir') ≠ Futuro do Subjuntivo de VIR ('quando eu vier') ≠ Futuro do Subjuntivo de PÔR ('quando eu puser').",
+    "analogies": "O Indicativo é a câmera filmando um fato; o Subjuntivo é o roteiro hipotético ('se chovesse'); o Imperativo é o diretor dando comando em cena ('faça')."
+  },
+  "pt_22_concordancia_verbal_geral": {
+    "more": "Na expressão 'um dos que', a norma culta prefere o plural ('Ele foi um dos professores que mais contribuíram'), mas aceita o singular quando se quer destacar exclusividade de apenas um indivíduo.",
+    "altStrategy": "Não confunda: 'A maioria dos alunos passou/passaram' (ambos corretos) ≠ 'A maioria passou' (sem especificador plural, só singular).",
+    "analogies": "Com 'QUE', o verbo olha por cima do ombro para quem veio imediatamente antes; com 'QUEM', ele pode ficar neutro na 3ª pessoa do singular."
+  },
+  "pt_23_concordancia_impessoais_se": {
+    "more": "Verbos que indicam fenômenos da natureza ('chover, ventar, amanhecer') são impessoais no sentido literal ('Choveu muito'), mas passam a concordar normalmente no sentido figurado ('Choveram reclamações na secretaria').",
+    "altStrategy": "Não confunda: 'Houve problemas' (haver = existir → singular) ≠ 'Existiram problemas' (existir tem sujeito → plural). Em locução: 'Deve haver problemas' ≠ 'Devem existir problemas'.",
+    "analogies": "O verbo impessoal 'haver' é como um chefe sem subordinados: ele viaja sozinho no singular e obriga o auxiliar ao lado ('deve', 'pode', 'vai') a ficar no singular também."
+  },
+  "pt_24_concordancia_nominal": {
+    "more": "As palavras 'caro', 'barato' e 'longe' também são advérbios (invariáveis) quando acompanham verbos ('As passagens custaram caro') e adjetivos (variáveis) quando qualificam substantivos ('Passagens caras').",
+    "altStrategy": "Não confunda: 'Eles estão sós' (= sozinhos, adjetivo variável) ≠ 'Eles só estudaram' (= apenas, advérbio invariável). 'A sós' é sempre invariável.",
+    "analogies": "Para testar 'bastante', troque por 'muito/muitos': se virar 'muitos' ('muitos livros'), use 'bastantes'; se continuar 'muito' ('muito cansados'), deixe 'bastante'."
+  },
+  "pt_25_regencia_verbal": {
+    "more": "O verbo 'namorar' na norma culta é transitivo direto ('Ela namora o colega', e não 'namora com'). Já 'simpatizar' e 'antipatizar' NÃO são pronominais ('Simpatizei com a turma', nunca 'simpatizei-me').",
+    "altStrategy": "Não confunda: 'Assistir ao jogo' (ver) ≠ 'Assistir o paciente' (ajudar/socorrer) ≠ 'Assistir em Porto Alegre' (morar). 'Visar ao cargo' (almejar) ≠ 'Visar o passaporte' (carimbar).",
+    "analogies": "A regência é o encaixe da tomada elétrica: alguns verbos exigem o pino da preposição 'a' ('obedecer a'), enquanto outros entram direto sem adaptador ('implicar mudanças')."
+  },
+  "pt_26_crase_obrigatoria_proibida": {
+    "more": "Antes de pronomes de tratamento ('Vossa Excelência', 'Você', 'Vossa Senhoria') NÃO há crase, pois não admitem artigo — com três exceções tradicionais: 'à Senhora', 'à Senhorita' e 'à Dona' (quando especificada).",
+    "altStrategy": "Não confunda: 'Entregou a minha colega' (facultativo) ≠ 'Entregou a minhas colegas' (proibido usar crase no 'a' singular antes de plural; com crase precisa ser 'às minhas colegas').",
+    "analogies": "Pense nas proibições absolutas da crase como sinais vermelhos: viu verbo, palavra masculina ou 'a' singular antes de plural? Pare e risque a alternativa imediatamente."
+  },
+  "pt_27_crase_especiais": {
+    "more": "A crase também é obrigatória nas expressões 'à moda de' / 'à maneira de' mesmo quando a palavra 'moda' está oculta diante de palavra masculina ('escreveu à Machado de Assis', 'bife à milanesa').",
+    "altStrategy": "Não confunda: 'Chegou às 14h' (hora exata → com crase) ≠ 'Chegou há 2 horas' (tempo decorrido → verbo haver) ≠ 'Chegará daqui a 2 horas' (tempo futuro → preposição 'a' sem crase).",
+    "analogies": "No teste geográfico, 'volto DA' já entrega o artigo 'a' escondido dentro do 'da' (de + a), confirmando que o lugar aceita artigo e portanto leva crase."
+  },
+  "pt_28_coesao_referencial": {
+    "more": "O uso excessivo de 'o mesmo' como pronome pessoal ('Antes de entrar no elevador, verifique se o mesmo encontra-se parado') é condenado pela gramática normativa em textos formais; prefira pronome pessoal ('ele') ou elipse.",
+    "altStrategy": "Não confunda: Coesão por substituição lexical/hiperônimo ('o sociólogo francês' retomando 'Durkheim') ≠ Repetição viciosa sem função estilística.",
+    "analogies": "Os encapsuladores ('esse cenário', 'tal medida') funcionam como pastas compactadas (.zip) no texto: reúnem um parágrafo inteiro dentro de duas palavras para continuar o argumento."
+  },
+  "pt_29_pronomes_relativos": {
+    "more": "O relativo 'quem' exige sempre antecedente pessoa (ou personificado) e vem sempre precedido de preposição ('A professora a quem entreguei o trabalho').",
+    "altStrategy": "Não confunda: 'A escola onde estudo' (lugar fixo = em que) ≠ 'A escola aonde vou' (movimento com verbo 'ir' = à qual) ≠ 'A escola de onde venho' (origem = da qual).",
+    "analogies": "Imagine que o pronome relativo puxa a preposição como um ímã: se o verbo lá na frente pede 'de' ('gostar de'), o 'de' pula para antes do 'que' ('o livro de que gosto')."
+  },
+  "pt_30_pontuacao_virgula_sintaxe": {
+    "more": "Na ordem inversa, o objeto direto pleonástico (repetido por pronome) também exige vírgula ('Os editais antigos, já os revisei todos').",
+    "altStrategy": "Não confunda: 'O professor, cansado, encerrou a aula' (todos/aquele professor estava cansado) ≠ 'O professor cansado encerrou a aula' (diferencia o professor cansado de outro).",
+    "analogies": "O par de vírgulas de uma intercalação funciona exatamente como um par de parênteses: se você abrir um e esquecer de fechar o outro, a sintaxe quebra."
+  },
+  "pt_31_pontuacao_oracoes": {
+    "more": "Travessões duplos ou parênteses podem substituir as vírgulas que isolam uma oração explicativa ou um aposto longo, aumentando a clareza quando já há muitas vírgulas internas.",
+    "altStrategy": "Não confunda: Oração subordinada substantiva (ex.: 'É necessário que todos estudem') NÃO se separa da principal por vírgula ≠ Oração subordinada adverbial anteposta ('Se todos estudarem, venceremos') EXIGE vírgula.",
+    "analogies": "A vírgula na oração adjetiva é um filtro de seleção: sem vírgula, ela recorta só uma fatia da pizza; com vírgula, ela descreve a pizza inteira."
+  },
+  "pt_32_implicitos_figuras": {
+    "more": "Na retórica e na análise do discurso, a ironia depende do contrato comunicativo: sem o contexto que contradiz o sentido literal, o leitor pode tomar o enunciado ao pé da letra.",
+    "altStrategy": "Não confunda: Comparação (tem conectivo explícito: 'como', 'tal qual' — 'Ele é forte como um touro') ≠ Metáfora (sem conectivo — 'Ele é um touro').",
+    "analogies": "O pressuposto é uma pegada deixada no cimento fresco da frase (não dá para negar que está lá); o subentendido é uma piscadela de olho que o falante pode fingir que não deu."
+  },
+  "pt_33_particula_se_vozes": {
+    "more": "Em construções com verbo intransitivo ('Vive-se bem no interior') ou verbo de ligação ('Era-se mais otimista naquela época'), o 'SE' atua igualmente como Índice de Indeterminação do Sujeito, mantendo o verbo na 3ª pessoa do singular.",
+    "altStrategy": "Não confunda: 'Consertam-se bicicletas' (VTD + SE → bicicletas são consertadas → plural) ≠ 'Precisa-se de técnicos' (VTI + SE → sujeito indeterminado → singular).",
+    "analogies": "Olhe se há uma preposição barrando o caminho logo após o verbo + SE ('de', 'em', 'a', 'com'): se houver preposição, o verbo trava no singular."
+  },
+  "pt_34_colocacao_pronominal": {
+    "more": "Quando há vírgula logo após o advérbio no início da frase ('Hoje, entregou-se o relatório'), a vírgula neutraliza a atração e impede a próclise — exigindo ênclise!",
+    "altStrategy": "Não confunda: 'Hoje se entregou o relatório' (sem vírgula → advérbio atrai próclise) ≠ 'Hoje, entregou-se o relatório' (com vírgula → exige ênclise).",
+    "analogies": "A vírgula funciona como uma parede isolante: ela bloqueia o ímã da palavra atrativa e obriga o pronome a se apoiar depois do verbo."
+  },
+  "esp_25_didatica_pensadores_classicos": {
+    "more": "Anísio Teixeira, discípulo brasileiro de John Dewey, liderou o projeto da Escola Parque em Salvador e inspirou a concepção de educação integral que marca debates até hoje.",
+    "altStrategy": "Não confunda: Comênio (século XVII, sistematização metódica e didática universal) ≠ Dewey (século XX, pragmatismo, experiência ativa e Escola Nova).",
+    "analogies": "Se Comênio desenhou o primeiro manual organizado da sala de aula moderna, Dewey abriu as portas da sala para que a vida democrática e a experimentação entrassem nela."
+  },
+  "esp_26_didatica_paulo_freire_saviani": {
+    "more": "Na 'Pedagogia da Autonomia' (1996), Paulo Freire enumera saberes necessários à prática educativa: rigorosidade metódica, pesquisa, respeito aos saberes dos educandos, criticidade, estética e ética, e alegria e esperança.",
+    "altStrategy": "Não confunda: Tendência Libertadora (Paulo Freire — temas geradores, educação popular e conscientização) ≠ Tendência Crítico-Social dos Conteúdos / Histórico-Crítica (Libâneo/Saviani — foco central na apropriação dos conteúdos científicos universais).",
+    "analogies": "Freire e Saviani remam na mesma direção emancipatória, mas com ênfases complementares: Freire destaca o diálogo a partir da cultura do educando; Saviani destaca o domínio das ferramentas científicas acumuladas."
+  },
+  "esp_27_didatica_historia_ept": {
+    "more": "A Resolução CNE/CP nº 1/2021 define as Diretrizes Curriculares Nacionais Gerais para a Educação Profissional e Tecnológica, reforçando a articulação entre trabalho, ciência, cultura e tecnologia.",
+    "altStrategy": "Não confunda: Ensino Médio Integrado (uma matrícula, currículo único integrando formação geral e técnica) ≠ Concomitante (duas matrículas simultâneas) ≠ Subsequente (curso técnico feito após concluir o Ensino Médio).",
+    "analogies": "No ensino meramente tecnicista, o aluno aprende apenas 'qual botão apertar'; na politecnia/ensino integrado, aprende 'como a máquina funciona, por que foi criada e a quem serve'."
+  },
+  "esp_28_didatica_curriculo_ppp": {
+    "more": "Michael Apple e Henry Giroux demonstraram que a escola não é apenas transmissora passiva de ideologia, mas arena de resistência cultural e negociação de sentidos.",
+    "altStrategy": "Não confunda: Planejamento Estratégico Empresarial (foco em metas gerenciais de cima para baixo) ≠ Planejamento Participativo Escolar (Danilo Gandin — diagnóstico coletivo e democratização das decisões).",
+    "analogies": "O PPP é a Constituição viva da escola (define valores e rumos); o Regimento é o Código de Normas (define regras operacionais); o Plano de Aula é a rota diária do professor."
+  },
+  "esp_29_didatica_metodologias_ativas": {
+    "more": "Na Aprendizagem Baseada em Equipes (TBL — Team-Based Learning), os alunos realizam preparação prévia, teste individual, teste em grupo com feedback imediato e aplicação prática em casos complexos.",
+    "altStrategy": "Não confunda: PBL / Aprendizagem Baseada em Problemas (ciclo curto focado na resolução diagnóstica de um problema) ≠ ABP / Aprendizagem Baseada em Projetos (ciclo mais longo culminando em um artefato ou intervenção concreta).",
+    "analogies": "Na aula expositiva pura, o professor é o único atleta correndo na quadra enquanto a turma assiste; nas metodologias ativas, o professor é o técnico que desenha o treino e coloca a turma em campo."
+  },
+  "esp_30_didatica_avaliacao": {
+    "more": "A LDB (Art. 24, V, 'a') determina expressamente a 'avaliação contínua e cumulativa do desempenho do aluno, com prevalência dos aspectos qualitativos sobre os quantitativos e dos resultados ao longo do período sobre os de eventuais provas finais'.",
+    "altStrategy": "Não confunda: Autoavaliação formativa (reflexão metacognitiva com critérios claros) ≠ 'Dar a própria nota sem critério' (esvaziamento pedagógico).",
+    "analogies": "Uma rubrica bem escrita é como o edital claro de um concurso: ninguém é pego de surpresa sobre o que será valorizado e como melhorar."
+  },
+  "esp_31_didatica_cognicao_aprendizagem": {
+    "more": "Para Ausubel, 'organizadores prévios' são materiais introdutórios mais gerais e inclusivos (como um mapa conceitual inicial ou um caso cotidiano) apresentados antes do conteúdo novo para servir de ponte cognitiva.",
+    "altStrategy": "Não confunda: Assimilação em Piaget (encaixar nova informação num esquema já existente) ≠ Acomodação (modificar o esquema antigo porque ele não deu conta da novidade).",
+    "analogies": "A ZDP de Vygotsky é como andar de bicicleta com alguém segurando o selim: sozinho o aluno ainda cai, mas com mediação calibrada ele logo pedala com autonomia."
+  },
+  "esp_32_didatica_interdisciplinaridade": {
+    "more": "Edgar Morin, em 'Os Sete Saberes Necessários à Educação do Futuro', critica a hiperespecialização fragmentada ('inteligência cega') e defende ensinar a condição humana e o pensamento complexo.",
+    "altStrategy": "Não confunda: Multidisciplinaridade (soma de gavetas fechadas sobre um tema) ≠ Interdisciplinaridade (pontes e troca metodológica entre as gavetas).",
+    "analogies": "Multidisciplinaridade é uma salada de frutas em que cada pedaço continua isolado; interdisciplinaridade é uma receita em que os ingredientes interagem criando um novo sabor sem perder sua origem."
+  },
+  "esp_33_didatica_inclusao_diversidade": {
+    "more": "A Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva (2008) define como público-alvo do AEE estudantes com deficiência, transtornos globais do desenvolvimento (TEA) e altas habilidades/superdotação.",
+    "altStrategy": "Não confunda: Igualdade formal (dar exatamente o mesmo recurso para todos) ≠ Equidade (oferecer apoios diferenciados para garantir condições reais de aprendizagem a todos).",
+    "analogies": "O DUA é como construir uma rampa elegante na entrada do prédio: foi pensada para cadeirantes, mas ajuda também quem chega com carrinho de bebê, mala pesada ou muletas."
+  },
+  "esp_34_soc_surgimento_positivismo": {
+    "more": "Henri de Saint-Simon, mentor inicial de Comte, já defendia uma 'fisiologia social' voltada à organização racional da sociedade industrial.",
+    "altStrategy": "Não confunda: Positivismo de Comte (busca consenso moral e leis naturais imutáveis da ordem social) ≠ Materialismo Histórico de Marx (enxerga conflito de classes e historicidade das leis sociais).",
+    "analogies": "A Sociologia nasceu como uma medicina de emergência diante da 'febre social' causada pela rápida industrialização europeia do século XIX."
+  },
+  "esp_35_soc_metodos_pesquisa": {
+    "more": "No Brasil, pesquisas envolvendo seres humanos em Ciências Humanas e Sociais seguem diretrizes éticas específicas (Resolução CNS nº 510/2016), exigindo consentimento livre e esclarecido e proteção dos participantes.",
+    "altStrategy": "Não confunda: Amostra probabilística/aleatória (permite generalização estatística para a população) ≠ Amostra intencional/qualitativa (seleciona casos ricos para aprofundar sentidos, sem pretensão de projeção estatística).",
+    "analogies": "O método quantitativo é a foto de satélite que revela o mapa inteiro da floresta; o qualitativo é a caminhada na trilha que permite ouvir e compreender quem mora nela."
+  },
+  "esp_36_soc_durkheim": {
+    "more": "Em 'As Formas Elementares da Vida Religiosa' (1912), Durkheim analisa a divisão entre sagrado e profano e conclui que a religião é uma forma de a sociedade cultuar a si mesma, reforçando laços morais.",
+    "altStrategy": "Não confunda: Solidariedade em Durkheim (grau de coesão/integração estrutural de uma sociedade) ≠ 'Solidariedade' no sentido cotidiano de caridade ou ajuda voluntária.",
+    "analogies": "Na solidariedade mecânica, a sociedade é como um colar de contas idênticas; na orgânica, é como o corpo humano, onde coração, pulmão e cérebro são diferentes mas dependem uns dos outros para viver."
+  },
+  "esp_37_soc_weber": {
+    "more": "Para Weber, a 'gaiola de ferro' (ou crosta rija como aço) descreve o risco de a racionalização burocrática excessiva aprisionar a criatividade e a liberdade humana em rotinas puramente técnicas.",
+    "altStrategy": "Não confunda: Poder em Weber (impor a vontade mesmo contra resistência) ≠ Dominação (probabilidade de obediência baseada em algum fundamento de legitimidade).",
+    "analogies": "O Tipo Ideal weberiano funciona como um mapa de metrô: ele não desenha cada curva real da rua, mas simplifica as conexões essenciais para você se localizar na cidade."
+  },
+  "esp_38_soc_marx": {
+    "more": "Marx distingue 'classe em si' (grupo que ocupa objetivamente a mesma posição na produção) de 'classe para si' (quando adquire consciência coletiva e se organiza politicamente para defender seus interesses).",
+    "altStrategy": "Não confunda: Valor de uso (utilidade concreta de um bem) ≠ Valor de troca (proporção pela qual mercadorias são trocadas no mercado, regulada pelo tempo de trabalho socialmente necessário).",
+    "analogies": "Na linha de montagem, se o salário do trabalhador equivale ao valor produzido nas primeiras 3 horas do turno, as outras 5 horas geram a mais-valia apropriada pelo dono da fábrica."
+  },
+  "esp_39_soc_bourdieu": {
+    "more": "Em 'A Distinção' (1979), Bourdieu demonstra com dados empíricos que até o 'gosto' (música, comida, cinema, decoração) não é puramente individual, mas funciona como marcador de fronteira entre classes sociais.",
+    "altStrategy": "Não confunda: Capital Social em Bourdieu (rede durável de relações e pertencimentos que pode ser convertida em vantagens) ≠ Capital Cultural (saberes, gostos, linguagem e diplomas).",
+    "analogies": "O habitus é como o 'senso do jogo' de um jogador experiente: ele antecipa a jogada sem precisar consultar o livro de regras a cada segundo, porque incorporou as regras no próprio corpo."
+  },
+  "esp_40_soc_frankfurt_habermas": {
+    "more": "Herbert Marcuse, em 'O Homem Unidimensional', criticou a sociedade industrial avançada por criar 'falsas necessidades' de consumo que integram a classe trabalhadora e neutralizam o pensamento crítico.",
+    "altStrategy": "Não confunda: Indústria Cultural (Adorno/Horkheimer — crítica à mercantilização padronizada) ≠ Cultura de Massa (termo que Adorno rejeitou por sugerir erroneamente que a cultura brota espontaneamente das massas).",
+    "analogies": "Se a razão instrumental pergunta apenas 'qual é o meio mais rápido e lucrativo?', a razão comunicativa de Habermas pergunta 'essa norma pode ser justificada publicamente diante de todos os afetados?'"
+  },
+  "esp_41_soc_foucault_elias": {
+    "more": "No Panóptico, o detento nunca sabe exatamente em que instante está sendo observado, o que o leva a internalizar a vigilância e policiar a si mesmo — princípio muito comparado hoje às câmeras urbanas e métricas digitais.",
+    "altStrategy": "Não confunda: Poder Soberano (direito antigo de 'fazer morrer e deixar viver') ≠ Biopoder (poder moderno de 'fazer viver e deixar morrer', gerindo estatisticamente a saúde e produtividade das populações).",
+    "analogies": "No processo civilizador de Norbert Elias, usar garfo e controlar impulsos em público parece 'natural' hoje, mas foi aprendido lentamente ao longo de séculos de interdependência social."
+  },
+  "esp_42_soc_modernidade_redes": {
+    "more": "Anthony Giddens destaca os 'sistemas peritos' (como aviação, medicina e redes elétricas): confiamos diariamente em conhecimentos técnicos complexos que não dominamos pessoalmente.",
+    "altStrategy": "Não confunda: Sociedade Disciplinar (Foucault — baseada na proibição externa) ≠ Sociedade do Desempenho (Byung-Chul Han — baseada na autocobrança incessante do 'sim, eu posso').",
+    "analogies": "Na modernidade sólida de Bauman, a carreira era um trilho de trem fixo; na modernidade líquida, é como surfar em ondas que mudam de forma a todo momento."
+  },
+  "esp_43_soc_antropologia_cultura": {
+    "more": "No Brasil, o patrimônio cultural (Art. 216 da CF/88) engloba tanto bens materiais (prédios, sítios) quanto imateriais (saberes, celebrações, roda de capoeira, modos de fazer).",
+    "altStrategy": "Não confunda: Relativismo Cultural (método antropológico para compreender o outro sem preconceito etnocêntrico) ≠ Indiferença moral absoluta frente a violações graves de direitos humanos.",
+    "analogies": "Clifford Geertz lembra que a cultura não está trancada na cabeça de um indivíduo isolado: ela é pública, como as regras de um jogo ou uma língua falada na praça."
+  },
+  "esp_44_soc_ideologia_midia_consumo": {
+    "more": "Gramsci distingue 'intelectuais tradicionais' (que se julgam neutros acima das classes) de 'intelectuais orgânicos' (que articulam e dão consciência à visão de mundo de uma classe social específica).",
+    "altStrategy": "Não confunda: Sociedade Política em Gramsci (aparelho coercitivo do Estado) ≠ Sociedade Civil (espaço de associações, escolas, mídia e disputa pela hegemonia/consenso).",
+    "analogies": "Um feed algorítmico que só mostra opiniões idênticas às suas funciona como uma sala de espelhos: você acha que está vendo o mundo inteiro, mas está vendo apenas o seu próprio reflexo amplificado."
+  },
+  "esp_45_soc_estratificacao_movimentos": {
+    "more": "Maria da Glória Gohn destaca a importância histórica dos movimentos sociais no Brasil pela redemocratização, moradia, reforma agrária, educação pública e direitos identitários.",
+    "altStrategy": "Não confunda: Movimento Social (ação coletiva autônoma de pressão e transformação cultural/política) ≠ Partido Político (instituição voltada à disputa eleitoral e gestão do Estado).",
+    "analogies": "Na gentrificação, reformar uma praça e erguer cafés sofisticados parece melhoria neutra, mas eleva tanto o aluguel que obriga os moradores históricos do bairro a irem embora."
+  },
+  "esp_46_soc_genero_racismo_violencia": {
+    "more": "A divisão sexual do trabalho (Danièle Kergoat, Helena Hirata) evidencia dois princípios históricos: separação (trabalhos de homens vs. trabalhos de mulheres) e hierarquização (o trabalho masculino tende a valer mais em prestígio e salário).",
+    "altStrategy": "Não confunda: Preconceito (julgamento prévio sem base) ≠ Discriminação (ação concreta de exclusão/tratamento desigual) ≠ Racismo Estrutural (sistema histórico-institucional que distribui poder e oportunidades de modo racialmente desigual).",
+    "analogies": "Silvio Almeida lembra que o racismo estrutural não depende de 'pessoas assumidamente más': ele opera automaticamente quando regras aparentemente neutras reproduzem exclusões históricas."
+  },
+  "esp_47_soc_estado_democracia": {
+    "more": "A Declaração Universal dos Direitos Humanos (ONU, 1948) surgiu como resposta histórica às atrocidades do nazifascismo e da 2ª Guerra Mundial, consagrando a dignidade humana como valor universal.",
+    "altStrategy": "Não confunda: Democracia Direta (cidadãos decidem diretamente, como na Atenas antiga ou plebiscitos) ≠ Representativa (eleição de representantes) ≠ Participativa (combina representação com conselhos e conferências).",
+    "analogies": "Os direitos humanos são indivisíveis como as pernas de uma mesa: de pouco adianta garantir liberdade de voto (direito político) se a pessoa não tem acesso à educação ou alimentação (direitos sociais)."
+  },
+  "esp_48_soc_trabalho_uberizacao": {
+    "more": "A transição justa (just transition) propõe conciliar descarbonização econômica com proteção aos trabalhadores e reconversão profissional — tema central para a Educação Profissional e Tecnológica.",
+    "altStrategy": "Não confunda: Desemprego Conjuntural (causado por recessão temporária da economia) ≠ Desemprego Estrutural (causado por automação, reestruturação tecnológica e desaparecimento permanente de postos).",
+    "analogies": "Na uberização, o algoritmo funciona como um capataz invisível no bolso do trabalhador: não há relógio de ponto na parede, mas o bloqueio da conta impõe disciplina ainda mais severa."
+  },
+  "esp_49_soc_pensamento_brasileiro": {
+    "more": "Antônio Cândido destacou que as obras de Gilberto Freyre (1933), Sérgio Buarque (1936) e Caio Prado Jr. (1942) formaram a tríade fundadora da interpretação moderna do Brasil.",
+    "altStrategy": "Não confunda: Gilberto Freyre (ênfase na plasticidade cultural e miscigenação sob o patriarcado) ≠ Florestan Fernandes (crítica sociológica rigorosa mostrando que a escravidão deixou racismo estrutural e exclusão de classe).",
+    "analogies": "Cada clássico do pensamento brasileiro iluminou um cômodo da casa nacional: Freyre olhou o cotidiano doméstico; Sérgio Buarque olhou o comportamento político; Caio Prado olhou a estrutura econômica externa; Florestan olhou a exclusão racial e de classe."
+  },
+  "esp_50_soc_pensamento_negro_ensino": {
+    "more": "Lélia Gonzalez foi cofundadora do Movimento Negro Unificado (MNU, 1978) e pioneira ao articular feminismo negro, psicanálise e marxismo para pensar a realidade latino-americana.",
+    "altStrategy": "Não confunda: Ensino de Sociologia no Ensino Médio (formação cidadã, estranhamento, desnaturalização e pesquisa escolar) ≠ Formação de bacharéis em Sociologia (especialização acadêmica aprofundada).",
+    "analogies": "Trabalhar a Lei 10.639 apenas no dia 20 de novembro é como lembrar que existe gravidade só uma vez por ano: a história afro-brasileira e indígena atravessa toda a formação do país e do mundo do trabalho."
   }
 });

@@ -1,4 +1,4 @@
-// +35 Micro-aulas avancadas (total 70 aulas)
+// +75 Micro-aulas avancadas e desmembradas por subtema (total 110 aulas — v19)
 window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "area": "Legislação",
@@ -544,7 +544,7 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "pt_11_interpretacao_p2",
     "subtitle": "Parte 2 • Pegadinhas da Legalle & Português Integrado",
-    "title": "Interpretação Avançada: Armadilhas de Inferência"
+    "title": "Português 11/34: Interpretação Avançada e Armadilhas de Inferência"
   },
   {
     "area": "Português",
@@ -576,7 +576,7 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "pt_12_coesao_p2",
     "subtitle": "Parte 2 • Pegadinhas da Legalle & Português Integrado",
-    "title": "Coesão, Referência e Pronomes Relativos"
+    "title": "Português 12/34: Coesão Sequencial e Articulação entre Parágrafos"
   },
   {
     "area": "Português",
@@ -606,7 +606,7 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "pt_13_lexico_p2",
     "subtitle": "Parte 2 • Pegadinhas da Legalle & Português Integrado",
-    "title": "Léxico, Parônimos e Precisão Jurídico-Social"
+    "title": "Português 13/34: Léxico, Parônimos e Precisão Jurídico-Social"
   },
   {
     "area": "Português",
@@ -636,7 +636,7 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "pt_14_ortografia_p2",
     "subtitle": "Parte 2 • Pegadinhas da Legalle & Português Integrado",
-    "title": "Ortografia, Acentuação e Hífen no Novo Acordo"
+    "title": "Português 14/34: Ortografia, Acentuação e Hífen no Novo Acordo"
   },
   {
     "area": "Português",
@@ -667,7 +667,7 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "pt_15_pronomes_p2",
     "subtitle": "Parte 2 • Pegadinhas da Legalle & Português Integrado",
-    "title": "Pronomes, Colocação e Classes em Integração"
+    "title": "Português 15/34: Classes Gramaticais e Morfossintaxe Integrada"
   },
   {
     "area": "Português",
@@ -698,7 +698,7 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "pt_16_vozes_p2",
     "subtitle": "Parte 2 • Pegadinhas da Legalle & Português Integrado",
-    "title": "Vozes Verbais, Partícula 'SE' e Transposição"
+    "title": "Português 16/34: Vozes Verbais em Períodos Complexos"
   },
   {
     "area": "Português",
@@ -728,7 +728,7 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "pt_17_concordancia_p2",
     "subtitle": "Parte 2 • Pegadinhas da Legalle & Português Integrado",
-    "title": "Concordância Verbal e Nominal de Alto Risco"
+    "title": "Português 17/34: Casos Especiais de Concordância Integrada"
   },
   {
     "area": "Português",
@@ -759,7 +759,7 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "pt_18_crase_p2",
     "subtitle": "Parte 2 • Pegadinhas da Legalle & Português Integrado",
-    "title": "Crase Avançada e Regência Integrada"
+    "title": "Português 18/34: Crase e Regência em Textos Jurídico-Administrativos"
   },
   {
     "area": "Português",
@@ -789,7 +789,7 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "pt_19_pontuacao_p2",
     "subtitle": "Parte 2 • Pegadinhas da Legalle & Português Integrado",
-    "title": "Pontuação: Sintaxe, Restrição e Sentido"
+    "title": "Português 19/34: Pontuação Estilística, Coesão e Clareza"
   },
   {
     "area": "Português",
@@ -819,7 +819,7 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "pt_20_conjuncoes_p2",
     "subtitle": "Parte 2 • Pegadinhas da Legalle & Português Integrado",
-    "title": "Conjunções, Modos Verbais e Nuance Lógica"
+    "title": "Português 20/34: Conjunções Avançadas e Nuance Argumentativa"
   },
   {
     "area": "Específicas",
@@ -852,7 +852,7 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_13_didatica_a_p2",
     "subtitle": "Pansofia, educação negativa, intuição, catarse histórico-crítica, escola unitária e politecnia",
-    "title": "Didática Avançada 01/12 (Parte 2 • Eixo a): Pensadores, História e EPT"
+    "title": "Didática 13/50 (Eixo a): Síntese Integrada — Pensadores, História e EPT"
   },
   {
     "area": "Específicas",
@@ -885,7 +885,7 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_14_didatica_b_p2",
     "subtitle": "PPP (Veiga/Gandin), transposição didática, currículo nulo/Bernstein, PBL vs ABP e Bloom revisada",
-    "title": "Didática Avançada 02/12 (Parte 2 • Eixo b): Currículo, Ativas e Avaliação"
+    "title": "Didática 14/50 (Eixo b): Síntese Integrada — Currículo, Ativas e Avaliação"
   },
   {
     "area": "Específicas",
@@ -918,7 +918,7 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_15_didatica_c_p2",
     "subtitle": "Equilibração majorante, mediação semiótica, Wallon, reforço negativo, Bandura, Flavell e Santomé",
-    "title": "Didática Avançada 03/12 (Parte 2 • Eixo c): Cognição e Interdisciplinaridade"
+    "title": "Didática 15/50 (Eixo c): Síntese Integrada — Cognição e Interdisciplinaridade"
   },
   {
     "area": "Específicas",
@@ -951,7 +951,7 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_16_soc_d_p2",
     "subtitle": "Ruptura epistemológica, variações concomitantes, tipo ideal, Merton, Thiollent e CNS 510/2016",
-    "title": "Sociologia Avançada 04/12 (Parte 2 • Eixo d): Metodologia e Pesquisa Social"
+    "title": "Sociologia 16/50 (Eixo d): Síntese Integrada — Metodologia e Pesquisa"
   },
   {
     "area": "Específicas",
@@ -984,7 +984,7 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_17_soc_e1_p2",
     "subtitle": "Densidade moral, wertrational, afinidade eletiva, mais-valia, fetichismo e comparações clássicas",
-    "title": "Sociologia Avançada 05/12 (Parte 2 • Eixo e1): Aprofundamento nos Clássicos"
+    "title": "Sociologia 17/50 (Eixo e1): Síntese Comparada dos Clássicos"
   },
   {
     "area": "Específicas",
@@ -1017,7 +1017,7 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_18_soc_e2_p2",
     "subtitle": "Semiformação (Adorno), Habermas, Foucault (biopolítica), Bauman, Castells, Beck, Han e Giddens",
-    "title": "Sociologia Avançada 06/12 (Parte 2 • Eixo e2): Teorias Contemporâneas"
+    "title": "Sociologia 18/50 (Eixo e2): Síntese Comparada das Teorias Contemporâneas"
   },
   {
     "area": "Específicas",
@@ -1050,7 +1050,7 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_19_soc_f_p2",
     "subtitle": "Boas, Geertz, Canclini, Althusser, Gramsci, Bourdieu (Distinção) e capitalismo de vigilância",
-    "title": "Sociologia Avançada 07/12 (Parte 2 • Eixo f): Cultura, Ideologia e Mídia"
+    "title": "Sociologia 19/50 (Eixo f): Síntese Integrada — Cultura, Ideologia e Mídia"
   },
   {
     "area": "Específicas",
@@ -1083,7 +1083,7 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_20_soc_g_p2",
     "subtitle": "Mobilidade, Jessé Souza, Touraine/Tilly, Lefebvre, Galtung, Adorno/Zaluar e interseccionalidade",
-    "title": "Sociologia Avançada 08/12 (Parte 2 • Eixo g): Desigualdades, Cidade e Direitos"
+    "title": "Sociologia 20/50 (Eixo g): Síntese Integrada — Desigualdades, Cidade e Direitos"
   },
   {
     "area": "Específicas",
@@ -1116,7 +1116,7 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_21_soc_h_p2",
     "subtitle": "Poliarquia (Dahl), plebiscito vs referendo, cidadania regulada, Arendt, Viena 1993 e Boaventura",
-    "title": "Sociologia Avançada 09/12 (Parte 2 • Eixo h): Estado, Democracia e Cidadania"
+    "title": "Sociologia 21/50 (Eixo h): Síntese Integrada — Estado, Democracia e Cidadania"
   },
   {
     "area": "Específicas",
@@ -1149,7 +1149,7 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_22_soc_i_p2",
     "subtitle": "Divisão técnica, uberização, Art. 149 CP, Acselrad, Acordo de Paris e transição justa",
-    "title": "Sociologia Avançada 10/12 (Parte 2 • Eixo i): Trabalho, Plataformas e Clima"
+    "title": "Sociologia 22/50 (Eixo i): Síntese Integrada — Trabalho, Plataformas e Clima"
   },
   {
     "area": "Específicas",
@@ -1182,7 +1182,7 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_23_soc_j1_p2",
     "subtitle": "ELSP/USP, Faoro, Florestan, Dependência, Krenak/Kopenawa, Guerreiro Ramos, Abdias e Lélia",
-    "title": "Sociologia Avançada 11/12 (Parte 2 • Eixo j1): Pensamento Social Brasileiro"
+    "title": "Sociologia 23/50 (Eixo j1): Síntese Integrada — Pensamento Social Brasileiro"
   },
   {
     "area": "Específicas",
@@ -1215,6 +1215,1246 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_24_soc_j2_p2",
     "subtitle": "Lei 14.945/2024, efeito-escola, Lei 14.723/2023 (Cotas), OCEM e pesquisa educativa na EPT",
-    "title": "Sociologia Avançada 12/12 (Parte 2 • Eixo j2): Educação e Ensino na EPT"
+    "title": "Sociologia 24/50 (Eixo j2): Síntese Integrada — Educação e Ensino na EPT"
+  },
+  {
+    "id": "pt_21_verbos_modos",
+    "area": "Português",
+    "title": "Português 21/34: Verbos — Tempos, Modos e Formas Nominais",
+    "subtitle": "Indicativo, Subjuntivo, Imperativo, Pretéritos e Emprego do Gerúndio",
+    "filter": {
+      "subject": "portugues"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula cobre tempos do Indicativo (presente habitual, pretérito imperfeito e mais-que-perfeito), tempos do Subjuntivo (presente, imperfeito em -SSE e futuro), Modo Imperativo e formas nominais (infinitivo, gerúndio e particípio). O verbo é o motor temporal e modal da frase: indica certeza, hipótese ou ordem."
+      },
+      {
+        "heading": "2. Mecanismo dos Modos e Tempos Mais Cobrados",
+        "body": "O Indicativo expressa fato certo ou habitual ('Os alunos estudam'; 'Estudava sempre' — imperfeito; 'Estudara antes' — mais-que-perfeito, passado anterior a outro passado). O Imperfeito e o Futuro do Pretérito também expressam polidez/cortesia ('Queria/Gostaria de pedir'). O Subjuntivo expressa hipótese, dúvida ou desejo: Presente ('que ele faça'), Imperfeito ('se ele fizesse' — sempre com -SSE) e Futuro ('quando ele fizer' / 'se ele vir' — atenção: verbo VER no futuro do subjuntivo é 'vir', e VIR é 'vier')."
+      },
+      {
+        "heading": "3. Imperativo, Gerúndio e Pegadinhas da Banca",
+        "body": "No Imperativo Afirmativo, 'tu' e 'vós' vêm do Presente do Indicativo SEM o -S final ('Fala tu', 'Faz/Faze tu'), enquanto 'você' vem do Presente do Subjuntivo ('Fale você', 'Faça você'). Pegadinha clássica: misturar tratamento ('Vem aqui e faça isso' → errado; harmonize tudo em 'tu' ou tudo em 'você'). Quanto ao gerúndio, é correto para ação simultânea ou contínua ('Estava lendo'), mas o gerundismo ('vou estar enviando') é vício de linguagem evitado na norma culta."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Correto: 'Quando você VIR o edital e VIER à reunião, traga o documento.' Observe a armadilha: 'quando você ver' está ERRADO (futuro do subjuntivo de VER é VIR); 'quando você vir à reunião' também seria confuso — o verbo VIR faz VIER."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Mais-que-perfeito = passado do passado • Subjuntivo imperfeito = -SSE • Futuro subjuntivo: VER→vir / VIR→vier / PÔR→puser • Não misture tu com você no imperativo."
+      }
+    ]
+  },
+  {
+    "id": "pt_22_concordancia_verbal_geral",
+    "area": "Português",
+    "title": "Português 22/34: Concordância Verbal — Sujeito Simples, Composto e Coletivos",
+    "subtitle": "Casos gerais, sujeito composto anteposto/posposto, porcentagem e que/quem",
+    "filter": {
+      "subject": "portugues"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula aprofunda os casos especiais de concordância verbal mais exigidos pela banca Legalle: sujeito composto antes ou depois do verbo, núcleos ligados por 'ou'/'com', pronomes relativos 'que'/'quem', porcentagens, expressões partitivas e 'um dos que'."
+      },
+      {
+        "heading": "2. Mecanismo do Sujeito Composto e Relativos",
+        "body": "Sujeito composto ANTES do verbo vai obrigatoriamente ao plural ('A diretora e o coordenador aprovaram o plano'). DEPOIS do verbo, admite plural OU concordância com o núcleo mais próximo ('Aprovou/Aprovaram o plano a diretora e o coordenador'). Com o relativo QUE, o verbo concorda com o antecedente ('Fui eu QUE fiz'; 'Fomos nós QUE fizemos'). Com QUEM, prefere-se a 3ª pessoa do singular ('Fui eu QUEM fez'), admitindo-se também concordância com o antecedente."
+      },
+      {
+        "heading": "3. Porcentagens, Coletivos e Pegadinhas da Banca",
+        "body": "Com porcentagens: o verbo concorda com o número ou com o substantivo especificador ('25% da turma faltou/faltaram'; '1% dos alunos faltou/faltaram'), mas se houver determinante antes ('Os 25% da turma faltaram'), o plural é obrigatório. Com 'mais de um', o verbo fica no singular ('Mais de um candidato acertou'), salvo se houver reciprocidade ('Mais de um candidato se cumprimentaram'). Com nomes próprios no plural sem artigo ('Minas Gerais produz'), singular; com artigo ('Os Estados Unidos lideram'), plural."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Compare: 'A maioria dos docentes concordou' (correto, singular com 'maioria') e 'A maioria dos docentes concordaram' (correto, plural com 'docentes'). Porém, 'Fomos nós que elaborou o projeto' está ERRADO: com QUE, o verbo deve concordar com 'nós' ('elaboramos')."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Sujeito composto antes = plural • Depois = plural ou mais próximo • QUE concorda com antecedente • QUEM = 3ª sing. • Mais de um = singular (salvo reciprocidade)."
+      }
+    ]
+  },
+  {
+    "id": "pt_23_concordancia_impessoais_se",
+    "area": "Português",
+    "title": "Português 23/34: Verbos Impessoais (Haver/Fazer) e Partícula SE na Concordância",
+    "subtitle": "Orações sem sujeito, existir/ocorrer, locuções verbais e VTD+SE vs VTI+SE",
+    "filter": {
+      "subject": "portugues"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula concentra o núcleo de maior índice de erro em concordância verbal: verbos impessoais ('haver' = existir/tempo, 'fazer' = tempo/clima), sua transmissão ao verbo auxiliar em locuções, o contraste com 'existir/ocorrer/bastar' e a concordância com a partícula SE."
+      },
+      {
+        "heading": "2. Mecanismo dos Impessoais e Locuções Verbais",
+        "body": "O verbo HAVER no sentido de 'existir', 'acontecer' ou tempo decorrido é impessoal (oração sem sujeito) e fica SEMPRE na 3ª pessoa do singular: 'Havia muitos inscritos', 'Há dois meses'. O mesmo vale para FAZER indicando tempo ou clima: 'Faz três anos'. Regra decisiva: em locução verbal, o verbo principal impessoal CONTAMINA o auxiliar ('DEVE haver soluções', 'VAI fazer dez anos' — nunca 'devem haver' ou 'vão fazer'). Já EXISTIR, OCORRER e ACONTECER têm sujeito e concordam normalmente ('Devem existir soluções')."
+      },
+      {
+        "heading": "3. Partícula SE na Concordância e Pegadinhas",
+        "body": "Com verbo Transitivo Direto + SE (partícula apassivadora), o termo seguinte sem preposição é SUJEITO PACIENTE, logo o verbo concorda com ele ('Alugam-se salas'; 'Revisaram-se os editais'). Com verbo Transitivo Indireto, Intransitivo ou de Ligação + SE (índice de indeterminação do sujeito), há preposição obrigatória ou ausência de objeto direto, e o verbo fica RIGOROSAMENTE no singular ('Precisa-se de professores'; 'Trata-se de temas urgentes'; 'Vive-se bem aqui')."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Erro clássico de prova: 'Tratam-se de questões complexas' e 'Podem haver falhas'. Formas corretas: 'Trata-se de questões complexas' (VTI + SE → singular) e 'Pode haver falhas' (auxiliar acompanha o impessoal 'haver')."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Haver (existir) e Fazer (tempo) = sempre singular, inclusive no auxiliar ('Deve haver') • Existir concorda ('Devem existir') • VTD+SE = concorda • VTI+SE = sempre singular."
+      }
+    ]
+  },
+  {
+    "id": "pt_24_concordancia_nominal",
+    "area": "Português",
+    "title": "Português 24/34: Concordância Nominal de Alto Risco",
+    "subtitle": "Adjetivo posposto/anteposto, é proibido, bastante/meio/menos/alerta e só/mesmo",
+    "filter": {
+      "subject": "portugues"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula aborda as regras específicas de concordância nominal que derrubam candidatos na Legalle: adjetivo referente a dois ou mais substantivos, expressões 'é proibido/é bom/é necessário', e palavras camaleônicas como 'bastante', 'meio', 'meia', 'só', 'mesmo', 'próprio', 'menos' e 'alerta'."
+      },
+      {
+        "heading": "2. Mecanismo das Palavras Variáveis vs. Invariáveis",
+        "body": "Para 'bastante' e 'meio', descubra a classe gramatical: quando modificam SUBSTANTIVO (pronomes/numerais), VARIAM ('Havia bastantes provas' = muitas; 'Meia hora' = metade). Quando modificam ADJETIVO ou VERBO (advérbios), ficam INVARIÁVEIS ('Eles estão bastante cansados' = muito; 'A porta está meio aberta' = um pouco). Atenção absoluta: 'MENOS' e 'ALERTA' (advérbio) são SEMPRE invariáveis ('menos pessoas', nunca 'menas'; 'os guardas estavam alerta')."
+      },
+      {
+        "heading": "3. Expressões 'É Proibido' e Adjetivo com Dois Substantivos",
+        "body": "Sem artigo/determinante, 'é proibido/é bom/é necessário' fica no masculino singular ('É proibido entrada'; 'Água é bom'). Com artigo/determinante, concorda no feminino ('É proibida A entrada'; 'A água é boa'). Quando um adjetivo vem DEPOIS de dois substantivos de gêneros diferentes ('livro e revista novos/nova'), pode ir ao masculino plural ou concordar com o mais próximo; quando vem ANTES ('novo livro e revista'), concorda com o mais próximo."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Correto: 'Ela mesma disse muito obrigada e ficou meio preocupada, pois havia bastantes dúvidas.' Observe cada peça: 'mesma' (concorda com ela), 'obrigada' (concorda com quem fala), 'meio' (= um pouco, invariável), 'bastantes' (= muitas, plural)."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Bastante = muitas (varia) / muito (invariável) • Meio = metade (varia) / um pouco (invariável) • Menos = sempre invariável • É proibido entrada ≠ É proibida A entrada."
+      }
+    ]
+  },
+  {
+    "id": "pt_25_regencia_verbal",
+    "area": "Português",
+    "title": "Português 25/34: Regência Verbal e Nominal de Alto Risco",
+    "subtitle": "Assistir, visar, implicar, preferir, aspirar, obedecer, lembrar/esquecer e nomes",
+    "filter": {
+      "subject": "portugues"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula reúne os verbos e nomes cuja regência na norma culta diverge da fala cotidiana — justamente o território favorito da banca Legalle em questões de reescrita e correção gramatical."
+      },
+      {
+        "heading": "2. Os 8 Verbos Campeões de Prova",
+        "body": "1) ASSISTIR: 'ver/presenciar' pede A ('assistir AO filme'); 'ajudar' é VTD ('assistir o paciente'). 2) VISAR: 'ter como objetivo' pede A ('visar AO cargo'); 'olhar/rubricar' é VTD ('visar o cheque'). 3) IMPLICAR: 'acarretar' é VTD, SEM 'em' ('Isso implica custos', nunca 'implica em custos'). 4) PREFERIR: pede A, nunca 'do que' nem 'mais' ('Prefiro café A chá'). 5) OBEDECER/DESOBEDECER: pedem A ('obedecer ÀS normas'). 6) ASPIRAR: 'almejar' pede A ('aspirar AO cargo'); 'cheirar' é VTD ('aspirar o ar'). 7) CHEGAR/IR: pedem A, não 'em' ('Chegou À escola'). 8) PAGAR/PERDOAR: VTD para coisa ('pagou a conta'), VTI com A para pessoa ('pagou AO técnico')."
+      },
+      {
+        "heading": "3. Lembrar/Esquecer e Regência Nominal",
+        "body": "Regra de simetria: SEM pronome, SEM preposição ('Esqueci a chave'); COM pronome, COM preposição DE ('Esqueci-me DA chave'). Na regência nominal, memorize pares recorrentes: acessível A, compatível COM, alheio A, ávido DE/POR, residente EM, situado EM, preferência POR."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Frase errada típica de prova: 'O edital implica em mudanças que visam o aperfeiçoamento, e os candidatos preferem estudar em casa do que no cursinho.' Corrigida: 'O edital implica mudanças que visam AO aperfeiçoamento, e os candidatos preferem estudar em casa A estudar no cursinho.'"
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Implicar = sem EM • Preferir = A (sem 'mais/do que') • Assistir (ver)/Visar (objetivar)/Obedecer = A • Chegar/Ir = A • Esquecer algo ≠ Esquecer-se DE algo."
+      }
+    ]
+  },
+  {
+    "id": "pt_26_crase_obrigatoria_proibida",
+    "area": "Português",
+    "title": "Português 26/34: Crase — Casos Obrigatórios, Proibidos e Facultativos",
+    "subtitle": "Tabela limpa de proibições absolutas e os 3 casos facultativos clássicos",
+    "filter": {
+      "subject": "portugues"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula sistematiza as regras categóricas de crase: quando é estritamente proibida (eliminando alternativas em segundos), quando é obrigatória e os exatos três casos em que a crase é facultativa na norma culta."
+      },
+      {
+        "heading": "2. Onde a Crase É SEMPRE Proibida",
+        "body": "Corte imediatamente a alternativa se houver crase antes de: (a) verbo ('disposto a colaborar'); (b) palavra masculina ('andar a pé', 'venda a prazo', 'escrito a lápis'); (c) pronome pessoal, indefinido ou demonstrativo este/essa ('disse a ela', 'a cada aluno', 'a esta turma'); (d) palavras repetidas ('face a face', 'dia a dia', 'gota a gota'); (e) substantivo plural precedido de 'a' no singular ('refiro-me a escolas técnicas')."
+      },
+      {
+        "heading": "3. Os 3 Casos Facultativos (Mnemônico: P-N-A)",
+        "body": "A crase é FACULTATIVA apenas em três situações clássicas: (1) Pronome Possessivo feminino no singular ('Refiro-me a/à minha aula'); (2) Nome próprio feminino de pessoa ('Entreguei o parecer a/à Maria'); (3) Após a preposição ATÉ ('Caminhou até a/à escola'). Pegadinha da banca: se o possessivo estiver no PLURAL com 'a' no singular ('a minhas colegas'), a crase deixa de ser facultativa e passa a ser PROIBIDA!"
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Na frase 'Entregou o projeto a/à sua coordenadora', a crase é facultativa porque 'sua' é possessivo feminino singular. Mas em 'Entregou o projeto a suas coordenadoras', NÃO há crase ('a' singular antes de plural); se quiser usar artigo, deve ser 'às suas coordenadoras'."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Proibida: verbo, masculino, 'a' + plural, palavras repetidas, pronomes indefinidos • Facultativa (P-N-A): Possessivo fem. sing., Nome fem., Até."
+      }
+    ]
+  },
+  {
+    "id": "pt_27_crase_especiais",
+    "area": "Português",
+    "title": "Português 27/34: Crase Especial — Locuções, Horas, Distância, Terra/Casa e Paralelismo",
+    "subtitle": "Casos sutis que definem questões difíceis de crase na banca Legalle",
+    "filter": {
+      "subject": "portugues"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula cobre os casos especiais de crase que aparecem nas questões de nível avançado: locuções femininas, horas exatas, palavras 'casa', 'terra' e 'distância', nomes geográficos (regra do 'volto da') e paralelismo sintático."
+      },
+      {
+        "heading": "2. Mecanismo de Casa, Terra, Distância e Geográficos",
+        "body": "CASA (próprio lar), TERRA (oposto de bordo/navio) e DISTÂNCIA só levam crase quando vierem ESPECIFICADAS: 'Voltei a casa' (sem crase) vs. 'Voltei à casa dos meus pais' (com crase); 'Ficou a distância' (sem crase) vs. 'Ficou à distância de 50 metros' (com crase). Para nomes de lugares, use o teste 'Vou a, volto DA = crase há; vou a, volto DE = crase pra quê?': 'Vou à Bahia' (volto da Bahia) vs. 'Vou a Porto Alegre' (volto de Porto Alegre; mas 'à Porto Alegre dos anos 90' leva crase por estar especificada)."
+      },
+      {
+        "heading": "3. Horas, Locuções e Paralelismo (Pegadinhas)",
+        "body": "Horas exatas levam crase ('A prova começa às 9h'), EXCETO após preposições 'para', 'desde', 'após', 'entre' ('Marcou para as 9h'; 'Desde as 8h' — já existe outra preposição, então não há preposição 'a'). Locuções adverbiais, prepositivas e conjuntivas de base feminina levam crase ('às vezes', 'à toa', 'à medida que', 'à procura de', 'à frente de'). No paralelismo: 'De segunda a sexta' (sem artigo nos dois) ou 'Da segunda à sexta' (com artigo nos dois) — nunca misture!"
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Observe o paralelismo de horas: 'O atendimento funciona de 8h a 17h' ou 'das 8h às 17h'. Escrever 'de 8h às 17h' quebra o paralelismo e é cobrado como erro em provas rigorosas."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Casa/Terra/Distância = crase só se especificada • Volto DA = crase há • Horas = crase (exceto após para/desde/após) • Paralelismo: de...a OU da...à."
+      }
+    ]
+  },
+  {
+    "id": "pt_28_coesao_referencial",
+    "area": "Português",
+    "title": "Português 28/34: Coesão Referencial — Anáfora, Catáfora, Elipse e Substituição",
+    "subtitle": "Retomada pronominal, encapsulamento, hiperônimos e desambiguação textual",
+    "filter": {
+      "subject": "portugues"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula aprofunda os mecanismos de coesão referencial cobrados em textos longos da banca Legalle: anáfora, catáfora, elipse, substituição lexical (sinônimos, hiperônimos e rótulos encapsuladores) e eliminação de ambiguidade."
+      },
+      {
+        "heading": "2. Mecanismo da Anáfora, Catáfora e Encapsulamento",
+        "body": "Anáfora retoma algo JÁ dito antes no texto ('A Fundação Liberato ampliou as vagas. ESSA instituição atua desde 1967'). Catáfora aponta para algo que AINDA será dito ('O edital exige ISTO: domínio técnico e didático'). O encapsulamento usa um rótulo abstrato ('esse fenômeno', 'tal impasse', 'essa medida') para resumir um parágrafo inteiro e fazer o argumento avançar sem repetir palavras."
+      },
+      {
+        "heading": "3. Elipse, Hiperônimos e Pegadinhas da Banca",
+        "body": "Na elipse, omite-se um termo facilmente recuperável pelo contexto ('Os professores elaboraram a prova e [os professores] corrigiram os gabaritos'). Hiperônimo é o termo mais abrangente ('escola técnica' → 'instituição'); hipônimo é o mais específico. Pegadinha clássica: a banca pergunta qual é o referente exato de um pronome ('ele', 'o', 'tal', 'onde') no meio de um parágrafo denso — sempre releia o período anterior inteiro e teste a substituição literal."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Trecho: 'A evasão no Ensino Médio decorre de fatores econômicos e pedagógicos. Tal cenário exige políticas de permanência.' Aqui, 'Tal cenário' é uma anáfora encapsuladora que retoma toda a oração anterior, mantendo progressão coesiva."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Anáfora = volta atrás (esse/isso) • Catáfora = aponta adiante (este/isto) • Elipse = omissão recuperável • Encapsulamento = rótulo que resume uma ideia inteira."
+      }
+    ]
+  },
+  {
+    "id": "pt_29_pronomes_relativos",
+    "area": "Português",
+    "title": "Português 29/34: Pronomes Relativos com Preposição (Onde, Em que, Cujo, O qual)",
+    "subtitle": "Regência antes do relativo, limites estritos de ONDE e uso correto de CUJO",
+    "filter": {
+      "subject": "portugues"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula foca o emprego culto dos pronomes relativos — um dos pontos de maior corte em provas de nível superior: 'onde' vs. 'em que', 'aonde', 'cujo', 'que' e 'o qual' precedidos de preposição exigida pelo verbo da oração subordinada."
+      },
+      {
+        "heading": "2. Mecanismo da Preposição Antes do Relativo",
+        "body": "A preposição que aparece antes de 'que', 'quem', 'o qual' ou 'cujo' é SEMPRE exigida pelo verbo ou nome que vem DEPOIS do relativo. Exemplo: 'O edital A QUE me refiro' (porque quem se refere, refere-se A); 'A teoria EM QUE me baseio' (quem se baseia, baseia-se EM); 'O autor DE CUJA obra discordamos' (quem discorda, discorda DE). Omitir essa preposição ('O edital que me refiro') é erro clássico de regência."
+      },
+      {
+        "heading": "3. ONDE vs. EM QUE e Regras de CUJO",
+        "body": "ONDE só pode retomar LUGAR FÍSICO real ('A escola onde leciono' = na qual). Para tempo, situação, lei, teoria ou contexto abstrato, use EM QUE ou NO QUAL ('O momento em que vivemos', 'A lei em que se prevê', nunca 'a lei onde'). Use AONDE apenas com verbos de movimento que pedem preposição A ('A cidade aonde iremos'). Quanto a CUJO: indica posse, concorda em gênero/número com o termo SEGUINTE e NUNCA aceita artigo depois ('o autor cujo livro li' — nunca 'cujo o livro')."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Errado: 'O projeto onde participamos e cujo o objetivo é claro.' Correto: 'O projeto DE QUE participamos (ou NO QUAL atuamos) e CUJO objetivo é claro.'"
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Preposição antes do relativo = exigida pelo verbo de depois • ONDE = só lugar físico • Situação/lei/tempo = EM QUE • CUJO = posse + concorda com o seguinte + NUNCA leva artigo."
+      }
+    ]
+  },
+  {
+    "id": "pt_30_pontuacao_virgula_sintaxe",
+    "area": "Português",
+    "title": "Português 30/34: Vírgula e Sintaxe — Adjuntos Deslocados, Aposto e Vocativo",
+    "subtitle": "Intercalações obrigatórias, termos acessórios e mudança de sentido pela vírgula",
+    "filter": {
+      "subject": "portugues"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula aprofunda o emprego sintático da vírgula no interior da oração: aposto explicativo vs. especificativo, vocativo, adjuntos adverbiais deslocados, predicativo deslocado e zeugma (vírgula marcando elipse verbal)."
+      },
+      {
+        "heading": "2. Mecanismo dos Termos Isolados por Vírgula",
+        "body": "São SEMPRE isolados por vírgula(s): (1) Vocativo — chamamento ('Estudantes, observem o gráfico'); (2) Aposto explicativo — esclarece um termo anterior ('Émile Durkheim, sociólogo francês, definiu o fato social'); (3) Expressões explicativas/retificativas ('ou seja,', 'isto é,', 'por exemplo,', 'aliás,'); (4) Adjunto adverbial deslocado longo ('No início do século XX, a sociologia se institucionalizou'). Também se usa vírgula para marcar a omissão de um verbo já citado (zeugma): 'Durkheim estudou o fato social; Weber, a ação social.'"
+      },
+      {
+        "heading": "3. Pegadinhas Clássicas da Banca Legalle",
+        "body": "Cuidado com o Aposto Especificativo (nome próprio individualizando um cargo/tipo): NÃO leva vírgula ('O sociólogo Karl Marx publicou O Capital' — colocar vírgulas em 'Karl Marx' aqui tornaria a frase incorreta, como se só existisse um sociólogo no mundo). Cuidado também com a vírgula solta: se um termo intercalado abre vírgula antes, precisa FECHAR vírgula depois."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Compare o sentido: 'Os alunos, cansados, entregaram a prova' (todos os alunos estavam cansados — predicativo deslocado) vs. 'Os alunos cansados entregaram a prova' (apenas a parcela de alunos que estava cansada — adjunto adnominal restritivo)."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Vocativo e aposto explicativo = vírgula obrigatória • Aposto especificativo = sem vírgula • Zeugma = vírgula substitui verbo omitido • Intercalação = abre e fecha vírgula."
+      }
+    ]
+  },
+  {
+    "id": "pt_31_pontuacao_oracoes",
+    "area": "Português",
+    "title": "Português 31/34: Pontuação entre Orações — Restritivas, Explicativas e Coordenadas",
+    "subtitle": "O efeito semântico da vírgula nas adjetivas, adverbiais antepostas e ponto e vírgula",
+    "filter": {
+      "subject": "portugues"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula foca a pontuação no período composto: a diferença decisiva entre oração subordinada adjetiva restritiva (sem vírgula) e explicativa (com vírgula), orações adverbiais antepostas e o uso culto de ponto e vírgula e travessões."
+      },
+      {
+        "heading": "2. Mecanismo das Orações Adjetivas (Efeito de Sentido)",
+        "body": "Esta é uma das questões mais clássicas de concursos: retirar ou colocar vírgulas em uma oração introduzida por QUE muda o SENTIDO da frase sem torná-la agramatical. SEM vírgula (restritiva): seleciona uma parte do grupo ('Os candidatos que estudaram legislação foram aprovados' = só os que estudaram). COM vírgulas (explicativa): generaliza a característica para TODOS os membros do grupo ('Os candidatos, que estudaram legislação, foram aprovados' = todos estudaram e todos foram aprovados)."
+      },
+      {
+        "heading": "3. Adverbiais, Coordenadas e Ponto e Vírgula",
+        "body": "Orações subordinadas adverbiais ANTEPOSTAS ou INTERCALADAS exigem vírgula ('Embora o tempo fosse curto, concluiu a prova'). Quando vêm depois da principal, a vírgula é geralmente facultativa (mas comum nas concessivas e consecutivas). Nas coordenadas, usa-se vírgula antes de adversativas ('mas, porém'), conclusivas ('portanto, logo') e explicativas ('pois, porque'). Quando 'porém/contudo/portanto' vêm deslocados no meio da oração, ficam entre vírgulas ('O prazo, contudo, foi mantido')."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Em 'As leis que garantem inclusão devem ser cumpridas', sugere-se que estamos falando especificamente do subconjunto de leis inclusivas. Se colocarmos vírgulas ('As leis, que garantem inclusão, devem ser cumpridas'), passamos a afirmar que TODAS as leis garantem inclusão."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Adjetiva sem vírgula = restringe parte do grupo • Com vírgula = generaliza para todos • Adverbial antes da principal = vírgula obrigatória • Conectivo deslocado = entre vírgulas."
+      }
+    ]
+  },
+  {
+    "id": "pt_32_implicitos_figuras",
+    "area": "Português",
+    "title": "Português 32/34: Pressupostos, Subentendidos, Ironia e Figuras de Linguagem",
+    "subtitle": "Leitura nas entrelinhas, marcadores linguísticos de pressuposição e figuras clássicas",
+    "filter": {
+      "subject": "portugues"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula cobre os sentidos implícitos do texto (pressupostos e subentendidos), a ironia argumentativa e as figuras de linguagem mais cobradas pela banca Legalle (metáfora, metonímia, antítese, paradoxo, eufemismo, hipérbole, prosopopeia e gradação)."
+      },
+      {
+        "heading": "2. Pressuposto vs. Subentendido (Mecanismo Exato)",
+        "body": "PRESSUPOSTO é uma informação implícita ancorada em uma MARCA LINGUÍSTICA explícita da frase (verbos como 'deixar de', 'continuar', advérbios como 'ainda', 'já', 'novamente'): 'João parou de fumar' tem como pressuposto inegável que João fumava antes. SUBENTENDIDO não tem marca fixa — é uma insinuação que depende do contexto e da inferência do ouvinte, podendo até ser negada pelo falante ('Está frio aqui, não acha?' → subentendido: feche a janela)."
+      },
+      {
+        "heading": "3. Figuras de Linguagem Campeãs de Prova",
+        "body": "Domine as distinções rápidas: Metáfora (comparação implícita por semelhança: 'a escola é uma ponte') ≠ Metonímia (substituição por proximidade lógica — autor pela obra, parte pelo todo: 'li Florestan Fernandes', 'faltou teto'). Antítese (ideias opostas compatíveis: 'claro e escuro') ≠ Paradoxo (contradição lógica aparente: 'dor que desatina sem doer'). Eufemismo (suaviza algo duro: 'faltou com a verdade') ≠ Hipérbole (exagero intencional: 'esperei mil anos'). Ironia (dizer o oposto do que se pensa com pista contextual)."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Na manchete 'O município finalmente entregou as obras da escola', o advérbio 'finalmente' carrega o pressuposto linguístico de que a obra demorou mais do que o esperado — informação implícita, mas garantida pela própria palavra usada."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Pressuposto = marca linguística fixa ('ainda', 'deixou de') • Subentendido = insinuação contextual • Metáfora = semelhança / Metonímia = contiguidade • Antítese = opostos / Paradoxo = contradição."
+      }
+    ]
+  },
+  {
+    "id": "pt_33_particula_se_vozes",
+    "area": "Português",
+    "title": "Português 33/34: Funções da Partícula 'SE' e Transposição Avançada",
+    "subtitle": "Apassivador, Indeterminação do Sujeito, Reflexivo, Parte Integrante e Conjunção",
+    "filter": {
+      "subject": "portugues"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula resolve uma das questões mais técnicas de Português: distinguir todas as funções morfossintáticas da palavra 'SE' (pronome apassivador, índice de indeterminação do sujeito, pronome reflexivo, parte integrante do verbo, partícula de realce e conjunção subordinativa)."
+      },
+      {
+        "heading": "2. Mecanismo de Teste em 3 Passos para o 'SE'",
+        "body": "Passo 1: Pode trocar o 'SE' por 'CASO' (condição) ou introduz dúvida após verbo ('Não sei se veio')? Então é CONJUNÇÃO SUBORDINATIVA (condicional ou integrante). Passo 2: O sujeito pratica a ação sobre si mesmo ('O aluno preparou-se')? Pronome REFLEXIVO. Passo 3: Não há sujeito agente expresso? Teste a transposição para a voz passiva analítica ('Venderam-se livros' = 'Livros foram vendidos' → Pronome APASSIVADOR, verbo concorda). Não cabe voz passiva e há preposição ou verbo intransitivo ('Confia-se em dados' → ÍNDICE DE INDETERMINAÇÃO, verbo sempre no singular)."
+      },
+      {
+        "heading": "3. Casos Sutis e Pegadinhas da Banca",
+        "body": "Atenção à Parte Integrante do Verbo (PIV): ocorre em verbos essencialmente pronominais ('queixar-se', 'arrepender-se', 'suicidar-se', 'orgulhar-se') — o 'se' não pode ser retirado. Já na Partícula Expletiva ou de Realce ('Vai-se embora o verão', 'Ria-se à toa'), o 'se' pode ser removido sem qualquer prejuízo sintático."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Compare os dois 'SE': (a) 'Analisaram-se os dados do censo' → 'Os dados do censo foram analisados' (Pronome Apassivador, sujeito = 'os dados', plural). (b) 'Necessita-se de novos laboratórios' → não cabe passiva (Índice de Indeterminação, sujeito indeterminado, singular obrigatório)."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Cabe 'ser + particípio'? Apassivador (concorda) • Tem preposição/VI e não cabe passiva? Indeterminação (singular) • Troca por 'caso'? Conjunção condicional • Queixar-se/arrepender-se = PIV."
+      }
+    ]
+  },
+  {
+    "id": "pt_34_colocacao_pronominal",
+    "area": "Português",
+    "title": "Português 34/34: Colocação Pronominal — Próclise, Ênclise e Mesóclise",
+    "subtitle": "Palavras atrativas, proibições de início de frase e locuções verbais",
+    "filter": {
+      "subject": "portugues"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula domina as regras de colocação dos pronomes oblíquos átonos (me, te, se, o, a, lhe, nos, vos): próclise (antes do verbo), ênclise (depois do verbo) e mesóclise (no meio do verbo futuro), incluindo o comportamento em locuções verbais."
+      },
+      {
+        "heading": "2. Regra de Ouro da Próclise (Fatores Atrativos)",
+        "body": "A próclise é OBRIGATÓRIA sempre que houver palavra atrativa antes do verbo (sem vírgula entre ela e o verbo): (1) Palavras negativas ('não, nunca, ninguém, jamais'); (2) Advérbios sem vírgula ('sempre, aqui, já, também'); (3) Pronomes relativos, indefinidos e interrogativos ('que, onde, tudo, alguém, quem'); (4) Conjunções subordinativas ('embora, quando, se, porque'); (5) Frases exclamativas/optativas ('Deus te abençoe') e 'em + gerúndio' ('Em se tratando de...')."
+      },
+      {
+        "heading": "3. Ênclise, Mesóclise e Pegadinhas da Banca",
+        "body": "NUNCA inicie frase ou oração após vírgula/ponto e vírgula com pronome oblíquo átono ('Me diga' → ERRADO na norma culta; correto: 'Diga-me'). Se o verbo estiver no Futuro do Presente ou Futuro do Pretérito e NÃO houver palavra atrativa, usa-se MESÓCLISE ('Realizar-se-á a prova'; 'Dir-lhe-ia a verdade') — jamais ênclise em verbo no futuro ('Realizará-se' é erro grave!). Havendo palavra atrativa, a próclise vence a mesóclise ('Não se realizará a prova')."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado em Locuções Verbais",
+        "body": "Com auxiliar + infinitivo/gerúndio: 'Quero lhe dizer' / 'Quero dizer-lhe' (sem atrativo). Com palavra atrativa: 'Não lhe quero dizer' ou 'Não quero dizer-lhe' (ambos corretos). Com particípio, o pronome nunca vai depois do particípio ('Havia entregado-lhe' → ERRADO; correto: 'Havia-lhe entregado' ou 'Não lhe havia entregado')."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Atrativo sem vírgula = Próclise • Início de frase/após vírgula = Ênclise (nunca pronome solto) • Futuro sem atrativo = Mesóclise • Nunca pronome após particípio."
+      }
+    ]
+  },
+  {
+    "id": "esp_25_didatica_pensadores_classicos",
+    "area": "Específicas",
+    "title": "Didática 25/50 (Eixo a): Pensadores Clássicos da Educação (Comênio, Rousseau e Dewey)",
+    "subtitle": "Do método universal moderno à centralidade da experiência na Escola Nova",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula aprofunda os pensadores fundadores da Didática moderna cobrados no Eixo 'a': Jan Amos Comênio (séc. XVII), Jean-Jacques Rousseau (séc. XVIII), Pestalozzi, Froebel e John Dewey (séc. XX). A linha evolutiva mostra a passagem do ensino centrado no método universal para o ensino centrado na experiência ativa do estudante."
+      },
+      {
+        "heading": "2. Contribuição Específica de Cada Pensador",
+        "body": "Comênio ('Didática Magna') inaugura a didática moderna defendendo o ideal pansófico ('ensinar tudo a todos'), a organização seriada e o ensino que parte do concreto para o abstrato. Rousseau ('Emílio') rompe com a visão da criança como 'adulto em miniatura', defendendo respeito às etapas do desenvolvimento e educação natural. John Dewey ('Democracia e Educação') funda o pragmatismo pedagógico e a Escola Nova: a escola não é mera 'preparação para a vida', ela É a própria vida democrática, onde se aprende resolvendo problemas reais ('learning by doing')."
+      },
+      {
+        "heading": "3. Pegadinhas Clássicas da Banca Legalle",
+        "body": "A banca costuma trocar os autores em enunciados curtos: (1) atribuir o 'aprender fazendo' a Comênio (é de Dewey); (2) dizer que a Escola Nova defende passividade ou memorização mecânica (ao contrário, ela critica a escola tradicional justamente por isso); (3) confundir o Manifesto dos Pioneiros da Educação Nova (1932 — Anísio Teixeira, Fernando de Azevedo, Lourenço Filho) com o tecnicismo militar dos anos 1970."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Se uma escola técnica organiza oficinas investigativas nas quais os estudantes formulam hipóteses, testam protótipos e refletem coletivamente sobre resultados, essa prática dialoga diretamente com a pedagogia da experiência de John Dewey e Anísio Teixeira."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Comênio = ensinar tudo a todos / método graduado • Rousseau = infância própria / Emílio • Dewey = Escola Nova / experiência democrática • Anísio Teixeira = escola pública integral no Brasil."
+      }
+    ]
+  },
+  {
+    "id": "esp_26_didatica_paulo_freire_saviani",
+    "area": "Específicas",
+    "title": "Didática 26/50 (Eixo a): Paulo Freire, Saviani e Tendências Pedagógicas",
+    "subtitle": "Educação bancária vs. problematizadora, Pedagogia Histórico-Crítica e Libâneo",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula concentra os dois pilares brasileiros da pedagogia crítica no Eixo 'a': Paulo Freire (Pedagogia Libertadora/Problematizadora) e Dermeval Saviani (Pedagogia Histórico-Crítica), articulados à classificação das tendências pedagógicas de José Carlos Libâneo."
+      },
+      {
+        "heading": "2. Paulo Freire e Dermeval Saviani em Profundidade",
+        "body": "Paulo Freire ('Pedagogia do Oprimido', 'Pedagogia da Autonomia') critica a 'educação bancária' (na qual o professor deposita comunicados em alunos passivos) e propõe a educação problematizadora, baseada no diálogo, nos temas geradores, na leitura de mundo anterior à leitura da palavra e na rigorosidade metódica — pois ensinar não é transferir conhecimento, mas criar possibilidades para sua produção. Dermeval Saviani propõe a Pedagogia Histórico-Crítica em 5 passos: Prática Social Inicial → Problematização → Instrumentalização (apropriação do saber sistematizado) → Catarse (síntese elaborada) → Prática Social Final."
+      },
+      {
+        "heading": "3. Quadro das Tendências Pedagógicas e Pegadinhas",
+        "body": "Libâneo divide as tendências em: (a) Liberais (mantêm a ordem vigente): Tradicional, Renovada Progressivista (Dewey/Montessori), Renovada Não-Diretiva (Carl Rogers) e Tecnicista (Skinner/eficiência); (b) Progressistas (visam transformação social): Libertadora (Freire), Libertária (autogestão/anarquismo) e Crítico-Social dos Conteúdos (Libâneo/Saviani). Pegadinha clássica: dizer que Freire defende 'ausência de autoridade docente' — Freire distingue autoridade democrática (necessária) de autoritarismo e de licenciosidade (ambos nocivos)."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Um docente de Sociologia recusa tanto o autoritarismo quanto o espontaneísmo sem conteúdo: parte da realidade dos jovens trabalhadores, oferece ferramentas conceituais clássicas e busca elevar a compreensão crítica da turma. Isso une o rigor de Freire à instrumentalização de Saviani."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Freire = contra educação bancária / dialogicidade / autoridade ≠ autoritarismo • Saviani = 5 passos + saber sistematizado • Libâneo = Liberais (4) vs. Progressistas (3)."
+      }
+    ]
+  },
+  {
+    "id": "esp_27_didatica_historia_ept",
+    "area": "Específicas",
+    "title": "Didática 27/50 (Eixo a): História da Educação Brasileira e Educação Profissional (EPT)",
+    "subtitle": "Dualidade estrutural, trabalho como princípio educativo, politecnia e ensino integrado",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula aborda um tema estratégico para a Fundação Liberato: a história da educação brasileira e os fundamentos da Educação Profissional e Tecnológica (EPT), com foco na dualidade estrutural, na formação omnilateral, na politecnia e no trabalho como princípio educativo (Gramsci, Saviani, Ciavatta, Frigotto e Ramos)."
+      },
+      {
+        "heading": "2. A Dualidade Estrutural e sua Superação no Ensino Integrado",
+        "body": "Historicamente, a educação brasileira reproduziu a 'dualidade estrutural': uma escola propedêutica/acadêmica voltada às elites (dirigentes) e um ensino profissionalizante meramente instrumental/assistencialista voltado aos filhos da classe trabalhadora (executores), marco visível desde as Escolas de Aprendizes Artífices (1909) e a Reforma Capanema (1942). A proposta do Ensino Médio Integrado à EPT busca superar essa cisão, unindo formação geral (ciência, cultura e humanidades) e formação técnica em um único currículo."
+      },
+      {
+        "heading": "3. Trabalho como Princípio Educativo e Politecnia (Pegadinhas)",
+        "body": "Atenção redobrada à pegadinha da banca: 'trabalho como princípio educativo' NÃO significa colocar adolescentes para trabalhar precocemente ou treinar apenas tarefas manuais repetitivas. Significa compreender o trabalho em seu sentido ontológico (produção da existência humana) e histórico, articulando teoria e prática para que o estudante domine os fundamentos científicos e sociais dos processos produtivos — o que Gramsci e Saviani chamam de formação politécnica ou omnilateral (escola unitária)."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Na Fundação Liberato, o estudante de Química ou Eletrônica estuda Sociologia, História e Filosofia integradas às disciplinas técnicas para compreender tanto o funcionamento dos equipamentos quanto os impactos sociais, ambientais e trabalhistas da tecnologia."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Dualidade estrutural = escola para elites vs. adestramento para trabalhadores • Ensino Integrado = supera a cisão • Trabalho como princípio educativo = sentido ontológico/científico (não adestramento) • Politecnia = formação omnilateral."
+      }
+    ]
+  },
+  {
+    "id": "esp_28_didatica_curriculo_ppp",
+    "area": "Específicas",
+    "title": "Didática 28/50 (Eixo b): Teorias do Currículo, PPP e Planejamento Participativo",
+    "subtitle": "Tradicional, Crítica e Pós-Crítica (Tomaz Tadeu), PPP (Veiga) e Regimento Escolar",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula aprofunda o campo do currículo e da gestão pedagógica no Eixo 'b': teorias do currículo (Tomaz Tadeu da Silva), Projeto Político-Pedagógico (Ilma Passos Alencastro Veiga), regimento escolar e planejamento participativo (Danilo Gandin, Celso Vasconcellos)."
+      },
+      {
+        "heading": "2. As Três Grandes Teorias do Currículo",
+        "body": "Segundo Tomaz Tadeu da Silva ('Documentos de Identidade'): (1) Teorias Tradicionais (Bobbit, Tyler) tratam o currículo como questão técnica de eficiência, organização e objetivos comportamentais; (2) Teorias Críticas (Apple, Giroux, Freire, Bourdieu) perguntam 'por que esse conhecimento e não outro?', revelando ideologia, poder, reprodução social e currículo oculto; (3) Teorias Pós-Críticas incorporam identidade, diferença, gênero, raça, etnia, multiculturalismo e discurso."
+      },
+      {
+        "heading": "3. PPP, Regimento e Planejamento Participativo (Pegadinhas)",
+        "body": "Para Ilma Veiga, o PPP é construído coletivamente por toda a comunidade escolar em três atos (situacional, conceitual e operacional), com base na gestão democrática. Pegadinha clássica: confundir PPP com Regimento Escolar — o PPP define a identidade, os valores e o projeto educativo da escola; o Regimento Escolar é o documento normativo-administrativo que traduz essas diretrizes em normas de convivência, direitos, deveres e procedimentos legais."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Se uma escola inclui autores negros, indígenas e mulheres na bibliografia de Ciências Humanas para questionar o cânone eurocêntrico, está atuando na perspectiva das teorias críticas e pós-críticas do currículo."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Currículo Tradicional = técnica/eficiência • Crítico = poder/ideologia • Pós-Crítico = identidade/diferença • PPP = projeto político-pedagógico coletivo ≠ Regimento = normas administrativas."
+      }
+    ]
+  },
+  {
+    "id": "esp_29_didatica_metodologias_ativas",
+    "area": "Específicas",
+    "title": "Didática 29/50 (Eixo b): Metodologias Ativas, PBL, Sala Invertida e Gamificação",
+    "subtitle": "Aprendizagem Baseada em Problemas/Projetos, Rotação por Estações e Mediação Docente",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula detalha as principais metodologias ativas de aprendizagem (Bacich e Moran) cobradas no Eixo 'b': Aprendizagem Baseada em Problemas (PBL), Aprendizagem Baseada em Projetos (ABP), Sala de Aula Invertida, Ensino Híbrido (Rotação por Estações), Estudo de Caso e Gamificação."
+      },
+      {
+        "heading": "2. Como Cada Metodologia Ativa Funciona",
+        "body": "Na Sala de Aula Invertida (Flipped Classroom), o contato inicial com o conteúdo teórico ocorre antes (leitura, vídeo curto), liberando o tempo presencial para debate, resolução de dúvidas e prática orientada. Na PBL, um problema real e aberto dispara a investigação conceitual em grupo; na ABP, os estudantes constroem um produto ou intervenção concreta ao longo de etapas. Na Rotação por Estações, a turma percorre circuitos com tarefas distintas (uma delas pode ser digital ou orientada pelo docente). Na Gamificação, aplicam-se mecânicas de jogo (desafios, feedback imediato, progressão) a objetivos pedagógicos sérios."
+      },
+      {
+        "heading": "3. Pegadinhas Clássicas da Banca Legalle",
+        "body": "Atenção a três falsas premissas muito cobradas: (1) metodologias ativas NÃO diminuem nem eliminam o papel do professor — ao contrário, exigem planejamento mais rigoroso e mediação ativa (o docente deixa de ser único transmissor para ser curador e mediador); (2) metodologias ativas NÃO exigem obrigatoriamente internet ou tablets; (3) gamificação não é 'jogar qualquer jogo no final da aula', mas estruturar o percurso de aprendizagem com metas e retorno formativo."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Em Sociologia, os alunos leem em casa um texto breve sobre desigualdade urbana (Sala Invertida) e, na aula presencial, analisam dados reais do bairro em equipes para propor uma política pública (ABP) com mediação do docente."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Sala Invertida = teoria antes, prática em aula • PBL = problema dispara estudo • ABP = produto final • Gamificação = mecânica de engajamento • Professor = mediador ativo (nunca dispensável)."
+      }
+    ]
+  },
+  {
+    "id": "esp_30_didatica_avaliacao",
+    "area": "Específicas",
+    "title": "Didática 30/50 (Eixo b): Avaliação da Aprendizagem — Funções, Teóricos e Instrumentos",
+    "subtitle": "Diagnóstica, Formativa, Somativa, Luckesi, Hoffmann, Perrenoud e Rubricas",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula aprofunda a avaliação escolar no Eixo 'b': funções diagnóstica, formativa e somativa, contribuições de Cipriano Luckesi, Jussara Hoffmann e Philippe Perrenoud, além de instrumentos diversificados (portfólios, rubricas, autoavaliação e provas contextualizadas)."
+      },
+      {
+        "heading": "2. Mecanismo da Avaliação Mediadora e Formativa",
+        "body": "Jussara Hoffmann propõe a 'avaliação mediadora', centrada na escuta, na observação contínua e na intervenção pedagógica entre uma atividade e outra. Philippe Perrenoud destaca a 'regulação das aprendizagens': a avaliação só é formativa quando modifica efetivamente o ensino seguinte. Cipriano Luckesi critica a 'pedagogia do exame' (uso da prova como arma disciplinar ou filtro excludente) e defende a avaliação como ato amoroso e inclusivo de diagnóstico."
+      },
+      {
+        "heading": "3. Instrumentos e Pegadinhas da Banca Legalle",
+        "body": "Rubricas avaliativas explicitam previamente os critérios e níveis de desempenho esperados, tornando a correção transparente e reduzindo subjetividade. Portfólios registram a evolução do estudante ao longo do tempo. Pegadinha clássica: afirmar que avaliação formativa 'proíbe provas escritas' ou 'elimina o rigor' — na verdade, a prova escrita pode ser usada formativamente desde que seguida de devolutiva qualitativa e oportunidades reais de superação dos erros."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Um professor aplica um ensaio sociológico usando rubrica compartilhada antes da entrega, devolve o texto com comentários orientadores sobre argumentação e permite reescrita orientada antes da nota final. Isso materializa a avaliação formativa/mediadora."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Diagnóstica = ponto de partida • Formativa = regula e replaneja (Perrenoud/Hoffmann) • Somativa = balanço/certificação • Luckesi = avaliar (incluir) ≠ examinar (excluir) • Rubrica = critérios públicos."
+      }
+    ]
+  },
+  {
+    "id": "esp_31_didatica_cognicao_aprendizagem",
+    "area": "Específicas",
+    "title": "Didática 31/50 (Eixo c): Teorias Cognitivas da Aprendizagem (Piaget, Vygotsky, Wallon e Ausubel)",
+    "subtitle": "Estágios cognitivos, ZDP, mediação simbólica, afetividade e aprendizagem significativa",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula aprofunda os mecanismos cognitivos da aprendizagem cobrados no Eixo 'c': construtivismo piagetiano, psicologia histórico-cultural de Vygotsky, psicogenética de Henri Wallon e teoria da aprendizagem significativa de David Ausubel."
+      },
+      {
+        "heading": "2. Mecanismos Cognitivos em Detalhe",
+        "body": "Em Piaget, o sujeito constrói conhecimento interagindo com o objeto por equilibração majorante (assimilação → desequilíbrio → acomodação), passando pelos estágios sensório-motor, pré-operatório, operatório concreto e operatório formal (pensamento hipotético-dedutivo na adolescência). Em Vygotsky, as funções psicológicas superiores (memória voluntária, pensamento conceitual) nascem primeiro no plano social (interpsicológico) e depois são internalizadas (intrapsicológico) via linguagem; o docente atua na ZDP (Zona de Desenvolvimento Proximal)."
+      },
+      {
+        "heading": "3. Wallon, Ausubel e Pegadinhas da Banca",
+        "body": "Henri Wallon rompe o dualismo razão × emoção: a afetividade é motor da aprendizagem e o desenvolvimento ocorre em alternância de estágios (impulsivo-emocional, sensório-motor, personalismo, categorial e adolescência). David Ausubel contrapõe aprendizagem mecânica (decoreba isolada) à aprendizagem significativa (ancoragem em subsunçores + organizadores prévios + disposição do aprendiz). Pegadinha clássica: atribuir a ZDP a Piaget ou os estágios operatórios a Vygotsky!"
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Ao ensinar estratificação social para adolescentes (estágio operatório formal em Piaget), o professor parte do debate sobre o orçamento da família e o mercado de trabalho local (subsunçores em Ausubel) e organiza grupos heterogêneos para troca orientada (ZDP em Vygotsky)."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Piaget = equilibração + 4 estágios (operatório formal = abstração) • Vygotsky = linguagem/cultura + ZDP • Wallon = emoção + cognição • Ausubel = subsunçores + organizadores prévios."
+      }
+    ]
+  },
+  {
+    "id": "esp_32_didatica_interdisciplinaridade",
+    "area": "Específicas",
+    "title": "Didática 32/50 (Eixo c): Interdisciplinaridade, Transdisciplinaridade e Ludicidade",
+    "subtitle": "Ivani Fazenda, Japiassu, Edgar Morin, contextualização e jogos educativos no EM/EPT",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula detalha a integração dos saberes escolares (multi, pluri, inter e transdisciplinaridade), o pensamento complexo (Edgar Morin) e o papel didático da ludicidade e da cultura juvenil no Ensino Médio e na EPT."
+      },
+      {
+        "heading": "2. Escala de Integração Disciplinar (Japiassu e Fazenda)",
+        "body": "Multidisciplinaridade: várias disciplinas abordam o mesmo tema em paralelo, sem cooperação nem troca de métodos. Pluridisciplinaridade: há alguma justaposição entre áreas afins, mas sem coordenação teórica profunda. Interdisciplinaridade: há diálogo real, reciprocidade, projeto comum e enriquecimento mútuo das disciplinas, SEM apagar a especificidade de cada ciência (Ivani Fazenda destaca a atitude de humildade, coerência e parceria docente). Transdisciplinaridade: busca uma compreensão transversal que atravessa e supera as fronteiras disciplinares (pensamento complexo de Edgar Morin)."
+      },
+      {
+        "heading": "3. Ludicidade e Pegadinhas da Banca Legalle",
+        "body": "Pegadinha frequente: afirmar que a interdisciplinaridade 'elimina as disciplinas específicas' — ERRADO! Para Fazenda e Japiassu, não existe interdisciplinaridade sólida sem domínio disciplinar consistente. Sobre o lúdico (Kishimoto, Huizinga): jogos de simulação política, júris simulados, RPGs históricos e desafios cooperativos desenvolvem tomada de decisão, empatia e argumentação em jovens e adultos."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Realizar um júri simulado sobre regulação de inteligência artificial no trabalho une ludicidade, argumentação sociológica, ética e conhecimentos técnicos dos cursos da Fundação Liberato."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Multi = paralelo sem diálogo • Inter = diálogo e projeto comum mantendo as disciplinas • Trans = atravessa fronteiras (Morin) • Lúdico no EM = simulação, engajamento e cognição."
+      }
+    ]
+  },
+  {
+    "id": "esp_33_didatica_inclusao_diversidade",
+    "area": "Específicas",
+    "title": "Didática 33/50 (Eixo c): Mediação Pedagógica, Inclusão Escolar e Diversidade na Sala de Aula",
+    "subtitle": "Desenho Universal para a Aprendizagem (DUA), AEE, relação professor-aluno e equidade",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula trata da dimensão inclusiva e relacional da didática no Eixo 'c': Desenho Universal para a Aprendizagem (DUA), articulação entre sala comum e AEE, manejo de heterogeneidade em sala de aula e vínculo afetivo-ético na relação professor-aluno."
+      },
+      {
+        "heading": "2. Como Funciona o Desenho Universal para a Aprendizagem (DUA)",
+        "body": "O DUA propõe planejar a aula desde o início com múltiplos meios de: (1) Engajamento (o 'porquê' aprender — variedade de interesses e autonomia); (2) Representação (o 'o quê' aprender — texto, áudio, esquema visual, exemplo concreto); e (3) Ação e Expressão (o 'como' demonstrar aprendizagem — prova, mapa conceitual, apresentação oral, projeto prático). Isso beneficia estudantes com deficiência e toda a turma simultaneamente."
+      },
+      {
+        "heading": "3. Pegadinhas Clássicas da Banca Legalle",
+        "body": "Cuidado com a diferença entre INTEGRAÇÃO (o aluno precisa se adaptar à escola rígida e frequentemente fica isolado em classe especial) e INCLUSÃO (a escola transforma suas práticas, tempos e recursos para acolher a diversidade). Outra pegadinha: o Atendimento Educacional Especializado (AEE) é COMPLEMENTAR ou SUPLEMENTAR à escolarização comum, no contraturno — nunca substitutivo do ensino regular."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Ao explicar Max Weber em uma turma com estudante com baixa visão e estudantes com diferentes perfis de leitura, o docente combina explicação oral estruturada, material em fonte ampliada/digital acessível e estudo de caso em grupo (princípio do DUA)."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Inclusão ≠ Integração • DUA = múltiplos meios de engajamento, representação e expressão • AEE = complementar/suplementar (nunca substitui sala comum)."
+      }
+    ]
+  },
+  {
+    "id": "esp_34_soc_surgimento_positivismo",
+    "area": "Específicas",
+    "title": "Sociologia 34/50 (Eixo d): Surgimento da Sociologia, Modernidade e Positivismo",
+    "subtitle": "Dupla Revolução, Iluminismo, Saint-Simon, Auguste Comte e a Lei dos Três Estados",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula aprofunda o contexto histórico-intelectual do nascimento da Sociologia (Eixo 'd'): as transformações da Revolução Industrial e da Revolução Francesa, a herança iluminista e o Positivismo de Auguste Comte."
+      },
+      {
+        "heading": "2. A Dupla Revolução e a Necessidade de uma Ciência da Sociedade",
+        "body": "Entre os séculos XVIII e XIX, a Revolução Industrial (urbanização acelerada, fábricas, proletariado, pobreza urbana) e a Revolução Francesa (queda do Antigo Regime, direitos civis, secularização) desmontaram as certezas tradicionais da ordem feudal. A sociedade passou a ser vista como objeto de crise e de investigação racional — não mais como reflexo imutável da vontade divina."
+      },
+      {
+        "heading": "3. Positivismo de Comte e Pegadinhas da Banca",
+        "body": "Auguste Comte sistematizou o Positivismo propondo uma 'Física Social' (depois batizada de Sociologia) dividida em Estática Social (condições de ordem/coesão) e Dinâmica Social (leis do progresso). Sua 'Lei dos Três Estados' afirma que o espírito humano evolui do estágio Teológico (explicação sobrenatural) → Metafísico (forças abstratas) → Positivo (leis científicas observáveis). Pegadinha clássica: o lema 'Ordem e Progresso' da bandeira brasileira deriva diretamente de Comte — e o positivismo busca reforma moral e coesão, sendo CRÍTICO às revoluções violentas (ao contrário de Marx)."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Se uma questão afirma que a Sociologia nasceu para 'compreender as leis naturais e invariáveis que mantêm a ordem social e conduzem ao progresso industrial', ela se refere especificamente ao projeto positivista de Auguste Comte."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Nascimento = séc. XIX (Rev. Industrial + Francesa) • Comte = Positivismo / Física Social • 3 Estados = Teológico → Metafísico → Positivo • Estática (ordem) + Dinâmica (progresso)."
+      }
+    ]
+  },
+  {
+    "id": "esp_35_soc_metodos_pesquisa",
+    "area": "Específicas",
+    "title": "Sociologia 35/50 (Eixo d): Metodologia e Técnicas de Pesquisa Social",
+    "subtitle": "Qualitativa vs. Quantitativa, Etnografia, Observação Participante, Surveys e Ética",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula detalha o fazer científico nas Ciências Sociais (Eixo 'd'): formulação do problema, ruptura epistemológica, técnicas quantitativas e qualitativas, etnografia (Malinowski), pesquisa-ação, triangulação e ética em pesquisa."
+      },
+      {
+        "heading": "2. Técnicas Principais e Quando Usar Cada Uma",
+        "body": "Pesquisa Quantitativa: surveys, questionários fechados, séries censitárias (IBGE/PNAD) e análise estatística — ideal para medir magnitude, distribuição e correlações em grandes populações. Pesquisa Qualitativa: entrevistas semiestruturadas, história de vida, grupos focais, análise documental e etnografia com observação participante (consolidada por Bronislaw Malinowski em 'Argonautas do Pacífico Ocidental') — ideal para captar significados, símbolos e práticas cotidianas em profundidade."
+      },
+      {
+        "heading": "3. Pesquisa-Ação, Neutralidade e Pegadinhas da Banca",
+        "body": "Na pesquisa-ação (Michel Thiollent), pesquisadores e participantes da comunidade investigam juntos um problema coletivo buscando sua transformação prática. Quanto à objetividade: Weber fala em 'neutralidade axiológica' (o cientista escolhe o tema por valores, mas não manipula os resultados para confirmar suas preferências); já tradições críticas destacam a vigilância epistemológica (Bourdieu) — explicitar o lugar social do pesquisador. Pegadinha clássica: confundir observação participante com 'simples visita rápida' — a etnografia exige imersão prolongada e diário de campo."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Investigar o perfil socioeconômico dos estudantes da rede técnica via questionário padronizado (quantitativo) e acompanhar reuniões do grêmio estudantil registrando em diário de campo (observação participante) ilustra a triangulação metodológica."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Quanti = survey/estatística/padrões • Quali = entrevista/etnografia/sentidos • Malinowski = observação participante • Thiollent = pesquisa-ação • Weber = neutralidade axiológica."
+      }
+    ]
+  },
+  {
+    "id": "esp_36_soc_durkheim",
+    "area": "Específicas",
+    "title": "Sociologia 36/50 (Eixo e1): Émile Durkheim — Fato Social, Solidariedade e Anomia",
+    "subtitle": "Regras do método, consciência coletiva, solidariedade mecânica/orgânica e O Suicídio",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula aprofunda exclusivamente Émile Durkheim: definição de Fato Social, regras do método sociológico, consciência coletiva, solidariedade mecânica e orgânica, anomia, divisão social do trabalho e a análise sociológica do suicídio."
+      },
+      {
+        "heading": "2. Fato Social e Solidariedade (Mecanismos Centrais)",
+        "body": "Para Durkheim ('As Regras do Método Sociológico'), o Fato Social são maneiras de agir, pensar e sentir que possuem três marcas obrigatórias: Exterioridade (existem antes e fora da consciência individual), Coercitividade (impõem-se por sanções legais ou morais) e Generalidade (repetem-se na maioria do grupo). Na 'Divisão do Trabalho Social', sociedades tradicionais mantêm coesão por Solidariedade Mecânica (forte consciência coletiva, semelhança, direito repressivo); sociedades modernas mantêm coesão por Solidariedade Orgânica (especialização/interdependência, direito restitutivo)."
+      },
+      {
+        "heading": "3. Anomia, Suicídio e Pegadinhas da Banca Legalle",
+        "body": "Anomia significa ausência ou enfraquecimento das normas morais que regulam desejos e condutas — comum em crises econômicas bruscas. Em 'O Suicídio' (1897), Durkheim prova que até um ato aparentemente íntimo varia conforme taxas sociais de integração e regulação: Suicídio Egoísta (baixa integração social), Altruísta (excesso de integração — ex.: honra militar) e Anômico (colapso de normas reguladoras). Pegadinha clássica: dizer que Durkheim vê o crime como 'anormalidade absoluta' — para ele, o crime em taxas regulares é um fato social 'normal' porque reforça a consciência coletiva ao ser punido."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Para Durkheim, a educação escolar é uma 'socialização metódica da nova geração': ela não serve apenas ao gosto individual do aluno, mas transmite os valores morais e habilidades exigidos pela sociedade."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Fato Social = exterior, coercitivo, geral • Mecânica (semelhança/repressivo) ≠ Orgânica (divisão do trabalho/restitutivo) • Anomia = falta de normas • Suicídio = egoísta, altruísta, anômico."
+      }
+    ]
+  },
+  {
+    "id": "esp_37_soc_weber",
+    "area": "Específicas",
+    "title": "Sociologia 37/50 (Eixo e1): Max Weber — Ação Social, Dominação e Burocracia",
+    "subtitle": "Sociologia compreensiva, tipos ideais, 4 ações sociais, dominação e desencantamento",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula aprofunda exclusivamente Max Weber: sociologia compreensiva (Verstehen), Tipo Ideal, os quatro tipos de Ação Social, os três tipos de Dominação Legítima, burocracia, racionalização, desencantamento do mundo e 'A Ética Protestante e o Espírito do Capitalismo'."
+      },
+      {
+        "heading": "2. Ação Social e Dominação Legítima (Mecanismo)",
+        "body": "Ação Social é a conduta humana dotada de sentido subjetivo orientado pela conduta de outros. Divide-se em 4 tipos ideais: (1) Racional com relação a fins (calcula meios eficientes para atingir uma meta); (2) Racional com relação a valores (age por convicção ética/religiosa sem calcular consequências); (3) Afetiva (movida por emoções); (4) Tradicional (hábito arraigado). Já a Dominação Legítima (probabilidade de obediência aceita) tem 3 tipos: Tradicional (costume/patriarca), Carismática (dons extraordinários do líder) e Racional-Legal (normas impessoais e burocracia)."
+      },
+      {
+        "heading": "3. Ética Protestante, Tipo Ideal e Pegadinhas da Banca",
+        "body": "Tipo Ideal NÃO é um 'modelo perfeito ou moralmente desejável' (pegadinha clássica!); é uma construção analítica pura que exagera certos traços para comparar com a realidade empírica. Em 'A Ética Protestante', Weber mostra a 'afinidade eletiva' entre a ascese intramundana calvinista (trabalho como vocação/Beruf, disciplina e poupança) e o espírito do capitalismo moderno — refutando tanto o determinismo econômico único quanto a ideia de que a religião 'criou sozinha' o capitalismo."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "O concurso público com edital impessoal, critérios objetivos, hierarquia de cargos e competência técnica exemplifica perfeitamente a dominação racional-legal e a burocracia moderna descritas por Weber."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Ação Social = sentido subjetivo (fins, valores, afetiva, tradicional) • Dominação = tradicional, carismática, racional-legal • Tipo Ideal = ferramenta analítica (não ideal moral) • Racionalização = desencantamento do mundo."
+      }
+    ]
+  },
+  {
+    "id": "esp_38_soc_marx",
+    "area": "Específicas",
+    "title": "Sociologia 38/50 (Eixo e1): Karl Marx — Materialismo Histórico, Mais-Valia e Alienação",
+    "subtitle": "Infraestrutura/superestrutura, luta de classes, mais-valia absoluta/relativa e fetichismo",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula aprofunda exclusivamente Karl Marx: materialismo histórico-dialético, infraestrutura e superestrutura, modos de produção, luta de classes, mais-valia (absoluta e relativa), alienação, ideologia e fetichismo da mercadoria."
+      },
+      {
+        "heading": "2. Mecanismo da Exploração (Mais-Valia) e da Estrutura Social",
+        "body": "No materialismo histórico, a Infraestrutura (forças produtivas + relações sociais de produção) condiciona em última instância a Superestrutura (Estado, leis, política, ideologia), numa relação dialética. No capitalismo, a força de trabalho torna-se mercadoria capaz de produzir mais valor do que custa para se reproduzir (salário) — esse excedente apropriado pelo capitalista é a MAIS-VALIA. Ela pode ser ampliada por Mais-Valia Absoluta (prolongar a jornada de trabalho) ou Mais-Valia Relativa (introduzir tecnologia/organização para aumentar a produtividade na mesma jornada)."
+      },
+      {
+        "heading": "3. Alienação, Fetichismo e Pegadinhas da Banca Legalle",
+        "body": "Alienação (estranhamento) ocorre quando o trabalhador não controla o processo de trabalho nem se reconhece no produto criado, que lhe aparece como poder estranho. Fetichismo da mercadoria ocorre quando relações sociais entre produtores humanos aparecem fantasmagoricamente como relações entre coisas com valor próprio ('o mercado decidiu'). Pegadinha clássica: confundir mais-valia relativa com aumento de salário — na verdade, a mais-valia relativa reduz o tempo de trabalho necessário para pagar o trabalhador, ampliando o tempo de trabalho excedente para o capital."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Quando uma indústria substitui tornos manuais por máquinas CNC mantendo a jornada de 8 horas e dobrando a produção por operário, ela extrai mais-valia RELATIVA. Quando estende a jornada de 8 para 12 horas sem tecnologia nova, extrai mais-valia ABSOLUTA."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Motor da história = luta de classes • Mais-valia absoluta = + jornada / relativa = + produtividade (tecnologia) • Alienação = estranhamento do trabalho • Fetichismo = relações humanas ocultas sob coisas."
+      }
+    ]
+  },
+  {
+    "id": "esp_39_soc_bourdieu",
+    "area": "Específicas",
+    "title": "Sociologia 39/50 (Eixo e2): Pierre Bourdieu — Habitus, Campo, Capitais e Escola",
+    "subtitle": "Capital cultural, violência simbólica, Os Herdeiros, A Reprodução e distinção",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula aprofunda Pierre Bourdieu — um dos autores mais cobrados em concursos para professores de Sociologia: habitus, campo, espécies de capital (econômico, cultural, social e simbólico), violência simbólica e o papel reprodutor da escola ('Os Herdeiros' e 'A Reprodução')."
+      },
+      {
+        "heading": "2. Como Operam Habitus, Campo e Capitais",
+        "body": "HABITUS é um sistema de disposições duráveis e transponíveis — 'estruturas estruturadas predispostas a funcionar como estruturas estruturantes': herdado na socialização de classe, orienta gostos, postura, linguagem e escolhas sem ser uma regra mecânica rígida. CAMPO é um espaço social relativamente autônomo de disputas por prestígio e poder (campo escolar, científico, artístico, político). O CAPITAL CULTURAL existe em 3 estados: incorporado (linguagem, postura), objetivado (livros, obras) e institucionalizado (diplomas)."
+      },
+      {
+        "heading": "3. Violência Simbólica na Escola e Pegadinhas da Banca",
+        "body": "Para Bourdieu e Passeron, a escola exerce VIOLÊNCIA SIMBÓLICA ao impor a cultura das classes dominantes como 'cultura legítima universal', tratando herança social como 'dom' ou 'mérito individual' (ideologia do dom). Pegadinha clássica: dizer que Bourdieu defende a meritocracia escolar — pelo contrário, ele demonstra que a escola, ao tratar desiguais como se fossem iguais, legitima e reproduz as desigualdades sociais sob aparência de neutralidade."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Um estudante oriundo de família com biblioteca, viagens e domínio da norma culta sente-se 'em casa' nas provas discursivas, enquanto o colega trabalhador sente inadequação e atribui a si mesmo o fracasso. Esse reconhecimento da dominação como natural é a violência simbólica."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Habitus = disposições incorporadas • Campo = espaço de disputas • Capital cultural = incorporado, objetivado, institucionalizado • Violência simbólica = dominação aceita como natural/mérito."
+      }
+    ]
+  },
+  {
+    "id": "esp_40_soc_frankfurt_habermas",
+    "area": "Específicas",
+    "title": "Sociologia 40/50 (Eixo e2): Escola de Frankfurt, Indústria Cultural e Habermas",
+    "subtitle": "Adorno, Horkheimer, Walter Benjamin, Semiformação (Halbbildung) e Ação Comunicativa",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula aprofunda a Teoria Crítica (Escola de Frankfurt): Theodor Adorno, Max Horkheimer, Walter Benjamin, Herbert Marcuse e a segunda geração com Jürgen Habermas (Ação Comunicativa e Esfera Pública)."
+      },
+      {
+        "heading": "2. Indústria Cultural, Razão Instrumental e Semiformação",
+        "body": "Em 'Dialética do Esclarecimento', Adorno e Horkheimer mostram que a razão iluminista, em vez de emancipar, converteu-se em RAZÃO INSTRUMENTAL (cálculo técnico voltado à dominação da natureza e das pessoas). A INDÚSTRIA CULTURAL substitui a arte autônoma por produtos padronizados de entretenimento que anulam o senso crítico e transformam o lazer em prolongamento do trabalho. Na educação, Adorno denuncia a SEMIFORMAÇÃO (Halbbildung): cultura convertida em mercadoria superficial e adaptativa, que impede a autonomia ('Educação após Auschwitz')."
+      },
+      {
+        "heading": "3. Walter Benjamin, Habermas e Pegadinhas da Banca",
+        "body": "Walter Benjamin ('A Obra de Arte na Era de sua Reprodutibilidade Técnica') analisa a perda da 'aura' (unicidade) com o cinema e a fotografia, mas — diferente do pessimismo mais duro de Adorno — enxerga também potencial democratizante e politizador na arte técnica. Já Jürgen Habermas propõe a guinada linguística: contrapõe a razão instrumental à RAZÃO COMUNICATIVA (diálogo livre de coerção na Esfera Pública voltado ao consenso argumentativo). Pegadinha clássica: chamar 'Indústria Cultural' de 'cultura popular espontânea' — Adorno cunhou o termo justamente para mostrar que ela é fabricada de cima para baixo."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Um aplicativo de vídeo curto que entrega fórmulas idênticas de entretenimento otimizadas para reter atenção e vender anúncios atualiza o conceito de Indústria Cultural (padronização + pseudoindividualização)."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Adorno/Horkheimer = Indústria Cultural + Razão Instrumental + Semiformação • Benjamin = perda da aura / reprodutibilidade • Habermas = Ação Comunicativa + Esfera Pública."
+      }
+    ]
+  },
+  {
+    "id": "esp_41_soc_foucault_elias",
+    "area": "Específicas",
+    "title": "Sociologia 41/50 (Eixo e2): Michel Foucault e Norbert Elias — Poder, Disciplina e Civilização",
+    "subtitle": "Microfísica do poder, panóptico, biopolítica, processo civilizador e configurações",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula reúne dois pensadores decisivos para entender poder, corpo e subjetividade na modernidade: Michel Foucault (poder disciplinar, panoptismo e biopolítica) e Norbert Elias (processo civilizador, interdependência e estabelecidos/outsiders)."
+      },
+      {
+        "heading": "2. Foucault: Microfísica do Poder, Disciplina e Biopolítica",
+        "body": "Para Foucault ('Vigiar e Punir', 'Microfísica do Poder'), o poder NÃO é uma coisa possuída apenas pelo Estado nem opera somente reprimindo ('dizendo não'): o poder é relacional, capilar e PRODUTIVO (produz saberes, verdades e corpos dóceis). Nas instituições modernas (escolas, hospitais, quartéis, fábricas), atua o PODER DISCIPLINAR por meio da vigilância hierárquica, sanção normalizadora e exame — simbolizados pelo Panóptico de Bentham. Em seguida, a BIOPOLÍTICA passa a gerir populações inteiras (natalidade, saúde pública, estatísticas de vida)."
+      },
+      {
+        "heading": "3. Norbert Elias e Pegadinhas da Banca",
+        "body": "Norbert Elias ('O Processo Civilizador') analisa como a formação dos Estados modernos e o monopólio da violência transformaram coerções externas em AUTOCONTROLE interno das emoções e maneiras. Em 'Os Estabelecidos e os Outsiders', Elias mostra como grupos antigos constroem estigmas contra recém-chegados mesmo sem diferença econômica ou racial relevante. Pegadinha clássica: afirmar que para Foucault 'o poder está concentrado exclusivamente no Estado' — é exatamente o oposto da sua tese."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Carteiras enfileiradas, sinal sonoro regulando cada 50 minutos, chamada diária e boletins classificatórios são exemplos clássicos de dispositivos disciplinares escolares analisados por Foucault."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Foucault = poder capilar e produtivo • Disciplina = corpos dóceis / Panóptico • Biopolítica = gestão da população • Elias = autocontrole civilizador + estabelecidos/outsiders."
+      }
+    ]
+  },
+  {
+    "id": "esp_42_soc_modernidade_redes",
+    "area": "Específicas",
+    "title": "Sociologia 42/50 (Eixo e2): Bauman, Giddens, Castells, Ulrich Beck e Byung-Chul Han",
+    "subtitle": "Modernidade líquida, estruturação, sociedade em rede, risco global e cansaço",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula detalha os cinco grandes intérpretes da modernidade tardia/contemporânea recorrentes na banca Legalle: Zygmunt Bauman, Anthony Giddens, Manuel Castells, Ulrich Beck e Byung-Chul Han."
+      },
+      {
+        "heading": "2. O Conceito-Assinatura de Cada Autor",
+        "body": "Zygmunt Bauman: MODERNIDADE LÍQUIDA — instituições, vínculos afetivos e carreiras perdem solidez e durabilidade; na sociedade de consumidores, até as pessoas se vendem como mercadoria. Anthony Giddens: TEORIA DA ESTRUTURAÇÃO (dualidade da estrutura — regras/recursos condicionam e são recriados pela agência humana) e Modernidade Reflexiva (desencaixe do tempo-espaço e sistemas peritos). Manuel Castells: SOCIEDADE EM REDE — tecnologia da informação reorganiza economia, poder e movimentos sociais em fluxos globais digitais."
+      },
+      {
+        "heading": "3. Ulrich Beck, Byung-Chul Han e Pegadinhas",
+        "body": "Ulrich Beck: SOCIEDADE DE RISCO — a própria modernização industrial fabrica perigos globais e invisíveis (radioatividade, crises climáticas, pandemias) que atravessam fronteiras. Byung-Chul Han: SOCIEDADE DO CANSAÇO / DESEMPENHO — passamos da coerção externa disciplinar para a autoexploração do 'sujeito de desempenho' que se cobra sem limites, gerando depressão e burnout; também critica a 'psicopolítica' digital e a transparência excessiva. Pegadinha clássica: trocar 'Sociedade de Risco' (Beck) por 'Sociedade em Rede' (Castells) ou 'Modernidade Líquida' (Bauman)."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Um acidente nuclear ou o aquecimento global que afeta países que pouco industrializaram ilustra Ulrich Beck (risco fabricado e globalizado). Já o esgotamento mental por metas autoimpostas nas redes sociais ilustra Byung-Chul Han."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Bauman = modernidade líquida • Giddens = estruturação + reflexividade • Castells = sociedade em rede • Beck = sociedade de risco • Han = sociedade do cansaço / autoexploração."
+      }
+    ]
+  },
+  {
+    "id": "esp_43_soc_antropologia_cultura",
+    "area": "Específicas",
+    "title": "Sociologia 43/50 (Eixo f): Antropologia, Cultura, Relativismo e Identidade",
+    "subtitle": "Tylor, Franz Boas, Lévi-Strauss, Geertz, alteridade, etnocentrismo e patrimônio",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula aprofunda o eixo antropológico (Eixo 'f'): evolução do conceito de cultura, crítica ao evolucionismo social, relativismo cultural (Franz Boas), estruturalismo (Lévi-Strauss), antropologia interpretativa (Clifford Geertz), alteridade e identidade cultural (Stuart Hall)."
+      },
+      {
+        "heading": "2. Evolução Teórica na Antropologia",
+        "body": "Edward Tylor (1871) formulou a primeira definição clássica de cultura como todo complexo (conhecimentos, crenças, arte, moral, leis e costumes), mas ainda sob viés evolucionista (hierarquizando povos em 'selvagens, bárbaros e civilizados'). Franz Boas derrubou o evolucionismo e o determinismo racial com o Particularismo Histórico e o Relativismo Cultural: cada cultura tem história própria e não há culturas superiores. Claude Lévi-Strauss (estruturalismo) analisou estruturas universais do pensamento humano (parentesco, mitos, proibição do incesto). Clifford Geertz definiu cultura como 'teia de significados' estudada por 'descrição densa'."
+      },
+      {
+        "heading": "3. Identidade em Stuart Hall e Pegadinhas da Banca",
+        "body": "Para Stuart Hall ('A Identidade Cultural na Pós-Modernidade'), a identidade do sujeito contemporâneo não é fixa nem essencialista: ela é descentrada, híbrida e constantemente negociada na globalização. Pegadinha clássica: confundir aculturação (troca/contato entre culturas, muitas vezes assimétrico) com 'perda total de identidade' — culturas são dinâmicas e se reelaboram no contato."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Ao explicar por que o gesto de piscar um olho pode ser um tique nervoso, uma cumplicidade ou uma paródia dependendo do código compartilhado, Clifford Geertz ilustra a necessidade da 'descrição densa' na pesquisa cultural."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Tylor = 1ª definição (evolucionista) • Boas = relativismo cultural (contra racismo científico) • Lévi-Strauss = estruturalismo • Geertz = teia de significados / descrição densa • Hall = identidade híbrida."
+      }
+    ]
+  },
+  {
+    "id": "esp_44_soc_ideologia_midia_consumo",
+    "area": "Específicas",
+    "title": "Sociologia 44/50 (Eixo f): Ideologia, Hegemonia (Gramsci), Mídia Digital e Consumo",
+    "subtitle": "Marx, Gramsci (consenso/coerção), Althusser, algoritmos, desinformação e sociedade de consumo",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula aprofunda ideologia, hegemonia cultural, aparelhos ideológicos, comunicação digital, capitalismo de vigilância e cultura do consumo no Eixo 'f'."
+      },
+      {
+        "heading": "2. Ideologia em Marx, Hegemonia em Gramsci e Althusser",
+        "body": "Em Marx e Engels ('A Ideologia Alemã'), ideologia é a produção de ideias que naturalizam e universalizam os interesses da classe dominante. Antonio Gramsci amplia o debate com HEGEMONIA: a classe dirigente não governa apenas pela força (coerção/sociedade política), mas construindo CONSENSO moral e intelectual na sociedade civil (escolas, mídia, igrejas, sindicatos) com o papel dos 'intelectuais orgânicos'. Louis Althusser distingue Aparelhos Repressivos de Estado (polícia, exército) de Aparelhos Ideológicos de Estado (escola, família, mídia)."
+      },
+      {
+        "heading": "3. Mídia Digital, Algoritmos e Pegadinhas da Banca",
+        "body": "No ecossistema digital contemporâneo (Shoshana Zuboff — capitalismo de vigilância; Eli Pariser — filtros-bolha), plataformas monetizam dados comportamentais e priorizam engajamento emocional, favorecendo desinformação e polarização. Pegadinha clássica: reduzir hegemonia em Gramsci à 'imposição pela força bruta' — hegemonia é direção cultural + consenso articulado à coerção, e está sempre em disputa (contra-hegemonia)."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Quando jovens adotam como natural a ideia de que o fracasso escolar ou o desemprego resultam apenas de 'falta de esforço individual', apagando desigualdades estruturais, observa-se a operação de ideologia/hegemonia."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Marx = ideologia naturaliza dominação • Gramsci = hegemonia (consenso + direção cultural) • Althusser = AIE vs. ARE • Plataformas = economia da atenção, algoritmos e bolhas."
+      }
+    ]
+  },
+  {
+    "id": "esp_45_soc_estratificacao_movimentos",
+    "area": "Específicas",
+    "title": "Sociologia 45/50 (Eixo g): Estratificação, Mobilidade, Cidade e Movimentos Sociais",
+    "subtitle": "Classes (Marx vs. Weber), segregação urbana, direito à cidade e repertórios coletivos",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula aprofunda a estrutura social e a ação coletiva no Eixo 'g': teorias da estratificação (Marx vs. Weber), mobilidade social, sociologia urbana (segregação socioespacial, gentrificação e direito à cidade) e teorias dos movimentos sociais."
+      },
+      {
+        "heading": "2. Marx vs. Weber na Estratificação e Questão Urbana",
+        "body": "Para Marx, classe social define-se pela posição nas relações de produção (propriedade ou não dos meios de produção). Para Weber, a estratificação é multidimensional em três esferas relativamente autônomas: Classe (situação econômica/mercado), Status/Estamento (honra e prestígio social) e Partido (poder político). Na sociologia urbana, Henri Lefebvre e David Harvey formulam o 'direito à cidade' contra a mercantilização do espaço e a gentrificação (valorização imobiliária que expulsa moradores de baixa renda)."
+      },
+      {
+        "heading": "3. Movimentos Sociais e Pegadinhas da Banca",
+        "body": "Os movimentos sociais não são 'tumultos irracionais' (visão conservadora superada), mas atores políticos organizados com identidade coletiva, pauta e repertórios de ação (Charles Tilly). Distinga movimentos sociais (organização contínua com projeto de mudança), ONGs (instituições formalizadas do terceiro setor) e partidos políticos (visam disputar o poder estatal via eleições)."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Um professor com alto prestígio comunitário (alto status) mas salário modesto (posição intermediária de classe) ilustra por que Weber separou classe econômica de status social."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Marx = classe pela produção • Weber = classe (renda) + status (prestígio) + partido (poder) • Gentrificação = expulsão por valorização imobiliária • Movimentos sociais = ação coletiva organizada."
+      }
+    ]
+  },
+  {
+    "id": "esp_46_soc_genero_racismo_violencia",
+    "area": "Específicas",
+    "title": "Sociologia 46/50 (Eixo g): Gênero, Sexualidade, Racismo Estrutural e Violência",
+    "subtitle": "Simone de Beauvoir, Joan Scott, Judith Butler, Silvio Almeida e interseccionalidade",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula aprofunda as desigualdades marcadas por corpo, identidade e violência no Eixo 'g': gênero e patriarcado, diversidade sexual, racismo (individual, institucional e estrutural), interseccionalidade e sociologia da violência."
+      },
+      {
+        "heading": "2. Gênero, Sexualidade e Racismo Estrutural",
+        "body": "Simone de Beauvoir ('Não se nasce mulher, torna-se') inaugurou a desnaturalização do destino feminino; Joan Scott definiu gênero como categoria útil de análise histórica baseada nas diferenças percebidas entre sexos e como forma primária de relações de poder; Judith Butler discutiu a performatividade de gênero. Sobre o racismo, Silvio Almeida distingue: Racismo Individual (preconceito interpessoal), Racismo Institucional (funcionamento de instituições que produz desvantagens raciais) e Racismo Estrutural (o racismo como elemento constitutivo das relações políticas, econômicas e jurídicas da sociedade)."
+      },
+      {
+        "heading": "3. Violência e Pegadinhas da Banca Legalle",
+        "body": "A Sociologia analisa a violência para além da criminalidade comum, incluindo violência simbólica (Bourdieu), violência estrutural (pobreza extrema, falta de acesso a direitos) e violência de gênero (feminicídio, violência doméstica — Lei Maria da Penha). Pegadinha clássica: confundir sexo biológico, identidade de gênero (como a pessoa se reconhece) e orientação sexual (por quem sente atração afetivo-sexual) — são dimensões distintas."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "A sub-representação de mulheres e pessoas negras em cargos de direção técnica e política, mesmo quando possuem escolaridade equivalente, exemplifica simultaneamente racismo institucional/estrutural e divisão sexual do trabalho."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Gênero = construção social/poder (Scott/Beauvoir) ≠ sexo biológico ≠ orientação sexual • Racismo = individual, institucional e estrutural (Silvio Almeida) • Interseccionalidade = raça × classe × gênero."
+      }
+    ]
+  },
+  {
+    "id": "esp_47_soc_estado_democracia",
+    "area": "Específicas",
+    "title": "Sociologia 47/50 (Eixo h): Estado Moderno, Democracia, Globalização e Direitos Humanos",
+    "subtitle": "Maquiavel, Contratualistas, Bobbio, Estado de Bem-Estar, Neoliberalismo e DH",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula aprofunda a sociologia política no Eixo 'h': autonomia da política em Maquiavel, contratualistas, modelos de Estado (Liberal, Welfare State e Neoliberal), democracia representativa vs. participativa (Norberto Bobbio, Boaventura de Sousa Santos) e globalização."
+      },
+      {
+        "heading": "2. Do Estado Liberal ao Welfare State e Neoliberalismo",
+        "body": "Nicolau Maquiavel ('O Príncipe') separa a política da moral religiosa, fundando o realismo político (virtù e fortuna). No século XIX predomina o Estado Liberal clássico (não intervenção econômica). Após a Crise de 1929 e a 2ª Guerra, consolida-se o Estado de Bem-Estar Social (Welfare State — inspiração keynesiana, direitos sociais amplos, saúde e educação públicas). A partir dos anos 1970/1980, o Neoliberalismo defende privatizações, desregulamentação financeira, ajuste fiscal e focalização de políticas sociais."
+      },
+      {
+        "heading": "3. Democracia, Globalização e Pegadinhas da Banca",
+        "body": "Norberto Bobbio define a democracia moderna por 'regras do jogo' procedimentais (sufrágio universal, eleições livres, pluralismo e alternância), mas aponta suas 'promessas não cumpridas'. Na globalização, Milton Santos denuncia a 'globalização perversa' (como fábula e perversidade), propondo 'uma outra globalização' a partir da solidariedade e dos territórios. Pegadinha clássica: afirmar que a globalização 'homogeneizou completamente as culturas e acabou com o Estado-nação' — na verdade, ela gera glocalização (hibridismo local/global) e reconfigura o Estado."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "A criação do SUS e da escola pública gratuita universal na Constituição de 1988 expressa o ideário do Estado de Bem-Estar Social e da ampliação dos direitos sociais de cidadania."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Maquiavel = política autônoma • Welfare State = direitos sociais universais ≠ Neoliberalismo = Estado mínimo social/privatização • Bobbio = regras democráticas • Milton Santos = crítica à globalização perversa."
+      }
+    ]
+  },
+  {
+    "id": "esp_48_soc_trabalho_uberizacao",
+    "area": "Específicas",
+    "title": "Sociologia 48/50 (Eixo i): Reestruturação Produtiva, Uberização e Crise Socioambiental",
+    "subtitle": "Taylor/Ford/Toyotismo, Indústria 4.0, Antunes, Antropoceno e Racismo Ambiental",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula aprofunda as transformações contemporâneas do trabalho e da relação sociedade-natureza no Eixo 'i': da crise do fordismo à acumulação flexível (David Harvey), plataformas digitais/uberização, Indústria 4.0, Antropoceno e justiça ambiental."
+      },
+      {
+        "heading": "2. Da Fábrica Fordista ao Trabalho Plataformizado",
+        "body": "Com a crise dos anos 1970, o capital migrou da rigidez fordista para a 'acumulação flexível' (David Harvey) e o Toyotismo: enxugamento de quadros, terceirização, contratos temporários e exigência de polivalência. Na Indústria 4.0 e na economia de plataformas, Ricardo Antunes e Ludmila Abílio analisam a UBERIZAÇÃO: o algoritmo distribui tarefas, fixa preços, avalia e desliga trabalhadores sem reconhecer vínculo empregatício, transferindo custos (veículo, celular, manutenção, saúde) ao próprio trabalhador."
+      },
+      {
+        "heading": "3. Sociologia Ambiental, Antropoceno e Pegadinhas",
+        "body": "A sociologia ambiental rompe o mito de que a crise ecológica é meramente 'técnica' ou culpa igual de 'toda a humanidade': o conceito de Antropoceno (e a crítica 'Capitaloceno') mostra o peso do modelo produtivo-consumista na emergência climática. Já o conceito de RACISMO AMBIENTAL / INJUSTIÇA AMBIENTAL (Henri Acselrad, Robert Bullard) demonstra que aterros, contaminação industrial e enchentes atingem prioritariamente territórios pobres, negros e indígenas — tema altamente atual no Rio Grande do Sul pós-enchentes de 2024."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Um entregador que trabalha 12 horas por dia sem férias nem 13º, controlado por pontuação de aplicativo e chamado de 'parceiro autônomo', exemplifica o autogerenciamento subordinado da uberização."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Acumulação flexível (Harvey) = terceirização + polivalência • Uberização (Antunes/Abílio) = controle algorítmico + risco transferido • Justiça/Racismo Ambiental = impactos climáticos desiguais."
+      }
+    ]
+  },
+  {
+    "id": "esp_49_soc_pensamento_brasileiro",
+    "area": "Específicas",
+    "title": "Sociologia 49/50 (Eixo j1): Clássicos do Pensamento Social Brasileiro",
+    "subtitle": "Freyre, Sérgio Buarque, Caio Prado Jr., Florestan Fernandes, Raymundo Faoro e Darcy Ribeiro",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula aprofunda os grandes intérpretes da formação social brasileira (Eixo 'j1'): a geração de 1930 (Freyre, Sérgio Buarque e Caio Prado Jr.), a sociologia crítica paulista (Florestan Fernandes e Octavio Ianni), Raymundo Faoro e Darcy Ribeiro."
+      },
+      {
+        "heading": "2. Teses Centrais dos Intérpretes do Brasil",
+        "body": "1) Gilberto Freyre ('Casa-Grande & Senzala'): deslocou o foco da raça biológica para a cultura, mas amenizou a violência da escravidão patriarcal. 2) Sérgio Buarque de Holanda ('Raízes do Brasil'): 'homem cordial' (domínio dos afetos e da esfera privada sobre o público). 3) Caio Prado Jr. ('Formação do Brasil Contemporâneo'): o 'sentido da colonização' voltado à exportação. 4) Raymundo Faoro ('Os Donos do Poder'): patrimonialismo — um 'estamento burocrático' se apropria do Estado como patrimônio privado desde Portugal. 5) Florestan Fernandes: capitalismo dependente, revolução burguesa autocrática e crítica radical ao mito da democracia racial. 6) Darcy Ribeiro ('O Povo Brasileiro'): matrizes indígena, africana e portuguesa formando um 'povo novo', porém marcado por brutal desigualdade."
+      },
+      {
+        "heading": "3. Pegadinhas Clássicas da Banca Legalle",
+        "body": "A banca costuma trocar autores e livros: (a) atribuir 'Os Donos do Poder' a Sérgio Buarque (é de Raymundo Faoro); (b) dizer que Florestan Fernandes 'defendeu a democracia racial' (ele a DESMONTOU como mito ideológico); (c) associar Caio Prado Jr. a uma leitura culturalista — sua abordagem é marxista/econômica."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Se o enunciado citar a permanência histórica de elites estatais que confundem verba pública com privilégio privado desde o período colonial, a referência exata é o patrimonialismo (Raymundo Faoro / Sérgio Buarque)."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Freyre = Casa-Grande • Sérgio Buarque = Raízes / homem cordial • Caio Prado = sentido da colonização • Faoro = Os Donos do Poder / patrimonialismo • Florestan = crítica à democracia racial • Darcy = O Povo Brasileiro."
+      }
+    ]
+  },
+  {
+    "id": "esp_50_soc_pensamento_negro_ensino",
+    "area": "Específicas",
+    "title": "Sociologia 50/50 (Eixo j1/j2): Pensamento Negro Brasileiro e Prática Docente na EPT",
+    "subtitle": "Lélia Gonzalez, Clóvis Moura, Sueli Carneiro, Abdias do Nascimento, Lei 10.639 e EPT",
+    "filter": {
+      "subject": "especificas"
+    },
+    "cards": [
+      {
+        "heading": "1. Subtemas e Conceito Central",
+        "body": "Esta micro-aula integra duas frentes de alto peso no edital: o Pensamento Social Negro Brasileiro (Lélia Gonzalez, Clóvis Moura, Abdias do Nascimento, Sueli Carneiro e Guerreiro Ramos) e a didática da Sociologia aplicada ao Ensino Médio e à EPT (incluindo Leis 10.639/2003 e 11.645/2008)."
+      },
+      {
+        "heading": "2. Contribuições do Pensamento Negro Brasileiro",
+        "body": "Guerreiro Ramos criticou a sociologia 'enlatada' importada e propôs a 'redução sociológica', além de problematizar a 'patologia social do branco brasileiro'. Abdias do Nascimento fundou o Teatro Experimental do Negro (TEN) e denunciou o genocídio do povo negro e o branqueamento. Clóvis Moura ('Rebeliões da Senzala') mostrou o negro escravizado como sujeito histórico ativo e os quilombos como desgaste contínuo do escravismo. Lélia Gonzalez criou 'Amefricanidade' e 'pretuguês', articulando raça, gênero e classe. Sueli Carneiro conceituou o 'epistemicídio' (apagamento sistemático dos saberes negros)."
+      },
+      {
+        "heading": "3. Ensino de Sociologia na EPT e Leis 10.639 / 11.645",
+        "body": "A Lei 10.639/2003 (ampliada pela 11.645/2008 na LDB) torna obrigatório o ensino de História e Cultura Afro-Brasileira e Indígena em toda a educação básica — não como 'data comemorativa isolada' em novembro, mas de modo transversal ao currículo. Na EPT (como na Fundação Liberato), ensinar Sociologia exige conectar pesquisa escolar, desnaturalização das desigualdades e crítica social da ciência e da tecnologia."
+      },
+      {
+        "heading": "4. Mini-exemplo Aplicado",
+        "body": "Ao analisar por que obras de cientistas negros e indígenas raramente constam nos manuais escolares técnicos, o professor mobiliza o conceito de epistemicídio (Sueli Carneiro) e aplica na prática as diretrizes das Leis 10.639/2003 e 11.645/2008."
+      },
+      {
+        "heading": "5. Resumo de bolso",
+        "body": "Guerreiro Ramos = redução sociológica • Abdias = TEN / crítica ao branqueamento • Clóvis Moura = quilombos/resistência • Lélia = amefricanidade • Sueli Carneiro = epistemicídio • Leis 10.639/11.645 = currículo transversal."
+      }
+    ]
   }
 ]);

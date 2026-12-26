@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#58cc02">
+  <meta name="theme-color" content="#2f7d00">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <link rel="manifest" href="manifest.webmanifest">
@@ -19,9 +19,14 @@
     } catch (_) {}
   </script>
   <title>Liberato Quest 2026 — Treino Adaptativo</title>
-  <link rel="stylesheet" href="styles.css?v=18">
+  <link rel="stylesheet" href="styles.css?v=19">
 </head>
 <body>
+  <div id="sw-update-bar" class="sw-update-bar" role="status" aria-live="polite" hidden>
+    <span>✨ <strong>Nova versão disponível!</strong> Atualize quando terminar sua questão atual.</span>
+    <button id="btn-apply-sw-update" class="btn-primary btn-sm" type="button">Atualizar agora</button>
+    <button id="btn-dismiss-sw-update" class="btn-ghost btn-sm" type="button">Depois</button>
+  </div>
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand">
@@ -60,7 +65,7 @@
 
   <nav class="quick-nav" aria-label="Navegação rápida">
     <button id="nav-home" class="quick-nav-btn active" type="button">🗺️ Mapa</button>
-    <button id="nav-academy" class="quick-nav-btn" type="button">📚 Aulas (70)</button>
+    <button id="nav-academy" class="quick-nav-btn" type="button">📚 Aulas (110)</button>
     <button id="nav-arena" class="quick-nav-btn" type="button">⚡ Arena</button>
   </nav>
 
@@ -94,6 +99,10 @@
           <div class="progress-wrap" style="height:8px;">
             <div id="proj-progress-bar" class="progress-fill" style="width:0%"></div>
           </div>
+      <div class="exam-meta-sub">
+        <span>Prontidão competitiva: <strong id="proj-readiness">0%</strong></span>
+        <span>Banco inédito: <strong id="unseen-progress">0 / 2.155</strong></span>
+      </div>
         </div>
       </div>
 
@@ -121,7 +130,7 @@
             ⚡ Arena de Desafios
           </button>
           <button id="btn-open-academy" class="btn-secondary btn-lg" type="button">
-            📚 Abrir Aulas (70)
+            📚 Abrir Aulas (110)
           </button>
         </div>
       </section>
@@ -307,11 +316,11 @@
       </div>
 
       <div class="academy-filters" role="group" aria-label="Filtrar aulas por área">
-        <button class="filter-chip active" type="button" data-area="all">Todas (70)</button>
+        <button class="filter-chip active" type="button" data-area="all">Todas (110)</button>
         <button class="filter-chip" type="button" data-area="priority">🔥 Prioritárias</button>
-        <button class="filter-chip" type="button" data-area="Português">Português (20)</button>
+        <button class="filter-chip" type="button" data-area="Português">Português (34)</button>
         <button class="filter-chip" type="button" data-area="Legislação">Legislação (26)</button>
-        <button class="filter-chip" type="button" data-area="Específicas">Específicas (24)</button>
+        <button class="filter-chip" type="button" data-area="Específicas">Específicas (50)</button>
       </div>
 
       <div id="academy-list" class="lesson-card-grid"></div>
@@ -469,12 +478,25 @@
       </div>
     </div>
   </dialog>
+  <dialog id="changelog-dialog" class="modal-dialog" aria-labelledby="changelog-title">
+    <div class="modal-head">
+      <h3 id="changelog-title" style="margin:0;"><span class="changelog-badge" id="changelog-version-badge">v19</span>Atualização do Liberato Quest</h3>
+      <button id="btn-close-changelog-x" class="btn-ghost btn-sm" type="button" aria-label="Fechar novidades">✕</button>
+    </div>
+    <div style="padding:1rem 1.25rem;">
+      <p id="changelog-intro" style="margin:0;color:var(--muted);font-size:0.93rem;">Confira o que foi aprimorado nesta versão:</p>
+      <ul id="changelog-items" class="changelog-list"></ul>
+      <div style="display:flex;justify-content:flex-end;margin-top:0.75rem;">
+        <button id="btn-close-changelog" class="btn-primary" type="button">Entendi, começar</button>
+      </div>
+    </div>
+  </dialog>
 
-  <script src="questions_data.js?v=18"></script>
-  <script src="lessons_data.js?v=18"></script>
-  <script src="lessons_data_part2.js?v=18"></script>
-  <script src="lessons_extras.js?v=18"></script>
-  <script src="lessons_extras_part2.js?v=18"></script>
-  <script src="app.js?v=18"></script>
+  <script src="questions_data.js?v=19"></script>
+  <script src="lessons_data.js?v=19"></script>
+  <script src="lessons_data_part2.js?v=19"></script>
+  <script src="lessons_extras.js?v=19"></script>
+  <script src="lessons_extras_part2.js?v=19"></script>
+  <script src="app.js?v=19"></script>
 </body>
 </html>

@@ -1,6 +1,17 @@
 (() => {
   "use strict";
 
+  const APP_VERSION = "v19";
+  const LAST_SEEN_VERSION_KEY = "liberato_last_seen_version";
+  const APP_CHANGELOG = [
+    "110 micro-aulas temáticas (expansão de 70 para 110) com 100% das 2.155 questões realinhadas aos seus eixos exatos.",
+    "Micro-aulas telegráficas reescritas no padrão didático Conceito → Mecanismo → Pegadinha → Mini-exemplo.",
+    "Layout e cores recalibrados para contraste WCAG AA (≥ 4,5:1), corrigindo a legibilidade do glossário e barra inferior no modo escuro.",
+    "Novo motor anti-repetição: prioridade estrita a questões inéditas, histórico persistente entre sessões e follow-up não determinístico.",
+    "Caça-Erros e Revisão corrigidos para testar o mesmo conteúdo com questões inéditas (sem repetir a questão errada).",
+    "Projeção de nota e Chance de Gabaritar recalibradas estatisticamente, somadas ao indicador de Prontidão Competitiva.",
+    "Cache offline confiável (cache-first + ignoreSearch) e proteção contra recarregamento automático durante simulados."
+  ];
   const STORAGE_KEY = "liberato_quest_state_v1";
   const SESSION_KEY = "liberato_active_session_v1";
   const THEME_KEY = "liberato_color_scheme";
@@ -164,7 +175,9 @@
         bestComboToday: 0,
         lessonsDoneToday: 0
       },
-      qStats: {} // id -> { seen, correct, wrong, needsReview, streak, qRating, calibrated }
+      recentHistory: [],
+      recentAreaResults: { portugues: [], legislacao: [], especificas: [] },
+      qStats: {} // id -> { seen, correct, wrong, needsReview, streak, qRating, calibrated, lastSeenAt }
     };
   }
 
@@ -183,6 +196,12 @@
         arenaRecords: { ...base.arenaRecords, ...(parsed.arenaRecords || {}) },
         medals: Array.isArray(parsed.medals) ? parsed.medals : [],
         dailyChallenges: { ...base.dailyChallenges, ...(parsed.dailyChallenges || {}) },
+        recentHistory: Array.isArray(parsed.recentHistory) ? parsed.recentHistory.slice(-80) : [],
+        recentAreaResults: {
+          portugues: Array.isArray(parsed.recentAreaResults?.portugues) ? parsed.recentAreaResults.portugues.slice(-40) : [],
+          legislacao: Array.isArray(parsed.recentAreaResults?.legislacao) ? parsed.recentAreaResults.legislacao.slice(-40) : [],
+          especificas: Array.isArray(parsed.recentAreaResults?.especificas) ? parsed.recentAreaResults.especificas.slice(-40) : []
+        },
         qStats: parsed.qStats || {}
       };
     } catch {
@@ -780,34 +799,105 @@
     const daysEl = document.getElementById("exam-days-left");
     if (daysEl) daysEl.textContent = diffDays;
 
-    // Estimate projected score out of 90 based on module Elo ratings (900..1650 -> 30%..100%)
-    const ratingToAcc = (r) => Math.max(0.25, Math.min(1.0, (r - 850) / 700));
-    const ptAcc = (
-      ratingToAcc(state.moduleRating["Português A"] || 1150) +
-      ratingToAcc(state.moduleRating["Português B"] || 1150) +
-      ratingToAcc(state.moduleRating["Português C1"] || 1150) +
-      ratingToAcc(state.moduleRating["Português C2"] || 1150) +
-      ratingToAcc(state.moduleRating["Português Integrado"] || 1150)
-    ) / 5;
-    const legAcc = ratingToAcc(state.moduleRating["Legislação"] || 1150);
-    const espAcc = (
-      ratingToAcc(state.moduleRating["Didática"] || 1150) +
-      ratingToAcc(state.moduleRating["Sociologia"] || 1150)
-    ) / 2;
+    // Contagem real por area a partir de qStats + janela recente (sem piso artificial de 42,9%)
+    const areaObs = {
+      portugues: { seen: 0, correct: 0, pendingErr: 0 },
+      legislacao: { seen: 0, correct: 0, pendingErr: 0 },
+      especificas: { seen: 0, correct: 0, pendingErr: 0 }
+    };
+    let uniqueSeen = 0;
+    for (const q of ALL_QUESTIONS) {
+      const st = state.qStats[q.id];
+      if (!st || !st.seen) continue;
+      uniqueSeen += 1;
+      const bucket = areaObs[q.subject];
+      if (!bucket) continue;
+      bucket.seen += st.seen;
+      bucket.correct += st.correct || 0;
+      if (st.needsReview) bucket.pendingErr += 1;
+    }
 
+    // Estimativa Bayesiana conservadora (prior = 20% = chute em 5 alternativas, peso 15 questoes)
+    // Combinada com a janela movel recente (peso 55% quando ha historico recente) e penalidade por erros pendentes
+    const PRIOR_P = 0.20;
+    const PRIOR_N = 15;
+    function estimateAreaProb(subj) {
+      const obs = areaObs[subj];
+      const histP = (obs.correct + PRIOR_P * PRIOR_N) / (obs.seen + PRIOR_N);
+      const rec = state.recentAreaResults?.[subj] || [];
+      let blended = histP;
+      if (rec.length >= 5) {
+        const recP = rec.reduce((a, b) => a + (b ? 1 : 0), 0) / rec.length;
+        const wRec = Math.min(0.55, rec.length / 40);
+        blended = (1 - wRec) * histP + wRec * recP;
+      }
+      // Penalidade proporcional a erros pendentes nao sanados na area (ate -12 pp)
+      const errPenalty = Math.min(0.12, obs.pendingErr * 0.008);
+      return Math.max(0.05, Math.min(0.995, blended - errPenalty));
+    }
+
+    const ptP = estimateAreaProb("portugues");
+    const legP = estimateAreaProb("legislacao");
+    const espP = estimateAreaProb("especificas");
+
+    // Pesos oficiais da prova: 10 PT (1 pt cada) + 10 LEG (1 pt cada) + 40 ESP (1,75 pt cada = 70 pts) = 90 pts
     const projPts = state.totalAnswered === 0
       ? 0
-      : Number((ptAcc * 10 + legAcc * 10 + espAcc * 70).toFixed(1));
-    const gabaritoChance = state.totalAnswered === 0
+      : Number((ptP * 10 + legP * 10 + espP * 70).toFixed(1));
+
+    // Probabilidade binomial real de gabaritar 60/60 (10 PT + 10 LEG + 40 ESP), exigindo amostra minima
+    const minSampleMet =
+      areaObs.portugues.seen >= 10 &&
+      areaObs.legislacao.seen >= 10 &&
+      areaObs.especificas.seen >= 20;
+    const exactGabaritoProb = Math.pow(ptP, 10) * Math.pow(legP, 10) * Math.pow(espP, 40);
+    const gabaritoPctRaw = exactGabaritoProb * 100;
+    let gabaritoLabel = "0% chance de gabaritar";
+    if (state.totalAnswered > 0) {
+      if (!minSampleMet) {
+        gabaritoLabel = "< 1% gabarito (amostra inicial)";
+      } else if (gabaritoPctRaw < 0.5) {
+        gabaritoLabel = "< 1% chance de gabaritar";
+      } else {
+        gabaritoLabel = `${Math.min(99, Math.round(gabaritoPctRaw))}% chance de gabaritar`;
+      }
+    }
+
+    // Prontidao Competitiva: probabilidade aproximada de atingir >= 75/90 pts e >= 50% por area
+    function normalCdf(z) {
+      const t = 1 / (1 + 0.2316419 * Math.abs(z));
+      const d = 0.3989423 * Math.exp((-z * z) / 2);
+      const p = d * t * (0.3193815 + t * (-0.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274))));
+      return z > 0 ? 1 - p : p;
+    }
+    const meanPts = ptP * 10 + legP * 10 + espP * 70;
+    const varPts =
+      10 * ptP * (1 - ptP) * 1 +
+      10 * legP * (1 - legP) * 1 +
+      40 * espP * (1 - espP) * (1.75 * 1.75);
+    const sdPts = Math.max(1.5, Math.sqrt(varPts));
+    const p75 = 1 - normalCdf((75 - meanPts) / sdPts);
+    const coverageFactor = Math.min(
+      1,
+      (Math.min(1, areaObs.portugues.seen / 20) +
+        Math.min(1, areaObs.legislacao.seen / 20) +
+        Math.min(1, areaObs.especificas.seen / 40)) / 3
+    );
+    const readinessPct = state.totalAnswered === 0
       ? 0
-      : Math.min(99, Math.max(1, Math.round(Math.pow(projPts / 90, 2.4) * 100)));
+      : Math.min(99, Math.max(0, Math.round(p75 * coverageFactor * 100)));
 
     const projScoreEl = document.getElementById("proj-score");
     const projBadgeEl = document.getElementById("proj-chance-badge");
     const projBarEl = document.getElementById("proj-progress-bar");
-    if (projScoreEl) projScoreEl.textContent = `${projPts.toFixed(1)} / 90 pts`;
-    if (projBadgeEl) projBadgeEl.textContent = `${gabaritoChance}% chance de gabaritar`;
+    const readinessEl = document.getElementById("proj-readiness");
+    const unseenEl = document.getElementById("unseen-progress");
+
+    if (projScoreEl) projScoreEl.textContent = `${projPts.toFixed(1).replace(".", ",")} / 90 pts`;
+    if (projBadgeEl) projBadgeEl.textContent = gabaritoLabel;
     if (projBarEl) projBarEl.style.width = `${Math.round((projPts / 90) * 100)}%`;
+    if (readinessEl) readinessEl.textContent = `${readinessPct}%`;
+    if (unseenEl) unseenEl.textContent = `${uniqueSeen.toLocaleString("pt-BR")} / ${ALL_QUESTIONS.length.toLocaleString("pt-BR")}`;
   }
 
   function shuffleArray(arr) {
@@ -827,41 +917,69 @@
   }
 
   function pickAdaptiveQuestion(pool, usedIds, recentIds, followUpTarget, sessionRef) {
-    // 1) If there is a thematic follow-up after a mistake, pick a DIFFERENT question with same skillTag (or same module)
+    const globalRecent = new Set([...(state.recentHistory || []), ...(recentIds || [])]);
+    const isUnseen = (q) => !(state.qStats[q.id]?.seen > 0);
+
+    // 1) Follow-up tematico apos erro: nunca deterministico em candidates[0], prioriza ineditas da mesma aula/skill
     if (followUpTarget) {
+      const baseFilter = (q) =>
+        q.id !== followUpTarget.excludeId &&
+        !usedIds.has(q.id) &&
+        !globalRecent.has(q.id);
+
       let candidates = pool.filter(
-        (q) =>
-          q.id !== followUpTarget.excludeId &&
-          !recentIds.includes(q.id) &&
-          q.skillTag === followUpTarget.skillTag
+        (q) => baseFilter(q) && followUpTarget.lessonId && q.lessonId === followUpTarget.lessonId && isUnseen(q)
       );
       if (!candidates.length) {
+        candidates = pool.filter((q) => baseFilter(q) && q.skillTag === followUpTarget.skillTag && isUnseen(q));
+      }
+      if (!candidates.length) {
+        candidates = pool.filter((q) => baseFilter(q) && q.module === followUpTarget.module && isUnseen(q));
+      }
+      if (!candidates.length) {
         candidates = pool.filter(
-          (q) =>
-            q.id !== followUpTarget.excludeId &&
-            !recentIds.includes(q.id) &&
-            q.module === followUpTarget.module
+          (q) => q.id !== followUpTarget.excludeId && !usedIds.has(q.id) && (q.skillTag === followUpTarget.skillTag || q.module === followUpTarget.module)
         );
       }
       if (candidates.length) {
         candidates.sort((a, b) => {
+          const sa = state.qStats[a.id]?.seen || 0;
+          const sb = state.qStats[b.id]?.seen || 0;
+          if (sa !== sb) return sa - sb;
+          const la = state.qStats[a.id]?.lastSeenAt || 0;
+          const lb = state.qStats[b.id]?.lastSeenAt || 0;
+          if (la !== lb) return la - lb;
           const ra = state.qStats[a.id]?.qRating ?? a.baseRating ?? 1200;
           const rb = state.qStats[b.id]?.qRating ?? b.baseRating ?? 1200;
           return ra - rb;
         });
-        return { q: candidates[0], isFollowUp: true };
+        // Sorteio entre as 5 melhores candidatas para eliminar repeticao deterministica
+        const topSlice = candidates.slice(0, Math.min(5, candidates.length));
+        const chosen = topSlice[Math.floor(Math.random() * topSlice.length)];
+        return { q: chosen, isFollowUp: true };
       }
     }
 
-    let available = pool.filter((q) => !usedIds.has(q.id) && !recentIds.includes(q.id));
+    // 2) Filtragem anti-repeticao em camadas:
+    //    Camada A: ineditas (seen === 0) nao usadas na sessao nem no historico recente
+    //    Camada B: nao usadas na sessao e fora do historico recente (ultimas 80)
+    //    Camada C: nao usadas na sessao
+    //    Camada D: fallback do pool inteiro
+    let available = pool.filter((q) => !usedIds.has(q.id) && !globalRecent.has(q.id) && isUnseen(q));
     if (!available.length) {
-      available = pool.filter((q) => !recentIds.includes(q.id));
+      available = pool.filter((q) => !usedIds.has(q.id) && isUnseen(q));
+    }
+    if (!available.length) {
+      available = pool.filter((q) => !usedIds.has(q.id) && !globalRecent.has(q.id));
+    }
+    if (!available.length) {
+      available = pool.filter((q) => !usedIds.has(q.id));
     }
     if (!available.length) {
       available = pool;
     }
 
-    // Proportional exam-weight distribution (11.1% PT, 11.1% LEG, 77.8% ESP) for generic/adaptive modes
+    // Distribuicao proporcional ao edital (11,1% PT, 11,1% LEG, 77,8% ESP) para modos gerais
     const weightedModes = ["adaptive", "flow_rush", "sudden_death", "sprint_15"];
     if (sessionRef && weightedModes.includes(sessionRef.mode)) {
       const weights = { portugues: 10 / 90, legislacao: 10 / 90, especificas: 70 / 90 };
@@ -885,11 +1003,11 @@
       ALL_QUESTIONS.filter((x) => state.qStats[x.id]?.needsReview).map((x) => x.skillTag)
     );
 
-    // Flow Curve by lesson position (Q1-Q2: warm-up/flow; Q3-Q7: exam standard; Q8-Q10: challenge)
     const pos = sessionRef ? sessionRef.answeredCount : 0;
     const partialAcc = sessionRef && sessionRef.answeredCount > 0
       ? sessionRef.correctCount / sessionRef.answeredCount
       : 1;
+    const nowTs = Date.now();
 
     const scored = available.map((q) => {
       const st = state.qStats[q.id];
@@ -905,15 +1023,25 @@
 
       const ratingGap = Math.abs(qRating - targetRating);
       let score = 12 - ratingGap / 85;
-      if (!st || st.seen === 0) score += 3.5;
-      // Prioritize OTHER questions sharing a skillTag with a pending error (never repeat same question)
-      if (!st?.needsReview && reviewSkills.has(q.skillTag)) score += 3.0;
-      score += Math.random() * 1.8;
+      // Forte prioridade a ineditas + penalidade progressiva por repeticao e recencia
+      if (!st || st.seen === 0) {
+        score += 10.0;
+      } else {
+        score -= Math.min(12, st.seen * 3.0);
+        const hoursAgo = st.lastSeenAt ? (nowTs - st.lastSeenAt) / 3600000 : 999;
+        if (hoursAgo < 24) score -= 5.0;
+        else if (hoursAgo < 72) score -= 2.5;
+      }
+      if (!st?.needsReview && reviewSkills.has(q.skillTag)) score += 2.5;
+      score += Math.random() * 2.4;
       return { q, score };
     });
 
     scored.sort((a, b) => b.score - a.score);
-    return { q: scored[0].q, isFollowUp: false };
+    // Sorteio leve entre as 3 melhores pontuadas para maior variedade natural
+    const topK = scored.slice(0, Math.min(3, scored.length));
+    const picked = topK[Math.floor(Math.random() * topK.length)];
+    return { q: picked.q, isFollowUp: false };
   }
 
   const MEDAL_DEFS = [
@@ -953,23 +1081,80 @@
     medalsCount.textContent = `${unlockedCount} de ${MEDAL_DEFS.length} desbloqueadas`;
   }
 
+  function pickUnseenFirstSample(list, count) {
+    const recentSet = new Set(state.recentHistory || []);
+    const unseen = shuffleArray(list.filter((q) => !(state.qStats[q.id]?.seen > 0) && !recentSet.has(q.id)));
+    if (unseen.length >= count) return unseen.slice(0, count);
+    const chosen = [...unseen];
+    const chosenIds = new Set(chosen.map((q) => q.id));
+    const remaining = list
+      .filter((q) => !chosenIds.has(q.id))
+      .sort((a, b) => {
+        const ra = recentSet.has(a.id) ? 1 : 0;
+        const rb = recentSet.has(b.id) ? 1 : 0;
+        if (ra !== rb) return ra - rb;
+        const sa = state.qStats[a.id]?.seen || 0;
+        const sb = state.qStats[b.id]?.seen || 0;
+        if (sa !== sb) return sa - sb;
+        return (state.qStats[a.id]?.lastSeenAt || 0) - (state.qStats[b.id]?.lastSeenAt || 0);
+      });
+    return chosen.concat(remaining.slice(0, Math.max(0, count - chosen.length)));
+  }
+
   function buildReviewSubstitutionQueue(limit) {
-    const pending = shuffleArray(ALL_QUESTIONS.filter((q) => state.qStats[q.id]?.needsReview)).slice(0, limit);
+    const recentSet = new Set(state.recentHistory || []);
+    const pendingAll = shuffleArray(ALL_QUESTIONS.filter((q) => state.qStats[q.id]?.needsReview));
+    // Evita empilhar varias pendencias da mesma micro-aula na mesma rodada
+    const pending = [];
+    const seenPendingLessons = new Set();
+    for (const pq of pendingAll) {
+      if (pending.length >= limit) break;
+      if (!seenPendingLessons.has(pq.lessonId) || pendingAll.length <= limit) {
+        pending.push(pq);
+        seenPendingLessons.add(pq.lessonId);
+      }
+    }
+    if (pending.length < limit) {
+      const pickedIds = new Set(pending.map((q) => q.id));
+      for (const pq of pendingAll) {
+        if (pending.length >= limit) break;
+        if (!pickedIds.has(pq.id)) pending.push(pq);
+      }
+    }
+
     const used = new Set(pending.map((q) => q.id));
     const queue = [];
     const originMap = {};
 
-    for (const wrongQ of pending) {
-      const candidates = ALL_QUESTIONS.filter(
-        (c) => c.id !== wrongQ.id && !used.has(c.id) && !c.isFormativeBase && c.skillTag === wrongQ.skillTag
-      );
-      candidates.sort((a, b) => {
-        const sameLessonA = a.lessonId === wrongQ.lessonId ? 0 : 1;
-        const sameLessonB = b.lessonId === wrongQ.lessonId ? 0 : 1;
-        if (sameLessonA !== sameLessonB) return sameLessonA - sameLessonB;
-        return (state.qStats[a.id]?.seen || 0) - (state.qStats[b.id]?.seen || 0);
+    const rankAndPick = (cands) => {
+      if (!cands.length) return null;
+      const unseenFresh = shuffleArray(cands.filter((c) => !(state.qStats[c.id]?.seen > 0) && !recentSet.has(c.id)));
+      if (unseenFresh.length) return unseenFresh[0];
+      const unseenAny = shuffleArray(cands.filter((c) => !(state.qStats[c.id]?.seen > 0)));
+      if (unseenAny.length) return unseenAny[0];
+      const sorted = cands.slice().sort((a, b) => {
+        const ra = recentSet.has(a.id) ? 1 : 0;
+        const rb = recentSet.has(b.id) ? 1 : 0;
+        if (ra !== rb) return ra - rb;
+        const sa = state.qStats[a.id]?.seen || 0;
+        const sb = state.qStats[b.id]?.seen || 0;
+        if (sa !== sb) return sa - sb;
+        return (state.qStats[a.id]?.lastSeenAt || 0) - (state.qStats[b.id]?.lastSeenAt || 0);
       });
-      const pick = candidates[0] || wrongQ;
+      const top = sorted.slice(0, Math.min(4, sorted.length));
+      return top[Math.floor(Math.random() * top.length)];
+    };
+
+    for (const wrongQ of pending) {
+      const baseOk = (c) => c.id !== wrongQ.id && !used.has(c.id) && !c.isFormativeBase && !state.qStats[c.id]?.needsReview;
+      // Cascata em 3 niveis: (1) mesma aula + mesma skill -> (2) mesma aula -> (3) mesmo modulo
+      let pick =
+        rankAndPick(ALL_QUESTIONS.filter((c) => baseOk(c) && c.lessonId === wrongQ.lessonId && c.skillTag === wrongQ.skillTag)) ||
+        rankAndPick(ALL_QUESTIONS.filter((c) => baseOk(c) && c.lessonId === wrongQ.lessonId)) ||
+        rankAndPick(ALL_QUESTIONS.filter((c) => baseOk(c) && c.module === wrongQ.module)) ||
+        rankAndPick(ALL_QUESTIONS.filter((c) => c.id !== wrongQ.id && !used.has(c.id) && c.subject === wrongQ.subject)) ||
+        wrongQ;
+
       used.add(pick.id);
       originMap[pick.id] = wrongQ.id;
       queue.push(pick);
@@ -982,19 +1167,19 @@
       return buildReviewSubstitutionQueue(mode === "caca_erros" ? 10 : 15).queue;
     }
     if (mode === "simulado") {
-      const pt = shuffleArray(ALL_QUESTIONS.filter((q) => q.subject === "portugues" && !q.isFormativeBase)).slice(0, 3);
-      const leg = shuffleArray(ALL_QUESTIONS.filter((q) => q.subject === "legislacao")).slice(0, 3);
-      const esp = shuffleArray(ALL_QUESTIONS.filter((q) => q.subject === "especificas")).slice(0, 24);
+      const pt = pickUnseenFirstSample(ALL_QUESTIONS.filter((q) => q.subject === "portugues" && !q.isFormativeBase), 3);
+      const leg = pickUnseenFirstSample(ALL_QUESTIONS.filter((q) => q.subject === "legislacao"), 3);
+      const esp = pickUnseenFirstSample(ALL_QUESTIONS.filter((q) => q.subject === "especificas"), 24);
       return [...pt, ...leg, ...esp];
     }
     if (mode === "simulado_oficial") {
-      const pt = shuffleArray(ALL_QUESTIONS.filter((q) => q.subject === "portugues" && !q.isFormativeBase)).slice(0, 10);
-      const leg = shuffleArray(ALL_QUESTIONS.filter((q) => q.subject === "legislacao")).slice(0, 10);
-      const esp = shuffleArray(ALL_QUESTIONS.filter((q) => q.subject === "especificas")).slice(0, 40);
+      const pt = pickUnseenFirstSample(ALL_QUESTIONS.filter((q) => q.subject === "portugues" && !q.isFormativeBase), 10);
+      const leg = pickUnseenFirstSample(ALL_QUESTIONS.filter((q) => q.subject === "legislacao"), 10);
+      const esp = pickUnseenFirstSample(ALL_QUESTIONS.filter((q) => q.subject === "especificas"), 40);
       return [...pt, ...leg, ...esp];
     }
     if (mode === "maratona_leis") {
-      return shuffleArray(ALL_QUESTIONS.filter((q) => q.subject === "legislacao")).slice(0, 26);
+      return pickUnseenFirstSample(ALL_QUESTIONS.filter((q) => q.subject === "legislacao"), 26);
     }
     return []; // adaptive modes pick dynamically
   }
@@ -1367,6 +1552,16 @@
     const qst = state.qStats[raw.id];
     if (typeof qst.qRating !== "number") qst.qRating = raw.baseRating || 1200;
     qst.seen += 1;
+    qst.lastSeenAt = Date.now();
+    if (!Array.isArray(state.recentHistory)) state.recentHistory = [];
+    state.recentHistory = state.recentHistory.filter((id) => id !== raw.id);
+    state.recentHistory.push(raw.id);
+    if (state.recentHistory.length > 80) state.recentHistory.shift();
+    if (!state.recentAreaResults) state.recentAreaResults = { portugues: [], legislacao: [], especificas: [] };
+    if (Array.isArray(state.recentAreaResults[raw.subject])) {
+      state.recentAreaResults[raw.subject].push(isCorrect ? 1 : 0);
+      if (state.recentAreaResults[raw.subject].length > 40) state.recentAreaResults[raw.subject].shift();
+    }
     state.totalAnswered += 1;
     session.answeredCount += 1;
     if (session.subjectServed && session.subjectServed[raw.subject] !== undefined) {
@@ -1439,7 +1634,11 @@
     } else {
       qst.wrong += 1;
       qst.streak = 0;
-      qst.needsReview = true;
+      // Em modos de revisao, evita empilhar nova pendencia se a questao original do mesmo tema ja esta pendente
+      const origReviewId = session.reviewOriginMap?.[raw.id];
+      if (!(origReviewId && state.qStats[origReviewId]?.needsReview)) {
+        qst.needsReview = true;
+      }
 
       session.combo = 0;
       session.lastWasWrong = true;
@@ -1466,6 +1665,7 @@
       // Schedule thematic follow-up with ANOTHER question of the same skillTag (never repeat same question immediately)
       session.followUpTarget = {
         module: raw.module,
+        lessonId: raw.lessonId || null,
         skillTag: raw.skillTag || raw.module,
         excludeId: raw.id
       };
@@ -1819,6 +2019,11 @@
   selectTheme.addEventListener("change", () => {
     const val = selectTheme.value;
     document.querySelector('meta[name="color-scheme"]').content = val;
+    if (val === "dark" || val === "light") {
+      document.documentElement.dataset.theme = val;
+    } else {
+      delete document.documentElement.dataset.theme;
+    }
     try {
       if (val === "light dark") localStorage.removeItem(THEME_KEY);
       else localStorage.setItem(THEME_KEY, val);
@@ -1860,27 +2065,103 @@
     settingsDialog.close();
   });
 
+  // Aviso automatico de atualizacao ao abrir o aplicativo ("O que ha de novo")
+  function maybeShowChangelogOnLaunch() {
+    const dialog = document.getElementById("changelog-dialog");
+    const listEl = document.getElementById("changelog-items");
+    const badgeEl = document.getElementById("changelog-version-badge");
+    if (!dialog || !listEl) return;
+
+    let lastSeen = null;
+    try {
+      lastSeen = localStorage.getItem(LAST_SEEN_VERSION_KEY);
+    } catch (_) {}
+
+    if (lastSeen === APP_VERSION) return;
+
+    if (badgeEl) badgeEl.textContent = APP_VERSION;
+    listEl.innerHTML = APP_CHANGELOG.map((item) => `<li>${escapeHtml(item)}</li>`).join("");
+
+    const markSeenAndClose = () => {
+      try {
+        localStorage.setItem(LAST_SEEN_VERSION_KEY, APP_VERSION);
+      } catch (_) {}
+      if (dialog.open) dialog.close();
+    };
+
+    document.getElementById("btn-close-changelog")?.addEventListener("click", markSeenAndClose, { once: true });
+    document.getElementById("btn-close-changelog-x")?.addEventListener("click", markSeenAndClose, { once: true });
+    dialog.addEventListener("cancel", markSeenAndClose, { once: true });
+
+    try {
+      dialog.showModal();
+    } catch (_) {
+      dialog.setAttribute("open", "");
+    }
+  }
+
   // Init
   renderHudAndHome();
+  maybeShowChangelogOnLaunch();
 
-  // Register Service Worker when served over HTTPS or localhost (offline PWA)
+  // Register Service Worker com protecao contra reload subito durante sessoes ativas
   if (
     "serviceWorker" in navigator &&
     (location.protocol === "https:" ||
       location.hostname === "localhost" ||
       location.hostname === "127.0.0.1")
   ) {
-    let swReloaded = false;
-    navigator.serviceWorker.addEventListener("controllerchange", () => {
-      if (!swReloaded) {
-        swReloaded = true;
+    let waitingWorker = null;
+    let userRequestedReload = false;
+    const swBar = document.getElementById("sw-update-bar");
+    const btnApplySw = document.getElementById("btn-apply-sw-update");
+    const btnDismissSw = document.getElementById("btn-dismiss-sw-update");
+
+    const showUpdatePrompt = (worker) => {
+      waitingWorker = worker;
+      if (swBar) swBar.hidden = false;
+    };
+
+    btnApplySw?.addEventListener("click", () => {
+      userRequestedReload = true;
+      if (swBar) swBar.hidden = true;
+      if (waitingWorker) {
+        waitingWorker.postMessage({ type: "SKIP_WAITING" });
+      } else {
         window.location.reload();
       }
     });
+
+    btnDismissSw?.addEventListener("click", () => {
+      if (swBar) swBar.hidden = true;
+    });
+
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      const lessonView = document.getElementById("view-lesson");
+      const inActiveLesson = lessonView && !lessonView.hidden;
+      if (userRequestedReload || !inActiveLesson) {
+        window.location.reload();
+      } else if (swBar) {
+        swBar.hidden = false;
+      }
+    });
+
     navigator.serviceWorker
       .register("./sw.js")
       .then((reg) => {
-        if (reg && typeof reg.update === "function") reg.update().catch(() => {});
+        if (reg.waiting) {
+          showUpdatePrompt(reg.waiting);
+        }
+        reg.addEventListener("updatefound", () => {
+          const nw = reg.installing;
+          if (!nw) return;
+          nw.addEventListener("statechange", () => {
+            if (nw.state === "installed" && navigator.serviceWorker.controller) {
+              showUpdatePrompt(nw);
+            }
+          });
+        });
+        if (typeof reg.update === "function") reg.update().catch(() => {});
       })
       .catch(() => {});
   }
