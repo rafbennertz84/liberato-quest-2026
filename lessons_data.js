@@ -1,4 +1,4 @@
-// 35 Aulas Base refinadas (v19 — padrao didatico Conceito -> Mecanismo -> Pegadinha -> Exemplo)
+// Micro-aulas estruturadas (v23 — progressão didática + plano de estudos em fases)
 window.LIBERATO_LESSONS = [
   {
     "id": "leg_01_lei14498",
@@ -45,7 +45,9 @@ window.LIBERATO_LESSONS = [
         "heading": "6. Resumo de bolso",
         "body": "Lei 14.498/2014 = CLT + Concurso + Analista Educacional (Padrão IV, 40h) + Promoção em Novembro (30%, 730 dias) + Capacitação (10% / 17% / 27%)."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Normas da Fundação Liberato e RS"
   },
   {
     "id": "leg_02_estatuto",
@@ -92,7 +94,9 @@ window.LIBERATO_LESSONS = [
         "heading": "6. Resumo de bolso",
         "body": "Sede Novo Hamburgo • Sem fins lucrativos • 3 órgãos (CTD, Diretoria, Curadores) • Diretor: 3 anos (+1 recondução), sem voto no CTD • CTD: sem salário, perde com 3 faltas seguidas."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Direitos Humanos, Inclusão e Digital"
   },
   {
     "id": "leg_03_cf88",
@@ -142,7 +146,9 @@ window.LIBERATO_LESSONS = [
         "heading": "6. Resumo de bolso",
         "body": "LIMPE • Concurso 2+2 • 2 cargos de professor • Obrigatória 4–17 anos • União 18% / Estados 25% • PNE 10 anos."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Constituição Federal e CLT"
   },
   {
     "id": "leg_04_clt",
@@ -191,7 +197,9 @@ window.LIBERATO_LESSONS = [
         "heading": "6. Resumo de bolso",
         "body": "8h/44h • 2h extras (+50%) • Banco 6m/1a • Inter 11h / Intra 1h–2h • Noturno 22h–5h (52m30s, +20%) • Férias 30d (3 períodos: ≥14d e ≥5d), nunca 2d antes de feriado/DSR."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Constituição Federal e CLT"
   },
   {
     "id": "leg_05_igualdade_fed",
@@ -235,7 +243,9 @@ window.LIBERATO_LESSONS = [
         "heading": "6. Resumo de bolso",
         "body": "Lei 12.288/2010 = Pretos + Pardos (IBGE) • Ações afirmativas • SINAPIR • História da África obrigatória • Proteção a religiões de matriz africana."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Direitos Humanos, Inclusão e Digital"
   },
   {
     "id": "leg_06_igualdade_rs",
@@ -282,7 +292,9 @@ window.LIBERATO_LESSONS = [
         "heading": "6. Resumo de bolso",
         "body": "Lei RS 13.694/2011 = Autodeclaração • Vigência 120 dias • Capoeira nas escolas + Hip-Hop • Quesito raça obrigatório no trabalho • Saúde (falciforme, lúpus, etc.)."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Direitos Humanos, Inclusão e Digital"
   },
   {
     "id": "leg_07_maria_penha",
@@ -329,7 +341,9 @@ window.LIBERATO_LESSONS = [
         "heading": "6. Resumo de bolso",
         "body": "5 violências (Física, Psicológica, Sexual, Patrimonial, Moral) • Independe de coabitação/orientação • Proibido cesta básica • Vínculo trabalho até 6 meses."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Direitos Humanos, Inclusão e Digital"
   },
   {
     "id": "leg_08_lbi",
@@ -374,7 +388,9 @@ window.LIBERATO_LESSONS = [
         "heading": "5. Resumo de bolso",
         "body": "Deficiência = impedimento + barreiras • Avaliação = biopsicossocial (multiprofissional) • Taxa extra em escola privada = PROIBIDA • Curatela = extraordinária e só patrimonial."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Direitos Humanos, Inclusão e Digital"
   },
   {
     "id": "leg_09_lgpd",
@@ -422,7 +438,9 @@ window.LIBERATO_LESSONS = [
         "heading": "6. Resumo de bolso",
         "body": "LGPD = Sensíveis (raça, saúde, religião, política) • Controlador (decide) / Operador (faz) / DPO (ponte) • ANPD fiscaliza • Princípio da necessidade (mínimo)."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Direitos Humanos, Inclusão e Digital"
   },
   {
     "id": "leg_10_ldb",
@@ -472,7 +490,9 @@ window.LIBERATO_LESSONS = [
         "heading": "6. Resumo de bolso",
         "body": "800h / 200d / 75% • EJA 15/18 • EPT integrada/concomitante/subsequente • 14.533/23 (PNED digital) • 14.811/24 (anti-bullying + antecedentes)."
       }
-    ]
+    ],
+    "studyPhase": 2,
+    "themeGroup": "Educação Nacional (LDB, BNCC, PNEPT)"
   },
   {
     "id": "leg_11_pnept",
@@ -512,7 +532,9 @@ window.LIBERATO_LESSONS = [
         "heading": "5. Resumo de bolso",
         "body": "Decreto 12.603/2025 = PNEPT + SINAEPT • Regime de colaboração federativa • Formação integral (não tecnicismo estreito) • Reconhecimento de saberes + desenvolvimento sustentável."
       }
-    ]
+    ],
+    "studyPhase": 2,
+    "themeGroup": "Educação Nacional (LDB, BNCC, PNEPT)"
   },
   {
     "id": "leg_12_bncc",
@@ -556,7 +578,9 @@ window.LIBERATO_LESSONS = [
         "heading": "6. Resumo de bolso",
         "body": "BNCC = Caráter normativo (não é currículo pronto) • 10 Competências Gerais • 4 Áreas no EM • Sociologia em Ciências Humanas e Sociais Aplicadas."
       }
-    ]
+    ],
+    "studyPhase": 2,
+    "themeGroup": "Educação Nacional (LDB, BNCC, PNEPT)"
   },
   {
     "id": "leg_13_eca",
@@ -604,12 +628,14 @@ window.LIBERATO_LESSONS = [
         "heading": "6. Resumo de bolso",
         "body": "Criança <12 • Adolescente 12–18 • Trabalho proibido <16 (aprendiz ≥14) • Art. 53 (contestar avaliação) • Art. 56 (Conselho Tutelar: maus-tratos, faltas/evasão, repetência)."
       }
-    ]
+    ],
+    "studyPhase": 2,
+    "themeGroup": "Direitos Humanos, Inclusão e Digital"
   },
   {
     "id": "pt_01_interpretacao",
     "area": "Português",
-    "title": "Português 01/34: Assunto, Ideia Principal e Coerência Textual",
+    "title": "Português 01/40: Assunto, Ideia Principal e Coerência Textual",
     "subtitle": "Como identificar a tese do texto sem cair em extrapolações",
     "filter": {
       "skillTags": [
@@ -618,6 +644,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Português A"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Antes de pensar em teoria textual, faça a pergunta mais simples ao terminar um texto: 'Se eu tivesse que resumir em 1 frase o recado principal do autor para um amigo, o que eu diria?'. Esse recado central é a tese — todo o resto são exemplos ou argumentos de apoio."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula cobre tema/assunto, ideia principal (tese), progressão temática, coerência interna e distinção entre fato e opinião em textos dissertativos e jornalísticos. O conceito central é que interpretar não é adivinhar o que o autor 'poderia ter dito', mas reconstruir o eixo lógico sustentado pelas pistas explícitas do texto."
@@ -638,12 +668,14 @@ window.LIBERATO_LESSONS = [
         "heading": "5. Resumo de bolso",
         "body": "Tema = assunto geral • Tese = ponto de vista central • Corte extrapolações e palavras absolutas ('sempre', 'nunca', 'único') • Volte ao texto antes de marcar."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Leitura, Coesão e Texto"
   },
   {
     "id": "pt_02_coesao_implicitos",
     "area": "Português",
-    "title": "Português 02/34: Coesão Textual, Progressão e Sentido Global",
+    "title": "Português 02/40: Coesão Textual, Progressão e Sentido Global",
     "subtitle": "O que está nas entrelinhas e como os pronomes ligam o texto",
     "filter": {
       "skillTags": [
@@ -652,6 +684,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Português A"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Um texto bem escrito funciona como peças de Lego encaixadas: palavras como 'esse', 'portanto', 'entretanto' e 'além disso' avisam para onde a ideia está indo. Se você perde esse encaixe, a frase parece solta — e é exatamente aí que a banca monta as questões."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula cobre os fundamentos da coesão textual (sequencial e referencial), conectores básicos e articulação entre parágrafos. Coesão é o conjunto de mecanismos gramaticais e lexicais que amarram as partes do texto como elos de uma corrente, impedindo que frases pareçam blocos soltos."
@@ -672,12 +708,14 @@ window.LIBERATO_LESSONS = [
         "heading": "5. Resumo de bolso",
         "body": "Coesão referencial = retoma termos • Coesão sequencial = liga ideias lógicas • Na troca de conectivo, teste sentido + modo verbal."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Leitura, Coesão e Texto"
   },
   {
     "id": "pt_03_lexico",
     "area": "Português",
-    "title": "Português 03/34: Léxico, Sinônimos, Parônimos e Homônimos",
+    "title": "Português 03/40: Léxico, Sinônimos, Parônimos e Homônimos",
     "subtitle": "Significado das palavras no contexto e pares que confundem",
     "filter": {
       "skillTags": [
@@ -686,6 +724,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Português B"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "No dia a dia, muita gente troca palavras parecidas sem perceber ('tráfico' por 'tráfego', 'cessão' por 'sessão'). Em concurso, uma única letra muda completamente o sentido da frase — por isso o segredo é testar o sentido da palavra dentro da cena descrita."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula cobre semântica lexical, sinonímia contextual, polissemia, parônimos, homônimos e processos de formação de palavras. O princípio central é que palavras não têm significado fixo fora do contexto: o valor semântico exato depende da frase, do registro e da intenção comunicativa."
@@ -706,12 +748,14 @@ window.LIBERATO_LESSONS = [
         "heading": "5. Resumo de bolso",
         "body": "Sinônimo = teste na frase inteira • Ratificar=confirmar / Retificar=corrigir • Censo=IBGE / Senso=juízo • Sessão=reunião / Seção=parte / Cessão=ceder."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Ortografia e Léxico"
   },
   {
     "id": "pt_04_ortografia",
     "area": "Português",
-    "title": "Português 04/34: Ortografia, Acentuação, Hífen e Fonologia",
+    "title": "Português 04/40: Ortografia, Acentuação, Hífen e Fonologia",
     "subtitle": "Novo Acordo Ortográfico e contagem de letras/sons sem erro",
     "filter": {
       "skillTags": [
@@ -720,6 +764,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Português B"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Você não precisa decorar o dicionário inteiro para acertar acentuação e ortografia. Quase tudo se resolve ouvindo onde está a sílaba mais forte da palavra (última, penúltima ou antepenúltima) e aplicando 3 regrinhas práticas de hífen."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula cobre regras gerais e especiais de acentuação gráfica, uso do hífen após o Novo Acordo Ortográfico, ortografia de letras concorrentes (S/Z/X/CH/G/J) e noções de fonologia (dígrafos, encontros vocálicos e divisão silábica). Dominar a posição da sílaba tônica resolve mais de 70% das questões de acentuação."
@@ -740,12 +788,14 @@ window.LIBERATO_LESSONS = [
         "heading": "5. Resumo de bolso",
         "body": "Proparoxítonas = sempre acentuadas • Ideia/heroico/voo = sem acento • Hífen: iguais separam, diferentes juntam, R/S dobram • Dígrafo = 2 letras, 1 som."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Ortografia e Léxico"
   },
   {
     "id": "pt_05_classes_pronomes",
     "area": "Português",
-    "title": "Português 05/34: Classes Gramaticais e Emprego dos Pronomes",
+    "title": "Português 05/40: Classes Gramaticais e Emprego dos Pronomes",
     "subtitle": "Quando usar Eu ou Mim, advérbios invariáveis e próclise",
     "filter": {
       "skillTags": [
@@ -754,6 +804,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Português C1"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Na fala cotidiana, quase nunca paramos para pensar se 'bastante' ou 'meio' mudam de forma. O segredo simples: olhe para quem a palavra está colada — se modifica um adjetivo/verbo ('meio cansada'), não muda; se acompanha um nome ('bastantes provas'), vai ao plural."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula cobre reconhecimento das 10 classes gramaticais em contexto, emprego de pronomes pessoais (eu/mim, o/lhe), demonstrativos (este/esse/aquele) e possessivos. O princípio central é observar a função que a palavra exerce na frase, pois um mesmo vocábulo muda de classe conforme o uso."
@@ -774,12 +828,14 @@ window.LIBERATO_LESSONS = [
         "heading": "5. Resumo de bolso",
         "body": "Sujeito de verbo = EU ('para eu ler') • Sem verbo depois = MIM ('para mim') • O/A = objeto direto • LHE = objeto indireto • Esse = retoma / Este = anuncia."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Sintaxe, Pronomes e Pontuação"
   },
   {
     "id": "pt_06_vozes",
     "area": "Português",
-    "title": "Português 06/34: Vozes Verbais e Transposição Ativa-Passiva",
+    "title": "Português 06/40: Vozes Verbais e Transposição Ativa-Passiva",
     "subtitle": "Como converter frases mantendo o tempo verbal e a concordância",
     "filter": {
       "skillTags": [
@@ -788,6 +844,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Português C1"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Compare duas formas de contar o mesmo fato: 'O professor aplicou a prova' (quem fez a ação está na frente) vs. 'A prova foi aplicada pelo professor' (quem recebeu a ação veio para a frente). A regra de ouro é intuitiva: mudar a ordem nunca muda o tempo do verbo!"
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula cobre voz ativa, voz passiva analítica, voz passiva sintética (pronominal), voz reflexiva e a técnica exata de transposição entre vozes. A voz verbal indica se o sujeito pratica a ação (ativa), sofre a ação (passiva) ou pratica e sofre ao mesmo tempo (reflexiva)."
@@ -808,12 +868,14 @@ window.LIBERATO_LESSONS = [
         "heading": "5. Resumo de bolso",
         "body": "Só VTD/VTDI vai à passiva • Mantenha o MESMO tempo verbal no verbo SER • OD vira sujeito • Passiva sintética = VTD + SE + sujeito paciente."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Verbos, Vozes e Concordância"
   },
   {
     "id": "pt_07_concordancia",
     "area": "Português",
-    "title": "Português 07/34: Fundamentos de Concordância Verbal e Nominal",
+    "title": "Português 07/40: Fundamentos de Concordância Verbal e Nominal",
     "subtitle": "Sujeito real, Haver/Existir/Fazer e Anexo/Proibido",
     "filter": {
       "skillTags": [
@@ -822,6 +884,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Português C1"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "A lógica básica da concordância é combinar o verbo com o verdadeiro dono da ação. A pegadinha da banca é colocar um texto comprido no meio da frase só para fazer você esquecer quem começou a frase — pule esse trecho mentalmente e leia direto."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula apresenta a regra-mãe da concordância verbal (verbo concorda em número e pessoa com o núcleo do sujeito) e da concordância nominal (artigos, adjetivos, pronomes e numerais concordam em gênero e número com o substantivo a que se referem)."
@@ -842,12 +908,14 @@ window.LIBERATO_LESSONS = [
         "heading": "5. Resumo de bolso",
         "body": "Ache o núcleo do sujeito sem preposição • Sujeito depois do verbo também exige plural • Anexo/incluso/obrigado variam em gênero e número."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Verbos, Vozes e Concordância"
   },
   {
     "id": "pt_08_regencia_crase",
     "area": "Português",
-    "title": "Português 08/34: Fundamentos de Regência e Lógica da Crase",
+    "title": "Português 08/40: Fundamentos de Regência e Lógica da Crase",
     "subtitle": "O teste masculino/ao e os verbos mais cobrados pela Legalle",
     "filter": {
       "skillTags": [
@@ -857,6 +925,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Português C2"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Muita gente tem medo da crase, mas o truque é surpreendentemente simples: troque a palavra feminina por uma masculina parecida ('escola' → 'colégio'). Se na troca você falar 'AO' ('vou ao colégio'), então tem crase ('vou à escola')."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula integra os fundamentos da regência (qual preposição um verbo ou nome exige) com o mecanismo da crase (fusão da preposição 'a' com o artigo feminino 'a/as' ou com o 'a' inicial de 'aquele/aquela/aquilo'). Sem entender regência, a crase vira chute."
@@ -877,12 +949,14 @@ window.LIBERATO_LESSONS = [
         "heading": "5. Resumo de bolso",
         "body": "Crase = preposição A + artigo A • Troque por masculino: se der AO, tem crase • A singular + plural = nunca tem crase • Antes de verbo/masculino = nunca."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Regência e Crase"
   },
   {
     "id": "pt_09_pontuacao",
     "area": "Português",
-    "title": "Português 09/34: Fundamentos de Pontuação (Vírgula, Dois-Pontos e Ponto e Vírgula)",
+    "title": "Português 09/40: Fundamentos de Pontuação (Vírgula, Dois-Pontos e Ponto e Vírgula)",
     "subtitle": "Onde a vírgula é proibida e como ela muda o sentido da frase",
     "filter": {
       "skillTags": [
@@ -891,6 +965,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Português C2"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Pense na vírgula não como 'pausa para respirar', mas como organizadora de blocos da frase. A regra mais importante de todas cabe em uma linha: nunca coloque uma vírgula separando quem faz a ação do próprio verbo."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula cobre a regra de ouro da vírgula na ordem sintática direta, uso de dois-pontos e emprego do ponto e vírgula. O princípio fundamental é que pontuação em concurso obedece à SINTAXE, e não à respiração ou pausa de leitura em voz alta."
@@ -911,12 +989,14 @@ window.LIBERATO_LESSONS = [
         "heading": "5. Resumo de bolso",
         "body": "Pontuação = sintaxe, não respiração • Nunca 1 vírgula entre Sujeito e Verbo ou Verbo e Objeto • Intercalação = sempre em par • Dois-pontos = anuncia explicação/lista."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Sintaxe, Pronomes e Pontuação"
   },
   {
     "id": "pt_10_conjuncoes_relativos",
     "area": "Português",
-    "title": "Português 10/34: Fundamentos de Conjunções Coordenativas e Subordinativas",
+    "title": "Português 10/40: Fundamentos de Conjunções Coordenativas e Subordinativas",
     "subtitle": "O sentido dos conectivos e o uso correto de Onde, Cujo e Que",
     "filter": {
       "skillTags": [
@@ -926,6 +1006,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Português C2"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Conjunções são como placas de trânsito entre duas frases: umas avisam curva fechada ('mas', 'porém', 'embora'), outras avisam chegada ao destino ('portanto', 'logo'), e outras explicam o motivo ('porque', 'visto que')."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula cobre a classificação semântica das conjunções coordenativas (aditivas, adversativas, alternativas, conclusivas e explicativas) e subordinativas adverbiais (causais, concessivas, condicionais, finais, proporcionais, consecutivas, temporais e comparativas)."
@@ -946,7 +1030,9 @@ window.LIBERATO_LESSONS = [
         "heading": "5. Resumo de bolso",
         "body": "Conquanto / posto que = EMBORA (concessão) • Pois depois do verbo = PORTANTO • À medida que = proporção • Na medida em que = causa."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Sintaxe, Pronomes e Pontuação"
   },
   {
     "id": "esp_01_didatica_historia",
@@ -983,7 +1069,9 @@ window.LIBERATO_LESSONS = [
         "heading": "5. Resumo de bolso",
         "body": "Comênio = Didática Magna • Dewey = Escola Nova / experiência • Manifesto 1932 = pública, laica e gratuita • Freire = dialogicidade • Saviani = saber sistematizado."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Didática, Currículo e Pedagogia"
   },
   {
     "id": "esp_02_didatica_metodologias",
@@ -1020,7 +1108,9 @@ window.LIBERATO_LESSONS = [
         "heading": "5. Resumo de bolso",
         "body": "PPP = identidade coletiva (gestão democrática) • Currículo = escolha política e cultural • Avaliação formativa = feedback e replanejamento • Metodologia ativa = protagonismo discente."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Didática, Currículo e Pedagogia"
   },
   {
     "id": "esp_03_didatica_aprendizagem",
@@ -1057,7 +1147,9 @@ window.LIBERATO_LESSONS = [
         "heading": "5. Resumo de bolso",
         "body": "Piaget = assimilação/acomodação • Vygotsky = mediação + ZDP • Wallon = afetividade + cognição • Ausubel = subsunçores • Interdisciplinaridade = diálogo real entre disciplinas."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Didática, Currículo e Pedagogia"
   },
   {
     "id": "esp_04_soc_metodologia_pesquisa",
@@ -1094,7 +1186,9 @@ window.LIBERATO_LESSONS = [
         "heading": "5. Resumo de bolso",
         "body": "Origem = Rev. Industrial + Francesa + Iluminismo • C. Wright Mills = biografia × história • Ruptura epistemológica = superar senso comum • Quanti + Quali = complementares."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Sociologia Clássica e Metodologia"
   },
   {
     "id": "esp_05_soc_classicos",
@@ -1131,7 +1225,9 @@ window.LIBERATO_LESSONS = [
         "heading": "5. Resumo de bolso",
         "body": "Durkheim = fato social / coesão / anomia • Weber = ação social / sentido / dominação • Marx = luta de classes / mais-valia / alienação."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Sociologia Clássica e Metodologia"
   },
   {
     "id": "esp_06_soc_contemporaneas",
@@ -1168,7 +1264,9 @@ window.LIBERATO_LESSONS = [
         "heading": "5. Resumo de bolso",
         "body": "Bourdieu = habitus/capitais • Frankfurt = indústria cultural • Habermas = ação comunicativa • Foucault = disciplina/biopoder • Bauman = liquidez • Han = cansaço/autoexploração."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "id": "esp_07_soc_cultura_midia",
@@ -1205,7 +1303,9 @@ window.LIBERATO_LESSONS = [
         "heading": "5. Resumo de bolso",
         "body": "Cultura = sistema simbólico aprendido (não biológico) • Etnocentrismo = julgar pela própria régua • Relativismo = compreender no contexto • Ideologia = naturalizar interesses de classe."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "id": "esp_08_soc_desigualdades",
@@ -1242,7 +1342,9 @@ window.LIBERATO_LESSONS = [
         "heading": "5. Resumo de bolso",
         "body": "Socialização = primária (família) + secundária (escola/trabalho) • Castas (fechada) ≠ Estamentos (jurídico) ≠ Classes (econômica) • Gênero = construção social • Racismo = estrutural."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Brasil, Desigualdades e Movimentos Sociais"
   },
   {
     "id": "esp_09_soc_estado_politica",
@@ -1279,7 +1381,9 @@ window.LIBERATO_LESSONS = [
         "heading": "5. Resumo de bolso",
         "body": "Estado (Weber) = monopólio legítimo da força • Hobbes (absoluto) / Locke (propriedade) / Rousseau (vontade geral) • Marshall = civis → políticos → sociais (no Brasil a ordem se inverteu)."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "id": "esp_10_soc_trabalho_ambiente",
@@ -1316,7 +1420,9 @@ window.LIBERATO_LESSONS = [
         "heading": "5. Resumo de bolso",
         "body": "Taylor = tempos/movimentos • Ford = esteira + massa + estoque • Toyotismo = just-in-time + polivalência + flexibilidade • Uberização = controle algorítmico sem direitos • Justiça ambiental ≠ neutralidade ecológica."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "id": "esp_11_soc_brasil",
@@ -1353,7 +1459,9 @@ window.LIBERATO_LESSONS = [
         "heading": "5. Resumo de bolso",
         "body": "Freyre = miscigenação • Sérgio Buarque = homem cordial (emoção/pessoalidade ≠ bonzinho) • Caio Prado = sentido da colonização • Florestan = crítica ao mito da democracia racial • Lélia Gonzalez = amefricanidade."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Brasil, Desigualdades e Movimentos Sociais"
   },
   {
     "id": "esp_12_soc_metodologia_ensino",
@@ -1390,6 +1498,8 @@ window.LIBERATO_LESSONS = [
         "heading": "5. Resumo de bolso",
         "body": "OCEM = Estranhamento + Desnaturalização • 3 recortes = Conceitos, Temas e Teorias • Ensino de Sociologia = rigor científico e autonomia crítica (não senso comum nem decoreba)."
       }
-    ]
+    ],
+    "studyPhase": 1,
+    "themeGroup": "Sociologia Clássica e Metodologia"
   }
 ];

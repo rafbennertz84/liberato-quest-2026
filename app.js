@@ -1,12 +1,14 @@
 (() => {
   "use strict";
 
-  const APP_VERSION = "v20";
+  const APP_VERSION = "v23";
   const LAST_SEEN_VERSION_KEY = "liberato_last_seen_version";
   const APP_CHANGELOG = [
-    "Reconstrução dos 3 Textos Base ausentes nas 15 questões de interpretação de Português (PT_16_251 a PT_16_265), 100% alinhados aos enunciados e gabaritos.",
-    "Destaque visual de alto contraste (WCAG AA nos modos claro e escuro) para termos grifados em 897 enunciados, textos-base e alternativas.",
-    "Marcação explícita corrigida nas 5 questões de Português cujas alternativas ainda não exibiam o termo destacado (PT_24_400, 410, 411, 419 e 442)."
+    "Sociologia +25% mais exigente: +165 questões inéditas Nível 3 (60 de Assertivas I–IV, 55 de Comparação Cruzada entre autores e 50 Estudos de Caso), elevando o banco para 2.320 questões (825 de Sociologia).",
+    "Trilha de Estudos Progressiva (122 micro-aulas): +6 aulas de Português (40) e +6 de Comparação Cruzada em Sociologia (56), organizadas em Fases 1 (Base), 2 (Consolidação) e 3 (Alta Exigência) por tema e área.",
+    "Progressão didática e glossário clicável nas 40 micro-aulas de Português: novo bloco inicial '0. Aquecimento — Na Prática (Sem Jargão)', selo de degrau didático e termos técnicos clicáveis na leitura.",
+    "Motor adaptativo com salto de dificuldade: ao atingir ≥ 80% de acerto (10+ questões) em um módulo, o app prioriza automaticamente questões Nível 3 e Nível 2.",
+    "Consolidado desde a v20: inclui também diagnóstico específico por alternativa em 100% das questões (v22), correção de 20 explicações e remapeamento dinâmico de letras (v21), além do quadro 'Em português simples' sem repetição."
   ];
   const STORAGE_KEY = "liberato_quest_state_v1";
   const SESSION_KEY = "liberato_active_session_v1";
@@ -39,7 +41,7 @@
     },
     concordancia: {
       title: "Concordância: fazer o verbo combinar com o dono da ação",
-      rule: "Se quem faz a ação está no plural, o verbo vai para o plural. Se está no singular, o verbo fica no singular. Se houver uma explicação entre vírgulas no meio, pule ela e leia direto: 'Os candidatos [pule o meio] entregaram a prova'.",
+      rule: "Se quem faz a ação está no plural, o verbo vai para o plural. Se está no singular, o verbo fica no singular. Se houver uma explicação entre vírgulas no meio, pule essa parte e leia direto: 'Os candidatos [pule o meio] entregaram a prova'.",
       example: "Atenção a 2 verbos especiais que NUNCA vão para o plural: 1) 'HAVER' quando significa existir ('Há muitas vagas', nunca 'Hão'); 2) 'FAZER' contando tempo ('Faz dois anos', nunca 'Fazem'). Já 'EXISTIR' vai para o plural normal ('Existem muitas vagas').",
       trap: "Trocar 'Faz dois anos' por 'Fazem dois anos' ou 'Há vagas' por 'Hão vagas'."
     },
@@ -589,6 +591,51 @@
     return { priorityScore, isPriority, reviewCount, errorRate };
   }
 
+  let currentAcademySort = "progressive";
+
+  const STUDY_PHASES = [
+    {
+      phase: 1,
+      title: "Fase 1 — Base e Intuição",
+      sub: "Fundamentos essenciais, leitura clara sem jargão e conceitos-chave do edital."
+    },
+    {
+      phase: 2,
+      title: "Fase 2 — Consolidação e Casos de Prova",
+      sub: "Regras intermediárias, aplicação prática e eixos de maior peso na Legalle."
+    },
+    {
+      phase: 3,
+      title: "Fase 3 — Alta Exigência Legalle",
+      sub: "Tópicos avançados, pegadinhas recorrentes e comparações cruzadas entre autores."
+    }
+  ];
+
+  function buildLessonCardElement(item, stepLabel = null) {
+    const { lesson, isPriority, reviewCount, done } = item;
+    const card = document.createElement("article");
+    card.className = `lesson-card${isPriority ? " is-priority" : ""}`;
+    const stepBadge = stepLabel
+      ? `<span class="tag-pill">${escapeHtml(stepLabel)}</span>`
+      : `<span class="tag-pill">${escapeHtml(lesson.area)}</span>`;
+    const themeChip = lesson.themeGroup
+      ? `<span class="theme-chip">${escapeHtml(lesson.themeGroup)}</span>`
+      : "";
+    card.innerHTML = `
+      <div class="lesson-card-meta">
+        ${stepBadge}
+        ${themeChip}
+        ${isPriority ? `<span class="priority-pill">🔥 Prioridade (${reviewCount} erro${reviewCount === 1 ? "" : "s"})</span>` : ""}
+        ${done ? `<span class="done-pill">✅ Concluída</span>` : ""}
+      </div>
+      <h3 style="margin:0;font-size:1.05rem;">${escapeHtml(lesson.title)}</h3>
+      <p class="muted" style="margin:0;font-size:0.88rem;flex:1;">${escapeHtml(lesson.subtitle)}</p>
+      <button class="btn-secondary" type="button">Estudar Aula (${lesson.cards.length} blocos + 10q)</button>
+    `;
+    card.querySelector("button").addEventListener("click", () => openReader(lesson, isPriority));
+    return card;
+  }
+
   function renderAcademy(filterArea = currentAcademyFilter) {
     currentAcademyFilter = filterArea;
     const enriched = ALL_LESSONS.map((lesson) => ({
@@ -596,14 +643,6 @@
       ...computeLessonPriority(lesson),
       done: Boolean(state.completedLessons[lesson.id])
     }));
-
-    // When filtering by Português, sort in progressive learning path order (pt_01 -> pt_20)
-    // Otherwise prioritize high-error/needsReview themes at the top!
-    if (filterArea === "Português") {
-      enriched.sort((a, b) => a.lesson.id.localeCompare(b.lesson.id));
-    } else {
-      enriched.sort((a, b) => b.priorityScore - a.priorityScore);
-    }
 
     const filtered = enriched.filter((item) => {
       if (filterArea === "all") return true;
@@ -613,29 +652,63 @@
 
     academyList.innerHTML = "";
     if (!filtered.length) {
+      academyList.className = "lesson-card-grid";
       academyList.innerHTML = `<p class="muted">Nenhuma aula marcada como prioritária ainda — continue treinando que o sistema identifica seus pontos fracos automaticamente!</p>`;
       return;
     }
 
-    filtered.forEach((item, idx) => {
-      const { lesson, isPriority, reviewCount, done } = item;
-      const card = document.createElement("article");
-      card.className = `lesson-card${isPriority ? " is-priority" : ""}`;
-      const stepBadge = filterArea === "Português"
-        ? `<span class="tag-pill">Passo ${idx + 1}/${filtered.length}</span>`
-        : `<span class="tag-pill">${escapeHtml(lesson.area)}</span>`;
-      card.innerHTML = `
-        <div class="lesson-card-meta">
-          ${stepBadge}
-          ${isPriority ? `<span class="priority-pill">🔥 Prioridade (${reviewCount} erro${reviewCount === 1 ? "" : "s"})</span>` : ""}
-          ${done ? `<span class="done-pill">✅ Concluída</span>` : ""}
+    const usePriorityFlat = filterArea === "priority" || currentAcademySort === "priority";
+    if (usePriorityFlat) {
+      academyList.className = "lesson-card-grid";
+      filtered.sort((a, b) => b.priorityScore - a.priorityScore || a.lesson.id.localeCompare(b.lesson.id));
+      filtered.forEach((item) => {
+        academyList.appendChild(buildLessonCardElement(item));
+      });
+      return;
+    }
+
+    academyList.className = "study-plan-wrap";
+    const areaOrder = { "Português": 1, "Legislação": 2, "Específicas": 3 };
+    let stepCounter = 0;
+
+    STUDY_PHASES.forEach(({ phase, title, sub }) => {
+      const phaseItems = filtered
+        .filter((item) => (item.lesson.studyPhase || 2) === phase)
+        .sort((a, b) => {
+          const aa = areaOrder[a.lesson.area] || 9;
+          const ab = areaOrder[b.lesson.area] || 9;
+          if (aa !== ab) return aa - ab;
+          return a.lesson.id.localeCompare(b.lesson.id);
+        });
+      if (!phaseItems.length) return;
+
+      const doneCount = phaseItems.filter((x) => x.done).length;
+      const pct = Math.round((doneCount / phaseItems.length) * 100);
+
+      const section = document.createElement("section");
+      section.className = "study-phase-section";
+      section.innerHTML = `
+        <div class="study-phase-head">
+          <div>
+            <h3 class="study-phase-title">${escapeHtml(title)}</h3>
+            <p class="study-phase-sub">${escapeHtml(sub)}</p>
+          </div>
+          <span class="study-phase-count">${doneCount}/${phaseItems.length} concluídas (${pct}%)</span>
         </div>
-        <h3 style="margin:0;font-size:1.05rem;">${escapeHtml(lesson.title)}</h3>
-        <p class="muted" style="margin:0;font-size:0.88rem;flex:1;">${escapeHtml(lesson.subtitle)}</p>
-        <button class="btn-secondary" type="button">Estudar Aula (${lesson.cards.length} blocos + 10q)</button>
+        <div class="study-phase-bar" aria-hidden="true">
+          <div class="study-phase-fill" style="width:${pct}%"></div>
+        </div>
+        <div class="lesson-card-grid"></div>
       `;
-      card.querySelector("button").addEventListener("click", () => openReader(lesson, isPriority));
-      academyList.appendChild(card);
+      const grid = section.querySelector(".lesson-card-grid");
+      phaseItems.forEach((item) => {
+        stepCounter += 1;
+        const stepLabel = filterArea === "all"
+          ? `${item.lesson.area}`
+          : `Passo ${stepCounter}/${filtered.length}`;
+        grid.appendChild(buildLessonCardElement(item, stepLabel));
+      });
+      academyList.appendChild(section);
     });
   }
 
@@ -645,7 +718,7 @@
     if (backBtn) {
       backBtn.textContent = returnView === "lesson" ? "← Voltar à questão" : "← Voltar às Aulas";
     }
-    readerAreaBadge.textContent = lesson.area;
+    readerAreaBadge.textContent = lesson.themeGroup ? `${lesson.area} • ${lesson.themeGroup}` : lesson.area;
     readerPriorityBadge.hidden = !isPriority;
     readerLessonTitle.textContent = lesson.title;
     readerLessonSubtitle.textContent = lesson.subtitle;
@@ -661,7 +734,40 @@
     readerProgressBar.style.width = `${pct}%`;
     readerStepLabel.textContent = `Bloco ${cardIdx + 1} de ${total}`;
     readerCardHeading.textContent = card.heading;
-    readerCardBody.innerHTML = formatInlineMarkdown(card.body);
+
+    const stagePill = document.getElementById("reader-stage-pill");
+    if (stagePill) {
+      const h = (card.heading || "").toLowerCase();
+      let label = "";
+      let cls = "";
+      if (h.startsWith("0.") || h.includes("aquecimento")) {
+        label = "🌱 Degrau 1: Intuição (Sem Jargão)";
+        cls = "stage-intuition";
+      } else if (cardIdx === total - 1) {
+        label = "🎯 Degrau 4: Síntese e Aplicação";
+        cls = "stage-synth";
+      } else if (h.includes("pegadinha") || h.includes("armadilha") || h.includes("erro") || h.includes("cuidado") || cardIdx >= total - 2) {
+        label = "⚠️ Degrau 3: Armadilhas de Prova";
+        cls = "stage-trap";
+      } else {
+        label = "📘 Degrau 2: Regra Técnica";
+        cls = "stage-tech";
+      }
+      stagePill.textContent = label;
+      stagePill.className = `reader-stage-pill ${cls}`;
+      stagePill.hidden = false;
+    }
+
+    const formattedBody = formatInlineMarkdown(card.body);
+    readerCardBody.innerHTML = lesson.area === "Português"
+      ? highlightGlossaryTerms(formattedBody)
+      : formattedBody;
+
+    const readerPop = document.getElementById("reader-glossary-popover");
+    if (readerPop) {
+      readerPop.hidden = true;
+      readerPop.dataset.activeTerm = "";
+    }
 
     btnReaderPrev.disabled = cardIdx === 0;
     const isLast = cardIdx === total - 1;
@@ -906,10 +1012,53 @@
   }
 
   function remapJustification(text, oldToNew) {
-    return text.replace(
-      /(\b(?:alternativa|letra|op[cç][aã]o|em|na)\s+|\()([A-E])(?=(?:\s*[,;:\.)]|\s+(?:é|são|está|estão|seria|faria|indica|traz|apresenta|usa|tem|e|ou)\b))/gi,
-      (m, prefix, letter) => prefix + (oldToNew[letter.toUpperCase()] || letter)
-    );
+    if (!text || !oldToNew) return text || "";
+    const SENT = { A: "\uE000", B: "\uE001", C: "\uE002", D: "\uE003", E: "\uE004" };
+    const REV = { "\uE000": "A", "\uE001": "B", "\uE002": "C", "\uE003": "D", "\uE004": "E" };
+    const tag = (L) => SENT[L] || L;
+
+    const tagOutsideParens = (chunk) => {
+      let depth = 0;
+      let out = "";
+      for (let i = 0; i < chunk.length; i++) {
+        const ch = chunk[i];
+        if (ch === "(") { depth++; out += ch; continue; }
+        if (ch === ")") { depth = Math.max(0, depth - 1); out += ch; continue; }
+        if (depth === 0 && ch >= "A" && ch <= "E") {
+          const prev = i > 0 ? chunk[i - 1] : " ";
+          const next = i + 1 < chunk.length ? chunk[i + 1] : " ";
+          const prevOk = !/[A-Za-zÀ-ÿ0-9_]/.test(prev);
+          const nextOk = !/[A-Za-zÀ-ÿ0-9_]/.test(next);
+          if (prevOk && nextOk) {
+            out += tag(ch);
+            continue;
+          }
+        }
+        out += ch;
+      }
+      return out;
+    };
+
+    let res = String(text);
+
+    // 1) Letra isolada entre parênteses: (A), (B)...
+    res = res.replace(/\(([A-E])\)/g, (_, L) => `(${tag(L)})`);
+
+    // 2) Sequências introduzidas por palavra-chave (em, na, nas, alternativa(s), opção/opções, letra(s), item/itens)
+    //    suportando listas (A, B e C) e notas entre parênteses: Em B (*houve*), C (*Faz*) e E (*pode haver*)
+    const kwListRe = /(\b(?:[Aa]lternativas?|[Oo]p[cç][aã]o|[Oo]p[cç][oõ]es|[Ll]etras?|[Ii]tens?|[Ii]tem|[Ee]m|[Nn]a|[Nn]as|[Dd]a|[Dd]as|[Pp]ela|[Pp]elas)\s+)([A-E](?:\s*\([^)]{1,70}\))?(?:\s*(?:,|\/|\be\b|\bou\b)\s*[A-E](?:\s*\([^)]{1,70}\))?)*)(?=(?:\s*[,;:.!?)—–-]|\s+(?:é|são|está|estão|seria|seriam|faria|indica|indicam|traz|trazem|apresenta|apresentam|usa|usam|tem|têm|há|houve|ocorre|ocorrem|mantém|respeita|segue|peca|pecam|falta|faltam|pede|pedem|exige|exigem|omite|omitem|comete|cometem|mistura|troca|confunde|inverte|constitui|refere|retoma|contém|possui|mostra|emprega|expressa|revela|explica|admite|aceita|rejeita|estabelece|configura|caracteriza|descreve|corresponde|combina|concorda|equivale|altera|viola|contraria|distorce|inicia|termina|separa|isola|devem?|precisa|não|também|só|apenas|o|a|os|as|um|uma|há|pois|mas|porém|enquanto|já|quando|como|com|sem|para|por|de|do|da)\b|$))/g;
+    res = res.replace(kwListRe, (_, prefix, body) => prefix + tagOutsideParens(body));
+
+    // 3) Letra maiúscula imediatamente seguida de parêntese explicativo: "E (*revir*, não ...), B (*vierem*...)"
+    const parenNoteRe = /(^|[\s,;:])([A-E])(?=\s*\([^)]{2,70}\))/g;
+    res = res.replace(parenNoteRe, (_, pre, L) => pre + tag(L));
+
+    // 4) Lista de letras iniciando oração: "A e C são adjetivas restritivas; D e E pecam..."
+    const clauseListRe = /(^|[.;:]\s+)([A-E](?:\s*(?:,|\/|\be\b|\bou\b)\s*[A-E])+)(?=\s+(?:são|estão|têm|pecam|apresentam|trazem|indicam|cometem|usam|mantêm|seguem|mostram|exigem|pedem|constituem|configuram|expressam|revelam|contêm|possuem|ocorrem|faltam|omitem|violam|invertem|trocam|confundem|não)\b)/g;
+    res = res.replace(clauseListRe, (_, pre, body) => pre + tagOutsideParens(body));
+
+    // 5) Resolver sentinelas em passagem única (sem risco de dupla substituição)
+    return res.replace(/[\uE000-\uE004]/g, (s) => oldToNew[REV[s]] || REV[s]);
   }
 
   function pickAdaptiveQuestion(pool, usedIds, recentIds, followUpTarget, sessionRef) {
@@ -1005,20 +1154,38 @@
       : 1;
     const nowTs = Date.now();
 
+    // v23: Estatística de acerto por módulo para salto automático de dificuldade (≥ 10 resp. e ≥ 80% acerto)
+    const modPerf = {};
+    ALL_QUESTIONS.forEach((item) => {
+      const s = state.qStats[item.id];
+      if (!s || !s.seen) return;
+      if (!modPerf[item.module]) modPerf[item.module] = { seen: 0, correct: 0 };
+      modPerf[item.module].seen += s.seen;
+      modPerf[item.module].correct += (s.correct || 0);
+    });
+
     const scored = available.map((q) => {
       const st = state.qStats[q.id];
       const playerRating = state.moduleRating[q.module] || 1150;
       const qRating = st?.qRating ?? q.baseRating ?? 1200;
+      const mp = modPerf[q.module];
+      const highMastery = Boolean(mp && mp.seen >= 10 && (mp.correct / mp.seen) >= 0.80);
 
-      let targetRating = playerRating + 10;
-      if (pos < 2) {
+      let targetRating = highMastery ? Math.max(playerRating + 110, 1340) : playerRating + 10;
+      if (pos < 2 && !highMastery) {
         targetRating = playerRating - 120;
       } else if (pos >= 7 && partialAcc >= 0.65) {
-        targetRating = playerRating + 150;
+        targetRating = Math.max(targetRating, playerRating + 150);
       }
 
       const ratingGap = Math.abs(qRating - targetRating);
       let score = 12 - ratingGap / 85;
+      if (highMastery) {
+        const diff = q.difficulty || (qRating >= 1300 ? 3 : qRating >= 1180 ? 2 : 1);
+        if (diff >= 3) score += 7.5;
+        else if (diff === 2) score += 2.5;
+        else score -= 5.5;
+      }
       // Forte prioridade a ineditas + penalidade progressiva por repeticao e recencia
       if (!st || st.seen === 0) {
         score += 10.0;
@@ -1334,12 +1501,16 @@
     });
 
     const shuffledOptions = indices.map((i) => q.options[i]);
+    const shuffledWrongReasons = Array.isArray(q.wrongReasons)
+      ? indices.map((i) => q.wrongReasons[i] || "")
+      : null;
     const newAnswer = indices.indexOf(q.answer);
     const mappedExplanation = remapJustification(q.explanation, oldToNew);
 
     session.currentRendered = {
       raw: q,
       options: shuffledOptions,
+      wrongReasons: shuffledWrongReasons,
       answer: newAnswer,
       explanation: mappedExplanation
     };
@@ -1480,6 +1651,22 @@
     ["paroxítona", "penúltima sílaba mais forte", "mesa, fácil, caráter"],
     ["oxítona", "última sílaba mais forte", "café, você, parabéns"],
     ["regência", "qual preposição o verbo ou nome exige", "assistir ao filme, obedecer à lei"],
+    ["índice de indeterminação", "o 'se' com verbo que pede preposição — o verbo fica preso no singular", "Precisa-se de técnicos, Trata-se de leis"],
+    ["adjetiva explicativa", "oração com 'que' entre vírgulas que faz um comentário geral", "Karl Marx, que estudou o capital, escreveu..."],
+    ["adjetiva restritiva", "oração com 'que' sem vírgulas que recorta só uma parte do grupo", "Os alunos que estudaram passaram"],
+    ["anafórico", "palavra que olha para trás e retoma o que já foi dito", "essa ideia, o qual, ele"],
+    ["catafórico", "palavra que aponta para a frente anunciando o que vai ser dito", "isto: a aprovação"],
+    ["impessoal", "verbo sem sujeito (ninguém pratica a ação) — fica sempre no singular", "Há vagas, Faz dois anos"],
+    ["topônimo", "nome próprio de cidade, estado ou país", "Brasília, Porto Alegre, Bahia"],
+    ["parônimo", "palavras parecidas na escrita/som, mas com sentidos diferentes", "infringir ≠ infligir, descrição ≠ discrição"],
+    ["homônimo", "palavras com som igual (ou escrita igual) e sentidos diferentes", "cessão / sessão / seção, acento / assento"],
+    ["hiato", "duas vogais vizinhas que se separam em sílabas diferentes", "sa-ú-de, pa-ís"],
+    ["ditongo", "duas vogais (ou vogal + semivogal) juntas na mesma sílaba", "di-rei-to, his-tó-ria"],
+    ["tritongo", "três sons vocálicos juntos na mesma sílaba", "i-guais, Pa-ra-guai"],
+    ["elipse", "palavra omitida na frase, mas fácil de subentender pelo contexto", "Na sala, [havia] apenas dois alunos"],
+    ["pressuposto", "ideia já garantida pelas próprias palavras usadas na frase", "'Deixou de fumar' pressupõe que fumava"],
+    ["subentendido", "insinuação que depende do contexto e não está dita diretamente", "'Está frio aqui' (= feche a janela)"],
+    ["conclusiva", "conjunção que fecha o raciocínio apresentando o resultado", "portanto, logo, assim, pois (após verbo)"],
     ["concordância", "fazer verbo/adjetivo combinar em singular/plural", "Os alunos estudam"],
     ["anafórico", "aponta para algo já dito antes no texto", "João saiu; ele voltou"],
     ["catafórico", "anuncia algo que ainda vai ser dito", "Digo isto: estude!"],
@@ -1504,23 +1691,211 @@
     });
   }
 
+  const PLAIN_RULE_DETECTORS = [
+    {
+      test: (t) => /vírgula antes de .*\be\b|conjunção aditiva .*\be\b.*sujeitos diferentes|sujeitos diferentes.*\be\b/i.test(t),
+      tip: "Antes do 'e', normalmente não vai vírgula quando quem faz as duas ações é a mesma pessoa ('Maria estudou e passou'). Mas quando muda o sujeito na segunda parte ('O Estado cria a lei, e a escola aplica'), a vírgula antes do 'e' é recomendada para evitar confusão."
+    },
+    {
+      test: (t) => /\bhaver\b.*(?:impessoal|existir)|\bfazer\b.*tempo decorrido|deve haver|pode haver|houveram|fazem.*anos/i.test(t),
+      tip: "Quando 'haver' significa 'existir' (ou 'fazer' marca tempo passado), ele não tem sujeito e fica travado no singular — e puxa o verbo auxiliar junto ('Deve haver', 'Faz dez anos'). Já 'existir' é normal e vai ao plural ('Existem barreiras')."
+    },
+    {
+      test: (t) => /partícula apassivadora|índice de indeterminação|vendem-se|precisa-se|trata-se|alugam-se/i.test(t),
+      tip: "Com o 'se', faça o teste rápido: se a frase puder virar 'é/são feito(s)' ('Vendem-se casas' = casas são vendidas), o verbo vai ao plural. Se houver preposição logo depois ('Precisa-se de técnicos', 'Trata-se de leis'), o verbo fica preso no singular."
+    },
+    {
+      test: (t) => /\banexo\b|em anexo|\bmeio\b.*(?:advérbio|invariável|cansad|preocupad|encostad)|\bbastante\b|\bquite\b|\bincluso\b|\bhaja vista\b|é proibid|é necessári|é bom|\bmenos\b|\balerta\b|\btal qual\b|mais .* possíve/i.test(t),
+      tip: "Palavras-camaleão na concordância: 'meio' (= um pouco) e 'bastante' (= muito) antes de adjetivo não mudam ('meio cansada', 'bastante integradas'). Já 'anexo', 'incluso' e 'quite' combinam com o substantivo ('cópias anexas', 'estão quites'); 'em anexo' e 'menos' nunca mudam."
+    },
+    {
+      test: (t) => /verbo\s+(?:\*|")?ser(?:\*|")?.*predicativo|hoje é dia|são horas/i.test(t),
+      tip: "Com o verbo 'ser' entre um sujeito-coisa no singular e um complemento no plural ('O problema são os custos'), o verbo normalmente acompanha o plural. Em datas, a palavra 'dia' puxa o singular ('Hoje é dia 15'); sem 'dia', vai ao plural ('Hoje são 15')."
+    },
+    {
+      test: (t) => /expressões? partitivas?|a maioria d|grande parte d|porcentagem|percentual|mais de um|um e outro|nem um nem outro/i.test(t),
+      tip: "Com 'a maioria dos alunos' ou 'grande parte das escolas', o verbo aceita singular (combinando com 'maioria') ou plural (combinando com 'alunos'). Com 'mais de um', fica no singular — salvo quando há ação mútua ('Mais de um aluno se abraçaram')."
+    },
+    {
+      test: (t) => /sujeito composto.*posposto|adjetivo.*posposto|sujeito composto/i.test(t),
+      tip: "Quando há dois núcleos no sujeito (ou um adjetivo depois de dois substantivos), a concordância pode ir para o plural geral ou, quando vem depois/posposto, combinar apenas com o termo mais próximo."
+    },
+    {
+      test: (t) => /\bcujo\b|\bcuja\b|\bcujos\b|\bcujas\b/i.test(t),
+      tip: "'Cujo/cuja' indica posse e combina com a palavra que vem DEPOIS dele ('cujos princípios'). Regra de ouro: NUNCA coloque 'o/a/os/as' depois de 'cujo' (errado: 'cuja a obra'), e se o verbo da frase pedir preposição, ela vai ANTES ('a cujas conclusões aderiu')."
+    },
+    {
+      test: (t) => /\bonde\b|\baonde\b/i.test(t) && /lugar físico|espaço físico|estático|movimento|em que|no qual/i.test(t),
+      tip: "'Onde' só vale para lugar físico real (um prédio, cidade, laboratório). Para época, lei, reunião ou situação, troque por 'em que' ou 'no qual'. Use 'aonde' apenas com verbos de movimento que pedem 'a' (ir, chegar, dirigir-se)."
+    },
+    {
+      test: (t) => /à qual|às quais|ao qual|crase antes de .*qual|àquele|àquela|àquilo/i.test(t),
+      tip: "Para saber se 'a qual' ou 'aquele(a)' leva crase, olhe o verbo ou nome que manda neles: se pede a preposição 'a' ('obedecer a', 'submeter-se a', 'referir-se a'), há crase ('à qual', 'àquele'). Se for sujeito ou objeto direto ('analisar', 'consultar'), não há crase."
+    },
+    {
+      test: (t) => /crase.*(?:proibid|vedad|não ocorre|antes de verbo|palavra masculina|plural|pronome)|\bperante\b.*crase|entre .* e/i.test(t),
+      tip: "Crase proibida na hora: nunca use acento grave antes de verbo ('a partir'), palavra masculina ('a prazo'), palavra no plural depois de 'a' no singular ('a pessoas'), após preposições ('perante as', 'contra as') ou entre palavras repetidas ('face a face')."
+    },
+    {
+      test: (t) => /crase.*facultativ|possessivo feminino|nome próprio feminino|até a|até à/i.test(t),
+      tip: "A crase é opcional (facultativa) em apenas 3 casos clássicos: antes de nome próprio feminino ('a/à Maria'), antes de possessivo feminino no singular ('a/à minha escola') e depois da preposição 'até' ('até a/à porta')."
+    },
+    {
+      test: (t) => /topônimo|volto de|volta de|brasília|curitiba|porto alegre|casa.*determinante|terra.*chão firme|horas exatas|à distância/i.test(t),
+      tip: "Cidades: faça o teste 'vou a, volto da = crase há; vou a, volto de = crase pra quê?' ('volto de Brasília' → sem crase). Já 'casa' (próprio lar) e 'terra' (chão firme) só levam crase quando vêm especificadas ('à casa dos pais')."
+    },
+    {
+      test: (t) => /crase|acento grave/i.test(t),
+      tip: "Truque prático da crase: troque a palavra feminina por uma masculina parecida ('escola' → 'colégio'). Se aparecer 'AO' ('vou ao colégio'), tem crase ('vou à escola'). Se ficar só 'A' ou 'O', não tem crase."
+    },
+    {
+      test: (t) => /próclise|ênclise|mesóclise|fator de atração|pronome.*átono|inicia.*período com pronome|particípio.*ênclise/i.test(t),
+      tip: "Onde colocar 'se/me/lhe': 1) Nunca comece frase com pronome átono ('Trata-se', não 'Se trata'); 2) Palavras negativas ('não', 'nunca', 'ninguém'), 'que' e conjunções ('embora', 'quando') puxam o pronome para ANTES do verbo; 3) Nunca grude pronome no particípio ('tinha comprometido-se' é erro)."
+    },
+    {
+      test: (t) => /separando.*sujeito.*verbo|separa.*sujeito|entre o sujeito|entre o verbo.*objeto|verbo.*complemento/i.test(t),
+      tip: "Regra nº 1 da vírgula: NUNCA separe quem faz a ação (sujeito) do verbo, nem o verbo do seu complemento direto — mesmo que o sujeito seja bem comprido."
+    },
+    {
+      test: (t) => /adjetiva explicativa|adjetiva restritiva|restritiva.*explicativa/i.test(t),
+      tip: "Oração com 'que': SEM vírgulas, ela restringe só uma parte do grupo ('Os alunos que estudaram passaram'). COM vírgulas, ela comenta sobre o todo ou sobre alguém único ('Karl Marx, que investigou..., analisou...'). Nunca coloque só uma das duas vírgulas."
+    },
+    {
+      test: (t) => /adjunto adverbial.*deslocado|adjuntos? adverbiais? longos?|intercalado/i.test(t),
+      tip: "Quando um bloco longo de tempo, lugar ou modo sai do fim da frase e vai para o início (ou entra no meio), ele precisa ficar separado por vírgula — e se estiver no meio, exige vírgula abrindo e vírgula fechando."
+    },
+    {
+      test: (t) => /\bpois\b.*(?:conclusiv|pospost|antepost|explicativ)/i.test(t),
+      tip: "'Pois' muda de sentido pela posição: ANTES do verbo, explica o motivo (= porque). DEPOIS do verbo e entre vírgulas ('cumpre ao Estado, pois, agir'), conclui a ideia (= portanto)."
+    },
+    {
+      test: (t) => /\bconquanto\b|\bmalgrado\b|\bposto que\b|\bembora\b|concessiv/i.test(t),
+      tip: "Palavras como 'embora', 'conquanto', 'malgrado' e 'posto que' significam 'mesmo que' (concessão): reconhecem um obstáculo que não impede o fato principal e sempre pedem o verbo no subjuntivo ('embora avance')."
+    },
+    {
+      test: (t) => /\bporquanto\b|\bvisto que\b|\bjá que\b|na medida em que|causal|causa/i.test(t) && /conjunç|locuç|relação/i.test(t),
+      tip: "'Porquanto', 'visto que', 'já que' e 'na medida em que' introduzem a CAUSA (motivo). Cuidado com a pegadinha clássica: 'na medida em que' = causa; 'à medida que' = proporção."
+    },
+    {
+      test: (t) => /à medida que|quanto mais.*tanto mais|proporç|proporcional/i.test(t),
+      tip: "'À medida que' (com crase) e 'quanto mais... tanto mais...' indicam PROPORÇÃO — duas coisas crescendo ou diminuindo juntas no mesmo ritmo."
+    },
+    {
+      test: (t) => /a fim de que|para que|de modo que.*subjuntivo|finalidade|consecutiv/i.test(t),
+      tip: "'A fim de que' e 'para que' indicam FINALIDADE (objetivo). Já 'de modo/forma/maneira que' indica FINALIDADE com subjuntivo ('para que realizem') e CONSEQUÊNCIA com indicativo ('por isso realizaram')."
+    },
+    {
+      test: (t) => /adversativ|\bcontudo\b|\bentretanto\b|\btodavia\b|\bporém\b|conclusiv|\blogo\b|\bportanto\b/i.test(t) && /conjunç|oração|relação|substitu/i.test(t),
+      tip: "Não confunda os dois times: 'mas, porém, contudo, todavia, entretanto' viram a direção da frase (OPOSIÇÃO); 'portanto, logo, assim, por conseguinte' fecham o raciocínio (CONCLUSÃO)."
+    },
+    {
+      test: (t) => /lembrar-se|esquecer-se|assistir|visar|aspirar|obedecer|preferir|recorrer|aderir|implicar|regência/i.test(t),
+      tip: "Regência é saber qual preposição o verbo ou nome exige: 'assistir' (ver), 'obedecer', 'aspirar' (almejar), 'recorrer' e 'aderir' pedem 'a'. Em 'lembrar/esquecer', se tiver 'se/me' usa 'de' ('lembrou-se de'); sem 'se/me', vai direto ('lembrou a obra')."
+    },
+    {
+      test: (t) => /voz passiva|voz ativa|voz reflexiva|recíproca|transposição|agente da passiva/i.test(t),
+      tip: "Na troca entre voz ativa e passiva, o tempo do verbo NUNCA muda (passado continua passado: 'aplicou' → 'foi aplicada'). Se a ação for mútua ('cumprimentaram-se' = um ao outro), é voz reflexiva recíproca."
+    },
+    {
+      test: (t) => /futuro do subjuntivo|\bintervier\b|\bvir\b.*ver|\bpuser\b|\bmantiver\b|\bpropuser\b|\brevir\b|correlação verbal/i.test(t),
+      tip: "No futuro do subjuntivo ('quando/se...'), os verbos derivados seguem o verbo-mãe: de 'ver' vem 'vir' ('se você vir'); de 'vir' vem 'vier' ('quando intervier'); de 'pôr' vem 'puser' ('quando propuser'); de 'ter' vem 'tiver' ('se mantiver')."
+    },
+    {
+      test: (t) => /porquê|por que|por quê|porque/i.test(t) && /substantivo|motivo|pergunta|explicaç/i.test(t),
+      tip: "Resumo rápido dos 4 porquês: 'porque' (junto, sem acento) = resposta/explicação; 'por que' (separado) = pergunta ou 'pelo qual'; 'por quê' (com acento) = fim de frase; 'o porquê' (junto com acento) = substantivo ('o motivo')."
+    },
+    {
+      test: (t) => /parônim|homônim|cessão|sessão|seção|censo|senso|acento|assento|tráfico|tráfego|despercebido|desapercebido|infringir|infligir|acerca de|a fim de|afins/i.test(t),
+      tip: "Palavras parecidas com sentidos bem diferentes: 'cessão' (ceder) ≠ 'sessão' (reunião); 'censo' (pesquisa) ≠ 'senso' (juízo); 'tráfico' (ilícito) ≠ 'tráfego' (trânsito); 'infringir' (quebrar regra) ≠ 'infligir' (aplicar pena); 'despercebido' (não notado) ≠ 'desapercebido' (desprevenido)."
+    },
+    {
+      test: (t) => /regra do hiato|proparoxíton|paroxíton|oxíton|acento diferencial|acentuad/i.test(t),
+      tip: "Acentuação sem decorar tudo: 1) Toda proparoxítona leva acento ('público'); 2) No hiato, 'i' e 'u' tônicos sozinhos (ou com 's') levam acento ('saúde', 'país'), exceto antes de 'nh' ('rainha'); 3) Paroxítonas em ditongo levam acento ('história', 'município')."
+    },
+    {
+      test: (t) => /hífen|novo acordo|vogais iguais|consoante diferente|eletromecânica|auto-organização/i.test(t),
+      tip: "Regra prática do hífen: os iguais se separam ('auto-organização', 'anti-inflamatório') e os diferentes se juntam ('eletromecânica', 'infraestrutura'). Se a segunda palavra começa com 'r' ou 's' após vogal, dobra a letra ('antirracismo')."
+    },
+    {
+      test: (t) => /aglutinação|justaposição|parassintétic|prefixal|sufixal|formação de palavras|derivação/i.test(t),
+      tip: "Na composição, 'justaposição' junta peças sem perder letras ('bem-estar'); 'aglutinação' funde e altera som/letras ('plano + alto = planalto'). Na derivação 'parassintética', prefixo e sufixo entram juntos — se tirar um deles, a palavra não existe."
+    },
+    {
+      test: (t) => /ditongo|tritongo|hiato|encontros? vocálicos?/i.test(t),
+      tip: "Encontros de vogais na separação de sílabas: ficam juntas na mesma sílaba = ditongo (2 sons: 'di-rei-to') ou tritongo (3 sons: 'i-guais'); separam-se em sílabas diferentes = hiato ('sa-ú-de')."
+    },
+    {
+      test: (t) => /pressuposto|subentendido|infer[êe]ncia|paradoxo|ironia|metáfora|antítese|eufemismo/i.test(t),
+      tip: "Pressuposto é uma informação que já está embutida na frase pela própria palavra usada (dizer 'ultrapassar a transmissão vertical' pressupõe que ela ainda existe). Subentendido é uma insinuação que depende do contexto."
+    },
+    {
+      test: (t) => /anáfora|catáfora|anafóric|catafóric|retoma|elipse|\bisto\b.*\bisso\b/i.test(t),
+      tip: "Referência no texto: 'esse/essa/isso' olha para TRÁS (retoma o que já foi dito — anáfora); 'este/esta/isto' aponta para a FRENTE (anuncia o que ainda vai ser dito — catáfora)."
+    },
+    {
+      test: (t) => /travessões|travessão|intercala[çc][ãa]o|enumeração exemplificativa/i.test(t),
+      tip: "Travessões duplos funcionam como um par de parênteses elegantes: isolam uma explicação ou lista de exemplos no meio da frase sem quebrar a ligação entre o começo e o fim do período."
+    },
+    {
+      test: (t) => /coloquialidade|gerundismo|norma-padrão formal|para mim .*verbo|para eu/i.test(t),
+      tip: "Na norma-padrão de prova, evite marcas da fala informal ('a gente', 'baita', 'onde que'), gerundismo ('vai estar fazendo') e 'para mim' antes de verbo no infinitivo — quem faz a ação do verbo é 'eu' ('para eu analisar')."
+    }
+  ];
+
+  const LESSON_PLAIN_GUIDES = {
+    pt_01_interpretacao: "Foque no que o texto realmente defende como ideia central — descarte alternativas que exageram ('sempre', 'nunca') ou inventam dados fora do texto.",
+    pt_02_coesao_implicitos: "Observe como uma frase se conecta à anterior por conectivos e pronomes: eles mostram se o autor está somando, opondo, explicando ou concluindo.",
+    pt_03_lexico: "Atenção ao sentido exato da palavra no contexto da frase: palavras parecidas na escrita podem ter significados opostos ou usos bem específicos.",
+    pt_04_ortografia: "Verifique a sílaba tônica (oxítona, paroxítona, proparoxítona), a regra do hiato e se o hífen segue a lógica de letras iguais (separa) vs. diferentes (junta).",
+    pt_05_classes_pronomes: "Olhe o papel que a palavra cumpre na frase: se acompanha verbo/adjetivo é advérbio (invariável); se acompanha substantivo é adjetivo/pronome (varia).",
+    pt_06_vozes: "Na passagem da voz ativa para a passiva, o objeto vira sujeito e o tempo verbal continua exatamente o mesmo.",
+    pt_07_concordancia: "Identifique quem realmente manda no verbo (ou no adjetivo), pulando explicações intercaladas — e lembre que 'haver' (= existir) e 'fazer' (tempo) ficam no singular.",
+    pt_08_regencia_crase: "Regência é a preposição exigida pelo verbo/nome; crase acontece quando essa preposição 'a' encontra o artigo feminino 'a(s)' (teste trocando por masculino → 'ao').",
+    pt_09_pontuacao: "A vírgula organiza pausas lógicas (listas, explicações no meio, tempo/lugar no início), mas nunca separa sujeito de verbo nem verbo de complemento.",
+    pt_10_conjuncoes_relativos: "Traduza a conjunção para uma palavra simples do dia a dia ('embora' = mesmo que; 'portanto' = então; 'porquanto' = porque) para enxergar a relação lógica.",
+    pt_11_interpretacao_p2: "Diferencie o que o texto afirma diretamente do que se pode inferir com segurança — fuja de extrapolações e reduções indevidas.",
+    pt_12_coesao_p2: "Conectivos no início do período ('Sob essa perspectiva', 'Diante desse cenário', 'De modo convergente') amarram o parágrafo ao argumento imediatamente anterior.",
+    pt_13_lexico_p2: "Em textos jurídicos e sociais, cheque parônimos/homônimos e a precisão do vocábulo conforme o sentido exigido pela frase.",
+    pt_14_ortografia_p2: "No Novo Acordo Ortográfico, confira acentuação pela posição da tônica/hiato e a regra do hífen (vogais iguais separam; diferentes juntam).",
+    pt_15_pronomes_p2: "Analise a função sintática do pronome na frase (quem pratica a ação, quem recebe ou a que termo anterior ele se refere).",
+    pt_16_vozes_p2: "Em períodos longos, isole primeiro o verbo principal e seu sujeito real antes de classificar a voz verbal ou fazer a transposição.",
+    pt_17_concordancia_p2: "Cheque se o caso segue a regra geral (sujeito-verbo) ou uma exceção de prova (verbo impessoal, partícula 'se', expressão partitiva ou concordância nominal especial).",
+    pt_18_crase_p2: "Verifique primeiro se o termo regente exige a preposição 'a' e depois se o termo seguinte aceita artigo feminino — sem esses dois juntos, não existe crase.",
+    pt_19_pontuacao_p2: "Observe se a pontuação isola termos deslocados/intercalados corretamente sem quebrar a ordem direta entre sujeito, verbo e complemento.",
+    pt_20_conjuncoes_p2: "Compare o sentido lógico da conjunção (causa, concessão, oposição, finalidade, consequência ou conclusão) e o modo verbal que ela exige (indicativo vs. subjuntivo).",
+    pt_21_verbos_modos: "Observe o modo verbal (certeza = indicativo; hipótese/condição = subjuntivo) e a conjugação dos irregulares derivados de ver, vir, pôr e ter.",
+    pt_22_concordancia_verbal_geral: "Encontre o núcleo do sujeito (pulando explicações entre vírgulas) e confira se há sujeito composto, coletivo ou expressão partitiva.",
+    pt_23_concordancia_impessoais_se: "Verbos impessoais ('haver' = existir, 'fazer' = tempo) ficam no singular e travam o auxiliar; com 'se', veja se dá para passar para a passiva ('são feitos' → plural).",
+    pt_24_concordancia_nominal: "Verifique se a palavra está atuando como adjetivo (varia com o substantivo: 'anexas', 'quites') ou como advérbio (invariável: 'meio cansada', 'bastante integradas').",
+    pt_25_regencia_verbal: "Confira a preposição exata pedida pelo verbo ou nome — especialmente quando ela precisa migrar para antes de um pronome relativo ('a que', 'de que', 'com que').",
+    pt_26_crase_obrigatoria_proibida: "Teste trocando por palavra masculina ('ao' = crase) e elimine logo os casos proibidos (antes de verbo, masculino, plural com 'a' singular ou após preposição).",
+    pt_27_crase_especiais: "Nos casos especiais, lembre os atalhos: cidades ('volto da' = crase), 'casa/terra' (só com determinante), horas exatas (com crase) e paralelismo ('de... a...' sem artigo).",
+    pt_28_coesao_referencial: "Cheque exatamente qual palavra ou frase anterior o pronome retoma (anáfora) ou anuncia (catáfora) — 'o que' costuma retomar a oração inteira anterior.",
+    pt_29_pronomes_relativos: "Verifique três coisas: 'onde' só para lugar físico; 'cujo' nunca aceita artigo depois; e toda preposição pedida pelo verbo deve ir antes do relativo.",
+    pt_30_pontuacao_virgula_sintaxe: "Vírgula obrigatória em aposto, vocativo e adjunto adverbial longo deslocado; vírgula proibida entre sujeito e verbo ou entre verbo e objeto.",
+    pt_31_pontuacao_oracoes: "Diferencie orações adjetivas restritivas (sem vírgula) de explicativas (com duas vírgulas) e verifique o ponto e vírgula ou vírgula antes de conjunções.",
+    pt_32_implicitos_figuras: "Pressuposto vem garantido pelas próprias palavras da frase; subentendido é sugerido pelo contexto; figuras de linguagem jogam com contraste, ironia ou sentido figurado.",
+    pt_33_particula_se_vozes: "Teste a troca pela passiva analítica ('é/são feito'): se fizer sentido, o 'se' é apassivador; se houver preposição ou verbo intransitivo, é índice de indeterminação.",
+    pt_34_colocacao_pronominal: "Palavras negativas, advérbios, relativos e conjunções subordinativas atraem o pronome para antes do verbo (próclise); nunca inicie frase com pronome átono."
+  };
+
+  function getPlainRuleForQuestion(raw, explanation) {
+    if (!raw) return "";
+    const combined = `${raw.prompt || ""} ${explanation || ""}`;
+    for (const detector of PLAIN_RULE_DETECTORS) {
+      if (detector.test(combined)) return detector.tip;
+    }
+    return LESSON_PLAIN_GUIDES[raw.lessonId] || SKILL_DEEP_GUIDES[raw.skillTag]?.rule || "";
+  }
+
   function buildPlainPortugueseBox(raw, explanation) {
     if (!raw || raw.subject !== "portugues") return "";
-    const low = String(explanation || "").toLowerCase();
-    const hits = [];
-    for (const [term, plain, ex] of GRAMMAR_PLAIN_GLOSSARY) {
-      if (low.includes(term)) {
-        hits.push(`<li><strong>${escapeHtml(term)}:</strong> ${escapeHtml(plain)} <em>(ex.: ${escapeHtml(ex)})</em></li>`);
-        if (hits.length >= 4) break;
-      }
-    }
-    const guideRule = SKILL_DEEP_GUIDES[raw.skillTag]?.rule;
-    if (!hits.length && !guideRule) return "";
+    const plainRule = getPlainRuleForQuestion(raw, explanation);
+    if (!plainRule) return "";
     return `
       <div class="plain-tip-box">
         <strong>💬 Em português simples (sem jargão):</strong>
-        ${guideRule ? `<p style="margin:0.35rem 0 0;">${escapeHtml(guideRule)}</p>` : ""}
-        ${hits.length ? `<ul style="margin:0.35rem 0 0;padding-left:1.2rem;">${hits.join("")}</ul>` : ""}
+        <p style="margin:0.35rem 0 0;">${escapeHtml(plainRule)}</p>
       </div>
     `;
   }
@@ -1691,12 +2066,16 @@
     saveActiveSession();
 
     renderHearts();
+    const chosenWrongReason = !isCorrect ? (session.currentRendered.wrongReasons?.[chosenIdx] || "") : "";
+    const wrongReasonHtml = chosenWrongReason
+      ? `<div class="wrong-reason-box"><strong>❌ Por que a alternativa ${LETTERS[chosenIdx]} está incorreta:</strong><p style="margin:0.35rem 0 0;">${raw.subject === "portugues" ? highlightGlossaryTerms(formatInlineMarkdown(chosenWrongReason)) : formatInlineMarkdown(chosenWrongReason)}</p></div>`
+      : "";
     if (raw.subject === "portugues") {
       const plainHtml = buildPlainPortugueseBox(raw, explanation);
       const techHtml = highlightGlossaryTerms(formatInlineMarkdown(explanation));
-      feedbackExplanation.innerHTML = `${plainHtml}<div class="tech-exp-wrap">${techHtml}<span class="glossary-hint">💡 Toque em qualquer termo sublinhado para ver o significado na hora.</span></div><div id="glossary-popover" class="glossary-popover" hidden></div>`;
+      feedbackExplanation.innerHTML = `${wrongReasonHtml}${plainHtml}<div class="tech-exp-wrap">${techHtml}<span class="glossary-hint">💡 Toque em qualquer termo sublinhado para ver o significado na hora.</span></div><div id="glossary-popover" class="glossary-popover" hidden></div>`;
     } else {
-      feedbackExplanation.innerHTML = formatInlineMarkdown(explanation);
+      feedbackExplanation.innerHTML = `${wrongReasonHtml}${formatInlineMarkdown(explanation)}`;
     }
     if (btnOpenRelatedLesson) {
       const relatedLesson = resolveLessonForQuestion(raw);
@@ -1889,13 +2268,33 @@
   btnDeepExplain.addEventListener("click", () => {
     if (!session?.currentRendered) return;
     const raw = session.currentRendered.raw;
+    const mappedExp = session.currentRendered.explanation || raw.explanation || "";
     const linkedLesson = resolveLessonForQuestion(raw);
     const extras = linkedLesson ? LESSON_EXTRAS[linkedLesson.id] : null;
+    const skillGuide = SKILL_DEEP_GUIDES[raw.skillTag] || null;
+    const isPt = raw.subject === "portugues";
 
     if (deepExplanationBox.hidden) {
+      const parts = [];
+      const plainRule = isPt ? getPlainRuleForQuestion(raw, mappedExp) : "";
+
+      if (isPt) {
+        if (extras?.altStrategy) {
+          parts.push(`<p><strong>🔄 Explicando de outro jeito:</strong> ${highlightGlossaryTerms(formatInlineMarkdown(extras.altStrategy))}</p>`);
+        } else if (skillGuide?.example) {
+          parts.push(`<p><strong>✅ Exemplo prático diferente:</strong> ${escapeHtml(skillGuide.example)}</p>`);
+        }
+        if (extras?.analogies) {
+          parts.push(`<p><strong>💡 Analogia e exemplo do dia a dia:</strong> ${highlightGlossaryTerms(formatInlineMarkdown(extras.analogies))}</p>`);
+        }
+        if (skillGuide?.trap) {
+          parts.push(`<p><strong>⚠️ Pegadinha clássica da banca:</strong> ${escapeHtml(skillGuide.trap)}</p>`);
+        }
+      }
+
       if (linkedLesson) {
         const qTokens = new Set(
-          `${raw.prompt} ${raw.explanation}`
+          `${raw.prompt} ${mappedExp}`
             .toLowerCase()
             .normalize("NFD")
             .replace(/[\u0300-\u036f]/g, "")
@@ -1912,42 +2311,95 @@
           for (const w of qTokens) if (cText.includes(w)) hits++;
           if (hits > bestHits) { bestHits = hits; firstCard = c; }
         }
-        const parts = [
-          `<p><strong>📖 ${escapeHtml(linkedLesson.title)}</strong></p>`
-        ];
+        parts.push(`<p><strong>📖 ${escapeHtml(linkedLesson.title)}</strong></p>`);
         if (firstCard) {
-          parts.push(`<p><strong>${escapeHtml(firstCard.heading)}:</strong> ${formatInlineMarkdown(firstCard.body)}</p>`);
+          const bodyHtml = isPt
+            ? highlightGlossaryTerms(formatInlineMarkdown(firstCard.body))
+            : formatInlineMarkdown(firstCard.body);
+          parts.push(`<p><strong>${escapeHtml(firstCard.heading)}:</strong> ${bodyHtml}</p>`);
         }
-        if (extras?.more) {
-          parts.push(`<p><strong>🔎 Saiba mais:</strong> ${formatInlineMarkdown(extras.more)}</p>`);
-        }
-        if (extras?.analogies) {
+        if (!isPt && extras?.analogies) {
           parts.push(`<p><strong>💡 Analogia / Exemplo:</strong> ${formatInlineMarkdown(extras.analogies)}</p>`);
+        }
+        if (!isPt && extras?.more) {
+          parts.push(`<p><strong>🔎 Saiba mais:</strong> ${formatInlineMarkdown(extras.more)}</p>`);
         }
         if (raw.lawFootnote) {
           parts.push(`<p><strong>📌 Base legal:</strong> ${escapeHtml(raw.lawFootnote)}</p>`);
         }
-        deepExplanationBox.innerHTML = parts.join("");
-      } else {
-        const guide = SKILL_DEEP_GUIDES[raw.skillTag] || {
+        if (isPt) {
+          parts.push(`<p class="muted" style="font-size:0.83rem;margin-top:0.4rem;">💡 Dica: toque em qualquer termo gramatical sublinhado acima para ver a tradução simples.</p>`);
+        }
+      } else if (!parts.length) {
+        const guide = skillGuide || {
           title: `Aprofundamento — ${raw.module}`,
           rule: "Releia o enunciado identificando a palavra-chave central e compare com a alternativa correta.",
-          example: session.currentRendered.explanation,
+          example: mappedExp,
           trap: "A banca Legalle costuma inverter termos ou trocar exceções."
         };
-        deepExplanationBox.innerHTML = `
-          <p><strong>📘 ${escapeHtml(guide.title)}</strong></p>
-          <p><strong>Regra prática:</strong> ${escapeHtml(guide.rule)}</p>
-          <p><strong>Exemplo:</strong> ${escapeHtml(guide.example)}</p>
-          <p><strong>Pegadinha da banca:</strong> ${escapeHtml(guide.trap)}</p>
-        `;
+        parts.push(`<p><strong>📘 ${escapeHtml(guide.title)}</strong></p>`);
+        parts.push(`<p><strong>Regra prática:</strong> ${escapeHtml(guide.rule)}</p>`);
+        parts.push(`<p><strong>Exemplo:</strong> ${escapeHtml(guide.example)}</p>`);
+        parts.push(`<p><strong>Pegadinha da banca:</strong> ${escapeHtml(guide.trap)}</p>`);
       }
+
+      deepExplanationBox.innerHTML = parts.join("");
       deepExplanationBox.hidden = false;
       btnDeepExplain.textContent = "🔼 Ocultar aprofundamento";
     } else {
       deepExplanationBox.hidden = true;
       btnDeepExplain.textContent = "🔍 Aprofundar explicação";
     }
+  });
+
+  deepExplanationBox.addEventListener("click", (e) => {
+    const btn = e.target.closest(".glossary-term");
+    if (!btn) return;
+    const pop = document.getElementById("glossary-popover");
+    if (!pop) return;
+    const key = btn.dataset.term;
+    const entry = GLOSSARY_MAP.get(key);
+    if (!entry) return;
+    const wasSame = !pop.hidden && pop.dataset.activeTerm === key;
+    if (wasSame) {
+      pop.hidden = true;
+      pop.dataset.activeTerm = "";
+      return;
+    }
+    pop.dataset.activeTerm = key;
+    pop.innerHTML = `<strong>📖 ${escapeHtml(entry.term)}</strong><p style="margin:0.25rem 0 0;">${escapeHtml(entry.plain)}</p><p class="muted" style="margin:0.2rem 0 0;font-size:0.85rem;">Exemplo: <em>${escapeHtml(entry.example)}</em></p>`;
+    pop.hidden = false;
+  });
+
+  document.querySelectorAll("[data-academy-sort]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      currentAcademySort = btn.dataset.academySort || "progressive";
+      document.querySelectorAll("[data-academy-sort]").forEach((b) => {
+        b.classList.toggle("active", b === btn);
+      });
+      renderAcademy(currentAcademyFilter);
+    });
+  });
+
+  readerCardBody.addEventListener("click", (e) => {
+    const btn = e.target.closest(".glossary-term");
+    if (!btn) return;
+    const pop = document.getElementById("reader-glossary-popover");
+    if (!pop) return;
+    const key = btn.dataset.term;
+    const entry = GLOSSARY_MAP.get(key);
+    if (!entry) return;
+    const wasSame = !pop.hidden && pop.dataset.activeTerm === key;
+    readerCardBody.querySelectorAll(".glossary-term.active").forEach((b) => b.classList.remove("active"));
+    if (wasSame) {
+      pop.hidden = true;
+      pop.dataset.activeTerm = "";
+      return;
+    }
+    btn.classList.add("active");
+    pop.dataset.activeTerm = key;
+    pop.innerHTML = `<strong>📖 ${escapeHtml(entry.term)}:</strong> ${escapeHtml(entry.plain)}<br><em>Exemplo: ${escapeHtml(entry.example)}</em>`;
+    pop.hidden = false;
   });
 
   feedbackExplanation.addEventListener("click", (e) => {

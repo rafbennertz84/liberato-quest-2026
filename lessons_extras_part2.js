@@ -1,4 +1,4 @@
-// Recursos interativos por aula (parte 2 — v19)
+// Recursos interativos por aula (parte 2 — v23)
 window.LIBERATO_LESSON_EXTRAS = Object.assign(window.LIBERATO_LESSON_EXTRAS || {}, {
   "leg_14_lei14498_p2": {
     "altStrategy": "Monte uma linha do tempo das promoções: 31/agosto (data de corte e contagem de 730 dias) → setembro (olha os últimos 730 dias para checar afastamentos >90d ou >180d) → novembro (concessão: 15% antiguidade + 15% merecimento). Para jornada: 20h/30h por edital não pode subir; redução voluntária dura no mínimo 1 ano e volta sozinha para 40h.",
@@ -374,5 +374,65 @@ window.LIBERATO_LESSON_EXTRAS = Object.assign(window.LIBERATO_LESSON_EXTRAS || {
     "more": "Lélia Gonzalez foi cofundadora do Movimento Negro Unificado (MNU, 1978) e pioneira ao articular feminismo negro, psicanálise e marxismo para pensar a realidade latino-americana.",
     "altStrategy": "Não confunda: Ensino de Sociologia no Ensino Médio (formação cidadã, estranhamento, desnaturalização e pesquisa escolar) ≠ Formação de bacharéis em Sociologia (especialização acadêmica aprofundada).",
     "analogies": "Trabalhar a Lei 10.639 apenas no dia 20 de novembro é como lembrar que existe gravidade só uma vez por ano: a história afro-brasileira e indígena atravessa toda a formação do país e do mundo do trabalho."
+  },
+  "pt_35_coesao_conectores_paragrafo": {
+    "more": "Na prova da Legalle, questões de coesão costumam perguntar que segmento anterior é retomado por um pronome demonstrativo ('essa', 'desse') ou qual valor lógico a locução inicial estabelece.",
+    "altStrategy": "Leia sempre o fim do parágrafo anterior colado ao conector do novo parágrafo: a conexão lógica salta aos olhos imediatamente.",
+    "analogies": "Conectores interparagrafais são como placas de rodovia: 'Sob essa perspectiva' diz 'continue na mesma pista'; 'Diante desse cenário' diz 'agora veja a solução para o congestionamento anterior'."
+  },
+  "pt_36_relativos_cujo_onde_avancado": {
+    "more": "A norma-padrão rejeita tanto 'cujo o' quanto a omissão da preposição exigida pelo verbo subordinado (ex.: 'o autor cuja obra me referi' → correto: 'a cuja obra me referi').",
+    "altStrategy": "Desmonte a frase em duas orações simples: 'Aderimos às conclusões do pesquisador' → apareceu 'a'? Então esse 'a' pula para antes de 'cujas': 'o pesquisador a cujas conclusões aderimos'.",
+    "analogies": "Pense em 'cujo' como um ímã que já vem com artigo embutido dentro dele — tentar colar outro 'o' ou 'a' depois causa curto-circuito."
+  },
+  "pt_37_conjuncoes_concessao_causa_proporcao": {
+    "more": "Conjunções literárias e jurídicas (conquanto, porquanto, malgrado, posto que) são usadas em concursos de nível superior exatamente porque não aparecem na fala cotidiana.",
+    "altStrategy": "Faça a substituição mental imediata: conquanto/malgrado → 'embora'; porquanto → 'porque'; à medida que → 'conforme/quanto mais'; na medida em que → 'porque'.",
+    "analogies": "'À medida que' tem crase como uma régua que mede duas coisas crescendo juntas; 'na medida em que' explica o motivo (causa)."
+  },
+  "pt_38_figuras_ironia_paradoxo": {
+    "more": "Em textos dissertativos contemporâneos, o paradoxo é recurso argumentativo frequente para expor contradições sociais (como hiperconectividade com solidão ou liberdade algorítmica com bolhas).",
+    "altStrategy": "Se houver apenas palavras contrárias lado a lado ('dia e noite'), é antítese. Se a ideia inteira parecer logicamente impossível ao mesmo tempo ('livre e preso'), é paradoxo.",
+    "analogies": "Antítese é colocar preto e branco na mesma estante; paradoxo é dizer que o silêncio gritava alto."
+  },
+  "pt_39_hifen_acentuacao_hiatos": {
+    "more": "Após o Novo Acordo Ortográfico (Decreto nº 6.583/2008), caíram os acentos dos ditongos abertos 'ei/oi' em paroxítonas (ideia, heroico), mas permaneceu o acento nas oxítonas (papéis, herói) e nos hiatos tônicos (saúde, país).",
+    "altStrategy": "Para o hífen, memorize só 3 palavras-modelo: auto-organização (iguais separam), eletromecânica (diferentes juntam), antirracismo (r/s dobram).",
+    "analogies": "No hífen, letras iguais se repelem como polos iguais de um ímã (o-o), enquanto letras diferentes se atraem e grudam (o+e, o+m)."
+  },
+  "pt_40_crase_regencia_casos_corte": {
+    "more": "A banca explora muito a diferença entre 'à qual' (com preposição exigida pelo verbo) e 'a qual' (função de sujeito ou objeto direto, onde a crase é sempre proibida).",
+    "altStrategy": "Substitua o nome feminino por um masculino: se você disser 'ao qual', tem crase ('à qual'); se disser 'o qual', não tem crase ('a qual').",
+    "analogies": "Testar 'à qual' trocando por 'ao qual' funciona como um detector de metal: só apita quando existe a preposição 'a' escondida."
+  },
+  "esp_51_soc_comparacao_classicos_estado_trabalho": {
+    "more": "Em provas de nível superior, Marx, Weber e Durkheim raramente caem isolados em definições escolares — a banca compara como cada um interpreta o mesmo objeto (Estado, religião, trabalho ou metodologia).",
+    "altStrategy": "Monte um tripé mental: Durkheim = coesão/regras morais (de fora para dentro); Marx = conflito de classes/modo de produção; Weber = sentido da ação social/racionalização.",
+    "analogies": "Diante de uma fábrica, Durkheim vê a engrenagem moral que integra funções; Marx vê a extração de mais-valia e o conflito de classe; Weber vê o cálculo racional e a disciplina burocrática."
+  },
+  "esp_52_soc_comparacao_reproducao_emancipacao": {
+    "more": "Dermeval Saviani classifica Bourdieu/Passeron e Althusser como teorias crítico-reprodutivistas (explicam a reprodução, mas não formulam uma pedagogia propositiva), diferenciando-os das teorias críticas propositivas (como Freire e a Pedagogia Histórico-Crítica).",
+    "altStrategy": "Pergunte: o autor foca em denunciar a reprodução do capital cultural (Bourdieu), disputar a hegemonia pela escola unitária (Gramsci), dialogar com o educando (Freire) ou socializar o saber sistematizado (Saviani)?",
+    "analogies": "Bourdieu faz o raio-X das desigualdades invisíveis da escola; Gramsci, Freire e Saviani propõem diferentes cirurgias pedagógicas para transformar essa realidade."
+  },
+  "esp_53_soc_comparacao_racionalidade_cultura": {
+    "more": "A passagem da 1ª geração de Frankfurt (Adorno/Horkheimer) para a 2ª geração (Habermas) marca a virada da crítica à razão instrumental para o paradigma da linguagem e da esfera pública democrática.",
+    "altStrategy": "Ligue cada autor ao seu conceito-chave: Adorno = indústria cultural/semiformação; Benjamin = aura/reprodutibilidade técnica; Habermas = ação comunicativa; Bauman = liquidez/consumo.",
+    "analogies": "Se a razão instrumental é um trator que só pergunta 'qual o meio mais rápido?', a razão comunicativa de Habermas é uma assembleia que pergunta 'qual acordo é legítimo para todos?'."
+  },
+  "esp_54_soc_comparacao_brasil_interpretacoes": {
+    "more": "A comparação entre Sérgio Buarque (homem cordial/raízes ibéricas), Raymundo Faoro (estamento burocrático patrimonialista) e Florestan Fernandes (revolução burguesa autocrática e racismo estrutural) é núcleo clássico de concursos para Professor de Sociologia.",
+    "altStrategy": "Diferencie o foco principal: Freyre = cultura/casa-grande; Sérgio Buarque = comportamento/afetividade; Caio Prado = economia colonial; Faoro = Estado/estamento; Florestan = classe + raça.",
+    "analogies": "Confundir 'homem cordial' com 'pessoa educada' é a pegadinha nº 1: 'cordial' vem de coração (emoção), tanto para abraçar quanto para brigar — o oposto da frieza impessoal da lei."
+  },
+  "esp_55_soc_comparacao_trabalho_algoritmos": {
+    "more": "No Brasil, a discussão de Ricardo Antunes dialoga com Ludmila Abílio (uberização como gerenciamento subordinado do trabalhador 'just-in-time') e com a reforma trabalhista (Lei nº 13.467/2017).",
+    "altStrategy": "Compare quem controla e quem assume o risco: no fordismo há fábrica rígida e vínculo formal; no toyotismo há flexibilidade e terceirização; na uberização o algoritmo comanda e o trabalhador paga o risco.",
+    "analogies": "Na uberização, o trabalhador parece 'dono do próprio nariz', mas o aplicativo decide o preço, a rota, a avaliação e pode demiti-lo com um clique sem aviso prévio."
+  },
+  "esp_56_soc_comparacao_desigualdades_direitos": {
+    "more": "José Murilo de Carvalho (*Cidadania no Brasil: o longo caminho*) demonstra que a inversão da sequência de T. H. Marshall no Brasil fortaleceu o Executivo e dificultou a consolidação de direitos civis universais.",
+    "altStrategy": "Na interseccionalidade, nunca pense em 'soma separada' (raça + gênero), mas em cruzamento simultâneo que cria experiências próprias de desigualdade e resistência.",
+    "analogies": "A interseccionalidade é como um cruzamento de avenidas: quem está na esquina sente o tráfego vindo de todas as direções ao mesmo tempo, não de uma rua por vez."
   }
 });

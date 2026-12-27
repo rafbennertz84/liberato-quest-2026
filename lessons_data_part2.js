@@ -1,4 +1,4 @@
-// +75 Micro-aulas avancadas e desmembradas por subtema (total 110 aulas — v19)
+// Micro-aulas avancadas e desmembradas por subtema (total 122 aulas — v23)
 window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "area": "Legislação",
@@ -37,7 +37,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "leg_14_lei14498_p2",
     "subtitle": "Regras de redução de jornada, cortes de promoção, protocolo da capacitação e FC/EC",
-    "title": "Lei 01/13 (Parte 2): Lei RS nº 14.498/2014 — Artigos, Prazos e Casos Práticos"
+    "title": "Lei 01/13 (Parte 2): Lei RS nº 14.498/2014 — Artigos, Prazos e Casos Práticos",
+    "studyPhase": 2,
+    "themeGroup": "Normas da Fundação Liberato e RS"
   },
   {
     "area": "Legislação",
@@ -76,7 +78,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "leg_15_estatuto_p2",
     "subtitle": "Quóruns, mandatos do CTD e Curadores, voto de qualidade e regras do Decreto 52.101/14",
-    "title": "Lei 02/13 (Parte 2): Estatuto da Liberato — Artigos, Prazos e Casos Práticos"
+    "title": "Lei 02/13 (Parte 2): Estatuto da Liberato — Artigos, Prazos e Casos Práticos",
+    "studyPhase": 2,
+    "themeGroup": "Direitos Humanos, Inclusão e Digital"
   },
   {
     "area": "Legislação",
@@ -117,7 +121,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "leg_16_cf88_p2",
     "subtitle": "Acumulação de cargos, prioridade em concursos, colaboração (Art. 211) e verbas (Art. 213)",
-    "title": "Lei 03/13 (Parte 2): CF/88 — Artigos, Prazos e Casos Práticos"
+    "title": "Lei 03/13 (Parte 2): CF/88 — Artigos, Prazos e Casos Práticos",
+    "studyPhase": 2,
+    "themeGroup": "Constituição Federal e CLT"
   },
   {
     "area": "Legislação",
@@ -158,7 +164,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "leg_17_clt_p2",
     "subtitle": "Tolerância de ponto, tabela de faltas nas férias, prazos de aviso/pagamento e 12x36",
-    "title": "Lei 04/13 (Parte 2): CLT — Artigos, Prazos e Casos Práticos"
+    "title": "Lei 04/13 (Parte 2): CLT — Artigos, Prazos e Casos Práticos",
+    "studyPhase": 2,
+    "themeGroup": "Constituição Federal e CLT"
   },
   {
     "area": "Legislação",
@@ -196,7 +204,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "leg_18_igualdade_fed_p2",
     "subtitle": "Conceitos do Art. 1º, currículo integral (Art. 11), cultos (Art. 24) e adesão ao SINAPIR",
-    "title": "Lei 05/13 (Parte 2): Igualdade Racial Federal — Artigos, Prazos e Casos Práticos"
+    "title": "Lei 05/13 (Parte 2): Igualdade Racial Federal — Artigos, Prazos e Casos Práticos",
+    "studyPhase": 2,
+    "themeGroup": "Direitos Humanos, Inclusão e Digital"
   },
   {
     "area": "Legislação",
@@ -235,7 +245,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "leg_19_igualdade_rs_p2",
     "subtitle": "Autoclassificação no trabalho (Art. 18), 120 dias, publicidade (Art. 20) e exceções",
-    "title": "Lei 06/13 (Parte 2): Igualdade Racial RS — Artigos, Prazos e Casos Práticos"
+    "title": "Lei 06/13 (Parte 2): Igualdade Racial RS — Artigos, Prazos e Casos Práticos",
+    "studyPhase": 3,
+    "themeGroup": "Direitos Humanos, Inclusão e Digital"
   },
   {
     "area": "Legislação",
@@ -275,7 +287,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "leg_20_maria_penha_p2",
     "subtitle": "Prazos de 24h e 48h, afastamento sem juiz (Art. 12-C), fiança e atualizações 2024",
-    "title": "Lei 07/13 (Parte 2): Maria da Penha — Artigos, Prazos e Casos Práticos"
+    "title": "Lei 07/13 (Parte 2): Maria da Penha — Artigos, Prazos e Casos Práticos",
+    "studyPhase": 3,
+    "themeGroup": "Direitos Humanos, Inclusão e Digital"
   },
   {
     "area": "Legislação",
@@ -314,7 +328,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "leg_21_lbi_p2",
     "subtitle": "Art. 30 na EPT, avaliação biopsicossocial, limites do apoio escolar e crime (Art. 88)",
-    "title": "Lei 08/13 (Parte 2): LBI — Artigos, Prazos e Casos Práticos"
+    "title": "Lei 08/13 (Parte 2): LBI — Artigos, Prazos e Casos Práticos",
+    "studyPhase": 3,
+    "themeGroup": "Direitos Humanos, Inclusão e Digital"
   },
   {
     "area": "Legislação",
@@ -354,7 +370,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "leg_22_lgpd_p2",
     "subtitle": "Prazos do Art. 19 (imediato vs 15 dias), dados de crianças (Art. 14) e sanções",
-    "title": "Lei 09/13 (Parte 2): LGPD — Artigos, Prazos e Casos Práticos"
+    "title": "Lei 09/13 (Parte 2): LGPD — Artigos, Prazos e Casos Práticos",
+    "studyPhase": 3,
+    "themeGroup": "Direitos Humanos, Inclusão e Digital"
   },
   {
     "area": "Legislação",
@@ -395,7 +413,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "leg_23_ldb_p2",
     "subtitle": "Art. 12 VIII (30%), Art. 24 (1.000h no EM), EPT (36-C/D) e Leis 14.533 e 14.811",
-    "title": "Lei 10/13 (Parte 2): LDB — Artigos, Prazos e Casos Práticos"
+    "title": "Lei 10/13 (Parte 2): LDB — Artigos, Prazos e Casos Práticos",
+    "studyPhase": 3,
+    "themeGroup": "Educação Nacional (LDB, BNCC, PNEPT)"
   },
   {
     "area": "Legislação",
@@ -435,7 +455,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "leg_24_pnept_p2",
     "subtitle": "160h na formação inicial, ciclos de 4 anos, CTPP, INEP e as 5 dimensões do SINAEPT",
-    "title": "Lei 11/13 (Parte 2): Decreto 12.603/2025 (PNEPT) — Artigos, Prazos e Casos Práticos"
+    "title": "Lei 11/13 (Parte 2): Decreto 12.603/2025 (PNEPT) — Artigos, Prazos e Casos Práticos",
+    "studyPhase": 3,
+    "themeGroup": "Educação Nacional (LDB, BNCC, PNEPT)"
   },
   {
     "area": "Legislação",
@@ -473,7 +495,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "leg_25_bncc_p2",
     "subtitle": "Códigos EM13CHS, categorias de CHSA, juventudes, carga horária e articulação com EPT",
-    "title": "Lei 12/13 (Parte 2): BNCC Ensino Médio e EPT — Artigos, Prazos e Casos Práticos"
+    "title": "Lei 12/13 (Parte 2): BNCC Ensino Médio e EPT — Artigos, Prazos e Casos Práticos",
+    "studyPhase": 3,
+    "themeGroup": "Educação Nacional (LDB, BNCC, PNEPT)"
   },
   {
     "area": "Legislação",
@@ -514,11 +538,17 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "leg_26_eca_p2",
     "subtitle": "Trabalho proibido (Art. 67), multa por omissão (Art. 245), Art. 56 atualizado e casos",
-    "title": "Lei 13/13 (Parte 2): ECA — Artigos, Prazos e Casos Práticos"
+    "title": "Lei 13/13 (Parte 2): ECA — Artigos, Prazos e Casos Práticos",
+    "studyPhase": 3,
+    "themeGroup": "Direitos Humanos, Inclusão e Digital"
   },
   {
     "area": "Português",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Em textos mais difíceis, o erro mais comum não é 'não entender', mas ir longe demais (inventar algo que o texto não disse) ou cortar demais (transformar um detalhe em regra geral). Desconfie sempre de palavras extremas como 'sempre', 'nunca' e 'apenas'."
+      },
       {
         "body": "A Legalle invalida alternativas aparentemente certas inserindo advérbios absolutistas ('sempre', 'exclusivamente', 'apenas') ou omitindo condições do texto-base. Na teoria de Émile Durkheim sobre anomia, afirmar que 'toda crise econômica sempre gera suicídio' extrapola o argumento original; mantenha o escopo probabilístico e condicional apresentado pelo autor.",
         "heading": "1. Extrapolação vs. Redução e Contradição"
@@ -544,11 +574,17 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "pt_11_interpretacao_p2",
     "subtitle": "Parte 2 • Pegadinhas da Legalle & Português Integrado",
-    "title": "Português 11/34: Interpretação Avançada e Armadilhas de Inferência"
+    "title": "Português 11/40: Interpretação Avançada e Armadilhas de Inferência",
+    "studyPhase": 2,
+    "themeGroup": "Leitura, Coesão e Texto"
   },
   {
     "area": "Português",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Quando um parágrafo começa com 'Nesse sentido' ou 'Contudo', ele está conversando diretamente com o parágrafo de cima. Ler a última linha de um parágrafo grudada na primeira linha do próximo revela a resposta em segundos."
+      },
       {
         "body": "Na anáfora, o pronome retoma algo já mencionado ('esse/essa'); na catáfora, antecipa o que será dito ('este/esta' ou após dois-pontos). A Legalle também explora a coesão por hiperônimo encapsulador: 'A violência simbólica, conceituada por Pierre Bourdieu, naturaliza hierarquias; esse mecanismo...' — 'mecanismo' resume e classifica o conceito anterior.",
         "heading": "1. Anáfora, Catáfora e Hiperônimos Coesivos"
@@ -576,11 +612,17 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "pt_12_coesao_p2",
     "subtitle": "Parte 2 • Pegadinhas da Legalle & Português Integrado",
-    "title": "Português 12/34: Coesão Sequencial e Articulação entre Parágrafos"
+    "title": "Português 12/40: Coesão Sequencial e Articulação entre Parágrafos",
+    "studyPhase": 2,
+    "themeGroup": "Leitura, Coesão e Texto"
   },
   {
     "area": "Português",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Em textos de leis e sociologia, a banca usa palavras formais parecidas para testar atenção ('infringir' = quebrar regra vs. 'infligir' = aplicar castigo; 'acerca de' = sobre vs. 'há cerca de' = aproximadamente). Trocar pela palavra simples do dia a dia evita o erro."
+      },
       {
         "body": "Em textos legais e editais, a troca de uma letra altera todo o sentido jurídico: 'ratificar' (confirmar tratado ou ato) ≠ 'retificar' (corrigir erro material); 'deferir' (conceder pedido) ≠ 'diferir' (adiar ou distinguir-se); 'infligir' (aplicar sanção) ≠ 'infringir' (violar a lei).",
         "heading": "1. Parônimos de Alta Incidência Normativa"
@@ -606,11 +648,17 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "pt_13_lexico_p2",
     "subtitle": "Parte 2 • Pegadinhas da Legalle & Português Integrado",
-    "title": "Português 13/34: Léxico, Parônimos e Precisão Jurídico-Social"
+    "title": "Português 13/40: Léxico, Parônimos e Precisão Jurídico-Social",
+    "studyPhase": 2,
+    "themeGroup": "Ortografia e Léxico"
   },
   {
     "area": "Português",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Depois do Novo Acordo Ortográfico, muita dúvida sobre hífen e acento virou pegadinha clássica. A lógica é visual: letras iguais se separam com hífen ('auto-organização'), letras diferentes se juntam ('infraestrutura')."
+      },
       {
         "body": "Caíram os acentos diferenciais de 'para' (verbo), 'pela' (verbo/substantivo), 'polo' e 'pera'. Permanecem obrigatórios: 'pôr' (verbo) ≠ 'por'; 'pode' (presente) ≠ 'pôde' (pretérito); e a distinção de plural em 'têm'/'vêm' e derivados ('mantêm', 'intervêm', 'contêm'). Ex.: 'Os fatos sociais em Durkheim mantêm força coercitiva'.",
         "heading": "1. Acento Diferencial: O Que Caiu e O Que Ficou"
@@ -636,11 +684,17 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "pt_14_ortografia_p2",
     "subtitle": "Parte 2 • Pegadinhas da Legalle & Português Integrado",
-    "title": "Português 14/34: Ortografia, Acentuação e Hífen no Novo Acordo"
+    "title": "Português 14/40: Ortografia, Acentuação e Hífen no Novo Acordo",
+    "studyPhase": 2,
+    "themeGroup": "Ortografia e Léxico"
   },
   {
     "area": "Português",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Na fala do dia a dia dizemos 'para mim fazer' ou 'o livro que eu gostei'. Na prova escrita, basta lembrar duas trocas rápidas: quem faz a ação é 'eu' ('para eu fazer'), e se o verbo pede 'de' ('gostar de'), esse 'de' vai antes do 'que' ('de que gostei')."
+      },
       {
         "body": "Palavras negativas ('não', 'jamais'), advérbios sem vírgula, pronomes relativos ('que', 'onde', 'cujo'), indefinidos ('tudo', 'ninguém') e conjunções subordinativas atraem o pronome átono antes do verbo: 'Embora se critique a burocracia descrita por Weber...', nunca 'Embora critique-se'.",
         "heading": "1. Próclise Obrigatória: Os Fatores de Atração"
@@ -667,11 +721,17 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "pt_15_pronomes_p2",
     "subtitle": "Parte 2 • Pegadinhas da Legalle & Português Integrado",
-    "title": "Português 15/34: Classes Gramaticais e Morfossintaxe Integrada"
+    "title": "Português 15/40: Classes Gramaticais e Morfossintaxe Integrada",
+    "studyPhase": 2,
+    "themeGroup": "Sintaxe, Pronomes e Pontuação"
   },
   {
     "area": "Português",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Em frases longas de prova, a banca esconde quem faz e quem recebe a ação no meio de várias vírgulas. Ache primeiro o verbo principal e pergunte: 'esse sujeito está praticando ou recebendo a ação?'."
+      },
       {
         "body": "Só há voz passiva com verbos que selecionam objeto direto (VTD ou VTDI). Na passiva sintética, o 'se' é partícula apassivadora (PA) e transforma o objeto direto em sujeito paciente, exigindo concordância: 'Promulgaram-se novas diretrizes na LDB' (= Novas diretrizes foram promulgadas).",
         "heading": "1. Passiva Analítica vs. Sintética (Partícula Apassivadora)"
@@ -698,11 +758,17 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "pt_16_vozes_p2",
     "subtitle": "Parte 2 • Pegadinhas da Legalle & Português Integrado",
-    "title": "Português 16/34: Vozes Verbais em Períodos Complexos"
+    "title": "Português 16/40: Vozes Verbais em Períodos Complexos",
+    "studyPhase": 2,
+    "themeGroup": "Verbos, Vozes e Concordância"
   },
   {
     "area": "Português",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Quando a frase tem expressões como 'a maioria dos alunos' ou 'haver' e 'fazer', o ouvido costuma enganar. Esta aula separa o que aceita duas formas do que tem uma única resposta obrigatória."
+      },
       {
         "body": "Sujeito em forma de oração leva o verbo sempre ao singular: 'Convém que os cidadãos fiscalizem os gastos públicos'. Expressões partitivas ('a maioria dos eleitores') aceitam singular ou plural; já porcentagens precedidas de artigo concordam com o determinante ('Os 30% da população afetada votaram').",
         "heading": "1. Sujeito Oracional, Partitivo e Percentuais"
@@ -728,11 +794,17 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "pt_17_concordancia_p2",
     "subtitle": "Parte 2 • Pegadinhas da Legalle & Português Integrado",
-    "title": "Português 17/34: Casos Especiais de Concordância Integrada"
+    "title": "Português 17/40: Casos Especiais de Concordância Integrada",
+    "studyPhase": 2,
+    "themeGroup": "Verbos, Vozes e Concordância"
   },
   {
     "area": "Português",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Em documentos oficiais e leis, a crase aparece muito antes de 'a qual', 'àquele' e nomes de órgãos. Sempre faça duas checagens rápidas: o verbo/nome pede 'a'? A palavra seguinte aceita 'a(s)'? Só com dois SIM existe crase."
+      },
       {
         "body": "A crase exige preposição 'a' (regida por verbo ou nome) + artigo feminino 'a(s)' (ou pronome 'àquele'). Regências cobradas pela Legalle: 'assistir' (caber direito = VTI com 'a': 'Assiste à cidadã o direito de petição'); 'visar' (objetivar = VTI: 'visa à redução das desigualdades'); 'obedecer' ('obedece à norma').",
         "heading": "1. Crase como Fusão de Regência + Artigo"
@@ -759,11 +831,17 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "pt_18_crase_p2",
     "subtitle": "Parte 2 • Pegadinhas da Legalle & Português Integrado",
-    "title": "Português 18/34: Crase e Regência em Textos Jurídico-Administrativos"
+    "title": "Português 18/40: Crase e Regência em Textos Jurídico-Administrativos",
+    "studyPhase": 2,
+    "themeGroup": "Regência e Crase"
   },
   {
     "area": "Português",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Além da vírgula básica, o ponto e vírgula, os dois-pontos e os travessões servem para dar clareza a frases longas. Travessões duplos, por exemplo, funcionam como parênteses elegantes no meio da frase."
+      },
       {
         "body": "Nunca se separa por uma única vírgula o sujeito do verbo ou o verbo de seu objeto, ainda que o sujeito seja longo: 'O princípio constitucional da dignidade da pessoa humana fundamenta a ordem jurídica' (sem vírgula após 'humana'). Duas vírgulas só cabem se isolarem um termo intercalado no meio.",
         "heading": "1. Proibição Absoluta: Sujeito-Verbo e Verbo-Objeto"
@@ -789,11 +867,17 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "pt_19_pontuacao_p2",
     "subtitle": "Parte 2 • Pegadinhas da Legalle & Português Integrado",
-    "title": "Português 19/34: Pontuação Estilística, Coesão e Clareza"
+    "title": "Português 19/40: Pontuação Estilística, Coesão e Clareza",
+    "studyPhase": 2,
+    "themeGroup": "Sintaxe, Pronomes e Pontuação"
   },
   {
     "area": "Português",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Na fala cotidiana usamos 'mas' e 'porque'; na prova, a banca troca por 'conquanto', 'porquanto', 'todavia' e 'malgrado'. O segredo é traduzir mentalmente cada palavra formal para a sua versão cotidiana."
+      },
       {
         "body": "Adversativas ('mas', 'porém', 'contudo', 'entretanto', 'no entanto') coordenam ideias mantendo, em regra, o indicativo. Concessivas ('embora', 'conquanto', 'posto que', 'ainda que', 'malgrado') subordinam e exigem modo subjuntivo! Trocar 'embora vigore a lei' por 'mas vigore' gera erro de correlação verbal.",
         "heading": "1. Concessivas vs. Adversativas (Impacto no Modo Verbal)"
@@ -819,7 +903,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "pt_20_conjuncoes_p2",
     "subtitle": "Parte 2 • Pegadinhas da Legalle & Português Integrado",
-    "title": "Português 20/34: Conjunções Avançadas e Nuance Argumentativa"
+    "title": "Português 20/40: Conjunções Avançadas e Nuance Argumentativa",
+    "studyPhase": 2,
+    "themeGroup": "Sintaxe, Pronomes e Pontuação"
   },
   {
     "area": "Específicas",
@@ -852,7 +938,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_13_didatica_a_p2",
     "subtitle": "Pansofia, educação negativa, intuição, catarse histórico-crítica, escola unitária e politecnia",
-    "title": "Didática 13/50 (Eixo a): Síntese Integrada — Pensadores, História e EPT"
+    "title": "Didática 13/50 (Eixo a): Síntese Integrada — Pensadores, História e EPT",
+    "studyPhase": 1,
+    "themeGroup": "Didática, Currículo e Pedagogia"
   },
   {
     "area": "Específicas",
@@ -885,7 +973,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_14_didatica_b_p2",
     "subtitle": "PPP (Veiga/Gandin), transposição didática, currículo nulo/Bernstein, PBL vs ABP e Bloom revisada",
-    "title": "Didática 14/50 (Eixo b): Síntese Integrada — Currículo, Ativas e Avaliação"
+    "title": "Didática 14/50 (Eixo b): Síntese Integrada — Currículo, Ativas e Avaliação",
+    "studyPhase": 1,
+    "themeGroup": "Didática, Currículo e Pedagogia"
   },
   {
     "area": "Específicas",
@@ -918,7 +1008,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_15_didatica_c_p2",
     "subtitle": "Equilibração majorante, mediação semiótica, Wallon, reforço negativo, Bandura, Flavell e Santomé",
-    "title": "Didática 15/50 (Eixo c): Síntese Integrada — Cognição e Interdisciplinaridade"
+    "title": "Didática 15/50 (Eixo c): Síntese Integrada — Cognição e Interdisciplinaridade",
+    "studyPhase": 2,
+    "themeGroup": "Didática, Currículo e Pedagogia"
   },
   {
     "area": "Específicas",
@@ -951,7 +1043,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_16_soc_d_p2",
     "subtitle": "Ruptura epistemológica, variações concomitantes, tipo ideal, Merton, Thiollent e CNS 510/2016",
-    "title": "Sociologia 16/50 (Eixo d): Síntese Integrada — Metodologia e Pesquisa"
+    "title": "Sociologia 16/50 (Eixo d): Síntese Integrada — Metodologia e Pesquisa",
+    "studyPhase": 2,
+    "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "area": "Específicas",
@@ -984,7 +1078,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_17_soc_e1_p2",
     "subtitle": "Densidade moral, wertrational, afinidade eletiva, mais-valia, fetichismo e comparações clássicas",
-    "title": "Sociologia 17/50 (Eixo e1): Síntese Comparada dos Clássicos"
+    "title": "Sociologia 17/50 (Eixo e1): Síntese Comparada dos Clássicos",
+    "studyPhase": 2,
+    "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "area": "Específicas",
@@ -1017,7 +1113,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_18_soc_e2_p2",
     "subtitle": "Semiformação (Adorno), Habermas, Foucault (biopolítica), Bauman, Castells, Beck, Han e Giddens",
-    "title": "Sociologia 18/50 (Eixo e2): Síntese Comparada das Teorias Contemporâneas"
+    "title": "Sociologia 18/50 (Eixo e2): Síntese Comparada das Teorias Contemporâneas",
+    "studyPhase": 2,
+    "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "area": "Específicas",
@@ -1050,7 +1148,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_19_soc_f_p2",
     "subtitle": "Boas, Geertz, Canclini, Althusser, Gramsci, Bourdieu (Distinção) e capitalismo de vigilância",
-    "title": "Sociologia 19/50 (Eixo f): Síntese Integrada — Cultura, Ideologia e Mídia"
+    "title": "Sociologia 19/50 (Eixo f): Síntese Integrada — Cultura, Ideologia e Mídia",
+    "studyPhase": 2,
+    "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "area": "Específicas",
@@ -1083,7 +1183,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_20_soc_g_p2",
     "subtitle": "Mobilidade, Jessé Souza, Touraine/Tilly, Lefebvre, Galtung, Adorno/Zaluar e interseccionalidade",
-    "title": "Sociologia 20/50 (Eixo g): Síntese Integrada — Desigualdades, Cidade e Direitos"
+    "title": "Sociologia 20/50 (Eixo g): Síntese Integrada — Desigualdades, Cidade e Direitos",
+    "studyPhase": 2,
+    "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "area": "Específicas",
@@ -1116,7 +1218,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_21_soc_h_p2",
     "subtitle": "Poliarquia (Dahl), plebiscito vs referendo, cidadania regulada, Arendt, Viena 1993 e Boaventura",
-    "title": "Sociologia 21/50 (Eixo h): Síntese Integrada — Estado, Democracia e Cidadania"
+    "title": "Sociologia 21/50 (Eixo h): Síntese Integrada — Estado, Democracia e Cidadania",
+    "studyPhase": 2,
+    "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "area": "Específicas",
@@ -1149,7 +1253,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_22_soc_i_p2",
     "subtitle": "Divisão técnica, uberização, Art. 149 CP, Acselrad, Acordo de Paris e transição justa",
-    "title": "Sociologia 22/50 (Eixo i): Síntese Integrada — Trabalho, Plataformas e Clima"
+    "title": "Sociologia 22/50 (Eixo i): Síntese Integrada — Trabalho, Plataformas e Clima",
+    "studyPhase": 2,
+    "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "area": "Específicas",
@@ -1182,7 +1288,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_23_soc_j1_p2",
     "subtitle": "ELSP/USP, Faoro, Florestan, Dependência, Krenak/Kopenawa, Guerreiro Ramos, Abdias e Lélia",
-    "title": "Sociologia 23/50 (Eixo j1): Síntese Integrada — Pensamento Social Brasileiro"
+    "title": "Sociologia 23/50 (Eixo j1): Síntese Integrada — Pensamento Social Brasileiro",
+    "studyPhase": 2,
+    "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "area": "Específicas",
@@ -1215,17 +1323,23 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_24_soc_j2_p2",
     "subtitle": "Lei 14.945/2024, efeito-escola, Lei 14.723/2023 (Cotas), OCEM e pesquisa educativa na EPT",
-    "title": "Sociologia 24/50 (Eixo j2): Síntese Integrada — Educação e Ensino na EPT"
+    "title": "Sociologia 24/50 (Eixo j2): Síntese Integrada — Educação e Ensino na EPT",
+    "studyPhase": 2,
+    "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "id": "pt_21_verbos_modos",
     "area": "Português",
-    "title": "Português 21/34: Verbos — Tempos, Modos e Formas Nominais",
+    "title": "Português 21/40: Verbos — Tempos, Modos e Formas Nominais",
     "subtitle": "Indicativo, Subjuntivo, Imperativo, Pretéritos e Emprego do Gerúndio",
     "filter": {
       "subject": "portugues"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Muita gente escorrega ao conjugar 'ver', 'vir', 'pôr' e 'manter' no futuro ('quando eu ver' → errado! O certo é 'quando eu vir'). A regra prática é que todo verbo derivado copia o verbo-mãe ('intervir' copia 'vir' → 'intervier')."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula cobre tempos do Indicativo (presente habitual, pretérito imperfeito e mais-que-perfeito), tempos do Subjuntivo (presente, imperfeito em -SSE e futuro), Modo Imperativo e formas nominais (infinitivo, gerúndio e particípio). O verbo é o motor temporal e modal da frase: indica certeza, hipótese ou ordem."
@@ -1246,17 +1360,23 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Mais-que-perfeito = passado do passado • Subjuntivo imperfeito = -SSE • Futuro subjuntivo: VER→vir / VIR→vier / PÔR→puser • Não misture tu com você no imperativo."
       }
-    ]
+    ],
+    "studyPhase": 2,
+    "themeGroup": "Verbos, Vozes e Concordância"
   },
   {
     "id": "pt_22_concordancia_verbal_geral",
     "area": "Português",
-    "title": "Português 22/34: Concordância Verbal — Sujeito Simples, Composto e Coletivos",
+    "title": "Português 22/40: Concordância Verbal — Sujeito Simples, Composto e Coletivos",
     "subtitle": "Casos gerais, sujeito composto anteposto/posposto, porcentagem e que/quem",
     "filter": {
       "subject": "portugues"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Se dois núcleos formam o sujeito ('O diretor e a equipe aprovaram'), o verbo vai ao plural. Mas quando o sujeito aparece só depois do verbo, o português abre uma opção extra que a banca adora testar."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula aprofunda os casos especiais de concordância verbal mais exigidos pela banca Legalle: sujeito composto antes ou depois do verbo, núcleos ligados por 'ou'/'com', pronomes relativos 'que'/'quem', porcentagens, expressões partitivas e 'um dos que'."
@@ -1277,17 +1397,23 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Sujeito composto antes = plural • Depois = plural ou mais próximo • QUE concorda com antecedente • QUEM = 3ª sing. • Mais de um = singular (salvo reciprocidade)."
       }
-    ]
+    ],
+    "studyPhase": 2,
+    "themeGroup": "Verbos, Vozes e Concordância"
   },
   {
     "id": "pt_23_concordancia_impessoais_se",
     "area": "Português",
-    "title": "Português 23/34: Verbos Impessoais (Haver/Fazer) e Partícula SE na Concordância",
+    "title": "Português 23/40: Verbos Impessoais (Haver/Fazer) e Partícula SE na Concordância",
     "subtitle": "Orações sem sujeito, existir/ocorrer, locuções verbais e VTD+SE vs VTI+SE",
     "filter": {
       "subject": "portugues"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Na fala comum ouvimos 'Houveram problemas' e 'Fazem dois anos' o tempo todo — mas na norma de prova ambos são erros clássicos! Quando 'haver' significa existir e 'fazer' conta tempo, eles travam no singular e seguram o verbo auxiliar junto ('Deve haver')."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula concentra o núcleo de maior índice de erro em concordância verbal: verbos impessoais ('haver' = existir/tempo, 'fazer' = tempo/clima), sua transmissão ao verbo auxiliar em locuções, o contraste com 'existir/ocorrer/bastar' e a concordância com a partícula SE."
@@ -1308,17 +1434,23 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Haver (existir) e Fazer (tempo) = sempre singular, inclusive no auxiliar ('Deve haver') • Existir concorda ('Devem existir') • VTD+SE = concorda • VTI+SE = sempre singular."
       }
-    ]
+    ],
+    "studyPhase": 3,
+    "themeGroup": "Verbos, Vozes e Concordância"
   },
   {
     "id": "pt_24_concordancia_nominal",
     "area": "Português",
-    "title": "Português 24/34: Concordância Nominal de Alto Risco",
+    "title": "Português 24/40: Concordância Nominal de Alto Risco",
     "subtitle": "Adjetivo posposto/anteposto, é proibido, bastante/meio/menos/alerta e só/mesmo",
     "filter": {
       "subject": "portugues"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Por que dizemos 'as fotos seguem anexas', mas 'em anexo' nunca muda? E por que é 'ela está meio cansada' e nunca 'meia cansada'? Tudo depende de a palavra estar dando qualidade a um nome ou intensidade a um adjetivo."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula aborda as regras específicas de concordância nominal que derrubam candidatos na Legalle: adjetivo referente a dois ou mais substantivos, expressões 'é proibido/é bom/é necessário', e palavras camaleônicas como 'bastante', 'meio', 'meia', 'só', 'mesmo', 'próprio', 'menos' e 'alerta'."
@@ -1339,17 +1471,23 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Bastante = muitas (varia) / muito (invariável) • Meio = metade (varia) / um pouco (invariável) • Menos = sempre invariável • É proibido entrada ≠ É proibida A entrada."
       }
-    ]
+    ],
+    "studyPhase": 2,
+    "themeGroup": "Verbos, Vozes e Concordância"
   },
   {
     "id": "pt_25_regencia_verbal",
     "area": "Português",
-    "title": "Português 25/34: Regência Verbal e Nominal de Alto Risco",
+    "title": "Português 25/40: Regência Verbal e Nominal de Alto Risco",
     "subtitle": "Assistir, visar, implicar, preferir, aspirar, obedecer, lembrar/esquecer e nomes",
     "filter": {
       "subject": "portugues"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Na conversa informal falamos 'assisti o jogo' e 'esqueci do celular'. Na prova, alguns verbos campeões ('assistir', 'obedecer', 'preferir', 'esquecer-se') têm exigências fixas de preposição que valem pontos fáceis."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula reúne os verbos e nomes cuja regência na norma culta diverge da fala cotidiana — justamente o território favorito da banca Legalle em questões de reescrita e correção gramatical."
@@ -1370,17 +1508,23 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Implicar = sem EM • Preferir = A (sem 'mais/do que') • Assistir (ver)/Visar (objetivar)/Obedecer = A • Chegar/Ir = A • Esquecer algo ≠ Esquecer-se DE algo."
       }
-    ]
+    ],
+    "studyPhase": 3,
+    "themeGroup": "Regência e Crase"
   },
   {
     "id": "pt_26_crase_obrigatoria_proibida",
     "area": "Português",
-    "title": "Português 26/34: Crase — Casos Obrigatórios, Proibidos e Facultativos",
+    "title": "Português 26/40: Crase — Casos Obrigatórios, Proibidos e Facultativos",
     "subtitle": "Tabela limpa de proibições absolutas e os 3 casos facultativos clássicos",
     "filter": {
       "subject": "portugues"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Antes de sair colocando crase, aprenda os 4 lugares onde ela é SEMPRE proibida: antes de verbo ('a partir'), palavra masculina ('a prazo'), 'a' no singular antes de plural ('a pessoas') e palavras repetidas ('dia a dia'). Só isso elimina metade das pegadinhas!"
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula sistematiza as regras categóricas de crase: quando é estritamente proibida (eliminando alternativas em segundos), quando é obrigatória e os exatos três casos em que a crase é facultativa na norma culta."
@@ -1401,17 +1545,23 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Proibida: verbo, masculino, 'a' + plural, palavras repetidas, pronomes indefinidos • Facultativa (P-N-A): Possessivo fem. sing., Nome fem., Até."
       }
-    ]
+    ],
+    "studyPhase": 3,
+    "themeGroup": "Regência e Crase"
   },
   {
     "id": "pt_27_crase_especiais",
     "area": "Português",
-    "title": "Português 27/34: Crase Especial — Locuções, Horas, Distância, Terra/Casa e Paralelismo",
+    "title": "Português 27/40: Crase Especial — Locuções, Horas, Distância, Terra/Casa e Paralelismo",
     "subtitle": "Casos sutis que definem questões difíceis de crase na banca Legalle",
     "filter": {
       "subject": "portugues"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Para nomes de cidades, existe uma rima que nunca falha: 'Se vou A e volto DA, crase HÁ; se vou A e volto DE, crase pra quê?' ('volto de Brasília' = sem crase; 'volto da Bahia' = com crase)."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula cobre os casos especiais de crase que aparecem nas questões de nível avançado: locuções femininas, horas exatas, palavras 'casa', 'terra' e 'distância', nomes geográficos (regra do 'volto da') e paralelismo sintático."
@@ -1432,17 +1582,23 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Casa/Terra/Distância = crase só se especificada • Volto DA = crase há • Horas = crase (exceto após para/desde/após) • Paralelismo: de...a OU da...à."
       }
-    ]
+    ],
+    "studyPhase": 3,
+    "themeGroup": "Regência e Crase"
   },
   {
     "id": "pt_28_coesao_referencial",
     "area": "Português",
-    "title": "Português 28/34: Coesão Referencial — Anáfora, Catáfora, Elipse e Substituição",
+    "title": "Português 28/40: Coesão Referencial — Anáfora, Catáfora, Elipse e Substituição",
     "subtitle": "Retomada pronominal, encapsulamento, hiperônimos e desambiguação textual",
     "filter": {
       "subject": "portugues"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Sabe quando você lê 'isso', 'essa' ou 'o que' e precisa descobrir a que eles se referem? Em geral, 'esse/isso' olha para trás (retoma o que acabou de ser dito) e 'este/isto' aponta para a frente (anuncia o que vem aí)."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula aprofunda os mecanismos de coesão referencial cobrados em textos longos da banca Legalle: anáfora, catáfora, elipse, substituição lexical (sinônimos, hiperônimos e rótulos encapsuladores) e eliminação de ambiguidade."
@@ -1463,17 +1619,23 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Anáfora = volta atrás (esse/isso) • Catáfora = aponta adiante (este/isto) • Elipse = omissão recuperável • Encapsulamento = rótulo que resume uma ideia inteira."
       }
-    ]
+    ],
+    "studyPhase": 2,
+    "themeGroup": "Leitura, Coesão e Texto"
   },
   {
     "id": "pt_29_pronomes_relativos",
     "area": "Português",
-    "title": "Português 29/34: Pronomes Relativos com Preposição (Onde, Em que, Cujo, O qual)",
+    "title": "Português 29/40: Pronomes Relativos com Preposição (Onde, Em que, Cujo, O qual)",
     "subtitle": "Regência antes do relativo, limites estritos de ONDE e uso correto de CUJO",
     "filter": {
       "subject": "portugues"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Na fala diária usamos 'onde' para tudo ('a situação onde eu estava', 'a lei onde diz'). Na norma culta, 'onde' é exclusivo de lugar físico real (um prédio, uma cidade); para todo o resto, troque por 'em que'."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula foca o emprego culto dos pronomes relativos — um dos pontos de maior corte em provas de nível superior: 'onde' vs. 'em que', 'aonde', 'cujo', 'que' e 'o qual' precedidos de preposição exigida pelo verbo da oração subordinada."
@@ -1494,17 +1656,23 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Preposição antes do relativo = exigida pelo verbo de depois • ONDE = só lugar físico • Situação/lei/tempo = EM QUE • CUJO = posse + concorda com o seguinte + NUNCA leva artigo."
       }
-    ]
+    ],
+    "studyPhase": 3,
+    "themeGroup": "Sintaxe, Pronomes e Pontuação"
   },
   {
     "id": "pt_30_pontuacao_virgula_sintaxe",
     "area": "Português",
-    "title": "Português 30/34: Vírgula e Sintaxe — Adjuntos Deslocados, Aposto e Vocativo",
+    "title": "Português 30/40: Vírgula e Sintaxe — Adjuntos Deslocados, Aposto e Vocativo",
     "subtitle": "Intercalações obrigatórias, termos acessórios e mudança de sentido pela vírgula",
     "filter": {
       "subject": "portugues"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Quando uma informação de tempo ou lugar sai do fim da frase e pula para o começo ('Em 2026, a escola abriu novas turmas'), a vírgula marca essa mudança de lugar. Mas nunca deixe a vírgula cortar o sujeito do verbo."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula aprofunda o emprego sintático da vírgula no interior da oração: aposto explicativo vs. especificativo, vocativo, adjuntos adverbiais deslocados, predicativo deslocado e zeugma (vírgula marcando elipse verbal)."
@@ -1525,17 +1693,23 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Vocativo e aposto explicativo = vírgula obrigatória • Aposto especificativo = sem vírgula • Zeugma = vírgula substitui verbo omitido • Intercalação = abre e fecha vírgula."
       }
-    ]
+    ],
+    "studyPhase": 2,
+    "themeGroup": "Sintaxe, Pronomes e Pontuação"
   },
   {
     "id": "pt_31_pontuacao_oracoes",
     "area": "Português",
-    "title": "Português 31/34: Pontuação entre Orações — Restritivas, Explicativas e Coordenadas",
+    "title": "Português 31/40: Pontuação entre Orações — Restritivas, Explicativas e Coordenadas",
     "subtitle": "O efeito semântico da vírgula nas adjetivas, adverbiais antepostas e ponto e vírgula",
     "filter": {
       "subject": "portugues"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Veja a diferença que duas vírgulas fazem: 'Os alunos que estudaram passaram' (só os que estudaram) vs. 'Os alunos, que estudaram, passaram' (TODOS estudaram e passaram). A vírgula muda completamente o sentido da frase!"
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula foca a pontuação no período composto: a diferença decisiva entre oração subordinada adjetiva restritiva (sem vírgula) e explicativa (com vírgula), orações adverbiais antepostas e o uso culto de ponto e vírgula e travessões."
@@ -1556,17 +1730,23 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Adjetiva sem vírgula = restringe parte do grupo • Com vírgula = generaliza para todos • Adverbial antes da principal = vírgula obrigatória • Conectivo deslocado = entre vírgulas."
       }
-    ]
+    ],
+    "studyPhase": 3,
+    "themeGroup": "Sintaxe, Pronomes e Pontuação"
   },
   {
     "id": "pt_32_implicitos_figuras",
     "area": "Português",
-    "title": "Português 32/34: Pressupostos, Subentendidos, Ironia e Figuras de Linguagem",
+    "title": "Português 32/40: Pressupostos, Subentendidos, Ironia e Figuras de Linguagem",
     "subtitle": "Leitura nas entrelinhas, marcadores linguísticos de pressuposição e figuras clássicas",
     "filter": {
       "subject": "portugues"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Dizer 'João parou de fumar' já garante, sem dizer diretamente, que antes ele fumava — isso é um pressuposto. Já dizer 'Está meio frio aqui' esperando que alguém feche a janela é um subentendido."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula cobre os sentidos implícitos do texto (pressupostos e subentendidos), a ironia argumentativa e as figuras de linguagem mais cobradas pela banca Legalle (metáfora, metonímia, antítese, paradoxo, eufemismo, hipérbole, prosopopeia e gradação)."
@@ -1587,17 +1767,23 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Pressuposto = marca linguística fixa ('ainda', 'deixou de') • Subentendido = insinuação contextual • Metáfora = semelhança / Metonímia = contiguidade • Antítese = opostos / Paradoxo = contradição."
       }
-    ]
+    ],
+    "studyPhase": 2,
+    "themeGroup": "Leitura, Coesão e Texto"
   },
   {
     "id": "pt_33_particula_se_vozes",
     "area": "Português",
-    "title": "Português 33/34: Funções da Partícula 'SE' e Transposição Avançada",
+    "title": "Português 33/40: Funções da Partícula 'SE' e Transposição Avançada",
     "subtitle": "Apassivador, Indeterminação do Sujeito, Reflexivo, Parte Integrante e Conjunção",
     "filter": {
       "subject": "portugues"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "O 'se' pode virar a frase para a voz passiva ('Vendem-se casas' = casas são vendidas → plural) ou apenas deixar o sujeito escondido ('Precisa-se de técnicos' → singular). O teste da preposição resolve em 3 segundos."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula resolve uma das questões mais técnicas de Português: distinguir todas as funções morfossintáticas da palavra 'SE' (pronome apassivador, índice de indeterminação do sujeito, pronome reflexivo, parte integrante do verbo, partícula de realce e conjunção subordinativa)."
@@ -1618,17 +1804,23 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Cabe 'ser + particípio'? Apassivador (concorda) • Tem preposição/VI e não cabe passiva? Indeterminação (singular) • Troca por 'caso'? Conjunção condicional • Queixar-se/arrepender-se = PIV."
       }
-    ]
+    ],
+    "studyPhase": 3,
+    "themeGroup": "Verbos, Vozes e Concordância"
   },
   {
     "id": "pt_34_colocacao_pronominal",
     "area": "Português",
-    "title": "Português 34/34: Colocação Pronominal — Próclise, Ênclise e Mesóclise",
+    "title": "Português 34/40: Colocação Pronominal — Próclise, Ênclise e Mesóclise",
     "subtitle": "Palavras atrativas, proibições de início de frase e locuções verbais",
     "filter": {
       "subject": "portugues"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "No Brasil falamos 'Me dá um café' naturalmente, mas na escrita formal de concurso não se começa frase com 'me/se/te/lhe'. E palavras negativas como 'não' e 'nunca' funcionam como ímãs que puxam o pronome para antes do verbo."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula domina as regras de colocação dos pronomes oblíquos átonos (me, te, se, o, a, lhe, nos, vos): próclise (antes do verbo), ênclise (depois do verbo) e mesóclise (no meio do verbo futuro), incluindo o comportamento em locuções verbais."
@@ -1649,7 +1841,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Atrativo sem vírgula = Próclise • Início de frase/após vírgula = Ênclise (nunca pronome solto) • Futuro sem atrativo = Mesóclise • Nunca pronome após particípio."
       }
-    ]
+    ],
+    "studyPhase": 3,
+    "themeGroup": "Sintaxe, Pronomes e Pontuação"
   },
   {
     "id": "esp_25_didatica_pensadores_classicos",
@@ -1680,7 +1874,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Comênio = ensinar tudo a todos / método graduado • Rousseau = infância própria / Emílio • Dewey = Escola Nova / experiência democrática • Anísio Teixeira = escola pública integral no Brasil."
       }
-    ]
+    ],
+    "studyPhase": 2,
+    "themeGroup": "Didática, Currículo e Pedagogia"
   },
   {
     "id": "esp_26_didatica_paulo_freire_saviani",
@@ -1711,7 +1907,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Freire = contra educação bancária / dialogicidade / autoridade ≠ autoritarismo • Saviani = 5 passos + saber sistematizado • Libâneo = Liberais (4) vs. Progressistas (3)."
       }
-    ]
+    ],
+    "studyPhase": 2,
+    "themeGroup": "Didática, Currículo e Pedagogia"
   },
   {
     "id": "esp_27_didatica_historia_ept",
@@ -1742,7 +1940,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Dualidade estrutural = escola para elites vs. adestramento para trabalhadores • Ensino Integrado = supera a cisão • Trabalho como princípio educativo = sentido ontológico/científico (não adestramento) • Politecnia = formação omnilateral."
       }
-    ]
+    ],
+    "studyPhase": 2,
+    "themeGroup": "Didática, Currículo e Pedagogia"
   },
   {
     "id": "esp_28_didatica_curriculo_ppp",
@@ -1773,7 +1973,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Currículo Tradicional = técnica/eficiência • Crítico = poder/ideologia • Pós-Crítico = identidade/diferença • PPP = projeto político-pedagógico coletivo ≠ Regimento = normas administrativas."
       }
-    ]
+    ],
+    "studyPhase": 2,
+    "themeGroup": "Didática, Currículo e Pedagogia"
   },
   {
     "id": "esp_29_didatica_metodologias_ativas",
@@ -1804,7 +2006,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Sala Invertida = teoria antes, prática em aula • PBL = problema dispara estudo • ABP = produto final • Gamificação = mecânica de engajamento • Professor = mediador ativo (nunca dispensável)."
       }
-    ]
+    ],
+    "studyPhase": 2,
+    "themeGroup": "Didática, Currículo e Pedagogia"
   },
   {
     "id": "esp_30_didatica_avaliacao",
@@ -1835,7 +2039,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Diagnóstica = ponto de partida • Formativa = regula e replaneja (Perrenoud/Hoffmann) • Somativa = balanço/certificação • Luckesi = avaliar (incluir) ≠ examinar (excluir) • Rubrica = critérios públicos."
       }
-    ]
+    ],
+    "studyPhase": 2,
+    "themeGroup": "Didática, Currículo e Pedagogia"
   },
   {
     "id": "esp_31_didatica_cognicao_aprendizagem",
@@ -1866,7 +2072,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Piaget = equilibração + 4 estágios (operatório formal = abstração) • Vygotsky = linguagem/cultura + ZDP • Wallon = emoção + cognição • Ausubel = subsunçores + organizadores prévios."
       }
-    ]
+    ],
+    "studyPhase": 2,
+    "themeGroup": "Didática, Currículo e Pedagogia"
   },
   {
     "id": "esp_32_didatica_interdisciplinaridade",
@@ -1897,7 +2105,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Multi = paralelo sem diálogo • Inter = diálogo e projeto comum mantendo as disciplinas • Trans = atravessa fronteiras (Morin) • Lúdico no EM = simulação, engajamento e cognição."
       }
-    ]
+    ],
+    "studyPhase": 2,
+    "themeGroup": "Didática, Currículo e Pedagogia"
   },
   {
     "id": "esp_33_didatica_inclusao_diversidade",
@@ -1928,7 +2138,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Inclusão ≠ Integração • DUA = múltiplos meios de engajamento, representação e expressão • AEE = complementar/suplementar (nunca substitui sala comum)."
       }
-    ]
+    ],
+    "studyPhase": 2,
+    "themeGroup": "Didática, Currículo e Pedagogia"
   },
   {
     "id": "esp_34_soc_surgimento_positivismo",
@@ -1959,7 +2171,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Nascimento = séc. XIX (Rev. Industrial + Francesa) • Comte = Positivismo / Física Social • 3 Estados = Teológico → Metafísico → Positivo • Estática (ordem) + Dinâmica (progresso)."
       }
-    ]
+    ],
+    "studyPhase": 2,
+    "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "id": "esp_35_soc_metodos_pesquisa",
@@ -1990,7 +2204,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Quanti = survey/estatística/padrões • Quali = entrevista/etnografia/sentidos • Malinowski = observação participante • Thiollent = pesquisa-ação • Weber = neutralidade axiológica."
       }
-    ]
+    ],
+    "studyPhase": 2,
+    "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "id": "esp_36_soc_durkheim",
@@ -2021,7 +2237,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Fato Social = exterior, coercitivo, geral • Mecânica (semelhança/repressivo) ≠ Orgânica (divisão do trabalho/restitutivo) • Anomia = falta de normas • Suicídio = egoísta, altruísta, anômico."
       }
-    ]
+    ],
+    "studyPhase": 2,
+    "themeGroup": "Sociologia Clássica e Metodologia"
   },
   {
     "id": "esp_37_soc_weber",
@@ -2052,7 +2270,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Ação Social = sentido subjetivo (fins, valores, afetiva, tradicional) • Dominação = tradicional, carismática, racional-legal • Tipo Ideal = ferramenta analítica (não ideal moral) • Racionalização = desencantamento do mundo."
       }
-    ]
+    ],
+    "studyPhase": 3,
+    "themeGroup": "Sociologia Clássica e Metodologia"
   },
   {
     "id": "esp_38_soc_marx",
@@ -2083,7 +2303,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Motor da história = luta de classes • Mais-valia absoluta = + jornada / relativa = + produtividade (tecnologia) • Alienação = estranhamento do trabalho • Fetichismo = relações humanas ocultas sob coisas."
       }
-    ]
+    ],
+    "studyPhase": 3,
+    "themeGroup": "Sociologia Clássica e Metodologia"
   },
   {
     "id": "esp_39_soc_bourdieu",
@@ -2114,7 +2336,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Habitus = disposições incorporadas • Campo = espaço de disputas • Capital cultural = incorporado, objetivado, institucionalizado • Violência simbólica = dominação aceita como natural/mérito."
       }
-    ]
+    ],
+    "studyPhase": 3,
+    "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "id": "esp_40_soc_frankfurt_habermas",
@@ -2145,7 +2369,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Adorno/Horkheimer = Indústria Cultural + Razão Instrumental + Semiformação • Benjamin = perda da aura / reprodutibilidade • Habermas = Ação Comunicativa + Esfera Pública."
       }
-    ]
+    ],
+    "studyPhase": 3,
+    "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "id": "esp_41_soc_foucault_elias",
@@ -2176,7 +2402,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Foucault = poder capilar e produtivo • Disciplina = corpos dóceis / Panóptico • Biopolítica = gestão da população • Elias = autocontrole civilizador + estabelecidos/outsiders."
       }
-    ]
+    ],
+    "studyPhase": 3,
+    "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "id": "esp_42_soc_modernidade_redes",
@@ -2207,7 +2435,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Bauman = modernidade líquida • Giddens = estruturação + reflexividade • Castells = sociedade em rede • Beck = sociedade de risco • Han = sociedade do cansaço / autoexploração."
       }
-    ]
+    ],
+    "studyPhase": 3,
+    "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "id": "esp_43_soc_antropologia_cultura",
@@ -2238,7 +2468,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Tylor = 1ª definição (evolucionista) • Boas = relativismo cultural (contra racismo científico) • Lévi-Strauss = estruturalismo • Geertz = teia de significados / descrição densa • Hall = identidade híbrida."
       }
-    ]
+    ],
+    "studyPhase": 3,
+    "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "id": "esp_44_soc_ideologia_midia_consumo",
@@ -2269,7 +2501,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Marx = ideologia naturaliza dominação • Gramsci = hegemonia (consenso + direção cultural) • Althusser = AIE vs. ARE • Plataformas = economia da atenção, algoritmos e bolhas."
       }
-    ]
+    ],
+    "studyPhase": 3,
+    "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "id": "esp_45_soc_estratificacao_movimentos",
@@ -2300,7 +2534,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Marx = classe pela produção • Weber = classe (renda) + status (prestígio) + partido (poder) • Gentrificação = expulsão por valorização imobiliária • Movimentos sociais = ação coletiva organizada."
       }
-    ]
+    ],
+    "studyPhase": 3,
+    "themeGroup": "Brasil, Desigualdades e Movimentos Sociais"
   },
   {
     "id": "esp_46_soc_genero_racismo_violencia",
@@ -2331,7 +2567,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Gênero = construção social/poder (Scott/Beauvoir) ≠ sexo biológico ≠ orientação sexual • Racismo = individual, institucional e estrutural (Silvio Almeida) • Interseccionalidade = raça × classe × gênero."
       }
-    ]
+    ],
+    "studyPhase": 3,
+    "themeGroup": "Brasil, Desigualdades e Movimentos Sociais"
   },
   {
     "id": "esp_47_soc_estado_democracia",
@@ -2362,7 +2600,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Maquiavel = política autônoma • Welfare State = direitos sociais universais ≠ Neoliberalismo = Estado mínimo social/privatização • Bobbio = regras democráticas • Milton Santos = crítica à globalização perversa."
       }
-    ]
+    ],
+    "studyPhase": 3,
+    "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "id": "esp_48_soc_trabalho_uberizacao",
@@ -2393,7 +2633,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Acumulação flexível (Harvey) = terceirização + polivalência • Uberização (Antunes/Abílio) = controle algorítmico + risco transferido • Justiça/Racismo Ambiental = impactos climáticos desiguais."
       }
-    ]
+    ],
+    "studyPhase": 3,
+    "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "id": "esp_49_soc_pensamento_brasileiro",
@@ -2424,7 +2666,9 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
         "heading": "5. Resumo de bolso",
         "body": "Freyre = Casa-Grande • Sérgio Buarque = Raízes / homem cordial • Caio Prado = sentido da colonização • Faoro = Os Donos do Poder / patrimonialismo • Florestan = crítica à democracia racial • Darcy = O Povo Brasileiro."
       }
-    ]
+    ],
+    "studyPhase": 3,
+    "themeGroup": "Brasil, Desigualdades e Movimentos Sociais"
   },
   {
     "id": "esp_50_soc_pensamento_negro_ensino",
@@ -2454,6 +2698,356 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
       {
         "heading": "5. Resumo de bolso",
         "body": "Guerreiro Ramos = redução sociológica • Abdias = TEN / crítica ao branqueamento • Clóvis Moura = quilombos/resistência • Lélia = amefricanidade • Sueli Carneiro = epistemicídio • Leis 10.639/11.645 = currículo transversal."
+      }
+    ],
+    "studyPhase": 3,
+    "themeGroup": "Brasil, Desigualdades e Movimentos Sociais"
+  },
+  {
+    "id": "pt_35_coesao_conectores_paragrafo",
+    "area": "Português",
+    "skillTag": "interpretacao_coesao",
+    "title": "Português 35/40: Coesão entre Parágrafos e Conectores Situacionais",
+    "subtitle": "Como 'Diante desse cenário', 'Sob essa perspectiva' e 'De modo convergente' amarram o texto",
+    "studyPhase": 2,
+    "themeGroup": "Leitura, Coesão e Texto",
+    "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Quando você troca de parágrafo, uma boa expressão de ligação avisa ao leitor se você vai continuar o mesmo raciocínio, somar um exemplo parecido ou propor uma solução para o problema anterior."
+      },
+      {
+        "heading": "1. Mecanismo da Coesão Interparagrafal",
+        "body": "Conectores posicionados no início do período ou do parágrafo — como *Sob essa perspectiva*, *Nesse sentido*, *De modo convergente* e *Diante desse cenário* — funcionam como pontes lógicas que retomam o argumento imediatamente anterior sem precisar repeti-lo."
+      },
+      {
+        "heading": "2. Mapa Rápido de Sentidos na Legalle",
+        "body": "*Sob essa perspectiva* retoma o ponto de vista recém-apresentado; *De modo convergente* soma outro exemplo alinhado à mesma tese; *Diante desse cenário* introduz uma resposta ou consequência prática a um problema descrito antes; *Em contrapartida / Por outro lado* marca virada argumentativa."
+      },
+      {
+        "heading": "3. Mini-exemplo Aplicado",
+        "body": "Se o 1º parágrafo descreve bolhas algorítmicas e *cyberbullying*, e o 2º começa com *'Diante desse cenário, a legislação brasileira...'*, a expressão estabelece **contextualização situacional**, apresentando as leis como resposta ao problema exposto."
+      },
+      {
+        "heading": "4. Resumo de bolso",
+        "body": "Olhe SEMPRE para a última frase do parágrafo anterior • Sob essa perspectiva = retoma ponto de vista • De modo convergente = soma exemplo na mesma direção • Diante desse cenário = apresenta resposta ao problema."
+      }
+    ]
+  },
+  {
+    "id": "pt_36_relativos_cujo_onde_avancado",
+    "area": "Português",
+    "skillTag": "pronomes_relativos",
+    "title": "Português 36/40: Casos Críticos de CUJO, ONDE e AONDE com Preposição",
+    "subtitle": "Eliminando as 3 armadilhas mais cobradas em pronomes relativos na norma culta",
+    "studyPhase": 3,
+    "themeGroup": "Sintaxe, Pronomes e Pontuação",
+    "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Duas regras que derrubam muita gente boa: nunca escreva 'cujo o' ou 'cuja a' (o artigo já mora dentro de 'cujo'), e só use 'aonde' com verbos que indicam movimento até um lugar físico."
+      },
+      {
+        "heading": "1. As Três Leis de Ouro de CUJO",
+        "body": "(1) Indica posse entre dois substantivos (*o autor cuja obra li* = a obra do autor); (2) Concorda em gênero e número com o termo **depois** dele (*cujos princípios*); (3) **NUNCA** aceita artigo definido depois (*cuja a* e *cujo o* são erros eliminatórios)."
+      },
+      {
+        "heading": "2. Preposição Antes de CUJO e ONDE vs. AONDE",
+        "body": "Se o verbo da oração pede preposição, ela migra obrigatoriamente para **antes** de *cujo* (*o pesquisador **a cujas** conclusões aderimos*, pois quem adere, adere **a**). Já *onde* exige lugar físico estático (*a escola onde estudo*), e *aonde* exige lugar físico + verbo de movimento com preposição *a* (*o campus aonde nos dirigimos*)."
+      },
+      {
+        "heading": "3. Mini-exemplo Aplicado",
+        "body": "Errado: *'A lei onde consta o prazo e cujo o teor concordamos.'* Correto: *'A lei **em que** consta o prazo e **com cujo** teor concordamos.'*"
+      },
+      {
+        "heading": "4. Resumo de bolso",
+        "body": "CUJO = posse + concorda com o seguinte + ZERO artigo depois • Preposição do verbo vai ANTES do relativo • ONDE = lugar físico fixo • AONDE = movimento (ir/chegar/dirigir-se a)."
+      }
+    ]
+  },
+  {
+    "id": "pt_37_conjuncoes_concessao_causa_proporcao",
+    "area": "Português",
+    "skillTag": "conjuncoes",
+    "title": "Português 37/40: Conjunções Cultas de Alto Corte (Conquanto, Porquanto, À Medida Que)",
+    "subtitle": "Dominando os conectivos raros que separam quem gabarita Português na Legalle",
+    "studyPhase": 3,
+    "themeGroup": "Sintaxe, Pronomes e Pontuação",
+    "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Palavras como 'conquanto' e 'porquanto' parecem difíceis só porque são raras na fala. Basta traduzi-las na hora: 'conquanto' = embora; 'porquanto' = porque; 'à medida que' = conforme/quanto mais."
+      },
+      {
+        "heading": "1. Concessivas Cultas vs. Causais Cultas",
+        "body": "*Conquanto*, *malgrado*, *posto que* e *ainda que* equivalem a **embora** (concessão) e pedem verbo no **subjuntivo**. Já *porquanto*, *visto que*, *uma vez que* e *na medida em que* equivalem a **porque** (causa/explicação)."
+      },
+      {
+        "heading": "2. O Par Mais Perigoso da Prova",
+        "body": "**À medida que** (com crase) = **proporção** (duas variáveis mudando juntas, como *quanto mais... tanto mais...*). **Na medida em que** (sem crase) = **causa** (= *tendo em vista que / porque*). Jamais troque uma pela outra — e evite o híbrido incorreto *'à medida em que'*."
+      },
+      {
+        "heading": "3. Finalidade vs. Consequência em 'De modo que'",
+        "body": "Locuções como *de modo que*, *de forma que* e *de sorte que* indicam **finalidade** quando acompanhadas de verbo no **subjuntivo** (*de modo que realizem* = para que) e **consequência** quando o verbo está no **indicativo** (*de modo que realizaram*)."
+      },
+      {
+        "heading": "4. Resumo de bolso",
+        "body": "Conquanto/Malgrado = EMBORA (concessão + subjuntivo) • Porquanto = PORQUE (causa) • À medida que = PROPORÇÃO • Na medida em que = CAUSA."
+      }
+    ]
+  },
+  {
+    "id": "pt_38_figuras_ironia_paradoxo",
+    "area": "Português",
+    "skillTag": "interpretacao_coesao",
+    "title": "Português 38/40: Ironia, Paradoxo, Antítese e Recursos Expressivos",
+    "subtitle": "Diferenciando figuras de linguagem e efeitos de sentido em textos argumentativos",
+    "studyPhase": 2,
+    "themeGroup": "Leitura, Coesão e Texto",
+    "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Textos opinativos usam contrastes para chamar atenção: colocar dois opostos lado a lado ('luz e sombra') é antítese; juntar ideias que se chocam logicamente ('preso na ilusão de liberdade') é paradoxo."
+      },
+      {
+        "heading": "1. Antítese vs. Paradoxo",
+        "body": "**Antítese** aproxima palavras de sentidos opostos sem gerar contradição lógica (*'entre a certeza e a dúvida, entre o silêncio e o debate'*). **Paradoxo** cria uma contradição aparente que provoca reflexão crítica (*'cria a ilusão de escolha absoluta enquanto aprofunda bolhas de opinião'*)."
+      },
+      {
+        "heading": "2. Ironia, Metáfora, Metonímia e Eufemismo",
+        "body": "**Ironia** diz o oposto do que se pretende criticar; **metáfora** faz comparação implícita sem *como*; **metonímia** substitui parte pelo todo ou autor pela obra (*'ler Bourdieu'*); **eufemismo** suaviza uma expressão dura."
+      },
+      {
+        "heading": "3. Mini-exemplo Aplicado",
+        "body": "Em *'O mercado exige trabalhadores cada vez mais livres — e cada vez mais presos ao aplicativo'*, há **paradoxo** (liberdade aparente vs. subordinação real)."
+      },
+      {
+        "heading": "4. Resumo de bolso",
+        "body": "Antítese = pares opostos • Paradoxo = contradição lógica crítica • Ironia = dizer o contrário • Metonímia = parte pelo todo / autor pela obra."
+      }
+    ]
+  },
+  {
+    "id": "pt_39_hifen_acentuacao_hiatos",
+    "area": "Português",
+    "skillTag": "ortografia_acentuacao",
+    "title": "Português 39/40: Hífen, Hiatos e Acentos Diferenciais no Novo Acordo",
+    "subtitle": "Regras exatas de grafia e acentuação que a banca testa em palavras de Sociologia e Direito",
+    "studyPhase": 2,
+    "themeGroup": "Ortografia e Léxico",
+    "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Para acertar o hífen sem sofrer, lembre do ímã: vogais iguais se separam ('auto-organização'), diferentes se juntam ('infraestrutura'), e antes de R ou S dobra a letra ('antirracismo')."
+      },
+      {
+        "heading": "1. Regra de Ouro do Hífen",
+        "body": "Prefixo terminado em vogal + palavra iniciada pela **mesma vogal** → **usa hífen** (*auto-organização, micro-ondas, anti-inflamatório*). Vogal + **vogal diferente ou consoante diferente de R/S/H** → **junta tudo** (*socioeconômica, infraestrutura, eletromecânica, antidemocrática*). Vogal + **R ou S** → **dobra** (*antirracismo, minissaia*)."
+      },
+      {
+        "heading": "2. Regra do Hiato e Acentos Mantidos",
+        "body": "Acentuam-se **i** e **u** tônicos quando formam hiato com a vogal anterior, sozinhos na sílaba ou seguidos de **s** (*sa-ú-de, pa-ís, con-te-ú-do, a-tri-bu-í-do*) — exceto antes de **nh** (*rainha*) ou após ditongo em paroxítonas (*feiura*). Acentos diferenciais obrigatórios mantidos: **pôde** (passado) vs. *pode* (presente); **pôr** (verbo) vs. *por* (preposição); **têm/vêm** (plural) vs. *tem/vem* (singular)."
+      },
+      {
+        "heading": "3. Mini-exemplo Aplicado",
+        "body": "Correto: *auto-organização* (o+o), *eletromecânica* (o+m), *socioeconômica* (o+e), *saúde* (hiato tônico)."
+      },
+      {
+        "heading": "4. Resumo de bolso",
+        "body": "Iguais separam (o-o) • Diferentes juntam (o+e, o+m) • Vogal + r/s dobra (rr/ss) • Hiato i/u sozinho ou +s leva acento • pôde / pôr / têm / vêm mantêm acento."
+      }
+    ]
+  },
+  {
+    "id": "pt_40_crase_regencia_casos_corte",
+    "area": "Português",
+    "skillTag": "crase",
+    "title": "Português 40/40: Crase com 'À Qual', 'Àquele' e Regência Nominal de Prova",
+    "subtitle": "Casos de corte em textos jurídico-administrativos e acadêmicos",
+    "studyPhase": 3,
+    "themeGroup": "Regência e Crase",
+    "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Ficou na dúvida se 'a qual' leva crase? Troque a palavra feminina anterior por uma masculina: se virar 'ao qual', tem crase ('à qual'); se ficar só 'o qual', não tem crase."
+      },
+      {
+        "heading": "1. Crase em 'À Qual / Às Quais' e 'Àquele(a)'",
+        "body": "Troque o substantivo feminino por um masculino equivalente: se virar **ao qual** (ou **a este** → **àquele**), a crase é obrigatória! Ex.: *'A norma **à qual** obedecemos'* → *'O decreto **ao qual** obedecemos'* (tem crase). Se o relativo for sujeito ou objeto direto (*'A norma **a qual** analisamos'*), não há preposição nem crase."
+      },
+      {
+        "heading": "2. Regência Nominal Campeã em Provas",
+        "body": "*Favorável **a***, *apto **a/para***, *alheio **a***, *imune **a***, *propenso **a***, *vinculado **a***, *subordinado **a***, *adesão **a***, *submissão **a***, *fiel **a***, *compatível **com***, *crença **em***. Cuidado: *perante* e *contra* já são preposições, logo **nunca** admitem crase depois delas (*perante as normas*)."
+      },
+      {
+        "heading": "3. Mini-exemplo Aplicado",
+        "body": "Correto: *'A avaliação **à qual** os estudantes foram submetidos'* (submetidos **a** + *a qual*). Errado: *'A comissão **à qual** analisou o recurso'* (sujeito nunca leva preposição)."
+      },
+      {
+        "heading": "4. Resumo de bolso",
+        "body": "À qual = teste com AO QUAL • Àquele = verbo pede 'a' • Sujeito/Objeto direto nunca têm crase • Perante/Contra + artigo = SEM crase."
+      }
+    ]
+  },
+  {
+    "id": "esp_51_soc_comparacao_classicos_estado_trabalho",
+    "area": "Específicas",
+    "skillTag": "sociologia_eixos",
+    "title": "Específicas 51/56: Comparação Cruzada — Marx, Weber e Durkheim (Estado e Trabalho)",
+    "subtitle": "Contrastes conceituais finos entre os três clássicos que a banca cobra em Nível 3",
+    "studyPhase": 3,
+    "themeGroup": "Sociologia — Comparação Avançada",
+    "cards": [
+      {
+        "heading": "1. Concepção de Estado nos Três Clássicos",
+        "body": "**Marx:** o Estado não é árbitro neutro, mas expressão política da dominação de classe (comitê que gere os negócios comuns da burguesia, com autonomia relativa em conjunturas como o bonapartismo). **Weber:** associação política que reivindica com êxito o **monopólio do uso legítimo da força física** em dado território, operando pela burocracia racional-legal. **Durkheim:** órgão de consciência coletiva e regulação moral que protege os direitos individuais contra corporativismos e anomia."
+      },
+      {
+        "heading": "2. Divisão Social do Trabalho e Patologias",
+        "body": "Para **Durkheim**, a divisão do trabalho produz **solidariedade orgânica** (interdependência funcional), sendo a crise um estado anormal (**anomia** ou divisão forçada). Para **Marx**, a divisão capitalista do trabalho gera **alienação/estranhamento** e **exploração da mais-valia** — contradições estruturais do próprio sistema, não meros desvios morais. Para **Weber**, o capitalismo moderno articula cálculo racional, disciplina burocrática e desencantamento do mundo."
+      },
+      {
+        "heading": "3. Pegadinha Clássica de Prova",
+        "body": "A banca mistura **anomia** (Durkheim: enfraquecimento das normas morais de regulação) com **alienação** (Marx: separação entre trabalhador, meios de produção e produto do trabalho) ou atribui a Weber determinismo econômico unilateral."
+      },
+      {
+        "heading": "4. Resumo de bolso",
+        "body": "Estado: Marx (classe) ≠ Weber (monopólio da violência legítima) ≠ Durkheim (regulação moral) • Crise: Durkheim (anomia) ≠ Marx (alienação/exploração) ≠ Weber (gaiola de ferro burocrática)."
+      }
+    ]
+  },
+  {
+    "id": "esp_52_soc_comparacao_reproducao_emancipacao",
+    "area": "Específicas",
+    "skillTag": "sociologia_eixos",
+    "title": "Específicas 52/56: Comparação Cruzada — Bourdieu, Gramsci, Freire e Saviani",
+    "subtitle": "Reprodução simbólica, hegemonia, dialogicidade e pedagogia histórico-crítica na escola",
+    "studyPhase": 3,
+    "themeGroup": "Sociologia — Comparação Avançada",
+    "cards": [
+      {
+        "heading": "1. Escola como Reprodução vs. Espaço de Disputa",
+        "body": "**Bourdieu & Passeron** (crítico-reprodutivistas) mostram como a escola transforma desigualdades de **capital cultural** em suposto mérito individual, exercendo **violência simbólica**. **Gramsci** vê a escola como aparelho de **hegemonia** em disputa, propondo a **escola unitária** que supere a dualidade entre trabalho manual e intelectual."
+      },
+      {
+        "heading": "2. Paulo Freire vs. Dermeval Saviani",
+        "body": "Ambos são críticos da escola tradicional autoritária, mas com ênfases distintas: **Paulo Freire** centra-se na **dialogicidade**, temas geradores e crítica à *educação bancária* rumo à conscientização e práxis emancipatória. **Dermeval Saviani** (Pedagogia Histórico-Crítica) enfatiza a **socialização do saber sistematizado** como instrumento de luta das classes populares, partindo da prática social, passando por problematização/instrumentalização/catarse até o retorno à prática social."
+      },
+      {
+        "heading": "3. Pegadinha Clássica de Prova",
+        "body": "Confundir **habitus** (Bourdieu: disposições duráveis incorporadas que estruturam práticas, sem determinismo mecânico) com **consciência coletiva** (Durkheim) ou afirmar que Saviani rejeita conteúdos clássicos."
+      },
+      {
+        "heading": "4. Resumo de bolso",
+        "body": "Bourdieu = capital cultural/violência simbólica • Gramsci = hegemonia/escola unitária • Freire = dialogicidade/anti-bancária • Saviani = saber sistematizado/prática social."
+      }
+    ]
+  },
+  {
+    "id": "esp_53_soc_comparacao_racionalidade_cultura",
+    "area": "Específicas",
+    "skillTag": "sociologia_eixos",
+    "title": "Específicas 53/56: Comparação Cruzada — Weber, Escola de Frankfurt, Habermas e Bauman",
+    "subtitle": "Racionalidade instrumental, indústria cultural, ação comunicativa e modernidade líquida",
+    "studyPhase": 3,
+    "themeGroup": "Sociologia — Comparação Avançada",
+    "cards": [
+      {
+        "heading": "1. Racionalidade: de Weber a Adorno/Horkheimer e Habermas",
+        "body": "**Weber** distingue racionalidade referente a fins (instrumental) e referente a valores, diagnosticando o desencantamento do mundo. **Adorno e Horkheimer** (1ª geração de Frankfurt) radicalizam a crítica na *Dialética do Esclarecimento*, mostrando a razão instrumental convertida em dominação e na **indústria cultural** (padronização, semiformação). **Habermas** (2ª geração) busca saída emancipatória na **racionalidade comunicativa** (entendimento intersubjetivo na esfera pública contra a colonização do mundo da vida pelo sistema)."
+      },
+      {
+        "heading": "2. Walter Benjamin e Zygmunt Bauman",
+        "body": "Diferentemente do pessimismo fechado de Adorno, **Walter Benjamin** enxerga na perda da **aura** pela reprodutibilidade técnica também um potencial democratizante e politizador da arte. Já **Bauman** analisa a **modernidade líquida**: fragilização dos vínculos, individualização dos riscos estruturais e sociedade de consumidores."
+      },
+      {
+        "heading": "3. Pegadinha Clássica de Prova",
+        "body": "Atribuir a **Adorno** a visão otimista da reprodutibilidade técnica (que é de **Benjamin**) ou dizer que **Habermas** abandona completamente o projeto da modernidade (ele o vê como projeto inacabado)."
+      },
+      {
+        "heading": "4. Resumo de bolso",
+        "body": "Weber = racionalização/burocracia • Adorno/Horkheimer = indústria cultural/razão instrumental • Benjamin = perda da aura/potencial político • Habermas = ação comunicativa • Bauman = modernidade líquida."
+      }
+    ]
+  },
+  {
+    "id": "esp_54_soc_comparacao_brasil_interpretacoes",
+    "area": "Específicas",
+    "skillTag": "sociologia_eixos",
+    "title": "Específicas 54/56: Comparação Cruzada — Intérpretes do Brasil",
+    "subtitle": "Freyre, Sérgio Buarque, Caio Prado Jr., Raymundo Faoro e Florestan Fernandes frente a frente",
+    "studyPhase": 3,
+    "themeGroup": "Sociologia — Comparação Avançada",
+    "cards": [
+      {
+        "heading": "1. Do Patriarcalismo ao Patrimonialismo",
+        "body": "**Gilberto Freyre** (*Casa-Grande & Senzala*) enfatiza a família patriarcal e a plasticidade cultural/miscigenação (tese depois criticada como base do mito da democracia racial). **Sérgio Buarque de Holanda** (*Raízes do Brasil*) formula o **homem cordial**: domínio da afetividade/esfera privada sobre a impessoalidade pública. **Raymundo Faoro** (*Os Donos do Poder*) desloca o foco para o **patrimonialismo** herdado de Portugal: um **estamento burocrático** que precede e tutela a sociedade civil."
+      },
+      {
+        "heading": "2. Sentido da Colonização e Racismo Estrutural",
+        "body": "**Caio Prado Jr.** (*Formação do Brasil Contemporâneo*) explica o Brasil pelo **sentido da colonização** (empresa mercantil exportadora, latifundiária e escravista voltada ao mercado externo). **Florestan Fernandes** (*A Integração do Negro na Sociedade de Classes*) desmonta o mito da democracia racial, provando que a abolição sem reparação perpetuou desigualdades raciais e de classe na ordem competitiva."
+      },
+      {
+        "heading": "3. Pegadinha Clássica de Prova",
+        "body": "Confundir **homem cordial** (Sérgio Buarque = age pelo afeto/paixão, o que inclui tanto intimidade quanto violência, NÃO significa 'pessoa boazinha') com **estamento burocrático patrimonialista** (Faoro) ou atribuir a crítica ao mito da democracia racial a Freyre."
+      },
+      {
+        "heading": "4. Resumo de bolso",
+        "body": "Freyre = casa-grande/miscigenação • Sérgio Buarque = homem cordial (afetividade vs. impessoalidade) • Caio Prado = sentido da colonização • Faoro = estamento burocrático/patrimonialismo • Florestan = crítica à democracia racial."
+      }
+    ]
+  },
+  {
+    "id": "esp_55_soc_comparacao_trabalho_algoritmos",
+    "area": "Específicas",
+    "skillTag": "sociologia_eixos",
+    "title": "Específicas 55/56: Comparação Cruzada — Taylorismo, Toyotismo e Uberização Digital",
+    "subtitle": "Reestruturação produtiva, Ricardo Antunes, gestão algorítmica e precarização contemporânea",
+    "studyPhase": 3,
+    "themeGroup": "Sociologia — Comparação Avançada",
+    "cards": [
+      {
+        "heading": "1. Fordismo/Taylorismo vs. Toyotismo (Acumulação Flexível)",
+        "body": "**Taylorismo/Fordismo:** produção em massa, estoques elevados, linha de montagem rígida, tarefas parceladas e separação estrita entre concepção e execução. **Toyotismo (Ohno):** produção enxuta sob demanda (*just-in-time*), estoque mínimo (*kanban*), trabalhador polivalente/multifuncional, terceirização e captura da subjetividade operária por metas e círculos de qualidade."
+      },
+      {
+        "heading": "2. Ricardo Antunes e a Uberização (Plataformização)",
+        "body": "**Ricardo Antunes** analisa a *classe-que-vive-do-trabalho* e o **privilégio da servidão**: sob plataformas digitais, algoritmos gerenciam ritmo, rotas, tarifas e punições em tempo real, mascarando relações de subordinação sob a ideologia do 'empreendedorismo de si mesmo' (trabalhador *just-in-time* sem direitos trabalhistas)."
+      },
+      {
+        "heading": "3. Pegadinha Clássica de Prova",
+        "body": "Afirmar que o **toyotismo** eliminou a exploração ou tornou o trabalho plenamente autônomo — na verdade, ele intensificou o trabalho via polivalência e metas, enquanto a **uberização** transfere riscos e custos (veículo, manutenção, internet) ao próprio trabalhador."
+      },
+      {
+        "heading": "4. Resumo de bolso",
+        "body": "Ford/Taylor = rígido, estoque alto, tarefa única • Toyotismo = flexível, just-in-time, polivalente • Uberização/Antunes = gestão algorítmica, risco transferido ao trabalhador, falso empreendedorismo."
+      }
+    ]
+  },
+  {
+    "id": "esp_56_soc_comparacao_desigualdades_direitos",
+    "area": "Específicas",
+    "skillTag": "sociologia_eixos",
+    "title": "Específicas 56/56: Comparação Cruzada — Cidadania, Movimentos Sociais e Interseccionalidade",
+    "subtitle": "T. H. Marshall, Novos Movimentos Sociais, racismo estrutural e interseccionalidade",
+    "studyPhase": 3,
+    "themeGroup": "Sociologia — Comparação Avançada",
+    "cards": [
+      {
+        "heading": "1. Cidadania em T. H. Marshall vs. Caso Brasileiro",
+        "body": "**T. H. Marshall** descreveu na Inglaterra a sequência histórica **direitos civis (séc. XVIII) → políticos (séc. XIX) → sociais (séc. XX)**. No Brasil (como destaca **José Murilo de Carvalho**), essa ordem foi **invertida**: direitos sociais foram concedidos de cima para baixo (Era Vargas) antes da consolidação plena dos direitos civis e políticos (a chamada *cidadania regulada*, de Wanderley Guilherme dos Santos)."
+      },
+      {
+        "heading": "2. Novos Movimentos Sociais e Interseccionalidade",
+        "body": "Os **Novos Movimentos Sociais** (Touraine, Melucci) ampliam a pauta para além da luta fabril tradicional, incorporando identidade, reconhecimento, gênero, raça, meio ambiente e direitos culturais — sem eliminar a desigualdade material. Já a **interseccionalidade** (Kimberlé Crenshaw, Lélia Gonzalez, Patrícia Hill Collins) mostra que raça, gênero e classe não se somam isoladamente, mas se **articulam estruturalmente** produzindo vulnerabilidades específicas."
+      },
+      {
+        "heading": "3. Pegadinha Clássica de Prova",
+        "body": "Dizer que o Brasil seguiu fielmente a ordem cronológica britânica de Marshall, ou reduzir o racismo estrutural (Silvio Almeida) a mero desvio psicológico individual."
+      },
+      {
+        "heading": "4. Resumo de bolso",
+        "body": "Marshall = civil→político→social (no Brasil: ordem invertida) • NMS = identidade + reconhecimento • Interseccionalidade = raça+gênero+classe articulados • Racismo estrutural = parte da organização política/econômica."
       }
     ]
   }
