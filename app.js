@@ -1,16 +1,12 @@
 (() => {
   "use strict";
 
-  const APP_VERSION = "v19";
+  const APP_VERSION = "v20";
   const LAST_SEEN_VERSION_KEY = "liberato_last_seen_version";
   const APP_CHANGELOG = [
-    "110 micro-aulas temáticas (expansão de 70 para 110) com 100% das 2.155 questões realinhadas aos seus eixos exatos.",
-    "Micro-aulas telegráficas reescritas no padrão didático Conceito → Mecanismo → Pegadinha → Mini-exemplo.",
-    "Layout e cores recalibrados para contraste WCAG AA (≥ 4,5:1), corrigindo a legibilidade do glossário e barra inferior no modo escuro.",
-    "Novo motor anti-repetição: prioridade estrita a questões inéditas, histórico persistente entre sessões e follow-up não determinístico.",
-    "Caça-Erros e Revisão corrigidos para testar o mesmo conteúdo com questões inéditas (sem repetir a questão errada).",
-    "Projeção de nota e Chance de Gabaritar recalibradas estatisticamente, somadas ao indicador de Prontidão Competitiva.",
-    "Cache offline confiável (cache-first + ignoreSearch) e proteção contra recarregamento automático durante simulados."
+    "Reconstrução dos 3 Textos Base ausentes nas 15 questões de interpretação de Português (PT_16_251 a PT_16_265), 100% alinhados aos enunciados e gabaritos.",
+    "Destaque visual de alto contraste (WCAG AA nos modos claro e escuro) para termos grifados em 897 enunciados, textos-base e alternativas.",
+    "Marcação explícita corrigida nas 5 questões de Português cujas alternativas ainda não exibiam o termo destacado (PT_24_400, 410, 411, 419 e 442)."
   ];
   const STORAGE_KEY = "liberato_quest_state_v1";
   const SESSION_KEY = "liberato_active_session_v1";
@@ -1373,13 +1369,13 @@
     qTopic.textContent = q.topic;
     if (q.passage) {
       qPassage.hidden = false;
-      qPassage.innerHTML = formatInlineMarkdown(q.passage);
+      qPassage.innerHTML = formatQuestionMarkdown(q.passage);
     } else {
       qPassage.hidden = true;
       qPassage.textContent = "";
     }
 
-    qPrompt.innerHTML = formatInlineMarkdown(q.prompt);
+    qPrompt.innerHTML = formatQuestionMarkdown(q.prompt);
     if (q.lawFootnote && !q.footnoteSpoilerGuard) {
       qLawFootnote.innerHTML = `📌 <strong>Referência Legal:</strong> ${escapeHtml(q.lawFootnote)}`;
       qLawFootnote.hidden = false;
@@ -1393,7 +1389,7 @@
       btn.type = "button";
       btn.className = "option-btn";
       btn.dataset.index = idx;
-      btn.innerHTML = `<span class="option-key">${LETTERS[idx]}</span><span>${formatInlineMarkdown(optText)}</span>`;
+      btn.innerHTML = `<span class="option-key">${LETTERS[idx]}</span><span>${formatQuestionMarkdown(optText)}</span>`;
       btn.addEventListener("click", () => handleAnswer(idx));
       qOptions.appendChild(btn);
     });
@@ -1418,6 +1414,12 @@
   function formatInlineMarkdown(str) {
     return escapeHtml(str)
       .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+      .replace(/\*([^*]+?)\*/g, "<em>$1</em>");
+  }
+
+  function formatQuestionMarkdown(str) {
+    return escapeHtml(str)
+      .replace(/\*\*(.+?)\*\*/g, '<mark class="term-highlight">$1</mark>')
       .replace(/\*([^*]+?)\*/g, "<em>$1</em>");
   }
 

@@ -1,4 +1,4 @@
-// Gerado e auditado automaticamente (v19 — realinhamento tematico 100%)
+// Gerado e auditado automaticamente (v20 — Textos Base reconstruídos + destaques corrigidos)
 window.LIBERATO_QUESTIONS = [
   {
     "id": "ESP_01_01",
@@ -14666,7 +14666,7 @@ window.LIBERATO_QUESTIONS = [
     "module": "Português Integrado",
     "skillTag": "lexico_paronimos",
     "topic": "Bloco 1 — Interpretação de Texto e Coesão (Q251–Q265)",
-    "passage": "",
+    "passage": "Texto Base I\nEmbora a sociologia clássica de Émile Durkheim tenha enfatizado a educação como processo de socialização metódica voltado à coesão moral e à reprodução de consensos sociais, a pedagogia contemporânea compreende a escola como um espaço de disputas simbólicas e emancipação. Sob essa perspectiva, o princípio da gestão democrática do ensino público, consagrado pela Constituição de 1988 e pela LDB, articula-se ao ideal freireano de dialogicidade para transformar a participação da comunidade escolar em prática cotidiana. Assim, formar sujeitos críticos exige ultrapassar a mera transmissão vertical de conteúdos, integrando o saber sistematizado ao diálogo coletivo e à construção compartilhada do projeto político-pedagógico.",
     "prompt": "Qual é a tese central defendida no Texto Base I?",
     "options": [
       "A pedagogia contemporânea rejeita a socialização coletiva na escola, sustentando que o conhecimento sistematizado bloqueia o diálogo.",
@@ -14687,7 +14687,7 @@ window.LIBERATO_QUESTIONS = [
     "module": "Português Integrado",
     "skillTag": "conjuncoes",
     "topic": "Bloco 1 — Interpretação de Texto e Coesão (Q251–Q265)",
-    "passage": "",
+    "passage": "Texto Base I\nEmbora a sociologia clássica de Émile Durkheim tenha enfatizado a educação como processo de socialização metódica voltado à coesão moral e à reprodução de consensos sociais, a pedagogia contemporânea compreende a escola como um espaço de disputas simbólicas e emancipação. Sob essa perspectiva, o princípio da gestão democrática do ensino público, consagrado pela Constituição de 1988 e pela LDB, articula-se ao ideal freireano de dialogicidade para transformar a participação da comunidade escolar em prática cotidiana. Assim, formar sujeitos críticos exige ultrapassar a mera transmissão vertical de conteúdos, integrando o saber sistematizado ao diálogo coletivo e à construção compartilhada do projeto político-pedagógico.",
     "prompt": "No início do texto, a conjunção **\"Embora\"** estabelece entre a concepção durkheimiana e a perspectiva da pedagogia contemporânea uma relação de:",
     "options": [
       "Condicionalidade, sugerindo que a escola contemporânea rejeita processos de socialização.",
@@ -14708,7 +14708,7 @@ window.LIBERATO_QUESTIONS = [
     "module": "Português Integrado",
     "skillTag": "interpretacao_coesao",
     "topic": "Bloco 1 — Interpretação de Texto e Coesão (Q251–Q265)",
-    "passage": "",
+    "passage": "Texto Base I\nEmbora a sociologia clássica de Émile Durkheim tenha enfatizado a educação como processo de socialização metódica voltado à coesão moral e à reprodução de consensos sociais, a pedagogia contemporânea compreende a escola como um espaço de disputas simbólicas e emancipação. Sob essa perspectiva, o princípio da gestão democrática do ensino público, consagrado pela Constituição de 1988 e pela LDB, articula-se ao ideal freireano de dialogicidade para transformar a participação da comunidade escolar em prática cotidiana. Assim, formar sujeitos críticos exige ultrapassar a mera transmissão vertical de conteúdos, integrando o saber sistematizado ao diálogo coletivo e à construção compartilhada do projeto político-pedagógico.",
     "prompt": "A expressão **\"Sob essa perspectiva\"**, no início do segundo período, retoma e articula:",
     "options": [
       "A visão contemporânea da escola como espaço de disputas simbólicas e emancipação.",
@@ -14729,7 +14729,7 @@ window.LIBERATO_QUESTIONS = [
     "module": "Português Integrado",
     "skillTag": "interpretacao_coesao",
     "topic": "Bloco 1 — Interpretação de Texto e Coesão (Q251–Q265)",
-    "passage": "",
+    "passage": "Texto Base I\nEmbora a sociologia clássica de Émile Durkheim tenha enfatizado a educação como processo de socialização metódica voltado à coesão moral e à reprodução de consensos sociais, a pedagogia contemporânea compreende a escola como um espaço de disputas simbólicas e emancipação. Sob essa perspectiva, o princípio da gestão democrática do ensino público, consagrado pela Constituição de 1988 e pela LDB, articula-se ao ideal freireano de dialogicidade para transformar a participação da comunidade escolar em prática cotidiana. Assim, formar sujeitos críticos exige ultrapassar a mera transmissão vertical de conteúdos, integrando o saber sistematizado ao diálogo coletivo e à construção compartilhada do projeto político-pedagógico.",
     "prompt": "No trecho *\"ultrapassar a mera transmissão **vertical** de conteúdos\"*, o adjetivo destacado e o contexto permitem inferir uma crítica a qual concepção pedagógica?",
     "options": [
       "À pedagogia histórico-crítica de Dermeval Saviani, por defender que a escola deve socializar o saber sistematizado produzido historicamente pela humanidade.",
@@ -14750,7 +14750,7 @@ window.LIBERATO_QUESTIONS = [
     "module": "Português Integrado",
     "skillTag": "interpretacao_coesao",
     "topic": "Bloco 1 — Interpretação de Texto e Coesão (Q251–Q265)",
-    "passage": "",
+    "passage": "Texto Base I\nEmbora a sociologia clássica de Émile Durkheim tenha enfatizado a educação como processo de socialização metódica voltado à coesão moral e à reprodução de consensos sociais, a pedagogia contemporânea compreende a escola como um espaço de disputas simbólicas e emancipação. Sob essa perspectiva, o princípio da gestão democrática do ensino público, consagrado pela Constituição de 1988 e pela LDB, articula-se ao ideal freireano de dialogicidade para transformar a participação da comunidade escolar em prática cotidiana. Assim, formar sujeitos críticos exige ultrapassar a mera transmissão vertical de conteúdos, integrando o saber sistematizado ao diálogo coletivo e à construção compartilhada do projeto político-pedagógico.",
     "prompt": "Assinale a alternativa que expressa corretamente um **pressuposto** contido na frase final do Texto Base I (*\"Assim, formar sujeitos críticos exige ultrapassar a mera transmissão vertical de conteúdos...\"*):",
     "options": [
       "A transmissão vertical ainda ocorre como prática escolar insuficiente para formar sujeitos críticos.",
@@ -14771,7 +14771,7 @@ window.LIBERATO_QUESTIONS = [
     "module": "Português Integrado",
     "skillTag": "interpretacao_coesao",
     "topic": "Bloco 1 — Interpretação de Texto e Coesão (Q251–Q265)",
-    "passage": "",
+    "passage": "Texto Base II\nAo analisar a formação da sociedade de classes no Brasil, Florestan Fernandes desmontou o mito da democracia racial ao demonstrar que a abolição formal da escravatura não garantiu a integração igualitária da população negra. Nesse horizonte de enfrentamento ao racismo estrutural, o Estatuto da Igualdade Racial (Lei nº 12.288/2010) consolida políticas de ações afirmativas concebidas para reparar desigualdades históricas, e não para criar privilégios. De modo convergente, a Lei Brasileira de Inclusão (LBI — Lei nº 13.146/2015) deslocou o foco da deficiência como limitação individual para as barreiras sociais e atitudinais, reafirmando que a equidade exige políticas públicas voltadas à inclusão estrutural.",
     "prompt": "De acordo com o Texto Base II, qual elemento aproxima o Estatuto da Igualdade Racial e a Lei Brasileira de Inclusão?",
     "options": [
       "A defesa de que a igualdade formal na lei trabalhista assegura mobilidade social sem ações afirmativas.",
@@ -14792,7 +14792,7 @@ window.LIBERATO_QUESTIONS = [
     "module": "Português Integrado",
     "skillTag": "interpretacao_coesao",
     "topic": "Bloco 1 — Interpretação de Texto e Coesão (Q251–Q265)",
-    "passage": "",
+    "passage": "Texto Base II\nAo analisar a formação da sociedade de classes no Brasil, Florestan Fernandes desmontou o mito da democracia racial ao demonstrar que a abolição formal da escravatura não garantiu a integração igualitária da população negra. Nesse horizonte de enfrentamento ao racismo estrutural, o Estatuto da Igualdade Racial (Lei nº 12.288/2010) consolida políticas de ações afirmativas concebidas para reparar desigualdades históricas, e não para criar privilégios. De modo convergente, a Lei Brasileira de Inclusão (LBI — Lei nº 13.146/2015) deslocou o foco da deficiência como limitação individual para as barreiras sociais e atitudinais, reafirmando que a equidade exige políticas públicas voltadas à inclusão estrutural.",
     "prompt": "No trecho *\"para reparar desigualdades históricas, **e não para criar privilégios**\"*, a expressão destacada cumpre a função discursiva de:",
     "options": [
       "Restringir a aplicação das ações afirmativas exclusivamente aos cargos comissionados da administração pública indireta no âmbito dos estados federados.",
@@ -14813,7 +14813,7 @@ window.LIBERATO_QUESTIONS = [
     "module": "Português Integrado",
     "skillTag": "interpretacao_coesao",
     "topic": "Bloco 1 — Interpretação de Texto e Coesão (Q251–Q265)",
-    "passage": "",
+    "passage": "Texto Base II\nAo analisar a formação da sociedade de classes no Brasil, Florestan Fernandes desmontou o mito da democracia racial ao demonstrar que a abolição formal da escravatura não garantiu a integração igualitária da população negra. Nesse horizonte de enfrentamento ao racismo estrutural, o Estatuto da Igualdade Racial (Lei nº 12.288/2010) consolida políticas de ações afirmativas concebidas para reparar desigualdades históricas, e não para criar privilégios. De modo convergente, a Lei Brasileira de Inclusão (LBI — Lei nº 13.146/2015) deslocou o foco da deficiência como limitação individual para as barreiras sociais e atitudinais, reafirmando que a equidade exige políticas públicas voltadas à inclusão estrutural.",
     "prompt": "A locução **\"De modo convergente\"**, no início do último período, indica que a frase seguinte:",
     "options": [
       "Contradiz frontalmente a análise histórica de Florestan Fernandes ao afirmar que a ordem social competitiva eliminou todas as formas de discriminação social.",
@@ -14834,7 +14834,7 @@ window.LIBERATO_QUESTIONS = [
     "module": "Português Integrado",
     "skillTag": "interpretacao_coesao",
     "topic": "Bloco 1 — Interpretação de Texto e Coesão (Q251–Q265)",
-    "passage": "",
+    "passage": "Texto Base II\nAo analisar a formação da sociedade de classes no Brasil, Florestan Fernandes desmontou o mito da democracia racial ao demonstrar que a abolição formal da escravatura não garantiu a integração igualitária da população negra. Nesse horizonte de enfrentamento ao racismo estrutural, o Estatuto da Igualdade Racial (Lei nº 12.288/2010) consolida políticas de ações afirmativas concebidas para reparar desigualdades históricas, e não para criar privilégios. De modo convergente, a Lei Brasileira de Inclusão (LBI — Lei nº 13.146/2015) deslocou o foco da deficiência como limitação individual para as barreiras sociais e atitudinais, reafirmando que a equidade exige políticas públicas voltadas à inclusão estrutural.",
     "prompt": "Com base na leitura do último período, infere-se que, antes da mudança de paradigma consolidada pela LBI, a deficiência era frequentemente tratada como:",
     "options": [
       "Um problema restrito à limitação individual, desconsiderando os obstáculos produzidos pela sociedade.",
@@ -14855,7 +14855,7 @@ window.LIBERATO_QUESTIONS = [
     "module": "Português Integrado",
     "skillTag": "interpretacao_coesao",
     "topic": "Bloco 1 — Interpretação de Texto e Coesão (Q251–Q265)",
-    "passage": "",
+    "passage": "Texto Base II\nAo analisar a formação da sociedade de classes no Brasil, Florestan Fernandes desmontou o mito da democracia racial ao demonstrar que a abolição formal da escravatura não garantiu a integração igualitária da população negra. Nesse horizonte de enfrentamento ao racismo estrutural, o Estatuto da Igualdade Racial (Lei nº 12.288/2010) consolida políticas de ações afirmativas concebidas para reparar desigualdades históricas, e não para criar privilégios. De modo convergente, a Lei Brasileira de Inclusão (LBI — Lei nº 13.146/2015) deslocou o foco da deficiência como limitação individual para as barreiras sociais e atitudinais, reafirmando que a equidade exige políticas públicas voltadas à inclusão estrutural.",
     "prompt": "A expressão **\"mito da democracia racial\"**, associada à crítica de Florestan Fernandes no Texto Base II, designa a ideia de que:",
     "options": [
       "A suposta harmonia racial brasileira oculta o racismo estrutural e a exclusão socioeconômica da população negra.",
@@ -14876,7 +14876,7 @@ window.LIBERATO_QUESTIONS = [
     "module": "Português Integrado",
     "skillTag": "interpretacao_coesao",
     "topic": "Bloco 1 — Interpretação de Texto e Coesão (Q251–Q265)",
-    "passage": "",
+    "passage": "Texto Base III\nSe, no século XX, a Escola de Frankfurt denunciou a indústria cultural por padronizar o entretenimento e produzir conformismo em massa, o ecossistema contemporâneo das plataformas digitais complexificou esse mecanismo de controle simbólico. Nesse ambiente, algoritmos personalizam fluxos informacionais em tempo real, o que cria a ilusão de escolha absoluta enquanto aprofunda bolhas de opinião e potencializa práticas de violência digital, como o cyberbullying. Diante desse cenário, o ordenamento brasileiro consolidou marcos regulatórios — como a LGPD (Lei nº 13.709/2018), a Política Nacional de Educação Digital (Lei nº 14.533/2023) e a Lei nº 14.811/2024 — para proteger dados pessoais, fomentar a educação digital crítica e combater a violência contra crianças e adolescentes.",
     "prompt": "Qual síntese traduz com maior precisão a linha argumentativa do Texto Base III?",
     "options": [
       "Da padronização da indústria cultural à personalização algorítmica, riscos digitais atuais exigem educação crítica e proteção legal.",
@@ -14897,7 +14897,7 @@ window.LIBERATO_QUESTIONS = [
     "module": "Português Integrado",
     "skillTag": "interpretacao_coesao",
     "topic": "Bloco 1 — Interpretação de Texto e Coesão (Q251–Q265)",
-    "passage": "",
+    "passage": "Texto Base III\nSe, no século XX, a Escola de Frankfurt denunciou a indústria cultural por padronizar o entretenimento e produzir conformismo em massa, o ecossistema contemporâneo das plataformas digitais complexificou esse mecanismo de controle simbólico. Nesse ambiente, algoritmos personalizam fluxos informacionais em tempo real, o que cria a ilusão de escolha absoluta enquanto aprofunda bolhas de opinião e potencializa práticas de violência digital, como o cyberbullying. Diante desse cenário, o ordenamento brasileiro consolidou marcos regulatórios — como a LGPD (Lei nº 13.709/2018), a Política Nacional de Educação Digital (Lei nº 14.533/2023) e a Lei nº 14.811/2024 — para proteger dados pessoais, fomentar a educação digital crítica e combater a violência contra crianças e adolescentes.",
     "prompt": "No segundo período, em *\"o que cria a ilusão de escolha absoluta\"*, a expressão **\"o que\"** retoma:",
     "options": [
       "Os autores Theodor Adorno e Max Horkheimer, formuladores da teoria da modernidade líquida no século XXI.",
@@ -14918,7 +14918,7 @@ window.LIBERATO_QUESTIONS = [
     "module": "Português Integrado",
     "skillTag": "interpretacao_coesao",
     "topic": "Bloco 1 — Interpretação de Texto e Coesão (Q251–Q265)",
-    "passage": "",
+    "passage": "Texto Base III\nSe, no século XX, a Escola de Frankfurt denunciou a indústria cultural por padronizar o entretenimento e produzir conformismo em massa, o ecossistema contemporâneo das plataformas digitais complexificou esse mecanismo de controle simbólico. Nesse ambiente, algoritmos personalizam fluxos informacionais em tempo real, o que cria a ilusão de escolha absoluta enquanto aprofunda bolhas de opinião e potencializa práticas de violência digital, como o cyberbullying. Diante desse cenário, o ordenamento brasileiro consolidou marcos regulatórios — como a LGPD (Lei nº 13.709/2018), a Política Nacional de Educação Digital (Lei nº 14.533/2023) e a Lei nº 14.811/2024 — para proteger dados pessoais, fomentar a educação digital crítica e combater a violência contra crianças e adolescentes.",
     "prompt": "No trecho *\"cria a **ilusão de escolha absoluta** enquanto aprofunda bolhas de opinião\"*, a contraposição construída pelo autor evidencia um(a):",
     "options": [
       "Sinonímia perfeita entre diversidade informacional e confinamento comunicativo provocado pelo excesso de regulamentação estatal das redes sociais.",
@@ -14939,7 +14939,7 @@ window.LIBERATO_QUESTIONS = [
     "module": "Português Integrado",
     "skillTag": "virgula_pontuacao",
     "topic": "Bloco 1 — Interpretação de Texto e Coesão (Q251–Q265)",
-    "passage": "",
+    "passage": "Texto Base III\nSe, no século XX, a Escola de Frankfurt denunciou a indústria cultural por padronizar o entretenimento e produzir conformismo em massa, o ecossistema contemporâneo das plataformas digitais complexificou esse mecanismo de controle simbólico. Nesse ambiente, algoritmos personalizam fluxos informacionais em tempo real, o que cria a ilusão de escolha absoluta enquanto aprofunda bolhas de opinião e potencializa práticas de violência digital, como o cyberbullying. Diante desse cenário, o ordenamento brasileiro consolidou marcos regulatórios — como a LGPD (Lei nº 13.709/2018), a Política Nacional de Educação Digital (Lei nº 14.533/2023) e a Lei nº 14.811/2024 — para proteger dados pessoais, fomentar a educação digital crítica e combater a violência contra crianças e adolescentes.",
     "prompt": "No último período, os travessões em *\"— como a LGPD (Lei nº 13.709/2018), a Política Nacional de Educação Digital (Lei nº 14.533/2023) e a Lei nº 14.811/2024 —\"* exercem a função de:",
     "options": [
       "Marcar uma oposição restritiva que exclui a Lei nº 14.811/2024 do conjunto de instrumentos legais destinados à prevenção da violência contra crianças e adolescentes.",
@@ -14960,7 +14960,7 @@ window.LIBERATO_QUESTIONS = [
     "module": "Português Integrado",
     "skillTag": "ortografia_acentuacao",
     "topic": "Bloco 1 — Interpretação de Texto e Coesão (Q251–Q265)",
-    "passage": "",
+    "passage": "Texto Base III\nSe, no século XX, a Escola de Frankfurt denunciou a indústria cultural por padronizar o entretenimento e produzir conformismo em massa, o ecossistema contemporâneo das plataformas digitais complexificou esse mecanismo de controle simbólico. Nesse ambiente, algoritmos personalizam fluxos informacionais em tempo real, o que cria a ilusão de escolha absoluta enquanto aprofunda bolhas de opinião e potencializa práticas de violência digital, como o cyberbullying. Diante desse cenário, o ordenamento brasileiro consolidou marcos regulatórios — como a LGPD (Lei nº 13.709/2018), a Política Nacional de Educação Digital (Lei nº 14.533/2023) e a Lei nº 14.811/2024 — para proteger dados pessoais, fomentar a educação digital crítica e combater a violência contra crianças e adolescentes.",
     "prompt": "A locução **\"Diante desse cenário\"**, no início do último período, estabelece com os dois períodos anteriores uma articulação de:",
     "options": [
       "Alternância excludente, propondo que a escola escolha entre aplicar as regras da Lei nº 14.533/2023 ou garantir a proteção de dados prevista na Constituição Federal.",
@@ -24348,11 +24348,11 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Considerando a morfologia lexical aplicada a conceitos sociológicos, assinale a alternativa em que a palavra destacada é formada por composição por aglutinação:",
     "options": [
-      "\"A sociologia analisa a estrutura social e suas transformações históricas.\" (sociologia)",
-      "\"O bem-estar coletivo depende de políticas públicas redistributivas eficazes.\" (bem-estar)",
-      "\"O planalto central abriga os principais órgãos do Poder Legislativo federal.\" (planalto)",
-      "\"A desigualdade socioeconômica compromete o exercício pleno da cidadania.\" (socioeconômica)",
-      "\"A infraestrutura escolar favorece a permanência dos estudantes técnicos.\" (infraestrutura)"
+      "\"A **sociologia** analisa a estrutura social e suas transformações históricas.\"",
+      "\"O **bem-estar** coletivo depende de políticas públicas redistributivas eficazes.\"",
+      "\"O **planalto** central abriga os principais órgãos do Poder Legislativo federal.\"",
+      "\"A desigualdade **socioeconômica** compromete o exercício pleno da cidadania.\"",
+      "\"A **infraestrutura** escolar favorece a permanência dos estudantes técnicos.\""
     ],
     "answer": 2,
     "explanation": "\"Planalto\" resulta da junção de \"plano\" + \"alto\", com perda fonética (supressão do \"o\" final de \"plano\"), caracterizando composição por aglutinação. \"Sociologia\" é hibridismo (latim + grego); \"socioeconômica\" e \"bem-estar\" são composições por justaposição; \"infraestrutura\" é derivação prefixal.",
@@ -24558,11 +24558,11 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "No âmbito administrativo e legislativo, o emprego preciso de homônimos evita ambiguidades interpretativas. Assinale a alternativa em que há ERRO no uso do termo destacado:",
     "options": [
-      "A cessão gratuita de imóvel público à escola técnica depende de autorização legal específica do ente federativo.",
-      "A falta de censo demográfico atualizado dificulta o planejamento estratégico das políticas educacionais regionais.",
-      "O relatório técnico passou desapercebido pelos membros do conselho.",
-      "O agente público não deve infringir o regulamento interno durante o exercício regular de suas atribuições funcionais.",
-      "O município realizou um levantamento detalhado acerca das demandas prioritárias da comunidade escolar local."
+      "A **cessão** gratuita de imóvel público à escola técnica depende de autorização legal específica do ente federativo.",
+      "A falta de **censo** demográfico atualizado dificulta o planejamento estratégico das políticas educacionais regionais.",
+      "O relatório técnico passou **desapercebido** pelos membros do conselho.",
+      "O agente público não deve **infringir** o regulamento interno durante o exercício regular de suas atribuições funcionais.",
+      "O município realizou um levantamento detalhado **acerca** das demandas prioritárias da comunidade escolar local."
     ],
     "answer": 2,
     "explanation": "\"Desapercebido\" significa desprovido, desprevenido, desguarnecido; o termo correto para \"não notado, não percebido\" é \"despercebido\". Todas as demais alternativas empregam corretamente os homônimos/parônimos (\"cessão\" de ceder; \"censo\" de recenseamento; \"acerca\" de sobre; \"infringir\" de transgredir).",
@@ -24579,11 +24579,11 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Em audiências públicas e relatórios sociológicos, a distinção entre homônimos e parônimos garante rigor técnico. Assinale a frase em que a palavra destacada foi empregada de forma INADEQUADA:",
     "options": [
-      "\"O conserto das máquinas na oficina pedagógica do instituto iniciou ontem pela manhã.\" (conserto)",
-      "\"O acento circunflexo foi mantido em 'pôde' pelo Novo Acordo Ortográfico vigente.\" (acento)",
-      "\"O parecer jurídico trouxe um senso crítico relevante sobre a desigualdade estrutural.\" (senso)",
-      "\"O vereador assumiu seu acento na comissão.\" (acento)",
-      "\"O tráfego intenso de informações falsas prejudica o debate democrático nas redes.\" (tráfego)"
+      "\"O **conserto** das máquinas na oficina pedagógica do instituto iniciou ontem pela manhã.\"",
+      "\"O **acento** circunflexo foi mantido em 'pôde' pelo Novo Acordo Ortográfico vigente.\"",
+      "\"O parecer jurídico trouxe um **senso** crítico relevante sobre a desigualdade estrutural.\"",
+      "\"O vereador assumiu seu **acento** na comissão.\"",
+      "\"O **tráfego** intenso de informações falsas prejudica o debate democrático nas redes.\""
     ],
     "answer": 3,
     "explanation": "Na opção D, deveria constar \"assento\" (lugar para sentar-se, cadeira parlamentar), pois \"acento\" refere-se a sinal gráfico ou inflexão vocal. As demais estão corretas: \"tráfego\" (circulação), \"senso\" (juízo, entendimento) e \"conserto\" (reparo mecânico).",
@@ -24747,11 +24747,11 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Em um parecer sobre políticas públicas de igualdade racial, qual alternativa apresenta grafia INTEIRAMENTE CORRETA das expressões e vocábulos destacados?",
     "options": [
-      "O atraso na execução do orçamento comprometeu a consertação de políticas públicas afirmativas.",
-      "A comissão apresentou suas reinvidicações com espontaneidade perante a assembleia legislativa.",
-      "Os pesquisadores defenderam a extinção de barreiras que impecem a mobilidade social urbana.",
-      "A análise sobre a discriminação estrutural trás à tona dados preocupantes sobre moradia urbana.",
-      "O debate acerca da cota racial envolve fatores históricos."
+      "O atraso na execução do orçamento comprometeu a **consertação** de políticas públicas afirmativas.",
+      "A comissão apresentou suas **reinvidicações** com **espontaneidade** perante a assembleia legislativa.",
+      "Os pesquisadores defenderam a extinção de barreiras que **impecem** a mobilidade social urbana.",
+      "A análise sobre a discriminação estrutural **trás** à tona dados preocupantes sobre moradia urbana.",
+      "O debate **acerca** da cota racial envolve fatores históricos."
     ],
     "answer": 4,
     "explanation": "Em E, \"acerca da\" (sobre a) e os demais vocábulos estão corretamente grafados. Nos demais itens há erros ortográficos: D) \"trás\" (advérbio) em vez de \"traz\" (verbo trazer); B) \"reinvidicações\" (correto: reivindicações); A) \"consertação\" em vez de \"concertação\" ou \"consecução\"; C) \"impecem\" (correto: empecem ou impedem).",
@@ -25230,11 +25230,11 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Analise a classificação dos encontros vocálicos nas palavras destacadas a seguir, oriundas de textos constitucionais e sociológicos, e assinale a alternativa CORRETA:",
     "options": [
-      "Em \"direito\", verifica-se a presença de ditongo decrescente oral (\"ei\").",
-      "Em \"cidadania\", ocorre ditongo crescente na terminação final da palavra.",
-      "Em \"iguais\", identifica-se um hiato seguido de consoante sibilante final.",
-      "Em \"instituição\", verifica-se um tritongo nasal na sílaba tônica final.",
-      "Em \"saúde\", ocorre ditongo decrescente oral formado pelas vogais \"a\" e \"u\"."
+      "Em \"**direito**\", verifica-se a presença de ditongo decrescente oral (\"ei\").",
+      "Em \"**cidadania**\", ocorre ditongo crescente na terminação final da palavra.",
+      "Em \"**iguais**\", identifica-se um hiato seguido de consoante sibilante final.",
+      "Em \"**instituição**\", verifica-se um tritongo nasal na sílaba tônica final.",
+      "Em \"**saúde**\", ocorre ditongo decrescente oral formado pelas vogais \"a\" e \"u\"."
     ],
     "answer": 0,
     "explanation": "Em \"di-rei-to\", \"ei\" é formado por vogal (\"e\") + semivogal (\"i\") na mesma sílaba, caracterizando ditongo decrescente oral. Erros das demais: B) em \"ci-da-da-ni-a\", \"i-a\" é hiato; C) em \"i-guais\", \"uai\" é tritongo oral; E) em \"sa-ú-de\", \"a-ú\" é hiato; D) em \"ins-ti-tu-i-ção\", há hiato \"u-i\" e ditongo nasal decrescente \"ão\" (não tritongo).",
