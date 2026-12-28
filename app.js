@@ -1,11 +1,12 @@
 (() => {
   "use strict";
 
-  const APP_VERSION = "v30";
+  const APP_VERSION = "v31";
   const RECENT_HISTORY_LIMIT = 200;
   const LAST_SEEN_VERSION_KEY = "liberato_last_seen_version";
   const SIMPLE_GRAMMAR_KEY = "liberato_simple_grammar_mode";
   const APP_CHANGELOG = [
+    "Correção imediata da aba '📊 Gargalos' e do botão '🎯 Ataque aos Gargalos' (referência interna corrigida para ALL_LESSONS, validada em execução real com todos os 122 temas).",
     "Novo Painel Visual '📊 Gargalos' na barra inferior: cobertura e precisão por área + Top 5 temas com mais erros, botão '⚡ Treinar só este tema (5q)' e atalho direto para 'Exportar Progresso (JSON)'.",
     "Novo modo '⚡ Relâmpago de Intuição (2 opções)': 32 frases curtas binárias (8 por rodada) para automatizar Concordância, Crase, 'se', Próclise, Porquês e Vírgula em 10 segundos.",
     "Botão '🎯 Ataque aos Gargalos (10q)': monta baterias cirúrgicas 60% nos seus temas abaixo de 70%, 25% nas áreas de menor cobertura (como Legislação) e 15% de manutenção.",
@@ -985,277 +986,7 @@
     for (const [k, el] of Object.entries(views)) {
       el.hidden = k !== name;
     }
-    // === V30: PAINEL DE GARGALOS, ATAQUE AOS GARGALOS (60/25/15) E RELÂMPAGO DE INTUIÇÃO ===
-  function computeLessonBottlenecks() {
-    const lessonMap = new Map(LESSONS.map((l) => [l.id, l]));
-    const statsByLesson = {};
-    for (const q of ALL_QUESTIONS) {
-      const st = state.qStats[q.id];
-      if (!st || !st.seen) continue;
-      const lid = q.lessonId;
-      if (!lid) continue;
-      if (!statsByLesson[lid]) {
-        const lObj = lessonMap.get(lid);
-        statsByLesson[lid] = {
-          lessonId: lid,
-          lesson: lObj || null,
-          title: lObj ? lObj.title : (q.topic || lid),
-          area: lObj ? lObj.area : q.module,
-          subject: q.subject,
-          seen: 0,
-          correct: 0,
-          wrong: 0
-        };
-      }
-      statsByLesson[lid].seen += st.seen;
-      statsByLesson[lid].correct += st.correct;
-      statsByLesson[lid].wrong += st.wrong;
-    }
-    return Object.values(statsByLesson)
-      .filter((x) => x.wrong > 0)
-      .sort((a, b) => {
-        const accA = a.correct / Math.max(1, a.seen);
-        const accB = b.correct / Math.max(1, b.seen);
-        if (b.wrong !== a.wrong) return b.wrong - a.wrong;
-        return accA - accB;
-      });
-  }
-
-  function renderStatsView() {
-    const overallEl = document.getElementById("stats-overall-pill");
-    const areasGrid = document.getElementById("stats-areas-grid");
-    const bottlenecksList = document.getElementById("stats-bottlenecks-list");
-    if (!areasGrid || !bottlenecksList) return;
-
-    const overallAcc = state.totalAnswered ? Math.round((state.totalCorrect / state.totalAnswered) * 100) : 0;
-    if (overallEl) overallEl.textContent = `${overallAcc}% geral (${state.totalAnswered}q)`;
-
-    const areaDefs = [
-      { key: "portugues", label: "Português", match: (q) => q.subject === "portugues", elo: Math.round((state.moduleRating["Português A"] + state.moduleRating["Português C1"] + state.moduleRating["Português Integrado"]) / 3) },
-      { key: "legislacao", label: "Legislação", match: (q) => q.subject === "legislacao", elo: state.moduleRating["Legislação"] || 1200 },
-      { key: "didatica", label: "Didática", match: (q) => q.module === "Didática", elo: state.moduleRating["Didática"] || 1200 },
-      { key: "sociologia", label: "Sociologia", match: (q) => q.module === "Sociologia", elo: state.moduleRating["Sociologia"] || 1200 }
-    ];
-
-    areasGrid.innerHTML = areaDefs.map((ad) => {
-      const qs = ALL_QUESTIONS.filter(ad.match);
-      let uniqueSeen = 0, seen = 0, correct = 0;
-      for (const q of qs) {
-        const st = state.qStats[q.id];
-        if (st && st.seen > 0) {
-          uniqueSeen++;
-          seen += st.seen;
-          correct += st.correct;
-        }
-      }
-      const acc = seen ? Math.round((correct / seen) * 100) : 0;
-      const cov = qs.length ? Math.round((uniqueSeen / qs.length) * 100) : 0;
-      return `
-        <div class="stats-area-card">
-          <div class="stats-area-top">
-            <strong>${escapeHtml(ad.label)}</strong>
-            <span class="chance-pill">${seen ? acc + "%" : "Sem dados"} · Elo ${ad.elo}</span>
-          </div>
-          <div class="progress-wrap" style="height:8px;">
-            <div class="progress-fill" style="width:${seen ? acc : 0}%"></div>
-          </div>
-          <div class="stats-area-meta">
-            <span>Cobertura: ${uniqueSeen}/${qs.length} (${cov}%)</span>
-            <span>${correct}/${seen} acertos</span>
-          </div>
-        </div>
-      `;
-    }).join("");
-
-    const top5 = computeLessonBottlenecks().slice(0, 5);
-    if (!top5.length) {
-      bottlenecksList.innerHTML = `<p class="muted" style="margin:0.5rem 0;">Nenhum gargalo detectado ainda! Responda algumas questões para mapear seus pontos prioritários.</p>`;
-      return;
-    }
-
-    bottlenecksList.innerHTML = top5.map((b) => {
-      const acc = Math.round((b.correct / Math.max(1, b.seen)) * 100);
-      const isCrit = acc < 60;
-      return `
-        <div class="bottleneck-card ${isCrit ? "critical" : ""}">
-          <div class="bottleneck-info">
-            <div class="bottleneck-title">${escapeHtml(b.title)}</div>
-            <div class="bottleneck-meta">${escapeHtml(b.area)} · <strong>${acc}%</strong> (${b.correct}/${b.seen}) · <strong>${b.wrong} erro(s)</strong></div>
-          </div>
-          <div class="bottleneck-actions">
-            <button type="button" class="btn-primary btn-sm btn-train-bn" data-lid="${escapeHtml(b.lessonId)}">⚡ Treinar (5q)</button>
-            ${b.lesson ? `<button type="button" class="btn-secondary btn-sm btn-open-bn" data-lid="${escapeHtml(b.lessonId)}">📖 Aula</button>` : ""}
-          </div>
-        </div>
-      `;
-    }).join("");
-
-    const lessonMap = new Map(LESSONS.map((l) => [l.id, l]));
-    bottlenecksList.querySelectorAll(".btn-train-bn").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const lid = btn.dataset.lid;
-        const lObj = lessonMap.get(lid);
-        if (lObj) {
-          startLessonQuiz(lObj, 5);
-        } else {
-          const pool = ALL_QUESTIONS.filter((q) => q.lessonId === lid);
-          if (pool.length) startLesson("adaptive", pool, null, Math.min(5, pool.length));
-        }
-      });
-    });
-    bottlenecksList.querySelectorAll(".btn-open-bn").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const lObj = lessonMap.get(btn.dataset.lid);
-        if (lObj) openReader(lObj, false, "lesson");
-      });
-    });
-  }
-
-  function startAttackBottlenecks(count = 10) {
-    const bottlenecks = computeLessonBottlenecks();
-    const weakLessonIds = new Set(bottlenecks.slice(0, 6).map((b) => b.lessonId));
-    const nWeak = Math.round(count * 0.6);
-    const nLowCov = Math.round(count * 0.25);
-    const nMaint = Math.max(1, count - nWeak - nLowCov);
-
-    // 60% from weak lessons (fallback to Portugues C1/Integrado if no history yet)
-    let weakPool = ALL_QUESTIONS.filter((q) => weakLessonIds.has(q.lessonId));
-    if (weakPool.length < nWeak) {
-      weakPool = ALL_QUESTIONS.filter((q) => q.subject === "portugues" && !q.isFormativeBase);
-    }
-    const pickWeak = pickUnseenFirstSample(weakPool, nWeak);
-    const pickedIds = new Set(pickWeak.map((q) => q.id));
-
-    // 25% from lowest-coverage subject (usually Legislacao)
-    const subjCov = ["legislacao", "portugues", "especificas"].map((s) => {
-      const qs = ALL_QUESTIONS.filter((q) => q.subject === s);
-      const seen = qs.filter((q) => state.qStats[q.id]?.seen > 0).length;
-      return { s, ratio: seen / Math.max(1, qs.length) };
-    }).sort((a, b) => a.ratio - b.ratio);
-    const lowCovPool = ALL_QUESTIONS.filter((q) => q.subject === subjCov[0].s && !pickedIds.has(q.id));
-    const pickLowCov = pickUnseenFirstSample(lowCovPool, nLowCov);
-    pickLowCov.forEach((q) => pickedIds.add(q.id));
-
-    // 15% maintenance
-    const maintPool = ALL_QUESTIONS.filter((q) => !pickedIds.has(q.id) && !q.isFormativeBase);
-    const pickMaint = pickUnseenFirstSample(maintPool, nMaint);
-
-    const combined = shuffleArray([...pickWeak, ...pickLowCov, ...pickMaint]);
-    if (combined.length) {
-      startLesson("adaptive", combined, null, Math.min(count, combined.length));
-    }
-  }
-
-  const INTUITION_DRILLS = [
-    { cat: "Concordância Nominal", prompt: "Ela ficou ___ cansada após o simulado.", opts: ["meio", "meia"], ans: 0, tip: "'Meio' (= um pouco) antes de adjetivo nunca muda: 'meio cansada'." },
-    { cat: "Concordância Nominal", prompt: "Seguem ___ as cópias do edital.", opts: ["anexas", "anexo"], ans: 0, tip: "'Anexo' sozinho varia com o substantivo ('cópias anexas'). Já 'em anexo' não muda." },
-    { cat: "Concordância Nominal", prompt: "Hoje há ___ vagas disponíveis.", opts: ["menos", "menas"], ans: 0, tip: "'Menos' é sempre invariável — a palavra 'menas' não existe." },
-    { cat: "Concordância Nominal", prompt: "Os documentos seguem ___ ao ofício.", opts: ["em anexo", "em anexos"], ans: 0, tip: "A expressão 'em anexo' é invariável." },
-    { cat: "Concordância Nominal", prompt: "As turmas estão ___ integradas ao projeto.", opts: ["bastante", "bastantes"], ans: 0, tip: "'Bastante' (= muito) antes de adjetivo não vai ao plural." },
-    { cat: "Concordância Nominal", prompt: "Os candidatos estão ___ com a documentação.", opts: ["quites", "quite"], ans: 0, tip: "'Quite' varia no plural para combinar com 'candidatos' → 'quites'." },
-    { cat: "Concordância Nominal", prompt: "É ___ entrada de pessoas não autorizadas.", opts: ["proibida a", "proibido a"], ans: 0, tip: "Quando aparece o artigo 'a' ('a entrada'), 'proibida' varia: 'É proibida a entrada'." },
-    { cat: "Concordância Nominal", prompt: "É ___ paciência nesta reta final.", opts: ["necessário", "necessária"], ans: 0, tip: "Sem artigo ('paciência', sem 'a'), fica no masculino invariável: 'É necessário paciência'." },
-    { cat: "Verbos Impessoais", prompt: "___ muitas vagas neste concurso.", opts: ["Há", "Hão"], ans: 0, tip: "'Haver' (= existir) nunca tem sujeito e fica travado no singular." },
-    { cat: "Verbos Impessoais", prompt: "___ mudanças importantes no edital.", opts: ["Deve haver", "Devem haver"], ans: 0, tip: "'Haver' impessoal trava também o verbo auxiliar no singular ('Deve haver')." },
-    { cat: "Verbos Impessoais", prompt: "___ dois anos que estudo para esta prova.", opts: ["Faz", "Fazem"], ans: 0, tip: "'Fazer' indicando tempo passado fica sempre no singular ('Faz dois anos')." },
-    { cat: "Verbos Impessoais", prompt: "___ diversas oportunidades na Fundação Liberato.", opts: ["Existem", "Existe"], ans: 0, tip: "Diferente de 'haver', o verbo 'existir' vai ao plural normalmente ('Existem oportunidades')." },
-    { cat: "Partícula 'se'", prompt: "___ salas para cursos técnicos.", opts: ["Alugam-se", "Aluga-se"], ans: 0, tip: "Teste: 'Salas são alugadas' (plural) → 'Alugam-se salas'." },
-    { cat: "Partícula 'se'", prompt: "___ de professores de Sociologia.", opts: ["Precisa-se", "Precisam-se"], ans: 0, tip: "Com preposição 'de' logo depois do verbo, fica travado no singular ('Precisa-se de')." },
-    { cat: "Partícula 'se'", prompt: "___ de normas previstas na LDB.", opts: ["Trata-se", "Tratam-se"], ans: 0, tip: "'Tratar-se de' tem preposição 'de': verbo sempre no singular." },
-    { cat: "Partícula 'se'", prompt: "___ novos critérios de avaliação.", opts: ["Adotaram-se", "Adotou-se"], ans: 0, tip: "Teste: 'Novos critérios foram adotados' (plural) → 'Adotaram-se'." },
-    { cat: "Crase Especial", prompt: "___ que revisava, ganhava confiança.", opts: ["À medida", "A medida"], ans: 0, tip: "'À medida que' (proporção) leva crase obrigatória." },
-    { cat: "Crase Especial", prompt: "O atendimento ocorre de segunda ___ sexta.", opts: ["a", "à"], ans: 0, tip: "Paralelismo: sem artigo no começo ('de'), sem crase no fim ('a')." },
-    { cat: "Crase Especial", prompt: "A prova será das 14h ___ 18h.", opts: ["às", "as"], ans: 0, tip: "Paralelismo: com artigo no começo ('das'), com crase no fim ('às')." },
-    { cat: "Crase Especial", prompt: "As inscrições começam ___ partir de maio.", opts: ["a", "à"], ans: 0, tip: "Nunca existe crase antes de verbo ('partir')." },
-    { cat: "Crase Especial", prompt: "O pagamento pode ser feito ___ prazo.", opts: ["a", "à"], ans: 0, tip: "Nunca existe crase antes de palavra masculina ('prazo')." },
-    { cat: "Crase Especial", prompt: "O texto faz alusão ___ obras clássicas.", opts: ["a", "à"], ans: 0, tip: "'a' no singular antes de palavra no plural ('obras') = crase proibida." },
-    { cat: "Colocação Pronominal", prompt: "___ de um direito constitucional.", opts: ["Trata-se", "Se trata"], ans: 0, tip: "Na norma-padrão, nunca comece frase com pronome átono ('se/me/lhe')." },
-    { cat: "Colocação Pronominal", prompt: "Não ___ essa regra ao caso.", opts: ["se aplica", "aplica-se"], ans: 0, tip: "Palavra negativa ('Não') é um ímã que puxa o pronome para ANTES do verbo." },
-    { cat: "Colocação Pronominal", prompt: "A norma que ___ ontem entrou em vigor.", opts: ["se aprovou", "aprovou-se"], ans: 0, tip: "O pronome relativo 'que' puxa o 'se' para ANTES do verbo." },
-    { cat: "4 Porquês", prompt: "Não entendi o ___ da mudança no edital.", opts: ["porquê", "por que"], ans: 0, tip: "Com artigo antes ('o'), vira substantivo (= o motivo) → junto com acento ('porquê')." },
-    { cat: "4 Porquês", prompt: "A reunião foi adiada ___ faltou quórum.", opts: ["porque", "por que"], ans: 0, tip: "Em explicação/resposta (= pois), usa-se junto e sem acento ('porque')." },
-    { cat: "4 Porquês", prompt: "O decreto foi revogado, mas ninguém sabe ___.", opts: ["por quê", "porque"], ans: 0, tip: "Em fim de frase (antes de ponto), usa-se separado e com acento ('por quê')." },
-    { cat: "Vírgula", prompt: "Qual frase está CORRETA?", opts: ["Os alunos entregaram a prova.", "Os alunos, entregaram a prova."], ans: 0, tip: "Regra nº 1 da vírgula: nunca separe quem faz a ação do verbo." },
-    { cat: "Regência", prompt: "Ontem assisti ___ debate sobre educação.", opts: ["ao", "o"], ans: 0, tip: "'Assistir' no sentido de ver/presenciar exige a preposição 'a' ('assisti ao')." },
-    { cat: "Regência", prompt: "Prefiro estudar de manhã ___ à noite.", opts: ["a", "do que"], ans: 0, tip: "Na norma-padrão, quem prefere, prefere uma coisa A outra (nunca 'do que')." },
-    { cat: "Pronomes", prompt: "Trouxe o resumo para ___ revisar hoje.", opts: ["eu", "mim"], ans: 0, tip: "Antes de verbo no infinitivo ('revisar'), quem faz a ação é 'eu' ('para eu revisar')." }
-  ];
-
-  let intuitionState = null;
-
-  function startIntuitionBlitz() {
-    const items = shuffleArray(INTUITION_DRILLS).slice(0, 8).map((item) => {
-      const flip = Math.random() < 0.5;
-      return {
-        cat: item.cat,
-        prompt: item.prompt,
-        opts: flip ? [item.opts[1], item.opts[0]] : [item.opts[0], item.opts[1]],
-        ans: flip ? 1 - item.ans : item.ans,
-        tip: item.tip
-      };
-    });
-    intuitionState = { items, idx: 0, correct: 0, answered: false };
-    document.getElementById("intuition-card").hidden = false;
-    document.getElementById("intuition-summary").hidden = true;
-    showView("intuition");
-    renderIntuitionItem();
-  }
-
-  function renderIntuitionItem() {
-    if (!intuitionState) return;
-    const { items, idx, correct } = intuitionState;
-    if (idx >= items.length) {
-      document.getElementById("intuition-card").hidden = true;
-      document.getElementById("intuition-summary").hidden = false;
-      const pct = Math.round((correct / items.length) * 100);
-      const xpGain = correct * 5;
-      document.getElementById("intuition-summary-title").textContent = `⚡ ${correct}/${items.length} acertos (${pct}%)!`;
-      document.getElementById("intuition-summary-desc").textContent = `Você ganhou +${xpGain} XP treinando reflexo gramatical sem jargão.`;
-      state.xp += xpGain;
-      updateStreakOnActivity();
-      saveState();
-      renderHudAndHome();
-      return;
-    }
-    const cur = items[idx];
-    intuitionState.answered = false;
-    document.getElementById("intuition-progress-bar").style.width = `${Math.round((idx / items.length) * 100)}%`;
-    document.getElementById("intuition-counter").textContent = `${idx + 1} / ${items.length}`;
-    document.getElementById("intuition-cat-badge").textContent = cur.cat;
-    document.getElementById("intuition-score-badge").textContent = `${correct} acerto(s)`;
-    document.getElementById("intuition-heading").textContent = cur.prompt;
-    const fb = document.getElementById("intuition-feedback");
-    fb.hidden = true;
-    fb.className = "intuition-feedback";
-    document.getElementById("intuition-next-wrap").hidden = true;
-
-    const optsEl = document.getElementById("intuition-options");
-    optsEl.innerHTML = "";
-    cur.opts.forEach((txt, i) => {
-      const b = document.createElement("button");
-      b.type = "button";
-      b.className = "intuition-btn";
-      b.textContent = txt;
-      b.addEventListener("click", () => {
-        if (intuitionState.answered) return;
-        intuitionState.answered = true;
-        const ok = i === cur.ans;
-        if (ok) intuitionState.correct++;
-        optsEl.querySelectorAll(".intuition-btn").forEach((btn, j) => {
-          btn.disabled = true;
-          if (j === cur.ans) btn.classList.add("correct");
-          else if (j === i && !ok) btn.classList.add("wrong");
-        });
-        fb.classList.add(ok ? "ok" : "err");
-        fb.innerHTML = `<strong>${ok ? "✅ Certo!" : "❌ Atenção:"}</strong> ${escapeHtml(cur.tip)}`;
-        fb.hidden = false;
-        document.getElementById("intuition-next-wrap").hidden = false;
-      });
-      optsEl.appendChild(b);
-    });
-  }
-
-  const navHome = document.getElementById("nav-home");
+    const navHome = document.getElementById("nav-home");
     const navAcademy = document.getElementById("nav-academy");
     const navArena = document.getElementById("nav-arena");
     if (navHome) navHome.classList.toggle("active", name === "home");
@@ -3651,6 +3382,276 @@
       renderAcademy(chip.dataset.area);
     });
   });
+  // === V30: PAINEL DE GARGALOS, ATAQUE AOS GARGALOS (60/25/15) E RELÂMPAGO DE INTUIÇÃO ===
+  function computeLessonBottlenecks() {
+    const lessonMap = new Map(ALL_LESSONS.map((l) => [l.id, l]));
+    const statsByLesson = {};
+    for (const q of ALL_QUESTIONS) {
+      const st = state.qStats[q.id];
+      if (!st || !st.seen) continue;
+      const lid = q.lessonId;
+      if (!lid) continue;
+      if (!statsByLesson[lid]) {
+        const lObj = lessonMap.get(lid);
+        statsByLesson[lid] = {
+          lessonId: lid,
+          lesson: lObj || null,
+          title: lObj ? lObj.title : (q.topic || lid),
+          area: lObj ? lObj.area : q.module,
+          subject: q.subject,
+          seen: 0,
+          correct: 0,
+          wrong: 0
+        };
+      }
+      statsByLesson[lid].seen += st.seen;
+      statsByLesson[lid].correct += st.correct;
+      statsByLesson[lid].wrong += st.wrong;
+    }
+    return Object.values(statsByLesson)
+      .filter((x) => x.wrong > 0)
+      .sort((a, b) => {
+        const accA = a.correct / Math.max(1, a.seen);
+        const accB = b.correct / Math.max(1, b.seen);
+        if (b.wrong !== a.wrong) return b.wrong - a.wrong;
+        return accA - accB;
+      });
+  }
+
+  function renderStatsView() {
+    const overallEl = document.getElementById("stats-overall-pill");
+    const areasGrid = document.getElementById("stats-areas-grid");
+    const bottlenecksList = document.getElementById("stats-bottlenecks-list");
+    if (!areasGrid || !bottlenecksList) return;
+
+    const overallAcc = state.totalAnswered ? Math.round((state.totalCorrect / state.totalAnswered) * 100) : 0;
+    if (overallEl) overallEl.textContent = `${overallAcc}% geral (${state.totalAnswered}q)`;
+
+    const areaDefs = [
+      { key: "portugues", label: "Português", match: (q) => q.subject === "portugues", elo: Math.round((state.moduleRating["Português A"] + state.moduleRating["Português C1"] + state.moduleRating["Português Integrado"]) / 3) },
+      { key: "legislacao", label: "Legislação", match: (q) => q.subject === "legislacao", elo: state.moduleRating["Legislação"] || 1200 },
+      { key: "didatica", label: "Didática", match: (q) => q.module === "Didática", elo: state.moduleRating["Didática"] || 1200 },
+      { key: "sociologia", label: "Sociologia", match: (q) => q.module === "Sociologia", elo: state.moduleRating["Sociologia"] || 1200 }
+    ];
+
+    areasGrid.innerHTML = areaDefs.map((ad) => {
+      const qs = ALL_QUESTIONS.filter(ad.match);
+      let uniqueSeen = 0, seen = 0, correct = 0;
+      for (const q of qs) {
+        const st = state.qStats[q.id];
+        if (st && st.seen > 0) {
+          uniqueSeen++;
+          seen += st.seen;
+          correct += st.correct;
+        }
+      }
+      const acc = seen ? Math.round((correct / seen) * 100) : 0;
+      const cov = qs.length ? Math.round((uniqueSeen / qs.length) * 100) : 0;
+      return `
+        <div class="stats-area-card">
+          <div class="stats-area-top">
+            <strong>${escapeHtml(ad.label)}</strong>
+            <span class="chance-pill">${seen ? acc + "%" : "Sem dados"} · Elo ${ad.elo}</span>
+          </div>
+          <div class="progress-wrap" style="height:8px;">
+            <div class="progress-fill" style="width:${seen ? acc : 0}%"></div>
+          </div>
+          <div class="stats-area-meta">
+            <span>Cobertura: ${uniqueSeen}/${qs.length} (${cov}%)</span>
+            <span>${correct}/${seen} acertos</span>
+          </div>
+        </div>
+      `;
+    }).join("");
+
+    const top5 = computeLessonBottlenecks().slice(0, 5);
+    if (!top5.length) {
+      bottlenecksList.innerHTML = `<p class="muted" style="margin:0.5rem 0;">Nenhum gargalo detectado ainda! Responda algumas questões para mapear seus pontos prioritários.</p>`;
+      return;
+    }
+
+    bottlenecksList.innerHTML = top5.map((b) => {
+      const acc = Math.round((b.correct / Math.max(1, b.seen)) * 100);
+      const isCrit = acc < 60;
+      return `
+        <div class="bottleneck-card ${isCrit ? "critical" : ""}">
+          <div class="bottleneck-info">
+            <div class="bottleneck-title">${escapeHtml(b.title)}</div>
+            <div class="bottleneck-meta">${escapeHtml(b.area)} · <strong>${acc}%</strong> (${b.correct}/${b.seen}) · <strong>${b.wrong} erro(s)</strong></div>
+          </div>
+          <div class="bottleneck-actions">
+            <button type="button" class="btn-primary btn-sm btn-train-bn" data-lid="${escapeHtml(b.lessonId)}">⚡ Treinar (5q)</button>
+            ${b.lesson ? `<button type="button" class="btn-secondary btn-sm btn-open-bn" data-lid="${escapeHtml(b.lessonId)}">📖 Aula</button>` : ""}
+          </div>
+        </div>
+      `;
+    }).join("");
+
+    const lessonMap = new Map(ALL_LESSONS.map((l) => [l.id, l]));
+    bottlenecksList.querySelectorAll(".btn-train-bn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const lid = btn.dataset.lid;
+        const lObj = lessonMap.get(lid);
+        if (lObj) {
+          startLessonQuiz(lObj, 5);
+        } else {
+          const pool = ALL_QUESTIONS.filter((q) => q.lessonId === lid);
+          if (pool.length) startLesson("adaptive", pool, null, Math.min(5, pool.length));
+        }
+      });
+    });
+    bottlenecksList.querySelectorAll(".btn-open-bn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const lObj = lessonMap.get(btn.dataset.lid);
+        if (lObj) openReader(lObj, false, "lesson");
+      });
+    });
+  }
+
+  function startAttackBottlenecks(count = 10) {
+    const bottlenecks = computeLessonBottlenecks();
+    const weakLessonIds = new Set(bottlenecks.slice(0, 6).map((b) => b.lessonId));
+    const nWeak = Math.round(count * 0.6);
+    const nLowCov = Math.round(count * 0.25);
+    const nMaint = Math.max(1, count - nWeak - nLowCov);
+
+    // 60% from weak lessons (fallback to Portugues C1/Integrado if no history yet)
+    let weakPool = ALL_QUESTIONS.filter((q) => weakLessonIds.has(q.lessonId));
+    if (weakPool.length < nWeak) {
+      weakPool = ALL_QUESTIONS.filter((q) => q.subject === "portugues" && !q.isFormativeBase);
+    }
+    const pickWeak = pickUnseenFirstSample(weakPool, nWeak);
+    const pickedIds = new Set(pickWeak.map((q) => q.id));
+
+    // 25% from lowest-coverage subject (usually Legislacao)
+    const subjCov = ["legislacao", "portugues", "especificas"].map((s) => {
+      const qs = ALL_QUESTIONS.filter((q) => q.subject === s);
+      const seen = qs.filter((q) => state.qStats[q.id]?.seen > 0).length;
+      return { s, ratio: seen / Math.max(1, qs.length) };
+    }).sort((a, b) => a.ratio - b.ratio);
+    const lowCovPool = ALL_QUESTIONS.filter((q) => q.subject === subjCov[0].s && !pickedIds.has(q.id));
+    const pickLowCov = pickUnseenFirstSample(lowCovPool, nLowCov);
+    pickLowCov.forEach((q) => pickedIds.add(q.id));
+
+    // 15% maintenance
+    const maintPool = ALL_QUESTIONS.filter((q) => !pickedIds.has(q.id) && !q.isFormativeBase);
+    const pickMaint = pickUnseenFirstSample(maintPool, nMaint);
+
+    const combined = shuffleArray([...pickWeak, ...pickLowCov, ...pickMaint]);
+    if (combined.length) {
+      startLesson("adaptive", combined, null, Math.min(count, combined.length));
+    }
+  }
+
+  const INTUITION_DRILLS = [
+    { cat: "Concordância Nominal", prompt: "Ela ficou ___ cansada após o simulado.", opts: ["meio", "meia"], ans: 0, tip: "'Meio' (= um pouco) antes de adjetivo nunca muda: 'meio cansada'." },
+    { cat: "Concordância Nominal", prompt: "Seguem ___ as cópias do edital.", opts: ["anexas", "anexo"], ans: 0, tip: "'Anexo' sozinho varia com o substantivo ('cópias anexas'). Já 'em anexo' não muda." },
+    { cat: "Concordância Nominal", prompt: "Hoje há ___ vagas disponíveis.", opts: ["menos", "menas"], ans: 0, tip: "'Menos' é sempre invariável — a palavra 'menas' não existe." },
+    { cat: "Concordância Nominal", prompt: "Os documentos seguem ___ ao ofício.", opts: ["em anexo", "em anexos"], ans: 0, tip: "A expressão 'em anexo' é invariável." },
+    { cat: "Concordância Nominal", prompt: "As turmas estão ___ integradas ao projeto.", opts: ["bastante", "bastantes"], ans: 0, tip: "'Bastante' (= muito) antes de adjetivo não vai ao plural." },
+    { cat: "Concordância Nominal", prompt: "Os candidatos estão ___ com a documentação.", opts: ["quites", "quite"], ans: 0, tip: "'Quite' varia no plural para combinar com 'candidatos' → 'quites'." },
+    { cat: "Concordância Nominal", prompt: "É ___ entrada de pessoas não autorizadas.", opts: ["proibida a", "proibido a"], ans: 0, tip: "Quando aparece o artigo 'a' ('a entrada'), 'proibida' varia: 'É proibida a entrada'." },
+    { cat: "Concordância Nominal", prompt: "É ___ paciência nesta reta final.", opts: ["necessário", "necessária"], ans: 0, tip: "Sem artigo ('paciência', sem 'a'), fica no masculino invariável: 'É necessário paciência'." },
+    { cat: "Verbos Impessoais", prompt: "___ muitas vagas neste concurso.", opts: ["Há", "Hão"], ans: 0, tip: "'Haver' (= existir) nunca tem sujeito e fica travado no singular." },
+    { cat: "Verbos Impessoais", prompt: "___ mudanças importantes no edital.", opts: ["Deve haver", "Devem haver"], ans: 0, tip: "'Haver' impessoal trava também o verbo auxiliar no singular ('Deve haver')." },
+    { cat: "Verbos Impessoais", prompt: "___ dois anos que estudo para esta prova.", opts: ["Faz", "Fazem"], ans: 0, tip: "'Fazer' indicando tempo passado fica sempre no singular ('Faz dois anos')." },
+    { cat: "Verbos Impessoais", prompt: "___ diversas oportunidades na Fundação Liberato.", opts: ["Existem", "Existe"], ans: 0, tip: "Diferente de 'haver', o verbo 'existir' vai ao plural normalmente ('Existem oportunidades')." },
+    { cat: "Partícula 'se'", prompt: "___ salas para cursos técnicos.", opts: ["Alugam-se", "Aluga-se"], ans: 0, tip: "Teste: 'Salas são alugadas' (plural) → 'Alugam-se salas'." },
+    { cat: "Partícula 'se'", prompt: "___ de professores de Sociologia.", opts: ["Precisa-se", "Precisam-se"], ans: 0, tip: "Com preposição 'de' logo depois do verbo, fica travado no singular ('Precisa-se de')." },
+    { cat: "Partícula 'se'", prompt: "___ de normas previstas na LDB.", opts: ["Trata-se", "Tratam-se"], ans: 0, tip: "'Tratar-se de' tem preposição 'de': verbo sempre no singular." },
+    { cat: "Partícula 'se'", prompt: "___ novos critérios de avaliação.", opts: ["Adotaram-se", "Adotou-se"], ans: 0, tip: "Teste: 'Novos critérios foram adotados' (plural) → 'Adotaram-se'." },
+    { cat: "Crase Especial", prompt: "___ que revisava, ganhava confiança.", opts: ["À medida", "A medida"], ans: 0, tip: "'À medida que' (proporção) leva crase obrigatória." },
+    { cat: "Crase Especial", prompt: "O atendimento ocorre de segunda ___ sexta.", opts: ["a", "à"], ans: 0, tip: "Paralelismo: sem artigo no começo ('de'), sem crase no fim ('a')." },
+    { cat: "Crase Especial", prompt: "A prova será das 14h ___ 18h.", opts: ["às", "as"], ans: 0, tip: "Paralelismo: com artigo no começo ('das'), com crase no fim ('às')." },
+    { cat: "Crase Especial", prompt: "As inscrições começam ___ partir de maio.", opts: ["a", "à"], ans: 0, tip: "Nunca existe crase antes de verbo ('partir')." },
+    { cat: "Crase Especial", prompt: "O pagamento pode ser feito ___ prazo.", opts: ["a", "à"], ans: 0, tip: "Nunca existe crase antes de palavra masculina ('prazo')." },
+    { cat: "Crase Especial", prompt: "O texto faz alusão ___ obras clássicas.", opts: ["a", "à"], ans: 0, tip: "'a' no singular antes de palavra no plural ('obras') = crase proibida." },
+    { cat: "Colocação Pronominal", prompt: "___ de um direito constitucional.", opts: ["Trata-se", "Se trata"], ans: 0, tip: "Na norma-padrão, nunca comece frase com pronome átono ('se/me/lhe')." },
+    { cat: "Colocação Pronominal", prompt: "Não ___ essa regra ao caso.", opts: ["se aplica", "aplica-se"], ans: 0, tip: "Palavra negativa ('Não') é um ímã que puxa o pronome para ANTES do verbo." },
+    { cat: "Colocação Pronominal", prompt: "A norma que ___ ontem entrou em vigor.", opts: ["se aprovou", "aprovou-se"], ans: 0, tip: "O pronome relativo 'que' puxa o 'se' para ANTES do verbo." },
+    { cat: "4 Porquês", prompt: "Não entendi o ___ da mudança no edital.", opts: ["porquê", "por que"], ans: 0, tip: "Com artigo antes ('o'), vira substantivo (= o motivo) → junto com acento ('porquê')." },
+    { cat: "4 Porquês", prompt: "A reunião foi adiada ___ faltou quórum.", opts: ["porque", "por que"], ans: 0, tip: "Em explicação/resposta (= pois), usa-se junto e sem acento ('porque')." },
+    { cat: "4 Porquês", prompt: "O decreto foi revogado, mas ninguém sabe ___.", opts: ["por quê", "porque"], ans: 0, tip: "Em fim de frase (antes de ponto), usa-se separado e com acento ('por quê')." },
+    { cat: "Vírgula", prompt: "Qual frase está CORRETA?", opts: ["Os alunos entregaram a prova.", "Os alunos, entregaram a prova."], ans: 0, tip: "Regra nº 1 da vírgula: nunca separe quem faz a ação do verbo." },
+    { cat: "Regência", prompt: "Ontem assisti ___ debate sobre educação.", opts: ["ao", "o"], ans: 0, tip: "'Assistir' no sentido de ver/presenciar exige a preposição 'a' ('assisti ao')." },
+    { cat: "Regência", prompt: "Prefiro estudar de manhã ___ à noite.", opts: ["a", "do que"], ans: 0, tip: "Na norma-padrão, quem prefere, prefere uma coisa A outra (nunca 'do que')." },
+    { cat: "Pronomes", prompt: "Trouxe o resumo para ___ revisar hoje.", opts: ["eu", "mim"], ans: 0, tip: "Antes de verbo no infinitivo ('revisar'), quem faz a ação é 'eu' ('para eu revisar')." }
+  ];
+
+  let intuitionState = null;
+
+  function startIntuitionBlitz() {
+    const items = shuffleArray(INTUITION_DRILLS).slice(0, 8).map((item) => {
+      const flip = Math.random() < 0.5;
+      return {
+        cat: item.cat,
+        prompt: item.prompt,
+        opts: flip ? [item.opts[1], item.opts[0]] : [item.opts[0], item.opts[1]],
+        ans: flip ? 1 - item.ans : item.ans,
+        tip: item.tip
+      };
+    });
+    intuitionState = { items, idx: 0, correct: 0, answered: false };
+    document.getElementById("intuition-card").hidden = false;
+    document.getElementById("intuition-summary").hidden = true;
+    showView("intuition");
+    renderIntuitionItem();
+  }
+
+  function renderIntuitionItem() {
+    if (!intuitionState) return;
+    const { items, idx, correct } = intuitionState;
+    if (idx >= items.length) {
+      document.getElementById("intuition-card").hidden = true;
+      document.getElementById("intuition-summary").hidden = false;
+      const pct = Math.round((correct / items.length) * 100);
+      const xpGain = correct * 5;
+      document.getElementById("intuition-summary-title").textContent = `⚡ ${correct}/${items.length} acertos (${pct}%)!`;
+      document.getElementById("intuition-summary-desc").textContent = `Você ganhou +${xpGain} XP treinando reflexo gramatical sem jargão.`;
+      state.xp += xpGain;
+      updateStreakOnActivity();
+      saveState();
+      renderHudAndHome();
+      return;
+    }
+    const cur = items[idx];
+    intuitionState.answered = false;
+    document.getElementById("intuition-progress-bar").style.width = `${Math.round((idx / items.length) * 100)}%`;
+    document.getElementById("intuition-counter").textContent = `${idx + 1} / ${items.length}`;
+    document.getElementById("intuition-cat-badge").textContent = cur.cat;
+    document.getElementById("intuition-score-badge").textContent = `${correct} acerto(s)`;
+    document.getElementById("intuition-heading").textContent = cur.prompt;
+    const fb = document.getElementById("intuition-feedback");
+    fb.hidden = true;
+    fb.className = "intuition-feedback";
+    document.getElementById("intuition-next-wrap").hidden = true;
+
+    const optsEl = document.getElementById("intuition-options");
+    optsEl.innerHTML = "";
+    cur.opts.forEach((txt, i) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "intuition-btn";
+      b.textContent = txt;
+      b.addEventListener("click", () => {
+        if (intuitionState.answered) return;
+        intuitionState.answered = true;
+        const ok = i === cur.ans;
+        if (ok) intuitionState.correct++;
+        optsEl.querySelectorAll(".intuition-btn").forEach((btn, j) => {
+          btn.disabled = true;
+          if (j === cur.ans) btn.classList.add("correct");
+          else if (j === i && !ok) btn.classList.add("wrong");
+        });
+        fb.classList.add(ok ? "ok" : "err");
+        fb.innerHTML = `<strong>${ok ? "✅ Certo!" : "❌ Atenção:"}</strong> ${escapeHtml(cur.tip)}`;
+        fb.hidden = false;
+        document.getElementById("intuition-next-wrap").hidden = false;
+      });
+      optsEl.appendChild(b);
+    });
+  }
+
   const navHome = document.getElementById("nav-home");
   const navAcademy = document.getElementById("nav-academy");
   const navArena = document.getElementById("nav-arena");
