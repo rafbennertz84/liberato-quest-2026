@@ -1274,8 +1274,8 @@ main.container {
   right: 0;
   z-index: 50;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 0.25rem;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.35rem;
   padding: 0.45rem 0.6rem calc(0.45rem + env(safe-area-inset-bottom));
   background: var(--surface);
   border-top: 1px solid var(--border);
@@ -2166,4 +2166,13 @@ main.container {
   color: var(--text);
   font-size: 0.88rem;
   line-height: 1.45;
+}
+
+.priority-bottlenecks-panel {
+  margin: 0.75rem 0 1rem;
+  padding: 0.95rem;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  box-shadow: var(--shadow);
 }

@@ -1,17 +1,13 @@
 (() => {
   "use strict";
 
-  const APP_VERSION = "v31";
+  const APP_VERSION = "v33";
   const RECENT_HISTORY_LIMIT = 200;
   const LAST_SEEN_VERSION_KEY = "liberato_last_seen_version";
   const SIMPLE_GRAMMAR_KEY = "liberato_simple_grammar_mode";
   const APP_CHANGELOG = [
-    "Correção imediata da aba '📊 Gargalos' e do botão '🎯 Ataque aos Gargalos' (referência interna corrigida para ALL_LESSONS, validada em execução real com todos os 122 temas).",
-    "Novo Painel Visual '📊 Gargalos' na barra inferior: cobertura e precisão por área + Top 5 temas com mais erros, botão '⚡ Treinar só este tema (5q)' e atalho direto para 'Exportar Progresso (JSON)'.",
-    "Novo modo '⚡ Relâmpago de Intuição (2 opções)': 32 frases curtas binárias (8 por rodada) para automatizar Concordância, Crase, 'se', Próclise, Porquês e Vírgula em 10 segundos.",
-    "Botão '🎯 Ataque aos Gargalos (10q)': monta baterias cirúrgicas 60% nos seus temas abaixo de 70%, 25% nas áreas de menor cobertura (como Legislação) e 15% de manutenção.",
-    "Teste da Troca Interativo (1 toque) + Mini-Fluxograma Sim/Não (3 passos) no feedback de todas as 760 questões de Português.",
-    "Reforço Anti-Erro Recorrente (🛡️): exibe lembrete rápido da regra (sem spoiler) antes de responder temas em que você já errou 2 ou mais vezes."
+    "Removida a opção 'Português: Modo Sem Gramatiquês' do menu de Configurações (⚙️): o recurso agora permanece exclusivamente nos feedbacks das respostas de Português (corretas e incorretas).",
+    "Mantidas todas as melhorias da v32: Gargalos unificados em '📚 Aulas (122) → 🔥 Prioritárias', Service Worker network-first sem conflitos de cache, Relâmpago de Intuição, Raio-X Visual, Contraste Direto e Teste da Troca."
   ];
   const STORAGE_KEY = "liberato_quest_state_v1";
   const SESSION_KEY = "liberato_active_session_v1";
@@ -258,7 +254,6 @@
     reader: document.getElementById("view-reader"),
     lesson: document.getElementById("view-lesson"),
     summary: document.getElementById("view-summary"),
-    stats: document.getElementById("view-stats"),
     intuition: document.getElementById("view-intuition")
   };
 
@@ -327,13 +322,6 @@
   const summaryMistakesList = document.getElementById("summary-mistakes-list");
 
   const settingsDialog = document.getElementById("settings-dialog");
-  const selectSimpleGrammar = document.getElementById("select-simple-grammar");
-  if (selectSimpleGrammar) {
-    selectSimpleGrammar.value = isSimpleGrammarMode() ? "simple" : "tech";
-    selectSimpleGrammar.addEventListener("change", () => {
-      setSimpleGrammarMode(selectSimpleGrammar.value === "simple");
-    });
-  }
   const selectTheme = document.getElementById("select-theme");
 
   const resumeBanner = document.getElementById("resume-banner");
@@ -805,14 +793,15 @@
       return item.lesson.area === filterArea;
     });
 
+    const usePriorityFlat = filterArea === "priority" || currentAcademySort === "priority";
+    renderPriorityBottlenecksPanel(usePriorityFlat);
+
     academyList.innerHTML = "";
     if (!filtered.length) {
       academyList.className = "lesson-card-grid";
       academyList.innerHTML = `<p class="muted">Nenhuma aula marcada como prioritária ainda — continue treinando que o sistema identifica seus pontos fracos automaticamente!</p>`;
       return;
     }
-
-    const usePriorityFlat = filterArea === "priority" || currentAcademySort === "priority";
     if (usePriorityFlat) {
       academyList.className = "lesson-card-grid";
       filtered.sort((a, b) => b.priorityScore - a.priorityScore || a.lesson.id.localeCompare(b.lesson.id));
@@ -992,8 +981,6 @@
     if (navHome) navHome.classList.toggle("active", name === "home");
     if (navAcademy) navAcademy.classList.toggle("active", name === "academy" || name === "reader");
     if (navArena) navArena.classList.toggle("active", name === "arena");
-    const navStats = document.getElementById("nav-stats");
-    if (navStats) navStats.classList.toggle("active", name === "stats");
   }
 
   function renderHudAndHome() {
@@ -2322,8 +2309,6 @@
     try {
       localStorage.setItem(SIMPLE_GRAMMAR_KEY, simple ? "simple" : "tech");
     } catch (_) {}
-    const sel = document.getElementById("select-simple-grammar");
-    if (sel) sel.value = simple ? "simple" : "tech";
   }
 
   const JARGON_PLAIN_MAP = [
@@ -3418,23 +3403,25 @@
       });
   }
 
-  function renderStatsView() {
-    const overallEl = document.getElementById("stats-overall-pill");
-    const areasGrid = document.getElementById("stats-areas-grid");
-    const bottlenecksList = document.getElementById("stats-bottlenecks-list");
-    if (!areasGrid || !bottlenecksList) return;
+  function renderPriorityBottlenecksPanel(show) {
+    const panel = document.getElementById("academy-priority-summary");
+    if (!panel) return;
+    if (!show) {
+      panel.hidden = true;
+      panel.innerHTML = "";
+      return;
+    }
+    panel.hidden = false;
 
     const overallAcc = state.totalAnswered ? Math.round((state.totalCorrect / state.totalAnswered) * 100) : 0;
-    if (overallEl) overallEl.textContent = `${overallAcc}% geral (${state.totalAnswered}q)`;
-
     const areaDefs = [
-      { key: "portugues", label: "Português", match: (q) => q.subject === "portugues", elo: Math.round((state.moduleRating["Português A"] + state.moduleRating["Português C1"] + state.moduleRating["Português Integrado"]) / 3) },
-      { key: "legislacao", label: "Legislação", match: (q) => q.subject === "legislacao", elo: state.moduleRating["Legislação"] || 1200 },
-      { key: "didatica", label: "Didática", match: (q) => q.module === "Didática", elo: state.moduleRating["Didática"] || 1200 },
-      { key: "sociologia", label: "Sociologia", match: (q) => q.module === "Sociologia", elo: state.moduleRating["Sociologia"] || 1200 }
+      { label: "Português", match: (q) => q.subject === "portugues", elo: Math.round(((state.moduleRating["Português A"] || 1200) + (state.moduleRating["Português C1"] || 1200) + (state.moduleRating["Português Integrado"] || 1200)) / 3) },
+      { label: "Legislação", match: (q) => q.subject === "legislacao", elo: state.moduleRating["Legislação"] || 1200 },
+      { label: "Didática", match: (q) => q.module === "Didática", elo: state.moduleRating["Didática"] || 1200 },
+      { label: "Sociologia", match: (q) => q.module === "Sociologia", elo: state.moduleRating["Sociologia"] || 1200 }
     ];
 
-    areasGrid.innerHTML = areaDefs.map((ad) => {
+    const areasHtml = areaDefs.map((ad) => {
       const qs = ALL_QUESTIONS.filter(ad.match);
       let uniqueSeen = 0, seen = 0, correct = 0;
       for (const q of qs) {
@@ -3465,30 +3452,44 @@
     }).join("");
 
     const top5 = computeLessonBottlenecks().slice(0, 5);
-    if (!top5.length) {
-      bottlenecksList.innerHTML = `<p class="muted" style="margin:0.5rem 0;">Nenhum gargalo detectado ainda! Responda algumas questões para mapear seus pontos prioritários.</p>`;
-      return;
-    }
+    const bnHtml = top5.length
+      ? top5.map((b) => {
+          const acc = Math.round((b.correct / Math.max(1, b.seen)) * 100);
+          const isCrit = acc < 60;
+          return `
+            <div class="bottleneck-card ${isCrit ? "critical" : ""}">
+              <div class="bottleneck-info">
+                <div class="bottleneck-title">${escapeHtml(b.title)}</div>
+                <div class="bottleneck-meta">${escapeHtml(b.area)} · <strong>${acc}%</strong> (${b.correct}/${b.seen}) · <strong>${b.wrong} erro(s)</strong></div>
+              </div>
+              <div class="bottleneck-actions">
+                <button type="button" class="btn-primary btn-sm btn-train-bn" data-lid="${escapeHtml(b.lessonId)}">⚡ Treinar (5q)</button>
+                ${b.lesson ? `<button type="button" class="btn-secondary btn-sm btn-open-bn" data-lid="${escapeHtml(b.lessonId)}">📖 Aula</button>` : ""}
+              </div>
+            </div>
+          `;
+        }).join("")
+      : `<p class="muted" style="margin:0.4rem 0 0;">Nenhum gargalo detectado ainda — responda algumas questões para mapear seus pontos prioritários.</p>`;
 
-    bottlenecksList.innerHTML = top5.map((b) => {
-      const acc = Math.round((b.correct / Math.max(1, b.seen)) * 100);
-      const isCrit = acc < 60;
-      return `
-        <div class="bottleneck-card ${isCrit ? "critical" : ""}">
-          <div class="bottleneck-info">
-            <div class="bottleneck-title">${escapeHtml(b.title)}</div>
-            <div class="bottleneck-meta">${escapeHtml(b.area)} · <strong>${acc}%</strong> (${b.correct}/${b.seen}) · <strong>${b.wrong} erro(s)</strong></div>
-          </div>
-          <div class="bottleneck-actions">
-            <button type="button" class="btn-primary btn-sm btn-train-bn" data-lid="${escapeHtml(b.lessonId)}">⚡ Treinar (5q)</button>
-            ${b.lesson ? `<button type="button" class="btn-secondary btn-sm btn-open-bn" data-lid="${escapeHtml(b.lessonId)}">📖 Aula</button>` : ""}
-          </div>
-        </div>
-      `;
-    }).join("");
+    panel.innerHTML = `
+      <div class="panel-header">
+        <h3 style="margin:0;">🔥 Diagnóstico de Gargalos &amp; Prioridades</h3>
+        <span class="chance-pill">${overallAcc}% geral (${state.totalAnswered}q)</span>
+      </div>
+      <div class="stats-actions-row">
+        <button id="btn-priority-attack" class="btn-primary btn-sm" type="button">🎯 Ataque aos Gargalos (10q)</button>
+        <button id="btn-priority-export" class="btn-secondary btn-sm" type="button">📥 Exportar Progresso (JSON)</button>
+      </div>
+      <div class="stats-areas-grid">${areasHtml}</div>
+      <h4 style="margin:0.9rem 0 0.45rem;font-size:0.92rem;">Top 5 Temas com Mais Erros</h4>
+      <div class="bottlenecks-list">${bnHtml}</div>
+    `;
+
+    panel.querySelector("#btn-priority-attack")?.addEventListener("click", () => startAttackBottlenecks(10));
+    panel.querySelector("#btn-priority-export")?.addEventListener("click", () => document.getElementById("btn-export-progress")?.click());
 
     const lessonMap = new Map(ALL_LESSONS.map((l) => [l.id, l]));
-    bottlenecksList.querySelectorAll(".btn-train-bn").forEach((btn) => {
+    panel.querySelectorAll(".btn-train-bn").forEach((btn) => {
       btn.addEventListener("click", () => {
         const lid = btn.dataset.lid;
         const lObj = lessonMap.get(lid);
@@ -3500,7 +3501,7 @@
         }
       });
     });
-    bottlenecksList.querySelectorAll(".btn-open-bn").forEach((btn) => {
+    panel.querySelectorAll(".btn-open-bn").forEach((btn) => {
       btn.addEventListener("click", () => {
         const lObj = lessonMap.get(btn.dataset.lid);
         if (lObj) openReader(lObj, false, "lesson");
@@ -3658,16 +3659,6 @@
   if (navHome) navHome.addEventListener("click", () => { renderHudAndHome(); showView("home"); });
   if (navAcademy) navAcademy.addEventListener("click", () => { renderAcademy(currentAcademyFilter); showView("academy"); });
   if (navArena) navArena.addEventListener("click", () => { renderArena(); showView("arena"); });
-  const navStats = document.getElementById("nav-stats");
-  if (navStats) navStats.addEventListener("click", () => { renderStatsView(); showView("stats"); });
-  const btnStatsBack = document.getElementById("btn-stats-back");
-  if (btnStatsBack) btnStatsBack.addEventListener("click", () => { renderHudAndHome(); showView("home"); });
-  const btnStatsAttack = document.getElementById("btn-stats-attack");
-  if (btnStatsAttack) btnStatsAttack.addEventListener("click", () => startAttackBottlenecks(10));
-  const btnStatsExport = document.getElementById("btn-stats-export");
-  if (btnStatsExport) btnStatsExport.addEventListener("click", () => document.getElementById("btn-export-progress")?.click());
-  const btnAttackHome = document.getElementById("btn-attack-bottlenecks");
-  if (btnAttackHome) btnAttackHome.addEventListener("click", () => startAttackBottlenecks(10));
   const btnOpenIntuition = document.getElementById("btn-open-intuition");
   if (btnOpenIntuition) btnOpenIntuition.addEventListener("click", () => startIntuitionBlitz());
   const btnIntBack = document.getElementById("btn-intuition-back");

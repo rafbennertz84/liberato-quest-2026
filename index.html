@@ -19,7 +19,7 @@
     } catch (_) {}
   </script>
   <title>Liberato Quest 2026 — Treino Adaptativo</title>
-  <link rel="stylesheet" href="styles.css?v=31">
+  <link rel="stylesheet" href="styles.css?v=33">
 </head>
 <body>
   <div id="sw-update-bar" class="sw-update-bar" role="status" aria-live="polite" hidden>
@@ -33,7 +33,7 @@
         <span class="brand-badge" aria-hidden="true">LQ</span>
         <div>
           <h1 class="brand-title">Liberato Quest 2026</h1>
-          <p class="brand-sub">Professor de Sociologia • Legalle Concursos • v31</p>
+          <p class="brand-sub">Professor de Sociologia • Legalle Concursos • v33</p>
         </div>
       </div>
 
@@ -67,7 +67,6 @@
     <button id="nav-home" class="quick-nav-btn active" type="button">🗺️ Mapa</button>
     <button id="nav-academy" class="quick-nav-btn" type="button">📚 Aulas (122)</button>
     <button id="nav-arena" class="quick-nav-btn" type="button">⚡ Arena</button>
-    <button id="nav-stats" class="quick-nav-btn" type="button">📊 Gargalos</button>
   </nav>
 
   <main class="container">
@@ -132,9 +131,6 @@
           </button>
           <button id="btn-open-arena" class="btn-secondary btn-lg" type="button">
             🔥 Arena de Desafios
-          </button>
-          <button id="btn-attack-bottlenecks" class="btn-primary btn-lg" type="button" style="background:var(--blue);border-color:var(--blue-dark);">
-            🎯 Ataque aos Gargalos (10q)
           </button>
           <button id="btn-open-intuition" class="btn-secondary btn-lg" type="button">
             ⚡ Relâmpago de Intuição (2 opções)
@@ -385,6 +381,7 @@
         <button class="sort-chip" type="button" data-academy-sort="priority">🔥 Prioritárias (Por Erro)</button>
       </div>
 
+      <div id="academy-priority-summary" class="priority-bottlenecks-panel" hidden></div>
       <div id="academy-list" class="study-plan-wrap"></div>
     </section>
 
@@ -517,38 +514,6 @@
         </div>
       </div>
     </section>
-    <!-- TELA DE PAINEL DE DESEMPENHO E GARGALOS (V30) -->
-    <section id="view-stats" class="view" aria-labelledby="stats-heading" hidden>
-      <div class="academy-topbar">
-        <button id="btn-stats-back" class="btn-ghost" type="button">← Voltar ao Mapa</button>
-        <div>
-          <h2 id="stats-heading" style="margin:0;">📊 Desempenho &amp; Gargalos</h2>
-          <p class="muted" style="margin:0;">Diagnóstico por área e por tema exato para treino cirúrgico.</p>
-        </div>
-      </div>
-
-      <div class="stats-actions-row">
-        <button id="btn-stats-attack" class="btn-primary" type="button">🎯 Ataque aos Gargalos (10q)</button>
-        <button id="btn-stats-export" class="btn-secondary" type="button">📥 Exportar Progresso (JSON)</button>
-      </div>
-
-      <section class="mastery-panel" style="margin-top:0.85rem;">
-        <div class="panel-header">
-          <h3 style="margin:0;">Cobertura e Precisão por Área</h3>
-          <span id="stats-overall-pill" class="chance-pill">0% geral</span>
-        </div>
-        <div id="stats-areas-grid" class="stats-areas-grid"></div>
-      </section>
-
-      <section class="mastery-panel" style="margin-top:1rem;">
-        <div class="panel-header">
-          <h3 style="margin:0;">🔥 Top 5 Gargalos (Temas com Mais Erros)</h3>
-          <span class="muted">1 toque para treinar só o tema</span>
-        </div>
-        <div id="stats-bottlenecks-list" class="bottlenecks-list"></div>
-      </section>
-    </section>
-
     <!-- TELA DE TREINO RELÂMPAGO DE INTUIÇÃO (2 OPÇÕES — V30) -->
     <section id="view-intuition" class="view" aria-labelledby="intuition-heading" hidden>
       <div class="lesson-topbar">
@@ -591,14 +556,6 @@
     </div>
     <div class="modal-body">
       <div class="setting-row">
-        <label for="select-simple-grammar"><strong>Português: Modo Sem Gramatiquês</strong></label>
-        <select id="select-simple-grammar" class="select-input">
-          <option value="simple">Ativado (Simples primeiro)</option>
-          <option value="tech">Desativado (Modo técnico)</option>
-        </select>
-      </div>
-
-      <div class="setting-row">
         <label for="select-theme"><strong>Tema da interface</strong></label>
         <select id="select-theme" class="select-input">
           <option value="light dark">Automático (Sistema)</option>
@@ -626,7 +583,7 @@
   </dialog>
   <dialog id="changelog-dialog" class="modal-dialog" aria-labelledby="changelog-title">
     <div class="modal-head">
-      <h3 id="changelog-title" style="margin:0;"><span class="changelog-badge" id="changelog-version-badge">v31</span>Atualização do Liberato Quest</h3>
+      <h3 id="changelog-title" style="margin:0;"><span class="changelog-badge" id="changelog-version-badge">v33</span>Atualização do Liberato Quest</h3>
       <button id="btn-close-changelog-x" class="btn-ghost btn-sm" type="button" aria-label="Fechar novidades">✕</button>
     </div>
     <div style="padding:1rem 1.25rem;">
@@ -638,11 +595,11 @@
     </div>
   </dialog>
 
-  <script src="questions_data.js?v=31"></script>
-  <script src="lessons_data.js?v=31"></script>
-  <script src="lessons_data_part2.js?v=31"></script>
-  <script src="lessons_extras.js?v=31"></script>
-  <script src="lessons_extras_part2.js?v=31"></script>
-  <script src="app.js?v=31"></script>
+  <script src="questions_data.js?v=33"></script>
+  <script src="lessons_data.js?v=33"></script>
+  <script src="lessons_data_part2.js?v=33"></script>
+  <script src="lessons_extras.js?v=33"></script>
+  <script src="lessons_extras_part2.js?v=33"></script>
+  <script src="app.js?v=33"></script>
 </body>
 </html>
