@@ -1487,7 +1487,7 @@ main.container {
 }
 .sort-chip {
   border: 1px solid var(--border);
-  background: var(--surface-2);
+  background: var(--surface-alt);
   color: var(--text);
   border-radius: 999px;
   padding: 0.42rem 0.85rem;
@@ -1497,8 +1497,8 @@ main.container {
   transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
 .sort-chip.active {
-  background: var(--brand);
-  border-color: var(--brand);
+  background: var(--blue);
+  border-color: var(--blue);
   color: #ffffff;
 }
 .study-plan-wrap {
@@ -1536,20 +1536,20 @@ main.container {
   font-weight: 800;
   padding: 0.22rem 0.65rem;
   border-radius: 999px;
-  background: var(--surface-2);
+  background: var(--surface-alt);
   color: var(--text);
   border: 1px solid var(--border);
 }
 .study-phase-bar {
   height: 7px;
   border-radius: 999px;
-  background: var(--surface-2);
+  background: var(--surface-alt);
   overflow: hidden;
   margin-bottom: 0.85rem;
 }
 .study-phase-fill {
   height: 100%;
-  background: var(--brand);
+  background: var(--blue);
   border-radius: 999px;
   transition: width 0.25s ease;
 }
@@ -1559,7 +1559,7 @@ main.container {
   font-weight: 700;
   padding: 0.16rem 0.55rem;
   border-radius: 999px;
-  background: var(--surface-2);
+  background: var(--surface-alt);
   color: var(--muted);
   border: 1px solid var(--border);
 }
@@ -1598,3 +1598,92 @@ main.container {
 [data-theme="dark"] .reader-stage-pill.stage-tech { color: #a5b4fc; }
 [data-theme="dark"] .reader-stage-pill.stage-trap { color: #fcd34d; }
 [data-theme="dark"] .reader-stage-pill.stage-synth { color: #6ee7b7; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .reader-stage-pill.stage-intuition { color: #7dd3fc; }
+  :root:not([data-theme="light"]) .reader-stage-pill.stage-tech { color: #a5b4fc; }
+  :root:not([data-theme="light"]) .reader-stage-pill.stage-trap { color: #fcd34d; }
+  :root:not([data-theme="light"]) .reader-stage-pill.stage-synth { color: #6ee7b7; }
+}
+
+/* === v26: Pacotes por Tempo (10-60 min) e Sequência Recomendada por Desempenho === */
+.sequence-panel, .packages-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+  box-shadow: var(--shadow);
+  margin-bottom: 1rem;
+}
+.sequence-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.75rem;
+  margin-top: 0.7rem;
+}
+.seq-step-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.85rem;
+}
+.seq-step-badge {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.74rem;
+  font-weight: 800;
+  padding: 0.16rem 0.55rem;
+  border-radius: 999px;
+  background: var(--blue-soft);
+  color: var(--blue-text);
+}
+.seq-step-card h3 {
+  margin: 0;
+  font-size: 0.96rem;
+  color: var(--text);
+}
+.seq-step-card p {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--muted);
+  flex: 1;
+}
+.packages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.65rem;
+  margin-top: 0.7rem;
+}
+.pkg-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 0.25rem;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.78rem;
+  cursor: pointer;
+  color: var(--text);
+  transition: transform 0.12s ease, border-color 0.15s ease, background 0.15s ease;
+}
+.pkg-card:hover, .pkg-card:focus-visible {
+  border-color: var(--blue);
+  transform: translateY(-1px);
+}
+.pkg-time {
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 0.16rem 0.55rem;
+  border-radius: 999px;
+  background: var(--blue);
+  color: #ffffff;
+}
+.pkg-desc {
+  font-size: 0.79rem;
+  color: var(--muted);
+  line-height: 1.3;
+}

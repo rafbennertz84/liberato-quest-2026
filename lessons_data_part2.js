@@ -1,8 +1,12 @@
-// Micro-aulas avancadas e desmembradas por subtema (total 122 aulas — v23)
+// Micro-aulas Parte 2 (v26 — progressão didática completa com Aquecimento sem jargão em 100% das áreas)
 window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "area": "Legislação",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Imagine uma dúvida prática no RH da Fundação Liberato sobre promoção, estágio ou afastamento: esta segunda parte aprofunda exatamente os prazos, critérios numéricos e exceções da Lei RS nº 14.498/2014 que a banca Legalle costuma cobrar em casos concretos."
+      },
       {
         "body": "O Art. 4º fixa jornada padrão de 40h semanais (admitindo contratação excepcional em 20h ou 30h para Analista e Agente Educacional, vedada majoração depois) e determina que Analista/Agente Técnico que perder registro no conselho profissional tem o contrato extinto (§ 6º). Já o Art. 7º permite redução temporária para 30h ou 20h a pedido do empregado, com parecer da chefia e aval da Diretoria. Os Arts. 13 e 14 separam FC (Funções em Comissão I a V, exclusivas de empregados permanentes) de EC (Empregos em Comissão, como Assessor EC II, abertos a pessoas externas).",
         "heading": "1. Artigos-chave na prática"
@@ -45,6 +49,10 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     "area": "Legislação",
     "cards": [
       {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Se houver uma votação no Conselho Técnico Deliberativo ou troca na Diretoria Executiva, quem decide e qual é o mandato? Aqui traduzimos os artigos, quóruns e competências práticas do Estatuto para você resolver casos de prova sem hesitar."
+      },
+      {
         "body": "Segundo o Art. 1º (com redação do Decreto 52.101/2014), a Liberato é pessoa jurídica de direito privado com sede e foro em Novo Hamburgo, regida pelo Estatuto, pelo Regimento Geral e pelas Resoluções do CTD. O Art. 5º §§ 2º–3º proíbe distribuir lucros ou patrimônio e obriga a aplicar todo superávit no Brasil. Os Arts. 12 e 13 definem as funções do CTD e dão ao seu Presidente o voto de qualidade em caso de empate. Já os Arts. 15 a 17 tratam do Diretor Executivo: escolhido pela comunidade escolar (professores, pais, funcionários e alunos), nomeado pelo Governador e responsável por prestar contas ao TCE-RS com pareceres dos Curadores e do CTD.",
         "heading": "1. Artigos-chave na prática"
       },
@@ -85,6 +93,10 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "area": "Legislação",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Na prova, a banca raramente pergunta só a sigla LIMPE: ela cria situações reais de acumulação de cargos, concursos, autonomia universitária e vinculação de verbas da educação. Comece enxergando cada regra constitucional como um limite prático contra abusos."
+      },
       {
         "body": "No Art. 37, memorize os incisos campeões: III (validade do concurso), IV (prioridade do aprovado sobre novo concurso), V (função de confiança é SÓ para efetivos; cargo em comissão tem percentual mínimo para carreira), VIII (reserva de vagas para PcD), XVI (acumulação remunerada permitida) e § 6º (responsabilidade objetiva do Estado, com ação de regresso contra o agente se houver dolo ou culpa). Na Educação: Art. 206 traz princípios como gestão democrática do ensino público e piso salarial profissional nacional; Art. 211 organiza o regime de colaboração (Municípios = Infantil e Fundamental; Estados/DF = Fundamental e Médio).",
         "heading": "1. Artigos-chave na prática"
@@ -129,6 +141,10 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     "area": "Legislação",
     "cards": [
       {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Teletrabalho, fracionamento de férias em até 3 períodos, banco de horas e rescisão por acordo: pense em situações reais do cotidiano trabalhista para fixar os prazos e condições da CLT que mais caem na Legalle."
+      },
+      {
         "body": "No ponto eletrônico, o Art. 58 § 1º ignora variações de até 5 minutos na entrada ou saída, desde que não passem de 10 minutos no dia inteiro. O Art. 59 limita horas extras a 2h/dia (+50%) e regula a compensação: no mesmo mês (até tácita), em até 6 meses (banco individual escrito) ou em até 1 ano (acordo/convenção coletiva, teto de 10h/dia). O Art. 59-A autoriza escala 12x36 por acordo individual escrito ou norma coletiva. Já o Art. 71 § 4º determina que suprimir parte do almoço gera pagamento indenizatório apenas do tempo suprimido (+50%).",
         "heading": "1. Artigos-chave na prática"
       },
@@ -172,6 +188,10 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     "area": "Legislação",
     "cards": [
       {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Aqui o foco sai da ideia geral e vai para os instrumentos práticos da Lei 12.288/2010: SINAPIR, obrigações das escolas no ensino de história afro-brasileira e direitos das comunidades quilombolas."
+      },
+      {
         "body": "O Art. 1º parágrafo único fixa 6 conceitos essenciais: discriminação racial, desigualdade racial, população negra (autodeclarados pretos e pardos conforme o IBGE), políticas públicas e ações afirmativas. Os Arts. 6º a 8º garantem atenção integral à saúde da população negra no SUS (com destaque à doença falciforme). O Art. 11 torna obrigatório o ensino de história geral da África e da população negra no fundamental e médio, públicos e privados. Os Arts. 23 a 26 protegem a liberdade religiosa e os cultos de matriz africana, e os Arts. 47 a 50 estruturam o SINAPIR.",
         "heading": "1. Artigos-chave na prática"
       },
@@ -211,6 +231,10 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "area": "Legislação",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Imagine implementar uma política de permanência estudantil ou monitoramento de saúde da população negra no RS: esta parte detalha os artigos específicos e mecanismos da Lei Estadual nº 13.694/2011."
+      },
       {
         "body": "A Lei RS nº 13.694/2011 começa pelo Art. 1º combatendo intolerância contra QUAISQUER religiões (§ 5º) e definindo negro por autodeclaração como negro, pardo, mestiço de ascendência africana ou expressão equivalente (§ 3º). No SUS gaúcho (Arts. 5º e 8º), determina coleta de dados por cor, etnia e gênero e foco em doença falciforme, hemoglobinopatias, lúpus, hipertensão, diabetes e miomas. Na educação e cultura (Arts. 11–16), exige destacar a participação negra em datas cívicas nas escolas públicas, ofertar capoeira em escolas públicas e privadas (Art. 14) e valorizar o Hip-Hop (Rap, DJs, break dance e grafite — Art. 16).",
         "heading": "1. Artigos-chave na prática"
@@ -252,6 +276,10 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "area": "Legislação",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Quando uma mulher pede ajuda na delegacia ou na Justiça, o que acontece na prática? Medidas protetivas de urgência, prazos de 48 horas e proibições de penas pecuniárias são o coração desta segunda parte."
+      },
       {
         "body": "Além das 5 violências do Art. 7º (física, psicológica, sexual, patrimonial e moral), os artigos processuais caem muito: Art. 9º § 2º II (manutenção do vínculo trabalhista por até 6 meses); Art. 12 III e Art. 18 (procedimento policial e decisão judicial em 48 horas); Art. 12-C (afastamento imediato do agressor do lar); Art. 17 (proibida pena de cesta básica ou multa isolada); Art. 17-A (Lei 14.857/2024: sigilo do nome da vítima nos processos, mas NÃO do agressor); e Art. 24-A (crime de descumprir medida protetiva, com pena elevada pela Lei 14.994/2024 para reclusão de 2 a 5 anos e multa).",
         "heading": "1. Artigos-chave na prática"
@@ -295,6 +323,10 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     "area": "Legislação",
     "cards": [
       {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Em sala de aula e em processos seletivos, o que a escola é obrigada a oferecer sem cobrar taxa extra? Aqui você domina os artigos práticos da LBI (Art. 2º, 3º, 28, 30, 84–85) e o símbolo do Cordão de Girassol (Lei 14.624/2023)."
+      },
+      {
         "body": "O Art. 2º § 1º exige avaliação biopsicossocial da deficiência por equipe multiprofissional e interdisciplinar (olhando corpo, fatores socioambientais/psicológicos e restrição de participação). O Art. 3º define 6 barreiras (urbanísticas, arquitetônicas, transportes, comunicações/informação, atitudinais e tecnológicas) e conceitos como desenho universal e adaptações razoáveis. O Art. 28 detalha os deveres do ensino inclusivo (e seu § 1º estende a maioria às privadas, vedando taxa extra). O Art. 30 regula processos seletivos de ensino superior e EPT (públicos e privados). Já o Art. 88 tipifica o crime de discriminação.",
         "heading": "1. Artigos-chave na prática"
       },
@@ -335,6 +367,10 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "area": "Legislação",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Quem é o Controlador, o Operador e o Encarregado (DPO)? E o que a escola faz se houver vazamento de dados? Esta parte transforma os papéis e sanções da LGPD em regras claras de decisão."
+      },
       {
         "body": "Os artigos mais cobrados em gestão escolar e serviço público são: Art. 5º (conceitos de dado pessoal, sensível, anonimizado, controlador, operador e encarregado/DPO); Art. 6º (10 princípios, especialmente finalidade, adequação e necessidade — usar só o mínimo); Art. 14 (regras rígidas para dados de crianças e adolescentes); Art. 18 e 19 (direitos e prazos de resposta ao titular); Art. 23 (tratamento pelo Poder Público para cumprir competências legais, com transparência e indicação de encarregado); Art. 48 (comunicação de incidentes de segurança); e Art. 52 (sanções administrativas da ANPD).",
         "heading": "1. Artigos-chave na prática"
@@ -377,6 +413,10 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "area": "Legislação",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "A Legalle adora cobrar números e reformas recentes da LDB: 800 horas / 200 dias letivos, gestão democrática (Lei 14.644/2023), Novo Ensino Médio (Lei 14.945/2024) e EPT nos arts. 36-B e 39. Vamos direto ao ponto."
+      },
       {
         "body": "Artigos que diferenciam quem domina a LDB: Art. 4º XII (incluído pela Lei 14.533/2023: assegura educação digital conectada à escola); Art. 12 VIII–XII (escola deve notificar o Conselho Tutelar por faltas >30% do permitido e casos de violência como automutilação/suicídio, prevenir bullying e instituir Conselhos Escolares); Art. 13 (incumbências dos docentes); Art. 24 I (com redação da Lei 14.945/2024: mínimo de 800h no Ensino Fundamental e 1.000h no Ensino Médio, em no mínimo 200 dias letivos); Art. 26-A (história e cultura afro-brasileira e indígena); e Arts. 36-C e 36-D (EPT articulada e validade nacional dos diplomas técnicos).",
         "heading": "1. Artigos-chave na prática"
@@ -421,6 +461,10 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     "area": "Legislação",
     "cards": [
       {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Aqui você vê como o SINAEPT funciona na prática: governança, integração entre formação geral e técnica, avaliação da qualidade e metas operacionais do Decreto nº 12.603/2025."
+      },
+      {
         "body": "O Decreto Federal nº 12.603/2025 regulamenta o Art. 4º da Lei 14.645/2023. Os Arts. 1º a 4º criam a PNEPT articulada ao PNE, listando 13 princípios — destaque para o trabalho como princípio educativo (Art. 2º II) e a indissociabilidade entre ensino, pesquisa, extensão e inovação (Art. 2º I). O Art. 8º trata dos cursos de formação inicial e continuada (FIC/qualificação); os Arts. 9º e 10 organizam EPT técnica de nível médio e graduação/pós; o Art. 12 atribui ao MEC a atualização dos Catálogos Nacionais (CNCT e CNCST); o Art. 15 cria a CTPP; e os Arts. 16 a 20 instituem o SINAEPT.",
         "heading": "1. Artigos-chave na prática"
       },
@@ -463,6 +507,10 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     "area": "Legislação",
     "cards": [
       {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "No Ensino Médio e na EPT, como a BNCC se articula aos itinerários formativos e às Ciências Humanas e Sociais Aplicadas? Esta parte resolve exatamente as pegadinhas da banca sobre currículo e competências."
+      },
+      {
         "body": "A BNCC apoia-se nos arts. 26 e 35-A/36 da LDB e nas Resoluções do CNE (como a Res. CNE/CEB nº 3/2018 citada no próprio texto da Etapa Ensino Médio). Ela define 10 Competências Gerais para toda a Educação Básica, mobilizando conhecimentos, habilidades, atitudes e valores. No Ensino Médio, articula Formação Geral Básica (FGB) e Itinerários Formativos em 5 arranjos: Linguagens, Matemática, Ciências da Natureza, Ciências Humanas e Sociais Aplicadas (onde entra Sociologia com História, Geografia e Filosofia) e Formação Técnica e Profissional.",
         "heading": "1. Fundamentos e marcos legais na prática"
       },
@@ -502,6 +550,10 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "area": "Legislação",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Conselho Tutelar, dever de comunicação do dirigente escolar (Art. 56) e prevenção à violência nas escolas (Lei 14.811/2024): veja os prazos, requisitos e deveres concretos que mais caem em prova."
+      },
       {
         "body": "Artigos indispensáveis para quem trabalha em escola: Art. 2º (criança <12 incompletos; adolescente 12–18; aplicação excepcional até 21 anos); Art. 13 (comunicação obrigatória ao Conselho Tutelar de suspeita ou confirmação de castigo físico, tratamento cruel/degradante e maus-tratos); Art. 53 (direitos do aluno: respeito dos educadores, contestar critérios avaliativos em instâncias superiores, organizar grêmios); Art. 56 (4 deveres de comunicação do dirigente escolar ao Conselho Tutelar); Arts. 60 a 67 (aprendizagem e proibições ao trabalho adolescente); e Art. 245 (punição administrativa pela omissão).",
         "heading": "1. Artigos-chave na prática"
@@ -911,6 +963,10 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     "area": "Específicas",
     "cards": [
       {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Aqui conectamos os pontos entre história da educação, tendências pedagógicas e Educação Profissional (EPT): entender por que o Brasil separou 'escola para pensar' de 'escola para trabalhar' explica metade das questões do Eixo a."
+      },
+      {
         "body": "Comenius (Didática Magna, 1657): pansofia ('ensinar tudo a todos'), Orbis Pictus e 4 fases de 6 anos (Materna, Vernácula, Latina, Academia). Rousseau (Emílio): 'educação negativa' (proteger antes da razão madura) e harmonia entre natureza, coisas e homens. Pestalozzi: cabeça-coração-mão e intuição (número, forma, palavra). Montessori: Pedagogia Científica, 'mente absorvente' e 'períodos sensíveis'. Freinet: Pedagogia do Trabalho, cooperativa escolar e jornal mural.",
         "heading": "1. Clássicos Pedagógicos: Núcleo Conceitual"
       },
@@ -938,13 +994,17 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_13_didatica_a_p2",
     "subtitle": "Pansofia, educação negativa, intuição, catarse histórico-crítica, escola unitária e politecnia",
-    "title": "Didática 13/50 (Eixo a): Síntese Integrada — Pensadores, História e EPT",
+    "title": "Didática 13/56 (Eixo a): Síntese Integrada — Pensadores, História e EPT",
     "studyPhase": 1,
     "themeGroup": "Didática, Currículo e Pedagogia"
   },
   {
     "area": "Específicas",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Na prática docente, currículo, metodologias ativas e avaliação funcionam como engrenagens ligadas. Esta síntese mostra como a banca Legalle testa essa articulação em situações reais de escola."
+      },
       {
         "body": "Ilma Passos Veiga destaca que o PPP une dimensão política (projeto de sociedade) e pedagógica (organização intencional). Danilo Gandin e Celso Vasconcellos estruturam o planejamento participativo em: Marco Referencial (situacional, doutrinal, operativo) → Diagnóstico → Programação. O Regimento Escolar tem natureza jurídico-normativa e deve subordinar-se ao PPP. Pimenta e Libâneo defendem a práxis docente e coerência interna. Zabala distingue conteúdos factuais, conceituais, procedimentais e atitudinais; Brousseau formula o 'contrato didático'.",
         "heading": "1. PPP Participativo, Regimento e Sequências"
@@ -973,13 +1033,17 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_14_didatica_b_p2",
     "subtitle": "PPP (Veiga/Gandin), transposição didática, currículo nulo/Bernstein, PBL vs ABP e Bloom revisada",
-    "title": "Didática 14/50 (Eixo b): Síntese Integrada — Currículo, Ativas e Avaliação",
+    "title": "Didática 14/56 (Eixo b): Síntese Integrada — Currículo, Ativas e Avaliação",
     "studyPhase": 1,
     "themeGroup": "Didática, Currículo e Pedagogia"
   },
   {
     "area": "Específicas",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Juntar diferentes disciplinas e respeitar a diversidade dos estudantes não é 'enfeite pedagógico': é o que transforma conteúdos soltos em aprendizagem duradoura e inclusiva."
+      },
       {
         "body": "No interacionismo de Piaget, perturbações geram conflito cognitivo, superado por assimilação + acomodação na 'equilibração majorante'. Estágios: sensório-motor (permanência do objeto), pré-operatório (centração perceptiva, egocentrismo, ausência de reversibilidade), operatório concreto (conservação, seriação e classificação sobre objetos tangíveis) e operatório formal (raciocínio hipotético-dedutivo e combinatória). O erro é construtivo (revela hipóteses), e a moral evolui da heteronomia (coação) para a autonomia (cooperação entre pares).",
         "heading": "1. Piaget: Equilibração, Estágios e Juízo Moral"
@@ -1008,13 +1072,17 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_15_didatica_c_p2",
     "subtitle": "Equilibração majorante, mediação semiótica, Wallon, reforço negativo, Bandura, Flavell e Santomé",
-    "title": "Didática 15/50 (Eixo c): Síntese Integrada — Cognição e Interdisciplinaridade",
+    "title": "Didática 15/56 (Eixo c): Síntese Integrada — Cognição e Interdisciplinaridade",
     "studyPhase": 2,
     "themeGroup": "Didática, Currículo e Pedagogia"
   },
   {
     "area": "Específicas",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Qual método usar para investigar um problema social: questionários com milhares de números (quantitativo) ou entrevistas e observação de perto (qualitativo)? Aqui você vê como combiná-los sem cair em pegadinhas."
+      },
       {
         "body": "Antes de Comte, Henri de Saint-Simon formulou uma 'fisiologia social' para estudar a sociedade industrial emergente. Comte dividiu a Sociologia em estática (ordem/coesão) e dinâmica (progresso/Lei dos 3 Estados). Em 'O Ofício de Sociólogo', Bourdieu, Chamboredon e Passeron (inspirados em Bachelard) afirmam que o objeto sociológico não está dado no real: exige ruptura com a 'sociologia espontânea' (senso comum) para ser conquistado, construído e constatado cientificamente.",
         "heading": "1. Gênese e Ruptura Epistemológica"
@@ -1043,13 +1111,17 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_16_soc_d_p2",
     "subtitle": "Ruptura epistemológica, variações concomitantes, tipo ideal, Merton, Thiollent e CNS 510/2016",
-    "title": "Sociologia 16/50 (Eixo d): Síntese Integrada — Metodologia e Pesquisa",
+    "title": "Sociologia 16/56 (Eixo d): Síntese Integrada — Metodologia e Pesquisa",
     "studyPhase": 2,
     "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "area": "Específicas",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Em prova, a banca adora misturar os três clássicos na mesma questão. Use esta síntese comparada como mapa mental rápido para nunca trocar fato social (Durkheim), ação social (Weber) e modo de produção (Marx)."
+      },
       {
         "body": "Em Da Divisão do Trabalho Social, Durkheim explica que o aumento da densidade material e moral gera a passagem da solidariedade mecânica (direito repressivo, forte consciência coletiva) à orgânica (direito restitutivo, interdependência especializada). A anomia surge quando mudanças rápidas deixam a sociedade sem regulação moral. Em O Suicídio (1897), cruza dois eixos: integração (egoísta = falta de laços; altruísta = excesso de integração) e regulação (anômico = crise de normas; fatalista = excesso de disciplina).",
         "heading": "1. Durkheim: Densidade Moral, Anomia e Suicídio"
@@ -1078,13 +1150,17 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_17_soc_e1_p2",
     "subtitle": "Densidade moral, wertrational, afinidade eletiva, mais-valia, fetichismo e comparações clássicas",
-    "title": "Sociologia 17/50 (Eixo e1): Síntese Comparada dos Clássicos",
+    "title": "Sociologia 17/56 (Eixo e1): Síntese Comparada dos Clássicos",
     "studyPhase": 2,
     "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "area": "Específicas",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Como conectar Bourdieu, Foucault, Frankfurt, Habermas, Bauman e Castells sem confundir conceitos? Comece enxergando que todos investigam novas formas de poder, cultura e controle na modernidade."
+      },
       {
         "body": "Bourdieu supera a oposição entre objetivismo estruturalista e subjetivismo fenomenológico com três conceitos articulados: habitus (estrutura estruturada e estruturante que orienta práticas e gostos), campo (arena social de disputas com regras próprias e illusio) e capitais (econômico, cultural — incorporado, objetivado e institucionalizado —, social e simbólico). Em Os Herdeiros e A Reprodução, demonstra que a escola legitima a desigualdade ao cobrar o capital cultural familiar como se fosse 'dom natural' (violência simbólica).",
         "heading": "1. Bourdieu: Praxiologia, Capitais e Escola"
@@ -1113,13 +1189,17 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_18_soc_e2_p2",
     "subtitle": "Semiformação (Adorno), Habermas, Foucault (biopolítica), Bauman, Castells, Beck, Han e Giddens",
-    "title": "Sociologia 18/50 (Eixo e2): Síntese Comparada das Teorias Contemporâneas",
+    "title": "Sociologia 18/56 (Eixo e2): Síntese Comparada das Teorias Contemporâneas",
     "studyPhase": 2,
     "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "area": "Específicas",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Quando um anúncio ou algoritmo nos faz desejar algo como se fosse necessidade natural, estamos diante da relação entre cultura, ideologia e indústria cultural. Vamos dissecar isso para a prova."
+      },
       {
         "body": "O evolucionismo cultural do século XIX (Tylor, Morgan, Frazer) ordenava todas as sociedades em uma escada linear rumo à civilização europeia. Franz Boas (particularismo histórico) rompeu com esse etnocentrismo ao afirmar que cada cultura tem trajetória singular e igual dignidade (relativismo cultural). Malinowski consolidou a observação participante funcionalista; Lévi-Strauss (estruturalismo) buscou regras universais de troca e parentesco; Geertz viu a cultura como teia de significados ('descrição densa'); Canclini formulou o hibridismo cultural.",
         "heading": "1. Antropologia: Da Crítica Evolucionista ao Hibridismo"
@@ -1148,13 +1228,17 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_19_soc_f_p2",
     "subtitle": "Boas, Geertz, Canclini, Althusser, Gramsci, Bourdieu (Distinção) e capitalismo de vigilância",
-    "title": "Sociologia 19/50 (Eixo f): Síntese Integrada — Cultura, Ideologia e Mídia",
+    "title": "Sociologia 19/56 (Eixo f): Síntese Integrada — Cultura, Ideologia e Mídia",
     "studyPhase": 2,
     "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "area": "Específicas",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Desigualdade urbana, segregação nas cidades, racismo estrutural e mobilização coletiva: veja como esses temas se cruzam nas questões aplicadas da banca Legalle."
+      },
       {
         "body": "Sociólogos distinguem status atribuído/adscrito (origem, faixa etária) de adquirido (mérito/qualificação); mobilidade horizontal (mesmo estrato) de vertical (ascendente/descendente) e intergeracional (entre pais e filhos); pobreza absoluta (mínimo vital) de relativa (distância do padrão médio); Índice de Gini (0 a 1). Weber analisa classe, estamento (honra) e partido. No Brasil, Jessé Souza (A Ralé Brasileira / Os Batalhadores) critica o economicismo e mostra como a meritocracia oculta a transmissão familiar de disposições e capital simbólico.",
         "heading": "1. Estratificação, Mobilidade e Crítica à Meritocracia"
@@ -1183,13 +1267,17 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_20_soc_g_p2",
     "subtitle": "Mobilidade, Jessé Souza, Touraine/Tilly, Lefebvre, Galtung, Adorno/Zaluar e interseccionalidade",
-    "title": "Sociologia 20/50 (Eixo g): Síntese Integrada — Desigualdades, Cidade e Direitos",
+    "title": "Sociologia 20/56 (Eixo g): Síntese Integrada — Desigualdades, Cidade e Direitos",
     "studyPhase": 2,
     "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "area": "Específicas",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Democracia representativa, participação direta, crises da representação e Direitos Humanos: esta síntese amarra os conceitos políticos que mais aparecem em concursos de Sociologia."
+      },
       {
         "body": "Maquiavel rompe com a moral teológica ao afirmar a autonomia da política (virtù e fortuna). Nos contratualistas: Hobbes (Leviatã: estado de natureza conflituoso → soberano absoluto pela segurança); Locke (direitos naturais à vida, liberdade e propriedade → Estado limitado e direito de resistência); Rousseau (vontade geral ≠ vontade de todos, soberania popular inalienável). Montesquieu (O Espírito das Leis) consolida os freios e contrapesos ('só o poder freia o poder'). Weber define o Estado moderno pelo monopólio legítimo da coerção física.",
         "heading": "1. Estado, Contratualistas e Poderes"
@@ -1218,13 +1306,17 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_21_soc_h_p2",
     "subtitle": "Poliarquia (Dahl), plebiscito vs referendo, cidadania regulada, Arendt, Viena 1993 e Boaventura",
-    "title": "Sociologia 21/50 (Eixo h): Síntese Integrada — Estado, Democracia e Cidadania",
+    "title": "Sociologia 21/56 (Eixo h): Síntese Integrada — Estado, Democracia e Cidadania",
     "studyPhase": 2,
     "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "area": "Específicas",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Automação, plataformização e crise climática caminham juntas: entenda a lógica econômica por trás da precarização do trabalho e da injustiça ambiental."
+      },
       {
         "body": "Da desvalorização do trabalho manual na Antiguidade (ócio político/skholé) à ética moderna do dever vocacional (Weber), o trabalho reorganizou-se industrialmente. Marx distingue divisão social do trabalho (entre ramos distintos) da divisão técnica/manufatureira (parcelamento dentro da fábrica). Taylorismo (cronometragem e separação concepção/execução), Fordismo (esteira, padronização e consumo de massa) e Toyotismo (Ohno: just in time, estoque mínimo, trabalhador polivalente, círculos de qualidade e captura da subjetividade operária).",
         "heading": "1. Divisão do Trabalho e Modelos Produtivos"
@@ -1253,13 +1345,17 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_22_soc_i_p2",
     "subtitle": "Divisão técnica, uberização, Art. 149 CP, Acselrad, Acordo de Paris e transição justa",
-    "title": "Sociologia 22/50 (Eixo i): Síntese Integrada — Trabalho, Plataformas e Clima",
+    "title": "Sociologia 22/56 (Eixo i): Síntese Integrada — Trabalho, Plataformas e Clima",
     "studyPhase": 2,
     "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "area": "Específicas",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Gilberto Freyre, Sérgio Buarque, Caio Prado Jr. e Florestan Fernandes formam o núcleo duro das provas sobre Brasil. Comece contrastando a visão conciliadora da visão crítica."
+      },
       {
         "body": "A institucionalização universitária das Ciências Sociais nos anos 1930 (ELSP em 1933 e FFCL-USP em 1934, com missões como Bastide e Lévi-Strauss) superou o ensaísmo pré-científico. Gilberto Freyre (Casa-Grande & Senzala, 1933) deslocou a explicação do determinismo biológico racista (Nina Rodrigues) para a cultura (influência de Boas), embora alimentando o mito da democracia racial. Sérgio Buarque de Holanda (Raízes do Brasil, 1936) opôs os tipos 'aventureiro' e 'trabalhador', analisando o 'homem cordial' e o patrimonialismo.",
         "heading": "1. Institucionalização e Intérpretes de 1930"
@@ -1288,13 +1384,17 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_23_soc_j1_p2",
     "subtitle": "ELSP/USP, Faoro, Florestan, Dependência, Krenak/Kopenawa, Guerreiro Ramos, Abdias e Lélia",
-    "title": "Sociologia 23/50 (Eixo j1): Síntese Integrada — Pensamento Social Brasileiro",
+    "title": "Sociologia 23/56 (Eixo j1): Síntese Integrada — Pensamento Social Brasileiro",
     "studyPhase": 2,
     "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
   {
     "area": "Específicas",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Na Educação Profissional (como a Fundação Liberato), a Sociologia ajuda o futuro técnico a entender não só como operar máquinas, mas o impacto social, ético e político do trabalho."
+      },
       {
         "body": "A Sociologia escolar teve trajetória intermitente: incluída nas reformas Rocha Vaz (1925) e Francisco Campos (1931), retirada na Reforma Capanema (1942), substituída por EMC e OSPB na ditadura (1971) e tornada obrigatória nas 3 séries do Ensino Médio pela Lei nº 11.684/2008. Atenção à atualização: a Lei nº 14.945/2024 alterou a LDB (Arts. 35-B e 35-D), restabelecendo a Formação Geral Básica mínima de 2.400h no Ensino Médio — sendo 2.100h mínimas na formação técnica integrada.",
         "heading": "1. Trajetória Escolar e Lei nº 14.945/2024"
@@ -1323,7 +1423,7 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     },
     "id": "esp_24_soc_j2_p2",
     "subtitle": "Lei 14.945/2024, efeito-escola, Lei 14.723/2023 (Cotas), OCEM e pesquisa educativa na EPT",
-    "title": "Sociologia 24/50 (Eixo j2): Síntese Integrada — Educação e Ensino na EPT",
+    "title": "Sociologia 24/56 (Eixo j2): Síntese Integrada — Educação e Ensino na EPT",
     "studyPhase": 2,
     "themeGroup": "Sociologia Contemporânea, Trabalho e Cultura"
   },
@@ -1848,12 +1948,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_25_didatica_pensadores_classicos",
     "area": "Específicas",
-    "title": "Didática 25/50 (Eixo a): Pensadores Clássicos da Educação (Comênio, Rousseau e Dewey)",
+    "title": "Didática 25/56 (Eixo a): Pensadores Clássicos da Educação (Comênio, Rousseau e Dewey)",
     "subtitle": "Do método universal moderno à centralidade da experiência na Escola Nova",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Três grandes viradas na história da escola: Comênio sonhou em 'ensinar tudo a todos', Rousseau defendeu respeitar o tempo da infância e Dewey trouxe o 'aprender fazendo' ligado à democracia."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula aprofunda os pensadores fundadores da Didática moderna cobrados no Eixo 'a': Jan Amos Comênio (séc. XVII), Jean-Jacques Rousseau (séc. XVIII), Pestalozzi, Froebel e John Dewey (séc. XX). A linha evolutiva mostra a passagem do ensino centrado no método universal para o ensino centrado na experiência ativa do estudante."
@@ -1881,12 +1985,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_26_didatica_paulo_freire_saviani",
     "area": "Específicas",
-    "title": "Didática 26/50 (Eixo a): Paulo Freire, Saviani e Tendências Pedagógicas",
+    "title": "Didática 26/56 (Eixo a): Paulo Freire, Saviani e Tendências Pedagógicas",
     "subtitle": "Educação bancária vs. problematizadora, Pedagogia Histórico-Crítica e Libâneo",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Qual é a diferença prática entre 'depositar conteúdo na cabeça do aluno' e construir consciência crítica? Paulo Freire, Dermeval Saviani e Libâneo dão a chave para distinguir pedagogia tradicional, crítica e histórico-crítica."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula concentra os dois pilares brasileiros da pedagogia crítica no Eixo 'a': Paulo Freire (Pedagogia Libertadora/Problematizadora) e Dermeval Saviani (Pedagogia Histórico-Crítica), articulados à classificação das tendências pedagógicas de José Carlos Libâneo."
@@ -1914,12 +2022,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_27_didatica_historia_ept",
     "area": "Específicas",
-    "title": "Didática 27/50 (Eixo a): História da Educação Brasileira e Educação Profissional (EPT)",
+    "title": "Didática 27/56 (Eixo a): História da Educação Brasileira e Educação Profissional (EPT)",
     "subtitle": "Dualidade estrutural, trabalho como princípio educativo, politecnia e ensino integrado",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Por que durante décadas o ensino técnico no Brasil foi visto como 'escola para os filhos dos trabalhadores'? Entender a dualidade estrutural e a proposta de ensino médio integrado (politecnia) é o coração da Fundação Liberato."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula aborda um tema estratégico para a Fundação Liberato: a história da educação brasileira e os fundamentos da Educação Profissional e Tecnológica (EPT), com foco na dualidade estrutural, na formação omnilateral, na politecnia e no trabalho como princípio educativo (Gramsci, Saviani, Ciavatta, Frigotto e Ramos)."
@@ -1947,12 +2059,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_28_didatica_curriculo_ppp",
     "area": "Específicas",
-    "title": "Didática 28/50 (Eixo b): Teorias do Currículo, PPP e Planejamento Participativo",
+    "title": "Didática 28/56 (Eixo b): Teorias do Currículo, PPP e Planejamento Participativo",
     "subtitle": "Tradicional, Crítica e Pós-Crítica (Tomaz Tadeu), PPP (Veiga) e Regimento Escolar",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "O currículo não é neutro: além das matérias oficiais, existe o que a escola ensina sem escrever no quadro (currículo oculto). E o PPP é a bússola coletiva que define a identidade da escola."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula aprofunda o campo do currículo e da gestão pedagógica no Eixo 'b': teorias do currículo (Tomaz Tadeu da Silva), Projeto Político-Pedagógico (Ilma Passos Alencastro Veiga), regimento escolar e planejamento participativo (Danilo Gandin, Celso Vasconcellos)."
@@ -1980,12 +2096,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_29_didatica_metodologias_ativas",
     "area": "Específicas",
-    "title": "Didática 29/50 (Eixo b): Metodologias Ativas, PBL, Sala Invertida e Gamificação",
+    "title": "Didática 29/56 (Eixo b): Metodologias Ativas, PBL, Sala Invertida e Gamificação",
     "subtitle": "Aprendizagem Baseada em Problemas/Projetos, Rotação por Estações e Mediação Docente",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Na aula expositiva clássica, o professor fala e o aluno escuta. Nas metodologias ativas (sala invertida, PBL, gamificação), o aluno assume o volante e o professor atua como mediador estratégico."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula detalha as principais metodologias ativas de aprendizagem (Bacich e Moran) cobradas no Eixo 'b': Aprendizagem Baseada em Problemas (PBL), Aprendizagem Baseada em Projetos (ABP), Sala de Aula Invertida, Ensino Híbrido (Rotação por Estações), Estudo de Caso e Gamificação."
@@ -2013,12 +2133,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_30_didatica_avaliacao",
     "area": "Específicas",
-    "title": "Didática 30/50 (Eixo b): Avaliação da Aprendizagem — Funções, Teóricos e Instrumentos",
+    "title": "Didática 30/56 (Eixo b): Avaliação da Aprendizagem — Funções, Teóricos e Instrumentos",
     "subtitle": "Diagnóstica, Formativa, Somativa, Luckesi, Hoffmann, Perrenoud e Rubricas",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Avaliar não é apenas dar nota para aprovar ou reprovar no fim do bimestre. A prova distingue claramente três momentos: diagnosticar antes, acompanhar durante (formativa) e certificar depois (somativa)."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula aprofunda a avaliação escolar no Eixo 'b': funções diagnóstica, formativa e somativa, contribuições de Cipriano Luckesi, Jussara Hoffmann e Philippe Perrenoud, além de instrumentos diversificados (portfólios, rubricas, autoavaliação e provas contextualizadas)."
@@ -2046,12 +2170,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_31_didatica_cognicao_aprendizagem",
     "area": "Específicas",
-    "title": "Didática 31/50 (Eixo c): Teorias Cognitivas da Aprendizagem (Piaget, Vygotsky, Wallon e Ausubel)",
+    "title": "Didática 31/56 (Eixo c): Teorias Cognitivas da Aprendizagem (Piaget, Vygotsky, Wallon e Ausubel)",
     "subtitle": "Estágios cognitivos, ZDP, mediação simbólica, afetividade e aprendizagem significativa",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Quatro olhares complementares sobre o aprender: Piaget foca nos estágios mentais, Vygotsky na interação social e linguagem, Wallon na emoção/movimento e Ausubel em conectar o novo ao que o aluno já sabe."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula aprofunda os mecanismos cognitivos da aprendizagem cobrados no Eixo 'c': construtivismo piagetiano, psicologia histórico-cultural de Vygotsky, psicogenética de Henri Wallon e teoria da aprendizagem significativa de David Ausubel."
@@ -2079,12 +2207,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_32_didatica_interdisciplinaridade",
     "area": "Específicas",
-    "title": "Didática 32/50 (Eixo c): Interdisciplinaridade, Transdisciplinaridade e Ludicidade",
+    "title": "Didática 32/56 (Eixo c): Interdisciplinaridade, Transdisciplinaridade e Ludicidade",
     "subtitle": "Ivani Fazenda, Japiassu, Edgar Morin, contextualização e jogos educativos no EM/EPT",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "A realidade não vem dividida em caixinhas de 50 minutos. Interdisciplinaridade é colocar disciplinas para dialogar sobre um problema comum; ludicidade é usar o jogo e a criação com intenção pedagógica."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula detalha a integração dos saberes escolares (multi, pluri, inter e transdisciplinaridade), o pensamento complexo (Edgar Morin) e o papel didático da ludicidade e da cultura juvenil no Ensino Médio e na EPT."
@@ -2112,12 +2244,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_33_didatica_inclusao_diversidade",
     "area": "Específicas",
-    "title": "Didática 33/50 (Eixo c): Mediação Pedagógica, Inclusão Escolar e Diversidade na Sala de Aula",
+    "title": "Didática 33/56 (Eixo c): Mediação Pedagógica, Inclusão Escolar e Diversidade na Sala de Aula",
     "subtitle": "Desenho Universal para a Aprendizagem (DUA), AEE, relação professor-aluno e equidade",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Incluir não é apenas matricular o estudante com deficiência na mesma sala (integração): é transformar o ensino, os recursos e a mediação para que todos aprendam juntos com equidade."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula trata da dimensão inclusiva e relacional da didática no Eixo 'c': Desenho Universal para a Aprendizagem (DUA), articulação entre sala comum e AEE, manejo de heterogeneidade em sala de aula e vínculo afetivo-ético na relação professor-aluno."
@@ -2145,12 +2281,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_34_soc_surgimento_positivismo",
     "area": "Específicas",
-    "title": "Sociologia 34/50 (Eixo d): Surgimento da Sociologia, Modernidade e Positivismo",
+    "title": "Sociologia 34/56 (Eixo d): Surgimento da Sociologia, Modernidade e Positivismo",
     "subtitle": "Dupla Revolução, Iluminismo, Saint-Simon, Auguste Comte e a Lei dos Três Estados",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Imagine viver em 1830 vendo fábricas substituírem o campo e reis perdendo o trono: Auguste Comte propôs criar uma 'física social' (positivismo) para restabelecer ordem e progresso usando a ciência."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula aprofunda o contexto histórico-intelectual do nascimento da Sociologia (Eixo 'd'): as transformações da Revolução Industrial e da Revolução Francesa, a herança iluminista e o Positivismo de Auguste Comte."
@@ -2178,12 +2318,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_35_soc_metodos_pesquisa",
     "area": "Específicas",
-    "title": "Sociologia 35/50 (Eixo d): Metodologia e Técnicas de Pesquisa Social",
+    "title": "Sociologia 35/56 (Eixo d): Metodologia e Técnicas de Pesquisa Social",
     "subtitle": "Qualitativa vs. Quantitativa, Etnografia, Observação Participante, Surveys e Ética",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Toda pesquisa social precisa escolher suas ferramentas: surveys medem tendências amplas, etnografias mergulham no cotidiano e a vigilância epistemológica evita que o pesquisador projete seus próprios preconceitos."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula detalha o fazer científico nas Ciências Sociais (Eixo 'd'): formulação do problema, ruptura epistemológica, técnicas quantitativas e qualitativas, etnografia (Malinowski), pesquisa-ação, triangulação e ética em pesquisa."
@@ -2211,12 +2355,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_36_soc_durkheim",
     "area": "Específicas",
-    "title": "Sociologia 36/50 (Eixo e1): Émile Durkheim — Fato Social, Solidariedade e Anomia",
+    "title": "Sociologia 36/56 (Eixo e1): Émile Durkheim — Fato Social, Solidariedade e Anomia",
     "subtitle": "Regras do método, consciência coletiva, solidariedade mecânica/orgânica e O Suicídio",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Pense nas regras que já existiam antes de você nascer — a língua, as leis, o dinheiro. Para Durkheim, esses são **fatos sociais**: estão fora de nós, nos pressionam a segui-los e existem em toda a sociedade."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula aprofunda exclusivamente Émile Durkheim: definição de Fato Social, regras do método sociológico, consciência coletiva, solidariedade mecânica e orgânica, anomia, divisão social do trabalho e a análise sociológica do suicídio."
@@ -2244,12 +2392,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_37_soc_weber",
     "area": "Específicas",
-    "title": "Sociologia 37/50 (Eixo e1): Max Weber — Ação Social, Dominação e Burocracia",
+    "title": "Sociologia 37/56 (Eixo e1): Max Weber — Ação Social, Dominação e Burocracia",
     "subtitle": "Sociologia compreensiva, tipos ideais, 4 ações sociais, dominação e desencantamento",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Por que duas pessoas fazem o mesmo gesto (como erguer a mão) com intenções totalmente diferentes? Para Max Weber, entender a sociedade exige compreender o **sentido** que os indivíduos atribuem às suas ações."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula aprofunda exclusivamente Max Weber: sociologia compreensiva (Verstehen), Tipo Ideal, os quatro tipos de Ação Social, os três tipos de Dominação Legítima, burocracia, racionalização, desencantamento do mundo e 'A Ética Protestante e o Espírito do Capitalismo'."
@@ -2277,12 +2429,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_38_soc_marx",
     "area": "Específicas",
-    "title": "Sociologia 38/50 (Eixo e1): Karl Marx — Materialismo Histórico, Mais-Valia e Alienação",
+    "title": "Sociologia 38/56 (Eixo e1): Karl Marx — Materialismo Histórico, Mais-Valia e Alienação",
     "subtitle": "Infraestrutura/superestrutura, luta de classes, mais-valia absoluta/relativa e fetichismo",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Para Karl Marx, antes de filosofar ou fazer política, os seres humanos precisam trabalhar para produzir sua vida material. Quem controla os meios de produção molda a economia, as leis e até as ideias dominantes."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula aprofunda exclusivamente Karl Marx: materialismo histórico-dialético, infraestrutura e superestrutura, modos de produção, luta de classes, mais-valia (absoluta e relativa), alienação, ideologia e fetichismo da mercadoria."
@@ -2310,12 +2466,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_39_soc_bourdieu",
     "area": "Específicas",
-    "title": "Sociologia 39/50 (Eixo e2): Pierre Bourdieu — Habitus, Campo, Capitais e Escola",
+    "title": "Sociologia 39/56 (Eixo e2): Pierre Bourdieu — Habitus, Campo, Capitais e Escola",
     "subtitle": "Capital cultural, violência simbólica, Os Herdeiros, A Reprodução e distinção",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Por que alunos de famílias com livros, viagens e domínio da norma culta se saem melhor na escola — e isso é chamado de 'talento natural'? Pierre Bourdieu revela esse mecanismo com os conceitos de habitus e capital cultural."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula aprofunda Pierre Bourdieu — um dos autores mais cobrados em concursos para professores de Sociologia: habitus, campo, espécies de capital (econômico, cultural, social e simbólico), violência simbólica e o papel reprodutor da escola ('Os Herdeiros' e 'A Reprodução')."
@@ -2343,12 +2503,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_40_soc_frankfurt_habermas",
     "area": "Específicas",
-    "title": "Sociologia 40/50 (Eixo e2): Escola de Frankfurt, Indústria Cultural e Habermas",
+    "title": "Sociologia 40/56 (Eixo e2): Escola de Frankfurt, Indústria Cultural e Habermas",
     "subtitle": "Adorno, Horkheimer, Walter Benjamin, Semiformação (Halbbildung) e Ação Comunicativa",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Quando filmes, músicas e notícias são produzidos em série como mercadorias para entreter e adormecer a crítica, temos a **indústria cultural** (Adorno e Horkheimer). Habermas busca uma saída no diálogo racional (ação comunicativa)."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula aprofunda a Teoria Crítica (Escola de Frankfurt): Theodor Adorno, Max Horkheimer, Walter Benjamin, Herbert Marcuse e a segunda geração com Jürgen Habermas (Ação Comunicativa e Esfera Pública)."
@@ -2376,12 +2540,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_41_soc_foucault_elias",
     "area": "Específicas",
-    "title": "Sociologia 41/50 (Eixo e2): Michel Foucault e Norbert Elias — Poder, Disciplina e Civilização",
+    "title": "Sociologia 41/56 (Eixo e2): Michel Foucault e Norbert Elias — Poder, Disciplina e Civilização",
     "subtitle": "Microfísica do poder, panóptico, biopolítica, processo civilizador e configurações",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "O poder não está apenas no presidente ou na polícia: para Foucault, ele circula em escolas, hospitais e prisões moldando corpos e mentes; para Norbert Elias, aprendemos ao longo dos séculos a controlar nossos impulsos em sociedade."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula reúne dois pensadores decisivos para entender poder, corpo e subjetividade na modernidade: Michel Foucault (poder disciplinar, panoptismo e biopolítica) e Norbert Elias (processo civilizador, interdependência e estabelecidos/outsiders)."
@@ -2409,12 +2577,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_42_soc_modernidade_redes",
     "area": "Específicas",
-    "title": "Sociologia 42/50 (Eixo e2): Bauman, Giddens, Castells, Ulrich Beck e Byung-Chul Han",
+    "title": "Sociologia 42/56 (Eixo e2): Bauman, Giddens, Castells, Ulrich Beck e Byung-Chul Han",
     "subtitle": "Modernidade líquida, estruturação, sociedade em rede, risco global e cansaço",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Empregos instáveis, relações descartáveis, trabalho conectado 24h e exaustão mental: Bauman, Giddens, Castells, Beck e Byung-Chul Han dão nome exatamente às angústias do nosso tempo."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula detalha os cinco grandes intérpretes da modernidade tardia/contemporânea recorrentes na banca Legalle: Zygmunt Bauman, Anthony Giddens, Manuel Castells, Ulrich Beck e Byung-Chul Han."
@@ -2442,12 +2614,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_43_soc_antropologia_cultura",
     "area": "Específicas",
-    "title": "Sociologia 43/50 (Eixo f): Antropologia, Cultura, Relativismo e Identidade",
+    "title": "Sociologia 43/56 (Eixo f): Antropologia, Cultura, Relativismo e Identidade",
     "subtitle": "Tylor, Franz Boas, Lévi-Strauss, Geertz, alteridade, etnocentrismo e patrimônio",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Julgar outra cultura com a régua da nossa é **etnocentrismo**; tentar entendê-la a partir de sua própria lógica interna é **relativismo cultural**. Essa virada é a base de toda a Antropologia moderna."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula aprofunda o eixo antropológico (Eixo 'f'): evolução do conceito de cultura, crítica ao evolucionismo social, relativismo cultural (Franz Boas), estruturalismo (Lévi-Strauss), antropologia interpretativa (Clifford Geertz), alteridade e identidade cultural (Stuart Hall)."
@@ -2475,12 +2651,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_44_soc_ideologia_midia_consumo",
     "area": "Específicas",
-    "title": "Sociologia 44/50 (Eixo f): Ideologia, Hegemonia (Gramsci), Mídia Digital e Consumo",
+    "title": "Sociologia 44/56 (Eixo f): Ideologia, Hegemonia (Gramsci), Mídia Digital e Consumo",
     "subtitle": "Marx, Gramsci (consenso/coerção), Althusser, algoritmos, desinformação e sociedade de consumo",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Como um grupo dominante mantém o poder sem precisar usar força física o tempo todo? Gramsci responde com **hegemonia**: convencimento cultural via escola, mídia e senso comum."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula aprofunda ideologia, hegemonia cultural, aparelhos ideológicos, comunicação digital, capitalismo de vigilância e cultura do consumo no Eixo 'f'."
@@ -2508,12 +2688,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_45_soc_estratificacao_movimentos",
     "area": "Específicas",
-    "title": "Sociologia 45/50 (Eixo g): Estratificação, Mobilidade, Cidade e Movimentos Sociais",
+    "title": "Sociologia 45/56 (Eixo g): Estratificação, Mobilidade, Cidade e Movimentos Sociais",
     "subtitle": "Classes (Marx vs. Weber), segregação urbana, direito à cidade e repertórios coletivos",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Castas, estamentos e classes são formas diferentes de organizar a pirâmide social. Já os movimentos sociais são a ação coletiva organizada que disputa direitos, cidade e reconhecimento."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula aprofunda a estrutura social e a ação coletiva no Eixo 'g': teorias da estratificação (Marx vs. Weber), mobilidade social, sociologia urbana (segregação socioespacial, gentrificação e direito à cidade) e teorias dos movimentos sociais."
@@ -2541,12 +2725,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_46_soc_genero_racismo_violencia",
     "area": "Específicas",
-    "title": "Sociologia 46/50 (Eixo g): Gênero, Sexualidade, Racismo Estrutural e Violência",
+    "title": "Sociologia 46/56 (Eixo g): Gênero, Sexualidade, Racismo Estrutural e Violência",
     "subtitle": "Simone de Beauvoir, Joan Scott, Judith Butler, Silvio Almeida e interseccionalidade",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Gênero e raça não são meros 'dados biológicos': são construções sociais e históricas que organizam desigualdades, oportunidades e violências — e se cruzam na interseccionalidade."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula aprofunda as desigualdades marcadas por corpo, identidade e violência no Eixo 'g': gênero e patriarcado, diversidade sexual, racismo (individual, institucional e estrutural), interseccionalidade e sociologia da violência."
@@ -2574,12 +2762,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_47_soc_estado_democracia",
     "area": "Específicas",
-    "title": "Sociologia 47/50 (Eixo h): Estado Moderno, Democracia, Globalização e Direitos Humanos",
+    "title": "Sociologia 47/56 (Eixo h): Estado Moderno, Democracia, Globalização e Direitos Humanos",
     "subtitle": "Maquiavel, Contratualistas, Bobbio, Estado de Bem-Estar, Neoliberalismo e DH",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "O Estado moderno concentra o monopólio do uso legítimo da força em um território. Mas só existe democracia plena quando há participação, controle do poder e garantia efetiva dos Direitos Humanos."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula aprofunda a sociologia política no Eixo 'h': autonomia da política em Maquiavel, contratualistas, modelos de Estado (Liberal, Welfare State e Neoliberal), democracia representativa vs. participativa (Norberto Bobbio, Boaventura de Sousa Santos) e globalização."
@@ -2607,12 +2799,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_48_soc_trabalho_uberizacao",
     "area": "Específicas",
-    "title": "Sociologia 48/50 (Eixo i): Reestruturação Produtiva, Uberização e Crise Socioambiental",
+    "title": "Sociologia 48/56 (Eixo i): Reestruturação Produtiva, Uberização e Crise Socioambiental",
     "subtitle": "Taylor/Ford/Toyotismo, Indústria 4.0, Antunes, Antropoceno e Racismo Ambiental",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "No taylorismo/fordismo, o chefe controlava o tempo no relógio de ponto; na uberização, quem controla o ritmo, as notas e o bloqueio do trabalhador é o **algoritmo**, muitas vezes sem direitos trabalhistas."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula aprofunda as transformações contemporâneas do trabalho e da relação sociedade-natureza no Eixo 'i': da crise do fordismo à acumulação flexível (David Harvey), plataformas digitais/uberização, Indústria 4.0, Antropoceno e justiça ambiental."
@@ -2640,12 +2836,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_49_soc_pensamento_brasileiro",
     "area": "Específicas",
-    "title": "Sociologia 49/50 (Eixo j1): Clássicos do Pensamento Social Brasileiro",
+    "title": "Sociologia 49/56 (Eixo j1): Clássicos do Pensamento Social Brasileiro",
     "subtitle": "Freyre, Sérgio Buarque, Caio Prado Jr., Florestan Fernandes, Raymundo Faoro e Darcy Ribeiro",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Do 'homem cordial' de Sérgio Buarque à crítica ao mito da democracia racial em Florestan Fernandes, os clássicos brasileiros oferecem chaves indispensáveis para interpretar o país atual."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula aprofunda os grandes intérpretes da formação social brasileira (Eixo 'j1'): a geração de 1930 (Freyre, Sérgio Buarque e Caio Prado Jr.), a sociologia crítica paulista (Florestan Fernandes e Octavio Ianni), Raymundo Faoro e Darcy Ribeiro."
@@ -2673,12 +2873,16 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
   {
     "id": "esp_50_soc_pensamento_negro_ensino",
     "area": "Específicas",
-    "title": "Sociologia 50/50 (Eixo j1/j2): Pensamento Negro Brasileiro e Prática Docente na EPT",
+    "title": "Sociologia 50/56 (Eixo j1/j2): Pensamento Negro Brasileiro e Prática Docente na EPT",
     "subtitle": "Lélia Gonzalez, Clóvis Moura, Sueli Carneiro, Abdias do Nascimento, Lei 10.639 e EPT",
     "filter": {
       "subject": "especificas"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Lélia Gonzalez, Abdias Nascimento, Guerreiro Ramos e Sueli Carneiro colocaram a questão racial no centro da teoria social brasileira — não como nota de rodapé, mas como chave estrutural do Brasil."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula integra duas frentes de alto peso no edital: o Pensamento Social Negro Brasileiro (Lélia Gonzalez, Clóvis Moura, Abdias do Nascimento, Sueli Carneiro e Guerreiro Ramos) e a didática da Sociologia aplicada ao Ensino Médio e à EPT (incluindo Leis 10.639/2003 e 11.645/2008)."
@@ -2899,6 +3103,10 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     "themeGroup": "Sociologia — Comparação Avançada",
     "cards": [
       {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Quando a prova coloca Marx, Weber e Durkheim lado a lado sobre Estado e Trabalho, a chave é simples: Marx vê exploração de classe, Weber vê burocracia e racionalização, Durkheim vê solidariedade e coesão."
+      },
+      {
         "heading": "1. Concepção de Estado nos Três Clássicos",
         "body": "**Marx:** o Estado não é árbitro neutro, mas expressão política da dominação de classe (comitê que gere os negócios comuns da burguesia, com autonomia relativa em conjunturas como o bonapartismo). **Weber:** associação política que reivindica com êxito o **monopólio do uso legítimo da força física** em dado território, operando pela burocracia racional-legal. **Durkheim:** órgão de consciência coletiva e regulação moral que protege os direitos individuais contra corporativismos e anomia."
       },
@@ -2925,6 +3133,10 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     "studyPhase": 3,
     "themeGroup": "Sociologia — Comparação Avançada",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "A escola apenas reproduz desigualdades (Bourdieu) ou pode ser espaço de disputa e emancipação (Gramsci, Freire e Saviani)? Comparar essas duas posturas resolve as questões mais difíceis de Sociologia da Educação."
+      },
       {
         "heading": "1. Escola como Reprodução vs. Espaço de Disputa",
         "body": "**Bourdieu & Passeron** (crítico-reprodutivistas) mostram como a escola transforma desigualdades de **capital cultural** em suposto mérito individual, exercendo **violência simbólica**. **Gramsci** vê a escola como aparelho de **hegemonia** em disputa, propondo a **escola unitária** que supere a dualidade entre trabalho manual e intelectual."
@@ -2953,6 +3165,10 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     "themeGroup": "Sociologia — Comparação Avançada",
     "cards": [
       {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Da 'jaula de ferro' de Weber à indústria cultural de Frankfurt, à ação comunicativa de Habermas e à modernidade líquida de Bauman: acompanhe como a crítica à racionalidade evolui do século XX ao XXI."
+      },
+      {
         "heading": "1. Racionalidade: de Weber a Adorno/Horkheimer e Habermas",
         "body": "**Weber** distingue racionalidade referente a fins (instrumental) e referente a valores, diagnosticando o desencantamento do mundo. **Adorno e Horkheimer** (1ª geração de Frankfurt) radicalizam a crítica na *Dialética do Esclarecimento*, mostrando a razão instrumental convertida em dominação e na **indústria cultural** (padronização, semiformação). **Habermas** (2ª geração) busca saída emancipatória na **racionalidade comunicativa** (entendimento intersubjetivo na esfera pública contra a colonização do mundo da vida pelo sistema)."
       },
@@ -2979,6 +3195,10 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     "studyPhase": 3,
     "themeGroup": "Sociologia — Comparação Avançada",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Coloque frente a frente Gilberto Freyre (visão harmônica da mestiçagem), Sérgio Buarque (patrimonialismo/cordialidade), Florestan Fernandes (revolução burguesa e racismo estrutural) e Lélia Gonzalez (amefricanidade)."
+      },
       {
         "heading": "1. Do Patriarcalismo ao Patrimonialismo",
         "body": "**Gilberto Freyre** (*Casa-Grande & Senzala*) enfatiza a família patriarcal e a plasticidade cultural/miscigenação (tese depois criticada como base do mito da democracia racial). **Sérgio Buarque de Holanda** (*Raízes do Brasil*) formula o **homem cordial**: domínio da afetividade/esfera privada sobre a impessoalidade pública. **Raymundo Faoro** (*Os Donos do Poder*) desloca o foco para o **patrimonialismo** herdado de Portugal: um **estamento burocrático** que precede e tutela a sociedade civil."
@@ -3007,6 +3227,10 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     "themeGroup": "Sociologia — Comparação Avançada",
     "cards": [
       {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Compare três eras da organização do trabalho: linha rígida com direitos (fordismo), produção enxuta e flexível (toyotismo) e gestão algorítmica sem vínculo formal (uberização)."
+      },
+      {
         "heading": "1. Fordismo/Taylorismo vs. Toyotismo (Acumulação Flexível)",
         "body": "**Taylorismo/Fordismo:** produção em massa, estoques elevados, linha de montagem rígida, tarefas parceladas e separação estrita entre concepção e execução. **Toyotismo (Ohno):** produção enxuta sob demanda (*just-in-time*), estoque mínimo (*kanban*), trabalhador polivalente/multifuncional, terceirização e captura da subjetividade operária por metas e círculos de qualidade."
       },
@@ -3033,6 +3257,10 @@ window.LIBERATO_LESSONS = (window.LIBERATO_LESSONS || []).concat([
     "studyPhase": 3,
     "themeGroup": "Sociologia — Comparação Avançada",
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Direitos civis, políticos e sociais (Marshall) não avançam em linha reta no Brasil: cruze cidadania, interseccionalidade (raça, classe e gênero) e movimentos sociais para dominar questões Nível 3."
+      },
       {
         "heading": "1. Cidadania em T. H. Marshall vs. Caso Brasileiro",
         "body": "**T. H. Marshall** descreveu na Inglaterra a sequência histórica **direitos civis (séc. XVIII) → políticos (séc. XIX) → sociais (séc. XX)**. No Brasil (como destaca **José Murilo de Carvalho**), essa ordem foi **invertida**: direitos sociais foram concedidos de cima para baixo (Era Vargas) antes da consolidação plena dos direitos civis e políticos (a chamada *cidadania regulada*, de Wanderley Guilherme dos Santos)."

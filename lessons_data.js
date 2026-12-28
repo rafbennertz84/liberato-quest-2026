@@ -1,4 +1,4 @@
-// Micro-aulas estruturadas (v23 — progressão didática + plano de estudos em fases)
+// Micro-aulas Parte 1 (v26 — progressão didática completa com Aquecimento sem jargão em 100% das áreas)
 window.LIBERATO_LESSONS = [
   {
     "id": "leg_01_lei14498",
@@ -21,6 +21,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Legislação"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Antes de decorar números de artigos, pense no seu dia a dia como professor na Fundação Liberato: a Lei RS nº 14.498/2014 é o 'manual do emprego' da instituição. Ela define como você entra, progride na carreira, cumpre carga horária e recebe vantagens."
+      },
       {
         "heading": "1. Para que serve esta lei?",
         "body": "É a lei do Rio Grande do Sul que cria os cargos e define como você será contratado, pago e promovido na Fundação Liberato. Ela organiza quem trabalha lá em dois grupos: Quadro de Empregos Permanentes (concursados) e Quadro de Empregos/Funções em Comissão (chefias)."
@@ -70,6 +74,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Legislação"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Pense no Estatuto da Fundação Liberato como a 'certidão de nascimento e regras da casa' da escola: ele diz quem manda no quê (Conselho Técnico Deliberativo, Diretoria Executiva), qual é a natureza jurídica da fundação e como ela se organiza."
+      },
       {
         "heading": "1. Para que serve esta lei?",
         "body": "O Estatuto é a 'certidão de nascimento e regras internas' da Fundação Liberato. Foi aprovado em 1967 (Decreto 18.446) e atualizado em 2014 (Decreto 52.101). Define os objetivos da escola, seus bens e quem a administra."
@@ -123,6 +131,10 @@ window.LIBERATO_LESSONS = [
     },
     "cards": [
       {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "A Constituição de 1988 é a 'regra maior' acima de todas as outras leis. No seu concurso, dois trechos valem ouro: o Art. 37 (como todo servidor público deve agir — LIMPE) e os Arts. 205 a 214 (como o Brasil garante o direito à educação)."
+      },
+      {
         "heading": "1. Para que serve esta lei?",
         "body": "É a lei máxima do país. O edital cobra dois pedaços: o Art. 37 (como funciona a Administração Pública e concursos) e os Arts. 205 a 214 (como o Brasil garante o direito à Educação)."
       },
@@ -174,6 +186,10 @@ window.LIBERATO_LESSONS = [
     },
     "cards": [
       {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Como os empregados da Fundação Liberato seguem o regime celetista, a CLT funciona como o 'contrato-padrão' de trabalho: férias, jornada, 13º, aviso prévio e regras atualizadas pela Reforma Trabalhista de 2017."
+      },
+      {
         "heading": "1. Para que serve esta lei?",
         "body": "Como a Fundação Liberato contrata pela CLT, você precisa saber as regras de horário de trabalho, intervalos e férias previstas na CLT (com as mudanças da Reforma Trabalhista de 2017)."
       },
@@ -219,6 +235,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Legislação"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "O Estatuto da Igualdade Racial (Lei 12.288/2010) existe para tirar a igualdade do papel e transformá-la em políticas concretas na saúde, na educação, na cultura e no trabalho, combatendo a discriminação étnico-racial."
+      },
       {
         "heading": "1. Para que serve esta lei?",
         "body": "É a lei nacional criada para combater a discriminação racial e corrigir desigualdades históricas contra a população negra no Brasil, garantindo igualdade de oportunidades."
@@ -269,6 +289,10 @@ window.LIBERATO_LESSONS = [
     },
     "cards": [
       {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Enquanto a Lei 12.288/2010 vale para todo o Brasil, a Lei RS nº 13.694/2011 é a versão estadual do Rio Grande do Sul. A banca adora trocar o que é da lei federal pelo que é da lei gaúcha — por isso, comece separando claramente os dois escopos."
+      },
+      {
         "heading": "1. Para que serve esta lei?",
         "body": "É a versão gaúcha do Estatuto da Igualdade Racial, somando o combate à intolerância religiosa no Rio Grande do Sul com regras próprias para saúde, educação, trabalho e comunicação."
       },
@@ -317,6 +341,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Legislação"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "A Lei Maria da Penha (Lei 11.340/2006) vai muito além da agressão física: ela protege a mulher contra 5 tipos de violência (física, psicológica, sexual, patrimonial e moral) no ambiente doméstico, familiar ou de relação íntima de afeto."
+      },
       {
         "heading": "1. Para que serve esta lei?",
         "body": "Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher, protegendo a vítima com urgência e punindo o agressor."
@@ -369,6 +397,10 @@ window.LIBERATO_LESSONS = [
     },
     "cards": [
       {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "A ideia central da LBI (Lei 13.146/2015) muda o ponto de vista: a deficiência não está apenas no corpo da pessoa, mas nas **barreiras** que a sociedade cria (escadas sem rampa, provas sem adaptação, preconceito)."
+      },
+      {
         "heading": "1. Subtemas e Conceito Central da LBI",
         "body": "Esta micro-aula cobre o modelo social da deficiência, avaliação biopsicossocial, acessibilidade, desenho universal, tecnologia assistiva e direito à educação inclusiva na Lei nº 13.146/2015. O conceito central é que a deficiência não está apenas no corpo do indivíduo, mas na interação entre impedimentos de longo prazo e as barreiras físicas, comunicacionais ou atitudinais do ambiente."
       },
@@ -414,6 +446,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Legislação"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Pense na LGPD (Lei 13.709/2018) como o 'cinto de segurança dos seus dados': toda escola ou empresa que coleta CPF, notas, laudos ou fotos precisa de base legal, finalidade clara e proteção reforçada para dados sensíveis e de crianças/adolescentes."
+      },
       {
         "heading": "1. Para que serve esta lei?",
         "body": "Protege os dados pessoais dos cidadãos (inclusive alunos e professores), regulando como órgãos públicos e empresas podem coletar, guardar e usar essas informações."
@@ -467,6 +503,10 @@ window.LIBERATO_LESSONS = [
     },
     "cards": [
       {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "A LDB (Lei 9.394/1996) é a 'espinha dorsal' da educação brasileira: organiza etapas (Infantil, Fundamental, Médio, Superior), carga horária, deveres dos docentes e atualizações recentes de Educação Digital (2023) e Segurança Escolar (2024)."
+      },
+      {
         "heading": "1. Para que serve esta lei?",
         "body": "É a principal lei da educação brasileira (Lei de Diretrizes e Bases). O edital exige a LDB atualizada pelas Leis 14.533/2023 (Educação Digital) e 14.811/2024 (Segurança Escolar)."
       },
@@ -513,6 +553,10 @@ window.LIBERATO_LESSONS = [
     },
     "cards": [
       {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Como a Fundação Liberato é referência em Educação Profissional e Tecnológica (EPT), o Decreto 12.603/2025 (PNEPT e SINAEPT) é estratégico: ele articula o ensino técnico nacional com inclusão produtiva, pesquisa aplicada e mundo do trabalho."
+      },
+      {
         "heading": "1. Subtemas e Conceito Central do Decreto 12.603/2025",
         "body": "Esta micro-aula cobre a Política Nacional de Educação Profissional e Tecnológica (PNEPT) e o Sistema Nacional de Educação Profissional e Tecnológica (SINAEPT), instituídos pelo Decreto Federal nº 12.603/2025. O conceito central é articular União, Estados, Distrito Federal, Municípios e instituições ofertantes para expandir a EPT com qualidade, equidade e conexão com o mundo do trabalho e o desenvolvimento sustentável."
       },
@@ -554,6 +598,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Legislação"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "A BNCC não é um 'livro de receitas rígido', mas o conjunto de aprendizagens essenciais que todo estudante brasileiro tem direito de desenvolver — organizada em 10 competências gerais e áreas do conhecimento."
+      },
       {
         "heading": "1. Para que serve a BNCC?",
         "body": "A Base Nacional Comum Curricular é um documento NORMATIVO que define as aprendizagens essenciais que todo estudante brasileiro tem direito de desenvolver na Educação Básica."
@@ -604,6 +652,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Legislação"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "O ECA (Lei 8.069/1990) trata crianças (até 12 anos incompletos) e adolescentes (12 a 18 anos) como **sujeitos de direitos com proteção integral** — e coloca a escola na linha de frente para notificar maus-tratos, faltas reiteradas e evasão."
+      },
       {
         "heading": "1. Para que serve esta lei?",
         "body": "Protege crianças e adolescentes sob a doutrina da proteção integral e da prioridade absoluta (socorro, atendimento público e políticas sociais vêm primeiro)."
@@ -1037,7 +1089,7 @@ window.LIBERATO_LESSONS = [
   {
     "id": "esp_01_didatica_historia",
     "area": "Específicas",
-    "title": "Didática 01/50 (Eixo a): Fundamentos de Pensadores e História da Educação",
+    "title": "Didática 01/56 (Eixo a): Fundamentos de Pensadores e História da Educação",
     "subtitle": "Dos Jesuítas e Comenius a Paulo Freire, Saviani, Libâneo e EPT",
     "filter": {
       "modules": [
@@ -1049,6 +1101,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Didática"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Antes de listar séculos e autores, pense em uma pergunta simples: como a escola deixou de ser privilégio de poucos para virar direito de todos? Cada pensador clássico respondeu a um problema concreto da sala de aula de sua época."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula introduz o Eixo 'a' do edital: a trajetória histórica da educação (da pedagogia tradicional à pedagogia crítica) e as contribuições fundadoras de Comênio, Rousseau, Dewey, Freire e Saviani. O conceito central é que toda prática didática carrega uma visão de sociedade, de sujeito e de conhecimento — não existe ensino neutro."
@@ -1076,7 +1132,7 @@ window.LIBERATO_LESSONS = [
   {
     "id": "esp_02_didatica_metodologias",
     "area": "Específicas",
-    "title": "Didática 02/50 (Eixo b): Fundamentos de Currículo, Planejamento e Avaliação",
+    "title": "Didática 02/56 (Eixo b): Fundamentos de Currículo, Planejamento e Avaliação",
     "subtitle": "PPP, metodologias ativas e avaliação mediadora/formativa",
     "filter": {
       "modules": [
@@ -1088,6 +1144,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Didática"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Planejar uma aula não é preencher papelada burocrática: é responder a três perguntas práticas — o que ensinar (currículo), como ensinar (metodologia) e como saber se o aluno aprendeu (avaliação)."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula introduz o Eixo 'b' do edital: planejamento participativo, Projeto Político-Pedagógico (PPP), teorias do currículo, metodologias ativas e funções da avaliação. O eixo central é a coerência entre o que a escola declara como finalidade (PPP), o que seleciona ensinar (currículo), como ensina (metodologia) e como verifica a aprendizagem (avaliação)."
@@ -1115,7 +1175,7 @@ window.LIBERATO_LESSONS = [
   {
     "id": "esp_03_didatica_aprendizagem",
     "area": "Específicas",
-    "title": "Didática 03/50 (Eixo c): Fundamentos de Cognição, Interdisciplinaridade e Lúdico",
+    "title": "Didática 03/56 (Eixo c): Fundamentos de Cognição, Interdisciplinaridade e Lúdico",
     "subtitle": "Piaget, Vygotsky, Wallon, Ausubel, Gardner e tipos de saber",
     "filter": {
       "modules": [
@@ -1127,6 +1187,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Didática"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Como o cérebro e a mente do estudante realmente aprendem? Em vez de decorar siglas, observe o cotidiano da sala: o aluno constrói sentido interagindo com o meio, com os colegas, com o afeto e com o que já sabe."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula introduz o Eixo 'c' do edital: teorias da aprendizagem (Piaget, Vygotsky, Wallon e Ausubel), interdisciplinaridade e função pedagógica do lúdico. O conceito central é que aprender envolve reorganização ativa de esquemas mentais, mediação social/linguística e dimensão afetiva."
@@ -1154,7 +1218,7 @@ window.LIBERATO_LESSONS = [
   {
     "id": "esp_04_soc_metodologia_pesquisa",
     "area": "Específicas",
-    "title": "Sociologia 04/50 (Eixo d): Surgimento da Sociologia e Métodos de Investigação",
+    "title": "Sociologia 04/56 (Eixo d): Surgimento da Sociologia e Métodos de Investigação",
     "subtitle": "Contexto histórico, Positivismo e técnicas quantitativas/qualitativas",
     "filter": {
       "modules": [
@@ -1166,6 +1230,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Sociologia"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "A Sociologia nasce quando a sociedade europeia entra em choque com fábricas, cidades lotadas e revoluções políticas. Para estudar isso sem 'achismo', ela cria métodos rigorosos de pesquisa."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula cobre o contexto histórico do nascimento da Sociologia (século XIX), a ruptura com o senso comum (imaginação sociológica) e os fundamentos metodológicos da pesquisa social. A Sociologia surge como resposta intelectual às crises trazidas pela Revolução Industrial, pela Revolução Francesa e pelo Iluminismo."
@@ -1193,7 +1261,7 @@ window.LIBERATO_LESSONS = [
   {
     "id": "esp_05_soc_classicos",
     "area": "Específicas",
-    "title": "Sociologia 05/50 (Eixo e1): Panorama Comparado dos Três Clássicos",
+    "title": "Sociologia 05/56 (Eixo e1): Panorama Comparado dos Três Clássicos",
     "subtitle": "Fato social, ação social, dominação, luta de classes e mais-valia",
     "filter": {
       "modules": [
@@ -1205,6 +1273,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Sociologia"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Três lentes clássicas para olhar a mesma sociedade: Durkheim olha o que **cola** as pessoas (coesão e regras), Marx olha o **conflito** econômico (classes e trabalho) e Weber olha o **sentido** que as pessoas dão ao que fazem."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula oferece a síntese comparada entre Émile Durkheim, Max Weber e Karl Marx (cada um aprofundado em micro-aula própria nas aulas 36, 37 e 38). O objetivo é fixar rapidamente qual é o objeto, o método e o motor da vida social em cada autor — tema recorrente em provas da Legalle."
@@ -1232,7 +1304,7 @@ window.LIBERATO_LESSONS = [
   {
     "id": "esp_06_soc_contemporaneas",
     "area": "Específicas",
-    "title": "Sociologia 06/50 (Eixo e2): Mapa das Teorias Sociológicas Contemporâneas",
+    "title": "Sociologia 06/56 (Eixo e2): Mapa das Teorias Sociológicas Contemporâneas",
     "subtitle": "Capital cultural, Indústria Cultural, Bauman, Castells e Han",
     "filter": {
       "modules": [
@@ -1244,6 +1316,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Sociologia"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Depois dos clássicos, o mundo ganhou TV, redes sociais, consumo de massa e novas formas sutis de poder. Os autores contemporâneos explicam por que obedecemos mesmo quando ninguém está gritando ordens."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula mapeia as principais linhagens contemporâneas da Sociologia (aprofundadas individualmente nas aulas 39 a 42): Pierre Bourdieu, Escola de Frankfurt e Habermas, Michel Foucault e Norbert Elias, além dos diagnósticos da modernidade tardia em Bauman, Giddens, Castells, Ulrich Beck e Byung-Chul Han."
@@ -1271,7 +1347,7 @@ window.LIBERATO_LESSONS = [
   {
     "id": "esp_07_soc_cultura_midia",
     "area": "Específicas",
-    "title": "Sociologia 07/50 (Eixo f): Fundamentos de Cultura, Ideologia, Mídia e Consumo",
+    "title": "Sociologia 07/56 (Eixo f): Fundamentos de Cultura, Ideologia, Mídia e Consumo",
     "subtitle": "Relativismo cultural, hegemonia, espetáculo e capitalismo de vigilância",
     "filter": {
       "modules": [
@@ -1283,6 +1359,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Sociologia"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Cultura não é só 'ir ao museu': é tudo o que aprendemos em sociedade — da comida ao meme na internet. E a mídia e o consumo moldam o que achamos 'normal' ou desejável."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula cobre o conceito antropológico de cultura, a crítica ao evolucionismo cultural, etnocentrismo versus relativismo cultural, ideologia, hegemonia e consumo midiático (aprofundados nas aulas 43 e 44). Cultura não é 'ter diploma ou ouvir música erudita', mas todo o sistema simbólico aprendido e compartilhado por um grupo humano."
@@ -1310,7 +1390,7 @@ window.LIBERATO_LESSONS = [
   {
     "id": "esp_08_soc_desigualdades",
     "area": "Específicas",
-    "title": "Sociologia 08/50 (Eixo g): Fundamentos de Estratificação, Movimentos e Desigualdades",
+    "title": "Sociologia 08/56 (Eixo g): Fundamentos de Estratificação, Movimentos e Desigualdades",
     "subtitle": "Desigualdades, cidade, interseccionalidade e racismo estrutural",
     "filter": {
       "modules": [
@@ -1322,6 +1402,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Sociologia"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Por que duas pessoas com o mesmo esforço chegam a lugares tão diferentes? A Sociologia mostra que desigualdades de classe, raça, gênero e território são estruturais — e os movimentos sociais lutam para mudá-las."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula introduz o Eixo 'g' do edital: socialização, sistemas de estratificação social (castas, estamentos e classes), mobilidade social, movimentos sociais, violência, gênero, sexualidade e racismo estrutural (aprofundados nas aulas 45 e 46)."
@@ -1349,7 +1433,7 @@ window.LIBERATO_LESSONS = [
   {
     "id": "esp_09_soc_estado_politica",
     "area": "Específicas",
-    "title": "Sociologia 09/50 (Eixo h): Estado, Democracia, Cidadania e Direitos Humanos",
+    "title": "Sociologia 09/56 (Eixo h): Estado, Democracia, Cidadania e Direitos Humanos",
     "subtitle": "Contratualistas, sistemas políticos, globalização e Direitos Humanos",
     "filter": {
       "modules": [
@@ -1361,6 +1445,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Sociologia"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Política não é só eleição a cada dois anos: envolve quem detém o poder legítimo, como o Estado garante (ou nega) direitos civis, políticos e sociais e como exercemos a cidadania no dia a dia."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula cobre a formação do Estado Moderno, os contratualistas (Hobbes, Locke e Rousseau), tipos de democracia, cidadania (T. H. Marshall), globalização e Direitos Humanos (aprofundados na aula 47). Para Max Weber, o Estado moderno define-se pelo monopólio legítimo do uso da força física em um território."
@@ -1388,7 +1476,7 @@ window.LIBERATO_LESSONS = [
   {
     "id": "esp_10_soc_trabalho_ambiente",
     "area": "Específicas",
-    "title": "Sociologia 10/50 (Eixo i): Trabalho (Taylor, Ford, Toyotismo) e Questão Ambiental",
+    "title": "Sociologia 10/56 (Eixo i): Trabalho (Taylor, Ford, Toyotismo) e Questão Ambiental",
     "subtitle": "Racionalização produtiva, uberização, Antropoceno e justiça climática",
     "filter": {
       "modules": [
@@ -1400,6 +1488,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Sociologia"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Do operário apertando parafuso na linha de montagem (fordismo) ao entregador guiado por aplicativo (uberização), o trabalho mudou radicalmente — e o modelo produtivo também pressiona os limites ambientais do planeta."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula cobre a centralidade do trabalho na formação humana, os modelos produtivos do século XX (Taylorismo, Fordismo e Toyotismo), a precarização digital/uberização e a sociologia ambiental (aprofundados na aula 48). Na tradição crítica, o trabalho possui dupla face: é princípio educativo/criador de valor de uso e, sob o capitalismo, espaço de exploração e alienação."
@@ -1427,7 +1519,7 @@ window.LIBERATO_LESSONS = [
   {
     "id": "esp_11_soc_brasil",
     "area": "Específicas",
-    "title": "Sociologia 11/50 (Eixo j1): Pensamento Social Brasileiro e Pensamento Negro",
+    "title": "Sociologia 11/56 (Eixo j1): Pensamento Social Brasileiro e Pensamento Negro",
     "subtitle": "Freyre, Sérgio Buarque, Caio Prado, Faoro, Florestan, Lélia e Abdias",
     "filter": {
       "modules": [
@@ -1439,6 +1531,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Sociologia"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Como explicar um país marcado por séculos de escravidão, latifúndio e modernização desigual? Os intérpretes do Brasil criaram diagnósticos clássicos (e rivais) sobre quem somos."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula apresenta os intérpretes clássicos da formação do Brasil (Gilberto Freyre, Sérgio Buarque de Holanda, Caio Prado Jr., Florestan Fernandes e Darcy Ribeiro) e a virada crítica do Pensamento Social Negro (Lélia Gonzalez, Abdias do Nascimento, Clóvis Moura e Sueli Carneiro), aprofundados nas aulas 49 e 50."
@@ -1466,7 +1562,7 @@ window.LIBERATO_LESSONS = [
   {
     "id": "esp_12_soc_metodologia_ensino",
     "area": "Específicas",
-    "title": "Sociologia 12/50 (Eixo j2): Ensino de Sociologia, OCEM e Desnaturalização",
+    "title": "Sociologia 12/56 (Eixo j2): Ensino de Sociologia, OCEM e Desnaturalização",
     "subtitle": "Ensino de Sociologia, OCEM, Leis 10.639/11.645, Cotas e EPT",
     "filter": {
       "modules": [
@@ -1478,6 +1574,10 @@ window.LIBERATO_LESSONS = [
       "fallbackModule": "Sociologia"
     },
     "cards": [
+      {
+        "heading": "0. Aquecimento — Na Prática (Sem Jargão)",
+        "body": "Ensinar Sociologia no Ensino Médio não é formar 'mini-bacharéis', mas desenvolver duas habilidades transformadoras das OCEM: **estranhar** o que parece óbvio e **desnaturalizar** o que parece eterno."
+      },
       {
         "heading": "1. Subtemas e Conceito Central",
         "body": "Esta micro-aula cobre a história intermitente da Sociologia na educação básica brasileira, os princípios epistemológicos das Orientações Curriculares para o Ensino Médio (OCEM, 2006) e a prática docente no Ensino Médio e na Educação Profissional e Tecnológica (EPT)."

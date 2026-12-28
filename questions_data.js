@@ -1,4 +1,4 @@
-// Gerado e auditado automaticamente (v23 — 2.320 questões: +165 Sociologia Nível 3 + rebalanceamento 122 microaulas)
+// Gerado e auditado automaticamente (v25 — 2.320 questões: auditoria integral de conteúdo, balanceamento e diagnósticos)
 window.LIBERATO_QUESTIONS = [
   {
     "id": "ESP_01_01",
@@ -75,7 +75,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Durkheim, a educação é \"una\" porque transmite uma base comum de valores e ideias que asseguram a coesão social, e \"múltipla\" porque se diferencia conforme os papéis e meios sociais específicos.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_13_didatica_a_p2",
+    "lessonId": "esp_36_soc_durkheim",
     "wrongReasons": [
       "Você marcou \"Subordinar a organização escolar aos interesses subjetivos de cada família, impedindo a…\", o que diverge do critério da questão. A resposta correta estabelece: \"Realizar a socialização metódica da nova geração, garantindo a coesão social e a preparação para o…\"",
       "Você marcou \"Desenvolver de maneira espontânea as potencialidades biológicas inatas de cada indivíduo…\", o que diverge do critério da questão. A resposta correta estabelece: \"Realizar a socialização metódica da nova geração, garantindo a coesão social e a preparação para o…\"",
@@ -271,7 +271,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Libâneo, o planejamento é um processo racional, flexível e contínuo no qual objetivos, conteúdos, métodos e avaliação formam uma unidade dialética articulada às condições concretas dos estudantes.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_02_didatica_metodologias",
+    "lessonId": "esp_26_didatica_paulo_freire_saviani",
     "wrongReasons": [
       "",
       "Você marcou \"A seleção de conteúdos no plano de aula independe do nível de desenvolvimento cognitivo…\", o que diverge do critério da questão. A resposta correta estabelece: \"Os procedimentos metodológicos e os instrumentos avaliativos devem guardar coerência interna com os…\"",
@@ -411,7 +411,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Quando articulado a objetivos didáticos claros (como júris simulados ou jogos de representação de conflitos sociais), o lúdico mobiliza o engajamento, a imaginação sociológica e a apropriação crítica de regras e conceitos.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_32_didatica_interdisciplinaridade",
+    "lessonId": "esp_31_didatica_cognicao_aprendizagem",
     "wrongReasons": [
       "Você marcou \"O jogo pedagógico cumpre função recreativa desvinculada de objetivos conceituais…\", o que diverge do critério da questão. A resposta correta estabelece: \"Jogos e simulações bem planejados favorecem a problematização de papéis sociais, a argumentação…\"",
       "Você marcou \"A atividade lúdica mostra-se epistemologicamente adequada aos estágios sensório-motor e…\", o que diverge do critério da questão. A resposta correta estabelece: \"Jogos e simulações bem planejados favorecem a problematização de papéis sociais, a argumentação…\"",
@@ -495,7 +495,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A observação participante pressupõe convivência prolongada, registro sistemático em diário de campo e equilíbrio entre proximidade empática e distanciamento analítico para captar o ponto de vista dos sujeitos em seu contexto.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_35_soc_metodos_pesquisa",
+    "lessonId": "esp_43_soc_antropologia_cultura",
     "wrongReasons": [
       "Você marcou \"A substituição do estranhamento metodológico pela adesão acrítica e conversão pessoal do…\", o que diverge do critério da questão. A resposta correta estabelece: \"A inserção prolongada no cotidiano do grupo estudado para compreender práticas, símbolos e…\"",
       "Esta alternativa cai em distorção/restrição indevida (\"dispensando\") ao afirmar \"O cruzamento exclusivo de séries históricas secundárias produzidas por órgãos…\". O correto é: \"A inserção prolongada no cotidiano do grupo estudado para compreender práticas, símbolos e…\"",
@@ -747,7 +747,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Desde a definição clássica de Edward Tylor até abordagens contemporâneas (como Clifford Geertz e Nestor García Canclini), cultura é uma teia de significados aprendida, compartilhada e historicamente dinâmica.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_43_soc_antropologia_cultura",
+    "lessonId": "esp_40_soc_frankfurt_habermas",
     "wrongReasons": [
       "Você marcou \"O termo cultura designa o repertório de obras consagradas pelo cânone artístico…\", o que diverge do critério da questão. A resposta correta estabelece: \"Cultura abrange valores, saberes, símbolos e práticas aprendidos e compartilhados socialmente, em…\"",
       "",
@@ -831,7 +831,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Bauman, na sociedade de consumidores ninguém pode se tornar sujeito sem antes se converter em mercadoria vendável no mercado simbólico; os vínculos e bens tornam-se descartáveis para alimentar a renovação incessante do desejo.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_44_soc_ideologia_midia_consumo",
+    "lessonId": "esp_42_soc_modernidade_redes",
     "wrongReasons": [
       "Você marcou \"O valor supremo atribuído aos bens materiais reside na durabilidade de longo prazo, na…\", o que diverge do critério da questão. A resposta correta estabelece: \"O próprio indivíduo é impelido a tornar-se mercadoria desejável, construindo identidades fluidas…\"",
       "",
@@ -859,7 +859,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Castas são estratos fechados, hereditários e endogâmicos legitimados religiosamente; estamentos envolvem privilégios jurídico-políticos hereditários; classes sociais baseiam-se em relações econômicas de mercado, admitindo mobilidade formal (embora condicionada por desigualdades estruturais).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_45_soc_estratificacao_movimentos",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "Você marcou \"A estratificação por classes sociais no capitalismo contemporâneo caracteriza-se como…\", o que diverge do critério da questão. A resposta correta estabelece: \"No sistema de castas, a posição social é hereditária e legitimada por normas religiosas, enquanto…\"",
       "",
@@ -971,7 +971,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na obra *Racismo Estrutural*, Silvio Almeida demonstra que práticas e instituições reproduzem privilégios e desvantagens raciais como parte estrutural das relações sociais, econômicas e políticas, e não apenas como exceção individual.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_46_soc_genero_racismo_violencia",
+    "lessonId": "esp_50_soc_pensamento_negro_ensino",
     "wrongReasons": [
       "Você marcou \"A abolição formal da escravidão em 1888 promoveu a integração imediata da população negra…\", o que diverge do critério da questão. A resposta correta estabelece: \"O racismo decorre da própria organização histórica, política, econômica e jurídica da sociedade…\"",
       "Você marcou \"As políticas públicas de ação afirmativa violam o princípio constitucional da isonomia…\", o que diverge do critério da questão. A resposta correta estabelece: \"O racismo decorre da própria organização histórica, política, econômica e jurídica da sociedade…\"",
@@ -999,7 +999,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Weber, o que define sociologicamente o Estado moderno não são seus fins variáveis, mas seu meio específico: o monopólio do uso legítimo da violência física num território, sustentado pela dominação racional-legal e pela burocracia.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_21_soc_h_p2",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "Você marcou \"Subordina o exercício da soberania territorial à autoridade hierárquica das instituições…\", o que diverge do critério da questão. A resposta correta estabelece: \"Reivindica com êxito, em determinado território, o monopólio do uso legítimo da força física…\"",
       "",
@@ -1055,7 +1055,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A globalização neoliberal é seletiva e assimétrica: derruba barreiras para o capital financeiro e cadeias produtivas transnacionais, mas ergue muros jurídicos e físicos contra trabalhadores migrantes e reduz a margem de manobra fiscal dos Estados nacionais.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_47_soc_estado_democracia",
+    "lessonId": "esp_42_soc_modernidade_redes",
     "wrongReasons": [
       "Você marcou \"A expansão das redes digitais e financeiras promoveu a extinção jurídica completa das…\", o que diverge do critério da questão. A resposta correta estabelece: \"A integração transnacional facilita a circulação de capitais, mercadorias e informações, mas mantém…\"",
       "Você marcou \"O meio técnico-científico-informacional distribui os benefícios da inovação produtiva de…\", o que diverge do critério da questão. A resposta correta estabelece: \"A integração transnacional facilita a circulação de capitais, mercadorias e informações, mas mantém…\"",
@@ -1223,7 +1223,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Enquanto Ulrich Beck aponta os riscos globais produzidos pela própria modernização técnico-científica, a corrente da justiça ambiental (Acselrad) evidencia que tais riscos e ônus ambientais recaem desproporcionalmente sobre populações periféricas, negras, indígenas e pobres (\"racismo ambiental\").",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "esp_48_soc_trabalho_uberizacao",
+    "lessonId": "esp_18_soc_e2_p2",
     "wrongReasons": [
       "",
       "Você marcou \"Os danos ambientais decorrentes da modernização tecnológica afetam de maneira simétrica e…\", o que diverge do critério da questão. A resposta correta estabelece: \"A distribuição dos riscos ecológicos, da poluição industrial e dos impactos de grandes…\"",
@@ -1279,7 +1279,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Caio Prado Jr. interpreta o Brasil colônia pela ótica marxista do \"sentido da colonização\" (empresa comercial exportadora baseada na grande propriedade e no trabalho escravo); Freyre adota abordagem culturalista em *Casa-Grande & Senzala*; e Sérgio Buarque aplica tipos weberianos em *Raízes do Brasil*.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_11_soc_brasil",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "Você marcou \"Euclides da Cunha fundou o Departamento de Ciências Sociais da USP nos anos 1950…\", o que diverge do critério da questão. A resposta correta estabelece: \"Caio Prado Jr. analisou a colonização a partir de seu \"sentido\" mercantil e agroexportador voltado…\"",
       "Você marcou \"Oliveira Vianna formulou a crítica pioneira ao autoritarismo estatal e à herança ibérica…\", o que diverge do critério da questão. A resposta correta estabelece: \"Caio Prado Jr. analisou a colonização a partir de seu \"sentido\" mercantil e agroexportador voltado…\"",
@@ -1307,7 +1307,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em Sérgio Buarque de Holanda, \"cordial\" deriva de *cor* (coração): designa o agir guiado pelos afetos pessoais (tanto simpatia quanto inimizade), gerando aversão ao formalismo impessoal e favorecendo práticas patrimonialistas.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_11_soc_brasil",
+    "lessonId": "esp_49_soc_pensamento_brasileiro",
     "wrongReasons": [
       "",
       "Você marcou \"Consolidação precoce do liberalismo contratualista inglês no Brasil agrário do século…\", o que diverge do critério da questão. A resposta correta estabelece: \"Predominância das relações afetivas e familiares sobre a impessoalidade pública, confundindo as…\"",
@@ -1419,7 +1419,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O texto articula a qualificação profissional, a formação cidadã crítica e o impacto no desenvolvimento regional, sintetizando o papel social e formativo da escola técnica pública.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_12_coesao_p2",
+    "lessonId": "pt_01_interpretacao",
     "wrongReasons": [
       "Você marcou \"A superioridade do ensino propedêutico tradicional em relação à formação…\", o que diverge do critério da questão. A resposta correta estabelece: \"A função social, formativa e regional da escola técnica pública.\"",
       "Você marcou \"A redução exclusiva das taxas de desemprego juvenil como único critério válido para…\", o que diverge do critério da questão. A resposta correta estabelece: \"A função social, formativa e regional da escola técnica pública.\"",
@@ -1447,7 +1447,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O período final do primeiro parágrafo afirma explicitamente que, quando integra ciência, tecnologia e humanidades, o ensino técnico forma cidadãos capazes de inovar e questionar.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_35_coesao_conectores_paragrafo",
+    "lessonId": "pt_01_interpretacao",
     "wrongReasons": [
       "Você marcou \"Separação rígida entre a preparação técnica para o emprego e a reflexão crítica sobre as…\", o que diverge do critério da questão. A resposta correta estabelece: \"Integração entre ciência, tecnologia e humanidades na formação dos estudantes.\"",
       "Você marcou \"Adaptação imediata do currículo às rotinas mecânicas exigidas pelo mercado de trabalho…\", o que diverge do critério da questão. A resposta correta estabelece: \"Integração entre ciência, tecnologia e humanidades na formação dos estudantes.\"",
@@ -1531,7 +1531,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "\"Porém\" é conjunção coordenativa adversativa e contrapõe o ensino técnico restrito ao treinamento mecânico ao modelo integrado que forma cidadãos críticos e inovadores.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_20_conjuncoes_p2",
+    "lessonId": "pt_10_conjuncoes_relativos",
     "wrongReasons": [
       "",
       "Você marcou \"Explicação causal, justificando por que o treinamento mecânico produz trabalhadores…\", o que diverge do critério da questão. A resposta correta estabelece: \"Oposição entre dois modelos de ensino técnico.\"",
@@ -1615,7 +1615,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A alternativa sintetiza com precisão a parte final do primeiro parágrafo, segundo a qual a integração de ciência, tecnologia e humanidades forma cidadãos capazes de inovar e questionar.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_35_coesao_conectores_paragrafo",
+    "lessonId": "pt_01_interpretacao",
     "wrongReasons": [
       "Você marcou \"Municípios que investem em escolas técnicas apresentam elevação na evasão do Ensino Médio…\", o que diverge do critério da questão. A resposta correta estabelece: \"A formação crítica e técnica combinada amplia a capacidade de inovar.\"",
       "Você marcou \"O desenvolvimento regional independe da integração entre conhecimentos científicos…\", o que diverge do critério da questão. A resposta correta estabelece: \"A formação crítica e técnica combinada amplia a capacidade de inovar.\"",
@@ -1643,7 +1643,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O texto contrapõe a ilusão da hiperconectividade à necessidade de parar, checar fontes e comparar versões para exercer cidadania crítica em vez de replicar boatos.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_12_coesao_p2",
+    "lessonId": "pt_01_interpretacao",
     "wrongReasons": [
       "Você marcou \"A leitura superficial nas redes digitais eliminou definitivamente a existência de…\", o que diverge do critério da questão. A resposta correta estabelece: \"A leitura atenta e a checagem de fontes distinguem o cidadão crítico de quem apenas repassa boatos.\"",
       "",
@@ -1671,7 +1671,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "\"No entanto\" tem valor adversativo (oposição/contraste), sendo equivalente a \"todavia\". As demais opções alteram a relação lógica (conclusiva, concessiva ou aditiva).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_37_conjuncoes_concessao_causa_proporcao",
+    "lessonId": "pt_20_conjuncoes_p2",
     "wrongReasons": [
       "Você marcou \"Outrossim, preservando o sentido de acréscimo de argumento complementar no texto.\", o que diverge do critério da questão. A resposta correta estabelece: \"Todavia, mantendo o valor adversativo de oposição entre as ideias.\"",
       "",
@@ -1727,7 +1727,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Há metáfora porque \"ato de resistência\" é transposto do campo político-social para qualificar, por comparação implícita, a leitura cuidadosa diante da pressa digital.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_38_figuras_ironia_paradoxo",
+    "lessonId": "pt_13_lexico_p2",
     "wrongReasons": [
       "",
       "Você marcou \"Onomatopeia, ao reproduzir sonoramente o ritmo acelerado com que as mensagens circulam…\", o que diverge do critério da questão. A resposta correta estabelece: \"Metáfora, ao aproximar o hábito de ler com atenção de uma postura de enfrentamento.\"",
@@ -1783,7 +1783,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Verbos de mudança de estado como \"tornar-se\" pressupõem uma situação anterior diferente: se passou a ser um ato de resistência, antes não era vista dessa maneira.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_32_implicitos_figuras",
+    "lessonId": "pt_11_interpretacao_p2",
     "wrongReasons": [
       "",
       "Você marcou \"A leitura atenta deixará de ser necessária assim que a velocidade de circulação das…\", o que diverge do critério da questão. A resposta correta estabelece: \"Antes, a leitura atenta não tinha esse caráter de resistência.\"",
@@ -1839,7 +1839,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "\"Descansou em paz\" suaviza a ideia direta da morte (eufemismo). As demais apresentam hipérbole (A), personificação (B), ironia (C) e antítese (D).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_38_figuras_ironia_paradoxo",
+    "lessonId": "pt_32_implicitos_figuras",
     "wrongReasons": [
       "As demais apresentam hipérbole (A), personificação (B), ironia (C) e antítese (D).",
       "As demais apresentam hipérbole (A), personificação (B), ironia (C) e antítese (D).",
@@ -1867,7 +1867,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Há ironia porque o enunciador elogia (\"Excelente organização\") quando os fatos citados logo em seguida demonstram justamente desorganização.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_38_figuras_ironia_paradoxo",
+    "lessonId": "pt_32_implicitos_figuras",
     "wrongReasons": [
       "Você marcou \"\"Li toda a obra de Érico Veríssimo durante o recesso escolar de inverno para preparar o…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"Excelente organização da reunião: começamos com atraso e sem pauta definida.\"\"",
       "Você marcou \"\"Com o tempo seco de agosto, até as folhas do pátio pareciam suspirar por uma chuva…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"Excelente organização da reunião: começamos com atraso e sem pauta definida.\"\"",
@@ -1895,7 +1895,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O advérbio \"ainda\" combinado à negação (\"ainda não\") pressupõe que o fato não se realizou até o momento da fala, mas está previsto ou em aberto para ocorrer no futuro.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_32_implicitos_figuras",
+    "lessonId": "pt_11_interpretacao_p2",
     "wrongReasons": [
       "Você marcou \"O processo seletivo foi definitivamente anulado pela comissão organizadora antes da etapa…\", o que diverge do critério da questão. A resposta correta estabelece: \"Há expectativa de que a publicação ocorra posteriormente.\"",
       "",
@@ -1951,7 +1951,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Estabelece-se uma comparação implícita (sem conectivo comparativo explícito) entre a função orientadora do professor e a de uma bússola.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_38_figuras_ironia_paradoxo",
+    "lessonId": "pt_32_implicitos_figuras",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"substitui\") ao afirmar \"Metonímia, pois substitui o pesquisador pelo instrumento técnico que ele utiliza em…\". O correto é: \"Metáfora, pois compara implicitamente a função do orientador à de uma bússola.\"",
       "Você marcou \"Antítese, pois opõe a experiência consolidada do orientador à inexperiência dos novos…\", o que diverge do critério da questão. A resposta correta estabelece: \"Metáfora, pois compara implicitamente a função do orientador à de uma bússola.\"",
@@ -2007,7 +2007,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em \"estudou Clarice Lispector\", emprega-se o nome da autora no lugar de sua obra (relação de contiguidade autor pela obra = metonímia).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_38_figuras_ironia_paradoxo",
+    "lessonId": "pt_32_implicitos_figuras",
     "wrongReasons": [
       "Você marcou \"\"Embora o texto fosse breve, apresentava argumentos sólidos e bem articulados.\"\", o que diverge do critério da questão. A resposta correta estabelece: \"\"Durante o semestre, a turma estudou Clarice Lispector com entusiasmo.\"\"",
       "Você marcou \"\"Fiquei esperando o parecer da secretaria por séculos antes de receber o protocolo.\"\", o que diverge do critério da questão. A resposta correta estabelece: \"\"Durante o semestre, a turma estudou Clarice Lispector com entusiasmo.\"\"",
@@ -2035,7 +2035,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "\"Conquanto\" equivale a \"embora\" (conjunção subordinativa concessiva), e \"logo\" equivale a \"portanto\" (conjunção coordenativa conclusiva).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_32_implicitos_figuras",
+    "lessonId": "pt_10_conjuncoes_relativos",
     "wrongReasons": [
       "Você marcou \"Conformidade metodológica e comparação proporcional entre as etapas do trabalho.\", o que diverge do critério da questão. A resposta correta estabelece: \"Concessão e conclusão, respectivamente, entre as orações do período.\"",
       "Você marcou \"Causa determinante e alternância entre hipóteses equivalentes de pesquisa.\", o que diverge do critério da questão. A resposta correta estabelece: \"Concessão e conclusão, respectivamente, entre as orações do período.\"",
@@ -2231,7 +2231,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Iminente* significa algo próximo, prestes a ocorrer. Não se deve confundir com *eminente*, que significa elevado, ilustre ou notável.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_12_coesao_p2",
+    "lessonId": "pt_13_lexico_p2",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"dispensando\") ao afirmar \"Notório e evidente, dispensando comprovação pericial por parte do órgão fiscalizador.\". O correto é: \"Prestes a acontecer, imediato.\"",
       "",
@@ -2315,7 +2315,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Discriminar* (com *i*) significa distinguir, segregar ou tratar com preconceito. Já *descriminar* (com *e*) significa absolver de crime ou deixar de considerar criminoso.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_12_coesao_p2",
+    "lessonId": "pt_13_lexico_p2",
     "wrongReasons": [
       "Você marcou \"Deve-se usar discrepar, uma vez que o verbo traduz a conduta de tratar pessoas de maneira…\", o que diverge do critério da questão. A resposta correta estabelece: \"Deve-se usar discriminar, que significa diferenciar ou segregar com base em preconceito.\"",
       "Você marcou \"Deve-se usar descrever, pois o texto trata da exposição detalhada dos critérios de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Deve-se usar discriminar, que significa diferenciar ou segregar com base em preconceito.\"",
@@ -2455,7 +2455,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Quando o prefixo termina em vogal e o segundo elemento começa por vogal diferente (*autoescola, infraestrutura*) ou por consoante diferente de R/S (*seminovo*), unem-se sem hífen; se começar por R ou S, dobra-se a consoante (*antissocial, antirracista, ultrassom*). Vogais iguais separam-se com hífen (*micro-ondas, anti-inflamatório, contra-ataque*).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_04_ortografia",
+    "lessonId": "pt_39_hifen_acentuacao_hiatos",
     "wrongReasons": [
       "Você marcou \"Anti-social, auto-escola, infra-estrutura — o hífen é exigido para separar o prefixo…\", o que diverge do critério da questão. A resposta correta estabelece: \"Antissocial, autoescola, infraestrutura.\"",
       "Você marcou \"Microondas, antiinflamatório, contraataque — os prefixos terminados em vogal aglutinam-se…\", o que diverge do critério da questão. A resposta correta estabelece: \"Antissocial, autoescola, infraestrutura.\"",
@@ -2483,7 +2483,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A grafia oficial registra *exceção* (com *ç*), *analisar* (de *análise*, com *s*), *pesquisa* (com *s*) e *privilégio* (iniciado por *pri-*).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_14_ortografia_p2",
+    "lessonId": "pt_39_hifen_acentuacao_hiatos",
     "wrongReasons": [
       "Você marcou \"Excessão, analizar, pesquisa, privilégio — variantes aceitas em textos formais pela…\", o que diverge do critério da questão. A resposta correta estabelece: \"Exceção, analisar, pesquisa, privilégio.\"",
       "Você marcou \"Excessão, analisar, pesquiza, privilégio — formas regulares obtidas pela manutenção das…\", o que diverge do critério da questão. A resposta correta estabelece: \"Exceção, analisar, pesquisa, privilégio.\"",
@@ -2735,7 +2735,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Censo* e *senso* são homônimos homófonos (possuem a mesma pronúncia, mas grafia e significados distintos): *censo* é recenseamento/pesquisa estatística, enquanto *senso* significa juízo, entendimento ou percepção.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_14_ortografia_p2",
+    "lessonId": "pt_03_lexico",
     "wrongReasons": [
       "Você marcou \"Não haveria prejuízo semântico, uma vez que ambas as grafias são variantes ortográficas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Haveria erro de sentido, pois senso indica juízo ou percepção, e censo designa levantamento…\"",
       "Você marcou \"A oração ganharia maior rigor técnico-científico, visto que senso é o termo específico…\", o que diverge do critério da questão. A resposta correta estabelece: \"Haveria erro de sentido, pois senso indica juízo ou percepção, e censo designa levantamento…\"",
@@ -2763,7 +2763,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Aonde* indica movimento ou destino, sendo exigido por verbos que regem a preposição *a* (quem vai, vai **a** algum lugar). Os verbos *guardar*, *funcionar*, *estar* e *residir* indicam permanência (quem está/reside, está **em** algum lugar), exigindo *onde*.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_36_relativos_cujo_onde_avancado",
+    "lessonId": "pt_08_regencia_crase",
     "wrongReasons": [
       "",
       "Você marcou \"\"Ninguém soube informar aonde os documentos originais do arquivo acadêmico haviam sido…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"Aonde você vai com tanta pressa?\"\"",
@@ -2819,7 +2819,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em \"bastante integradas\", o vocábulo **bastante** modifica o adjetivo *integradas* (equivalente a \"muito integradas\"), funcionando como advérbio de intensidade e permanecendo invariável. Em A e B, *bastantes* e *meios* deveriam ficar no singular (*bastante apreensivos*, *meio elevados*); em D, *meio* advérbio não se flexiona (*meio encostada*); em E, *bastante* acompanha o substantivo *solicitações*, devendo ir para o plural (*bastantes solicitações*, pronome indefinido).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_24_concordancia_nominal",
+    "lessonId": "pt_05_classes_pronomes",
     "wrongReasons": [
       "Nesta opção, e B, *bastantes* e *meios* deveriam ficar no singular (*bastante apreensivos*, *meio elevados*);.",
       "O emprego de \"caros\" nesta alternativa não atende ao critério pedido no enunciado; a forma adequada está em \"bastante\" (\"As equipes atuaram bastante integradas ao cronograma da instituição.\").",
@@ -2847,7 +2847,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em substantivos compostos formados por verbo ou palavra invariável (advérbio) + substantivo ou adjetivo, apenas o segundo elemento se flexiona: **guarda-chuvas** (verbo + substantivo), **abaixo-assinados** (advérbio + particípio/adjetivo) e **alto-falantes** (advérbio + adjetivo). Nos demais itens, há erro em *sextas-feira* (correto: *sextas-feiras*), *couve-flores* e *sem-terras* (corretos: *couves-flores*, *os sem-terra*), *salários-famílias* (correto: *salários-família*) e *vices-diretores* (correto: *vice-diretores*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_12_coesao_p2",
+    "lessonId": "pt_05_classes_pronomes",
     "wrongReasons": [
       "O emprego de \"guardas-noturnos\" nesta alternativa não atende ao critério pedido no enunciado; a forma adequada está em \"guarda-chuvas\" (\"Os guarda-chuvas, os abaixo-assinados e os alto-falantes constam da lista.\").",
       "O emprego de \"vices-diretores\" nesta alternativa não atende ao critério pedido no enunciado; a forma adequada está em \"guarda-chuvas\" (\"Os guarda-chuvas, os abaixo-assinados e os alto-falantes constam da lista.\").",
@@ -2875,7 +2875,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O substantivo **grama**, quando designa unidade de massa, é masculino (**o grama**); quando significa relva, é feminino (*a grama*). Já **cal** é substantivo feminino (**a cal**). Nos demais itens, há erro em *a grama* do composto químico (deveria ser *o grama*), *a moral* no sentido de ânimo e *da dó* (o correto é *o moral* e *do dó*), *o cal* (correto: *a cal*) e *o omoplata* (correto: *a omoplata*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_12_coesao_p2",
+    "lessonId": "pt_05_classes_pronomes",
     "wrongReasons": [
       "O emprego de \"o guia\" nesta alternativa não atende ao critério pedido no enunciado; a forma adequada está em \"o grama\" (\"O técnico aferiu o grama do reagente e aplicou a cal na superfície externa.\").",
       "",
@@ -2931,7 +2931,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Originalmente advérbio de negação, o vocábulo **não** passa a exercer papel de núcleo do sujeito ao ser antecedido pelo artigo definido *O* (\"O não da comissão\"), caracterizando **substantivação** (derivação imprópria). Nos demais casos, os termos mantêm suas classes originais: *ágil* e *claro* são adjetivos, e *prontamente* e *bastante* são advérbios.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_24_concordancia_nominal",
+    "lessonId": "pt_05_classes_pronomes",
     "wrongReasons": [
       "",
       "O emprego de \"ágil\" nesta alternativa não atende ao critério pedido no enunciado; a forma adequada está em \"não\" (\"O não da comissão frustrou as expectativas dos requerentes.\").",
@@ -2959,7 +2959,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Nos adjetivos compostos formados por dois adjetivos, apenas o último elemento varia em gênero e número: **técnico-científicos**. Em B e D, o primeiro elemento foi indevidamente flexionado (*político-administrativas*, *socioeconômico-financeiras*). Em C e E, adjetivos compostos cujo segundo elemento é um substantivo (*azul-marinho*, *amarelo-canário*) ou cujo primeiro elemento é substantivo (*rosa-claro*) permanecem invariáveis.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_36_relativos_cujo_onde_avancado",
+    "lessonId": "pt_24_concordancia_nominal",
     "wrongReasons": [
       "",
       "Nesta opção, e D, o primeiro elemento foi indevidamente flexionado (*político-administrativas*, *socioeconômico-financeiras*).",
@@ -3015,7 +3015,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Palavras de sentido negativo (*ninguém*, *não*, *jamais*) são fatores obrigatórios de próclise: *\"Ninguém se opôs\"*. Em A e E, *jamais* e *não* atraem o pronome para antes do verbo (*Jamais se entregou*, *Não me lembro*); em C, não se inicia período com pronome oblíquo átono (*Trata-se*); em D, não se admite ênclise com verbo no futuro do presente (*encaminhar-lhe-emos*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_34_colocacao_pronominal",
+    "lessonId": "pt_15_pronomes_p2",
     "wrongReasons": [
       "Nesta opção, e E, *jamais* e *não* atraem o pronome para antes do verbo (*Jamais se entregou*, *Não me lembro*);.",
       "",
@@ -3099,7 +3099,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O verbo *referir-se* exige a preposição *a* (quem se refere, refere-se **a** algo), que se desloca corretamente para antes do pronome relativo: **a que me referi**. Em A, é proibido o uso de artigo após *cujo* (*cujo diretor*); em C, faltou a preposição *de* exigida por *precisam* antes de *que* e há pleonasmo vicioso (*executá-lo*); em D, *dirigir-se* rege a preposição *a*, exigindo *aonde*; em E, *discordar* rege *de* (*dos quais*).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_36_relativos_cujo_onde_avancado",
+    "lessonId": "pt_29_pronomes_relativos",
     "wrongReasons": [
       "Nesta opção, é proibido o uso de artigo após *cujo* (*cujo diretor*);.",
       "",
@@ -3127,7 +3127,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em referência catafórica (anunciando informação que virá em seguida na frase), a norma-padrão prescreve **isto**, como ocorre em D. Em B, a catáfora também exigiria *isto*; em E, um passado distante (1998) pede *naquele ano*; em C, tempo presente (*em que estamos vivendo*) exige *este semestre*; em A, para retomar dois elementos já citados, contrapõem-se *aquele* (o primeiro, *o parecer*) e *este* (o último, *o ofício*).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_28_coesao_referencial",
+    "lessonId": "pt_02_coesao_implicitos",
     "wrongReasons": [
       "Nesta opção, para retomar dois elementos já citados, contrapõem-se *aquele* (o primeiro, *o parecer*) e *este* (o último, *o ofício*).",
       "Nesta opção, a catáfora também exigiria *isto*;.",
@@ -3211,7 +3211,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O verbo *necessitar* é transitivo indireto (rege a preposição *de*). Quando ligado ao pronome **se**, configura-se **índice de indeterminação do sujeito**, mantendo o verbo obrigatoriamente na 3ª pessoa do singular (*Necessita-se de técnicos*). Nas alternativas C, B, D e A, os verbos são transitivos diretos e concordam com seus respectivos sujeitos pacientes no plural, tratando-se de voz passiva sintética.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_33_particula_se_vozes",
+    "lessonId": "pt_16_vozes_p2",
     "wrongReasons": [
       "Nas alternativas C, B, D e A, os verbos são transitivos diretos e concordam com seus respectivos sujeitos pacientes no plural, tratando-se de voz passiva sintética.",
       "Nas alternativas C, B, D e A, os verbos são transitivos diretos e concordam com seus respectivos sujeitos pacientes no plural, tratando-se de voz passiva sintética.",
@@ -3239,7 +3239,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em *\"Os pesquisadores cumprimentaram-se\"*, a ação é mútua (cumprimentaram uns aos outros), configurando **voz reflexiva recíproca**. Em A, há voz passiva sintética (*foram arquivados*); em B, C e D, a ação recai sobre o próprio agente sem reciprocidade (voz reflexiva propriamente dita ou verbo pronominal).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_33_particula_se_vozes",
+    "lessonId": "pt_06_vozes",
     "wrongReasons": [
       "Nesta opção, há voz passiva sintética (*foram arquivados*);.",
       "Nesta opção, C e D, a ação recai sobre o próprio agente sem reciprocidade (voz reflexiva propriamente dita ou verbo pronominal).",
@@ -3407,7 +3407,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Os verbos *bater*, *dar* e *soar*, quando indicam horas, concordam com o sujeito correspondente ao número de horas ou badaladas (**Bateram** três horas). Em D e B, o verbo *ser* na indicação de horas e distâncias concorda com o numeral do predicativo (*são duas horas*, *são cerca de quatro quilômetros*); em C e A, os sujeitos plurais exigem *soaram* e *deram*.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_17_concordancia_p2",
+    "lessonId": "pt_07_concordancia",
     "wrongReasons": [
       "O emprego de \"deu\" nesta alternativa não atende ao critério pedido no enunciado; a forma adequada está em \"Bateram\" (\"Bateram três horas no relógio central do pátio.\").",
       "O emprego de \"é\" nesta alternativa não atende ao critério pedido no enunciado; a forma adequada está em \"Bateram\" (\"Bateram três horas no relógio central do pátio.\").",
@@ -3435,7 +3435,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O verbo concorda com o núcleo do sujeito (*grupo*, no singular → **apresentou**), e não com o adjunto preposicionado (*de pesquisadoras*). Em E e B, os núcleos singulares *conjunto* e *entrega* exigem verbos no singular (*regulamenta*, *ocorrerá*); em D e A, os sujeitos compostos antepostos ligados por *e* ou por correlação aditiva (*tanto... quanto*) levam o verbo ao plural (*couberam*, *receberam*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_22_concordancia_verbal_geral",
+    "lessonId": "pt_07_concordancia",
     "wrongReasons": [
       "O emprego de \"Tanto o técnico quanto o estagiário\" nesta alternativa não atende ao critério pedido no enunciado; a forma adequada está em \"O grupo de pesquisadoras\" (\"O grupo de pesquisadoras apresentou os resultados preliminares.\").",
       "O emprego de \"A entrega dos diplomas\" nesta alternativa não atende ao critério pedido no enunciado; a forma adequada está em \"O grupo de pesquisadoras\" (\"O grupo de pesquisadoras apresentou os resultados preliminares.\").",
@@ -3575,7 +3575,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Quem se refere, refere-se *a* algo; a preposição *a* contrai-se com o pronome demonstrativo *aquilo*, gerando *àquilo*. Em A, não ocorre crase antes de *este*; em C, antes de verbo (*responder*); em D, *a* singular antes de masculino plural (*servidores*); e em E, o termo *todas* já está regido pela preposição *a*, não havendo nova preposição para contrair com *aquelas*.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_26_crase_obrigatoria_proibida",
+    "lessonId": "pt_08_regencia_crase",
     "wrongReasons": [
       "Nesta opção, não ocorre crase antes de *este*;.",
       "",
@@ -3603,7 +3603,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Diante de palavra feminina no plural (*pesquisas*), o *a* no singular representa apenas a preposição, sem artigo definido, não havendo crase. Em A, o paralelismo *de segunda a sexta-feira* dispensa artigo e crase; em C, há *à* singular antes de plural (*coordenadoras*); em D, pronome indefinido (*todas*); e em B, verbo (*partir*).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_27_crase_especiais",
+    "lessonId": "pt_18_crase_p2",
     "wrongReasons": [
       "Nesta opção, o paralelismo *de segunda a sexta-feira* dispensa artigo e crase;.",
       "E em B, verbo (*partir*).",
@@ -3631,7 +3631,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O acento grave indicativo de crase é facultativo diante de pronome possessivo feminino no singular (*à sua orientadora* ou *a sua orientadora*). Nos demais casos (substantivo feminino determinado em B e D, locução adverbial feminina em A, hora determinada em D e pronome demonstrativo *àquelas* em C), a crase é obrigatória.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_27_crase_especiais",
+    "lessonId": "pt_26_crase_obrigatoria_proibida",
     "wrongReasons": [
       "Você marcou \"O laboratório de química permanecerá fechado à noite para manutenção preventiva dos…\", o que diverge do critério da questão. A resposta correta estabelece: \"O professor dedicou a apresentação à sua orientadora de mestrado.\"",
       "Você marcou \"O documento foi entregue pessoalmente à diretora-geral durante a assembleia…\", o que diverge do critério da questão. A resposta correta estabelece: \"O professor dedicou a apresentação à sua orientadora de mestrado.\"",
@@ -3687,7 +3687,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O verbo *obedecer* é transitivo indireto e exige a preposição *a* (*obedeceram aos protocolos*). Em E, *esquecer* sem pronome não admite *de* (*esqueceram-se de* ou *esqueceram protocolar*); em A, *simpatizar* não é pronominal; em D, *preferir* exige *a*, nunca *do que*; e em B, *chegar* rege a preposição *a* para lugar (*chegou ao auditório*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_08_regencia_crase",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Nesta opção, *simpatizar* não é pronominal;.",
       "E em B, *chegar* rege a preposição *a* para lugar (*chegou ao auditório*).",
@@ -3715,7 +3715,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O verbo *pagar* é transitivo direto e indireto quando expressa ambos os complementos: objeto direto para a coisa (*todas as faturas*) e objeto indireto com preposição *a* para a pessoa (*aos fornecedores*). Em E, *responder* (dar resposta) exige *a* (*a todas as questões*); em A, *informar* não admite dois objetos indiretos simultâneos (*informou os estudantes sobre* ou *informou aos estudantes a*); em C, *perdoar* à pessoa exige *a* (*ao colega*); e em B, *namorar* é transitivo direto (*namorava uma colega*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_08_regencia_crase",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Nesta opção, *informar* não admite dois objetos indiretos simultâneos (*informou os estudantes sobre* ou *informou aos estudantes a*);.",
       "E em B, *namorar* é transitivo direto (*namorava uma colega*).",
@@ -3771,7 +3771,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Quem responde, responde *a* alguém; logo, *responder* admite o pronome oblíquo *lhes* como objeto indireto. Em A, *obedecer* exige *lhe* (*obedecer-lhe*); em C, *assistir* (ver) não admite *na* nem *lhe*, exigindo *assistiram a ela*; em D, *visar* (dar visto/assinar) é transitivo direto (*visou o cheque*); e em E, com *lhes* como objeto indireto, a oração objetiva direta não pode ser iniciada por *de que* (*comunicou-lhes que*).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_25_regencia_verbal",
+    "lessonId": "pt_05_classes_pronomes",
     "wrongReasons": [
       "Nesta opção, *obedecer* exige *lhe* (*obedecer-lhe*);.",
       "",
@@ -3799,7 +3799,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em C, o adjunto adverbial anteposto (*Durante a reunião ordinária*) está corretamente isolado por vírgula, mantendo intacta a ligação entre sujeito e verbo. Em A e D, há vírgula proibida separando o sujeito do verbo; em B e E, há vírgula proibida separando o verbo de seu objeto direto.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_30_pontuacao_virgula_sintaxe",
+    "lessonId": "pt_09_pontuacao",
     "wrongReasons": [
       "Nesta opção, e D, há vírgula proibida separando o sujeito do verbo;.",
       "Nesta opção, e E, há vírgula proibida separando o verbo de seu objeto direto.",
@@ -3827,7 +3827,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Isolada por vírgulas (I), a oração subordinada adjetiva é **explicativa**, indicando que todos os servidores concluíram a capacitação e receberam o certificado. Sem vírgulas (II), a oração é **restritiva**, delimitando o benefício apenas ao subconjunto de servidores que concluíram a capacitação.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_31_pontuacao_oracoes",
+    "lessonId": "pt_19_pontuacao_p2",
     "wrongReasons": [
       "Você marcou \"Ambos os períodos apresentam erro de pontuação por separarem o sujeito composto do…\", o que diverge do critério da questão. A resposta correta estabelece: \"Em I, a oração é explicativa e abrange todos os servidores; em II, é restritiva e delimita um grupo.\"",
       "Você marcou \"No período II, a ausência de vírgulas indica que todos os servidores pertencentes ao…\", o que diverge do critério da questão. A resposta correta estabelece: \"Em I, a oração é explicativa e abrange todos os servidores; em II, é restritiva e delimita um grupo.\"",
@@ -3855,7 +3855,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Emprega-se vírgula antes da conjunção aditiva *e* quando as orações coordenadas possuem sujeitos distintos (*A docente* ≠ *os alunos*). Em E e C, não há sujeitos distintos nem razão para vírgula antes de *e*; em B e D, faltou uma das vírgulas obrigatórias para isolar as conjunções deslocadas (*porém* e *contudo*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_31_pontuacao_oracoes",
+    "lessonId": "pt_09_pontuacao",
     "wrongReasons": [
       "",
       "Nesta opção, e D, faltou uma das vírgulas obrigatórias para isolar as conjunções deslocadas (*porém* e *contudo*).",
@@ -3911,7 +3911,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em A, o ponto e vírgula separa duas orações coordenadas, sendo que a segunda traz vírgula interna para marcar a elipse (zeugma) do verbo *priorizam*. Em B, não se usam dois-pontos após preposição (*de*); em C, o ponto e vírgula separa indevidamente um adjunto adverbial; e em D e E, faltam os dois-pontos para introduzir a enumeração apositiva.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_31_pontuacao_oracoes",
+    "lessonId": "pt_09_pontuacao",
     "wrongReasons": [
       "",
       "Nesta opção, não se usam dois-pontos após preposição (*de*);.",
@@ -3995,7 +3995,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Quem obedece, obedece *a* algo; portanto, a preposição *a* exigida pelo verbo *obedecer* desloca-se corretamente para antes do pronome relativo *que* (*a que*). Em A, falta *em* (*em que se baseou*); em B, falta *a* (*a que aspira*); em D, falta *do* (*do qual participaram*); e em E, falta *de* (*de que discordaram*).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_29_pronomes_relativos",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Nesta opção, falta *em* (*em que se baseou*);.",
       "Nesta opção, falta *a* (*a que aspira*);.",
@@ -4107,7 +4107,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Quando inicia a oração coordenada (I), *pois* tem valor **explicativo** (equivale a *porque*). Quando aparece deslocada, posposta ao verbo e isolada entre vírgulas (II), assume valor **conclusivo** (equivale a *portanto*).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_31_pontuacao_oracoes",
+    "lessonId": "pt_10_conjuncoes_relativos",
     "wrongReasons": [
       "Você marcou \"Em I, trata-se de conjunção conclusiva deslocada; em II, trata-se de conjunção…\", o que diverge do critério da questão. A resposta correta estabelece: \"Em I, a conjunção tem valor explicativo; em II, posposta ao verbo entre vírgulas, tem valor…\"",
       "Você marcou \"Em ambos os períodos, a conjunção apresenta valor adversativo, podendo ser substituída…\", o que diverge do critério da questão. A resposta correta estabelece: \"Em I, a conjunção tem valor explicativo; em II, posposta ao verbo entre vírgulas, tem valor…\"",
@@ -4135,7 +4135,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*À medida que* é uma locução conjuntiva subordinativa **proporcional** (indica fatos que evoluem simultaneamente), equivalendo a *à proporção que*. Atenção à distinção clássica de prova: *na medida em que* expressa **causa**, não proporção.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_37_conjuncoes_concessao_causa_proporcao",
+    "lessonId": "pt_20_conjuncoes_p2",
     "wrongReasons": [
       "",
       "Você marcou \"Concessão, indicando um obstáculo real que poderia impedir o desenvolvimento da autonomia…\", o que diverge do critério da questão. A resposta correta estabelece: \"Proporcionalidade, podendo ser substituída por à proporção que.\"",
@@ -4191,7 +4191,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Conquanto* é conjunção subordinativa **concessiva** (equivalente a *embora*, *ainda que*); *visto que* é conjunção subordinativa **causal** (equivalente a *já que*, *uma vez que*).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_37_conjuncoes_concessao_causa_proporcao",
+    "lessonId": "pt_10_conjuncoes_relativos",
     "wrongReasons": [
       "Você marcou \"Causa e consequência, podendo ser substituídas por uma vez que e de sorte que, mantendo o…\", o que diverge do critério da questão. A resposta correta estabelece: \"Concessão e causa, equivalendo a embora e já que.\"",
       "Você marcou \"Condição e finalidade, equivalendo respectivamente às expressões caso e para que sem…\", o que diverge do critério da questão. A resposta correta estabelece: \"Concessão e causa, equivalendo a embora e já que.\"",
@@ -4341,7 +4341,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_03_cf88",
+    "lessonId": "leg_16_cf88_p2",
     "wrongReasons": [
       "Você marcou \"Os cargos, empregos e funções públicas são acessíveis aos brasileiros natos e…\", o que diverge do critério da questão. A resposta correta estabelece: \"As funções de confiança são exercidas exclusivamente por servidores ocupantes de cargo efetivo…\"",
       "Você marcou \"A investidura em cargo ou emprego público depende de aprovação prévia em concurso…\", o que diverge do critério da questão. A resposta correta estabelece: \"As funções de confiança são exercidas exclusivamente por servidores ocupantes de cargo efetivo…\"",
@@ -4401,7 +4401,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_03_cf88",
+    "lessonId": "leg_16_cf88_p2",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"A educação básica obrigatória e gratuita abrange a faixa etária dos 6 aos 17 anos de…\". O correto é: \"Educação básica obrigatória e gratuita dos 4 aos 17 anos de idade, assegurada sua oferta…\"",
       "",
@@ -4491,7 +4491,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "CLT (Decreto-Lei nº 5.452/1943, alt. pela Lei nº 13.467/2017) — Regulamenta duração da jornada de trabalho, intervalos de descanso, trabalho noturno e regras de concessão/fracionamento de férias.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_04_clt",
+    "lessonId": "leg_17_clt_p2",
     "wrongReasons": [
       "Você marcou \"O banco de horas pactuado por acordo ou convenção coletiva de trabalho permite a…\", o que diverge do critério da questão. A resposta correta estabelece: \"Admite-se acréscimo de até duas horas extras diárias, com adicional mínimo de 50%, e compensação…\"",
       "Você marcou \"Na hipótese de rescisão contratual sem compensação integral das horas extras acumuladas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Admite-se acréscimo de até duas horas extras diárias, com adicional mínimo de 50%, e compensação…\"",
@@ -4581,7 +4581,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_05_igualdade_fed",
+    "lessonId": "leg_18_igualdade_fed_p2",
     "wrongReasons": [
       "Você marcou \"Desigualdade de gênero e raça é a diferença salarial observada entre trabalhadores…\", o que diverge do critério da questão. A resposta correta estabelece: \"Desigualdade racial é toda situação injustificada de diferenciação de acesso a bens, serviços e…\"",
       "Você marcou \"População negra compreende as pessoas que se autodeclaram pretas segundo o critério do…\", o que diverge do critério da questão. A resposta correta estabelece: \"Desigualdade racial é toda situação injustificada de diferenciação de acesso a bens, serviços e…\"",
@@ -4671,7 +4671,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 11.340/2006 (Lei Maria da Penha) — Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher (5 formas de violência e medidas protetivas).",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_07_maria_penha",
+    "lessonId": "leg_20_maria_penha_p2",
     "wrongReasons": [
       "",
       "Você marcou \"A configuração da violência no âmbito de relação íntima de afeto exige coabitação atual e…\", o que diverge do critério da questão. A resposta correta estabelece: \"Configura-se na unidade doméstica, na família ou em relação íntima de afeto na qual o agressor…\"",
@@ -4701,7 +4701,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 11.340/2006 (Lei Maria da Penha) — Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher (5 formas de violência e medidas protetivas).",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_07_maria_penha",
+    "lessonId": "leg_20_maria_penha_p2",
     "wrongReasons": [
       "Você marcou \"Institucional, caracterizada pela revitimização praticada no âmbito do atendimento…\", o que diverge do critério da questão. A resposta correta estabelece: \"Psicológica.\"",
       "",
@@ -4791,7 +4791,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 13.146/2015 (LBI — Estatuto da Pessoa com Deficiência) — Assegura inclusão escolar, acessibilidade, avaliação biopsicossocial e veda cobrança adicional em escolas privadas.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_08_lbi",
+    "lessonId": "leg_21_lbi_p2",
     "wrongReasons": [
       "Você marcou \"Acessibilidade comunicacional.\", o que diverge do critério da questão. A resposta correta estabelece: \"Desenho universal.\"",
       "Você marcou \"Adaptação razoável.\", o que diverge do critério da questão. A resposta correta estabelece: \"Desenho universal.\"",
@@ -4851,7 +4851,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 13.709/2018 (LGPD) — Lei Geral de Proteção de Dados Pessoais; regula tratamento de dados comuns, sensíveis e de crianças/adolescentes sob fiscalização da ANPD.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_09_lgpd",
+    "lessonId": "leg_22_lgpd_p2",
     "wrongReasons": [
       "Você marcou \"Dado pessoal sensível engloba o número de CPF, o endereço residencial, a filiação civil e…\", o que diverge do critério da questão. A resposta correta estabelece: \"Controlador é quem decide sobre o tratamento; dados sobre saúde, origem racial, convicção religiosa…\"",
       "Você marcou \"Banco de dados, para os fins da LGPD, compreende os repositórios digitais mantidos em…\", o que diverge do critério da questão. A resposta correta estabelece: \"Controlador é quem decide sobre o tratamento; dados sobre saúde, origem racial, convicção religiosa…\"",
@@ -4881,7 +4881,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 13.709/2018 (LGPD) — Lei Geral de Proteção de Dados Pessoais; regula tratamento de dados comuns, sensíveis e de crianças/adolescentes sob fiscalização da ANPD.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_09_lgpd",
+    "lessonId": "leg_22_lgpd_p2",
     "wrongReasons": [
       "Você marcou \"Qualidade dos dados, que assegura ao titular a atualização automática e permanente de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Necessidade, que limita o tratamento ao mínimo necessário às finalidades, com dados pertinentes e…\"",
       "Você marcou \"Segurança, que impõe a criptografia ponta a ponta e a eliminação imediata dos dados logo…\", o que diverge do critério da questão. A resposta correta estabelece: \"Necessidade, que limita o tratamento ao mínimo necessário às finalidades, com dados pertinentes e…\"",
@@ -5001,7 +5001,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Base Nacional Comum Curricular (BNCC — Etapa Ensino Médio e EPT) — Documento normativo que define as aprendizagens essenciais, 10 competências gerais e áreas do conhecimento.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_25_bncc_p2",
+    "lessonId": "leg_23_ldb_p2",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"O currículo do ensino médio é composto exclusivamente pela formação geral básica…\". O correto é: \"Composto de formação geral básica e itinerários formativos de no mínimo 600h (ressalvada a…\"",
       "35-B (§§ 1º e 2º) e 36 da LDB (Lei nº 14.945/2024), o currículo do ensino médio é composto por formação geral básica e itinerários formativos (com carga mínima de 600 horas, ressalvadas as especificidades da formação técnica e profissional), contemplando metodologias investigativas, reconhecimento do trabalho e de seu caráter formativo, e projetos de vida nas dimensões física, cognitiva e socioemocional.",
@@ -5031,7 +5031,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_24_pnept_p2",
+    "lessonId": "leg_23_ldb_p2",
     "wrongReasons": [
       "Você marcou \"I.\", o que diverge do critério da questão. A resposta correta estabelece: \"I e III.\"",
       "Você marcou \"II e III.\", o que diverge do critério da questão. A resposta correta estabelece: \"I e III.\"",
@@ -5211,7 +5211,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_13_eca",
+    "lessonId": "leg_26_eca_p2",
     "wrongReasons": [
       "Você marcou \"O adolescente matriculado em escola técnica pública adquire o direito de contestar…\", o que diverge do critério da questão. A resposta correta estabelece: \"Garante contestar critérios avaliativos em instâncias superiores, participar de entidades…\"",
       "",
@@ -5885,7 +5885,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O tipo ideal weberiano é uma ferramenta heurística pura — construída pela acentuação analítica de determinados elementos (como \"burocracia\" ou \"ação racional referente a fins\") — para servir de parâmetro comparativo diante da realidade histórica concreta.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "esp_16_soc_d_p2",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "Você marcou \"Uma média aritmética obtida por meio de levantamentos censitários quantitativos sobre…\", o que diverge do critério da questão. A resposta correta estabelece: \"Uma construção conceitual abstrata que acentua traços de um fenômeno para compará-lo com a…\"",
       "Você marcou \"Um padrão ético perfeito ao qual todas as instituições políticas e econômicas devem…\", o que diverge do critério da questão. A resposta correta estabelece: \"Uma construção conceitual abstrata que acentua traços de um fenômeno para compará-lo com a…\"",
@@ -5913,7 +5913,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Weber reconhece que o interesse científico nasce de valores culturais que tornam um tema relevante (*relação aos valores*), mas exige honestidade intelectual e rigor metódico na investigação (*neutralidade axiológica*), separando análise empírica de juízo moral.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_35_soc_metodos_pesquisa",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "Você marcou \"O cientista social é desprovido de valores pessoais e escolhe seus objetos de estudo de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Os valores do pesquisador orientam a escolha do problema, mas não devem distorcer a análise…\"",
       "Esta alternativa cai em distorção/restrição indevida (\"impede\") ao afirmar \"A impossibilidade de neutralidade absoluta impede qualquer distinção metodológica…\". O correto é: \"Os valores do pesquisador orientam a escolha do problema, mas não devem distorcer a análise…\"",
@@ -5997,7 +5997,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A triangulação cruza múltiplos métodos, fontes de dados ou perspectivas teóricas sobre o mesmo objeto, mitigando vieses de uma única técnica e fortalecendo a validade e a profundidade da interpretação.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "esp_35_soc_metodos_pesquisa",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "Você marcou \"Preterir métodos qualitativos diante da disponibilidade de séries históricas de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Combinar diferentes técnicas, fontes ou abordagens para ampliar a validade e a consistência da…\"",
       "",
@@ -6025,7 +6025,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Durkheim formula a regra de \"tratar os fatos sociais como coisas\" — isto é, como realidades externas, coercitivas e gerais, passíveis de observação científica objetiva mediante o afastamento sistemático das pré-noções.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_04_soc_metodologia_pesquisa",
+    "lessonId": "esp_36_soc_durkheim",
     "wrongReasons": [
       "",
       "Você marcou \"Adotar o método compreensivo interpretativo voltado à captação do sentido subjetivo…\", o que diverge do critério da questão. A resposta correta estabelece: \"Considerar os fatos sociais como coisas, afastando as pré-noções do senso comum e observando-os…\"",
@@ -6585,7 +6585,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Hirata e Kergoat demonstram que a divisão sexual do trabalho opera pela *separação* (atribuindo a esfera produtiva aos homens e a reprodutiva/cuidado às mulheres) e pela *hierarquização* (atribuindo maior valor econômico e prestígio social ao trabalho considerado masculino).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_20_soc_g_p2",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "Você marcou \"O princípio da equivalência salarial plena entre setores masculinos e femininos e o…\", o que diverge do critério da questão. A resposta correta estabelece: \"O princípio da separação entre trabalhos de homens e de mulheres e o princípio da hierarquização…\"",
       "",
@@ -7005,7 +7005,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Marx contrasta a divisão social do trabalho (mediada pela troca entre ramos distintos, como agricultura e indústria) com a divisão manufatureira/técnica dentro da fábrica (regida pela autoridade do capitalista, que reduz o trabalhador a uma tarefa parcial unilateral).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_22_soc_i_p2",
+    "lessonId": "esp_38_soc_marx",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"Limita-se exclusivamente às economias agrárias pré-capitalistas baseadas na troca…\". O correto é: \"Fragmenta um mesmo processo produtivo em operações parciais repetitivas no interior da oficina…\"",
       "Você marcou \"Garante ao operário o domínio integral e autônomo de todas as etapas criativas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Fragmenta um mesmo processo produtivo em operações parciais repetitivas no interior da oficina ou…\"",
@@ -7173,7 +7173,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Durkheim (*Educação e Sociologia*), a educação realiza a socialização metódica necessária à integração moral da sociedade; para Bourdieu (*A Reprodução* e *Os Herdeiros*), a escola converte desigualdades sociais de capital cultural em desigualdades escolares aparentemente meritocráticas.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_24_soc_j2_p2",
+    "lessonId": "esp_36_soc_durkheim",
     "wrongReasons": [
       "Você marcou \"Durkheim denuncia a escola pública republicana como aparelho de dominação burguesa…\", o que diverge do critério da questão. A resposta correta estabelece: \"Para Durkheim, a escola promove coesão moral; para Bourdieu, ela legitima o capital cultural e…\"",
       "",
@@ -7441,7 +7441,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_03_cf88",
+    "lessonId": "leg_16_cf88_p2",
     "wrongReasons": [
       "Você marcou \"Perda automática da nacionalidade brasileira, indisponibilidade perpétua dos bens do…\", o que diverge do critério da questão. A resposta correta estabelece: \"Suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e…\"",
       "Você marcou \"Cassação definitiva dos direitos políticos, demissão sumária sem processo administrativo…\", o que diverge do critério da questão. A resposta correta estabelece: \"Suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e…\"",
@@ -7681,7 +7681,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "CLT (Decreto-Lei nº 5.452/1943, alt. pela Lei nº 13.467/2017) — Regulamenta duração da jornada de trabalho, intervalos de descanso, trabalho noturno e regras de concessão/fracionamento de férias.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_04_clt",
+    "lessonId": "leg_17_clt_p2",
     "wrongReasons": [
       "Você marcou \"As variações de horário no registro de ponto não excedentes de 10 minutos, observado o…\", o que diverge do critério da questão. A resposta correta estabelece: \"O tempo despendido pelo empregado desde sua residência até a efetiva ocupação do posto de trabalho…\"",
       "",
@@ -7711,7 +7711,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "CLT (Decreto-Lei nº 5.452/1943, alt. pela Lei nº 13.467/2017) — Regulamenta duração da jornada de trabalho, intervalos de descanso, trabalho noturno e regras de concessão/fracionamento de férias.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_04_clt",
+    "lessonId": "leg_17_clt_p2",
     "wrongReasons": [
       "A opção marcada informa \"36 horas\" (e \"75%\"), mas o enunciado exige \"30 horas\" (e \"26 horas\"). Correta: \"Não exceda a 30 horas semanais, sem possibilidade de horas suplementares semanais, ou aquele…\"",
       "A opção marcada informa \"25 horas\", mas o enunciado exige \"30 horas\" (e \"26 horas\"). Correta: \"Não exceda a 30 horas semanais, sem possibilidade de horas suplementares semanais, ou aquele…\"",
@@ -7741,7 +7741,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "CLT (Decreto-Lei nº 5.452/1943, alt. pela Lei nº 13.467/2017) — Regulamenta duração da jornada de trabalho, intervalos de descanso, trabalho noturno e regras de concessão/fracionamento de férias.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_04_clt",
+    "lessonId": "leg_17_clt_p2",
     "wrongReasons": [
       "A opção marcada informa \"12 horas\", mas o enunciado exige \"1 ano\". Correta: \"O banco de horas com compensação no prazo máximo de 1 ano exige acordo ou convenção coletiva…\"",
       "A opção marcada informa \"12 meses\", mas o enunciado exige \"1 ano\" (e \"6 meses\"). Correta: \"O banco de horas com compensação no prazo máximo de 1 ano exige acordo ou convenção coletiva…\"",
@@ -7771,7 +7771,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "CLT (Decreto-Lei nº 5.452/1943, alt. pela Lei nº 13.467/2017) — Regulamenta duração da jornada de trabalho, intervalos de descanso, trabalho noturno e regras de concessão/fracionamento de férias.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_04_clt",
+    "lessonId": "leg_17_clt_p2",
     "wrongReasons": [
       "Você marcou \"Exige necessariamente prévia convenção coletiva ou acordo coletivo de trabalho, sendo…\", o que diverge do critério da questão. A resposta correta estabelece: \"Pode ser estabelecida por acordo individual escrito, convenção coletiva ou acordo coletivo…\"",
       "",
@@ -8221,7 +8221,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 11.340/2006 (Lei Maria da Penha) — Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher (5 formas de violência e medidas protetivas).",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_07_maria_penha",
+    "lessonId": "leg_20_maria_penha_p2",
     "wrongReasons": [
       "",
       "A opção marcada informa \"72 horas\", mas o enunciado exige \"48 horas\". Correta: \"O juiz decidirá sobre as medidas protetivas de urgência no prazo de 48 horas, podendo…\"",
@@ -8251,7 +8251,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 11.340/2006 (Lei Maria da Penha) — Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher (5 formas de violência e medidas protetivas).",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_07_maria_penha",
+    "lessonId": "leg_20_maria_penha_p2",
     "wrongReasons": [
       "",
       "A opção marcada informa \"24 meses\", mas o enunciado exige \"6 meses\". Correta: \"Assegura-se manutenção do vínculo trabalhista por até 6 meses se necessário o afastamento e…\"",
@@ -8341,7 +8341,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 13.146/2015 (LBI — Estatuto da Pessoa com Deficiência) — Assegura inclusão escolar, acessibilidade, avaliação biopsicossocial e veda cobrança adicional em escolas privadas.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_08_lbi",
+    "lessonId": "leg_21_lbi_p2",
     "wrongReasons": [
       "Você marcou \"Desenho universal designa softwares leitores de tela para pessoas com deficiência visual…\", o que diverge do critério da questão. A resposta correta estabelece: \"Desenho universal concebe produtos e ambientes para todas as pessoas sem adaptação específica…\"",
       "",
@@ -8461,7 +8461,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 11.340/2006 (Lei Maria da Penha) — Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher (5 formas de violência e medidas protetivas).",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_20_maria_penha_p2",
+    "lessonId": "leg_21_lbi_p2",
     "wrongReasons": [
       "Você marcou \"A pessoa com deficiência intelectual ou mental severa tem sua capacidade civil…\", o que diverge do critério da questão. A resposta correta estabelece: \"A pessoa com deficiência tem assegurada sua capacidade legal em igualdade de condições, podendo…\"",
       "Você marcou \"A curatela de pessoa com deficiência constitui medida ordinária e permanente, alcançando…\", o que diverge do critério da questão. A resposta correta estabelece: \"A pessoa com deficiência tem assegurada sua capacidade legal em igualdade de condições, podendo…\"",
@@ -8671,7 +8671,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 8.069/1990 (ECA) — Estatuto da Criança e do Adolescente; define proteção integral, idades, trabalho do aprendiz (≥14), direitos escolares e deveres de comunicação ao Conselho Tutelar.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_10_ldb",
+    "lessonId": "leg_23_ldb_p2",
     "wrongReasons": [
       "",
       "Você marcou \"A obrigação dos docentes limita-se à ministração dos dias letivos e horas-aula em sala…\", o que diverge do critério da questão. A resposta correta estabelece: \"A escola vela pelo plano docente, provê recuperação e notifica ao Conselho Tutelar faltas acima de…\"",
@@ -8761,7 +8761,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 9.394/1996 (LDB, atualizada pelas Leis nº 14.533/2023 e nº 14.811/2024) — Estabelece as diretrizes e bases da educação nacional, Educação Digital (PNED) e Segurança Escolar.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_18_igualdade_fed_p2",
+    "lessonId": "leg_23_ldb_p2",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"A obrigatoriedade aplica-se exclusivamente aos estabelecimentos públicos de ensino…\". O correto é: \"Alcança escolas fundamentais e médias, públicas e privadas, devendo os conteúdos ser…\"",
       "Você marcou \"O cumprimento da exigência legal ocorre mediante a realização de palestras comemorativas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Alcança escolas fundamentais e médias, públicas e privadas, devendo os conteúdos ser ministrados em…\"",
@@ -8791,7 +8791,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Base Nacional Comum Curricular (BNCC — Etapa Ensino Médio e EPT) — Documento normativo que define as aprendizagens essenciais, 10 competências gerais e áreas do conhecimento.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_25_bncc_p2",
+    "lessonId": "leg_23_ldb_p2",
     "wrongReasons": [
       "A opção marcada informa \"800 horas\" (e \"200 horas\"), mas o enunciado exige \"400 horas\" (e \"100 horas\"). Correta: \"A Formação Geral Básica tem carga mínima de 2.400 horas, sendo de 2.100 horas na formação…\"",
       "A opção marcada informa \"articulada\", mas o enunciado exige \"400 horas\" (e \"100 horas\"). Correta: \"A Formação Geral Básica tem carga mínima de 2.400 horas, sendo de 2.100 horas na formação…\"",
@@ -8881,7 +8881,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 8.069/1990 (ECA) — Estatuto da Criança e do Adolescente; define proteção integral, idades, trabalho do aprendiz (≥14), direitos escolares e deveres de comunicação ao Conselho Tutelar.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_10_ldb",
+    "lessonId": "leg_26_eca_p2",
     "wrongReasons": [
       "Você marcou \"A exigência de certidões de antecedentes criminais atualizadas aplica-se aos professores…\", o que diverge do critério da questão. A resposta correta estabelece: \"Estabelecimentos educacionais públicos e privados, com ou sem recursos públicos, devem manter…\"",
       "Você marcou \"A Lei nº 14.811/2024 descriminalizou a conduta de intimidação sistemática (bullying) no…\", o que diverge do critério da questão. A resposta correta estabelece: \"Estabelecimentos educacionais públicos e privados, com ou sem recursos públicos, devem manter…\"",
@@ -8911,7 +8911,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_16_cf88_p2",
+    "lessonId": "leg_23_ldb_p2",
     "wrongReasons": [
       "Você marcou \"Limita a participação comunitária na gestão escolar às associações de pais e mestres…\", o que diverge do critério da questão. A resposta correta estabelece: \"Prevê a participação dos profissionais da educação na elaboração do projeto pedagógico da escola e…\"",
       "Você marcou \"Atribui aos Conselhos Escolares e aos Fóruns dos Conselhos Escolares competência…\", o que diverge do critério da questão. A resposta correta estabelece: \"Prevê a participação dos profissionais da educação na elaboração do projeto pedagógico da escola e…\"",
@@ -9301,7 +9301,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_15_estatuto_p2",
+    "lessonId": "leg_26_eca_p2",
     "wrongReasons": [
       "Você marcou \"As decisões proferidas pelo Conselho Tutelar no exercício de suas atribuições possuem…\", o que diverge do critério da questão. A resposta correta estabelece: \"Órgão permanente e autônomo, não jurisdicional, com cinco membros escolhidos pela população para…\"",
       "",
@@ -9553,7 +9553,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A dualidade estrutural expressa a cisão histórica entre uma escola humanista/científica preparatória para o ensino superior (para os dirigentes) e uma formação técnico-operacional restrita (para os trabalhadores).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_27_didatica_historia_ept",
+    "lessonId": "esp_26_didatica_paulo_freire_saviani",
     "wrongReasons": [
       "",
       "Você marcou \"Equiparou legalmente o financiamento das creches comunitárias ao orçamento das…\", o que diverge do critério da questão. A resposta correta estabelece: \"Separou a formação propedêutica destinada às elites da qualificação instrumental voltada aos…\"",
@@ -9889,7 +9889,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O currículo integrado, teorizado por autores como Frigotto, Ciavatta e Ramos, articula conhecimentos gerais e específicos numa totalidade formativa que supera a fragmentação entre trabalho intelectual e manual.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_28_didatica_curriculo_ppp",
+    "lessonId": "esp_27_didatica_historia_ept",
     "wrongReasons": [
       "Você marcou \"Segregação física e administrativa dos estudantes de cursos técnicos em unidades…\", o que diverge do critério da questão. A resposta correta estabelece: \"Articulação orgânica entre formação geral, científica e tecnológica, tomando o trabalho como…\"",
       "",
@@ -10169,7 +10169,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Metacognição significa \"pensar sobre o próprio pensar\": envolve planejar estratégias de aprendizagem, monitorar o grau de compreensão durante a tarefa e corrigir rotas quando algo não foi compreendido.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_15_didatica_c_p2",
+    "lessonId": "esp_29_didatica_metodologias_ativas",
     "wrongReasons": [
       "Você marcou \"Reproduzir fórmulas e definições conceituais com elevada velocidade de memorização…\", o que diverge do critério da questão. A resposta correta estabelece: \"Monitorar, avaliar e ajustar conscientemente seus próprios processos de compreensão e estratégias…\"",
       "Você marcou \"Responder a estímulos externos de recompensa e punição sem perceber os fatores que…\", o que diverge do critério da questão. A resposta correta estabelece: \"Monitorar, avaliar e ajustar conscientemente seus próprios processos de compreensão e estratégias…\"",
@@ -10393,7 +10393,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para o materialismo histórico-dialético, o modo de produção da vida material condiciona o processo da vida social, política e intelectual; a dinâmica histórica move-se pelas contradições entre forças produtivas e relações de produção.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_34_soc_surgimento_positivismo",
+    "lessonId": "esp_38_soc_marx",
     "wrongReasons": [
       "Você marcou \"Da observação isolada de condutas individuais descontextualizadas, tratadas como fatos…\", o que diverge do critério da questão. A resposta correta estabelece: \"Das condições materiais de existência, do modo de produção e das contradições entre forças…\"",
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"Da construção de tipos ideais abstratos voltados exclusivamente à compreensão dos…\". O correto é: \"Das condições materiais de existência, do modo de produção e das contradições entre forças…\"",
@@ -10421,7 +10421,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na perspectiva weberiana, *Verstehen* significa compreender interpretativamente os motivos e o sentido subjetivo orientador da ação social dos agentes, articulando interpretação de sentido e explicação causal.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_04_soc_metodologia_pesquisa",
+    "lessonId": "esp_05_soc_classicos",
     "wrongReasons": [
       "Você marcou \"Desconsiderar as intenções declaradas pelos sujeitos pesquisados por constituírem ilusões…\", o que diverge do critério da questão. A resposta correta estabelece: \"Interpretar o sentido subjetivamente visado que os indivíduos atribuem às suas ações sociais em…\"",
       "Você marcou \"Substituir a análise histórica e comparativa por modelos puramente quantitativos que…\", o que diverge do critério da questão. A resposta correta estabelece: \"Interpretar o sentido subjetivamente visado que os indivíduos atribuem às suas ações sociais em…\"",
@@ -10449,7 +10449,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O método comparativo confronta variações entre diferentes sociedades, períodos históricos ou grupos sociais (variações concomitantes) para testar hipóteses sobre causas e efeitos de fenômenos sociais.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_16_soc_d_p2",
+    "lessonId": "esp_36_soc_durkheim",
     "wrongReasons": [
       "Você marcou \"Aplicar entrevistas abertas de história de vida com lideranças comunitárias locais sem…\", o que diverge do critério da questão. A resposta correta estabelece: \"Confrontar sociedades, instituições, grupos ou séries históricas distintas para identificar…\"",
       "",
@@ -10953,7 +10953,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Byung-Chul Han, o sujeito da sociedade do desempenho substitui o \"não poder\" disciplinar pelo \"poder ilimitado\" (\"sim, nós podemos\"), tornando-se simultaneamente algoz e vítima de sua própria autoexploração (*burnout*, cansaço, depressão).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_06_soc_contemporaneas",
+    "lessonId": "esp_18_soc_e2_p2",
     "wrongReasons": [
       "",
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"A coerção externa exercida exclusivamente por capatazes autoritários em instituições…\". O correto é: \"O próprio sujeito se autoexplora sob o imperativo da positividade e do desempenho ilimitado…\"",
@@ -11233,7 +11233,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Marx identifica o estranhamento em quatro dimensões interligadas: diante do produto, do próprio ato produtivo, do ser genérico humano e dos demais trabalhadores.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_19_soc_f_p2",
+    "lessonId": "esp_38_soc_marx",
     "wrongReasons": [
       "",
       "Você marcou \"O fenômeno decorre do cansaço físico temporário em jornadas longas, desaparecendo quando…\", o que diverge do critério da questão. A resposta correta estabelece: \"O trabalhador não se reconhece no produto criado, no ato fragmentado da produção nem em sua…\"",
@@ -11373,7 +11373,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Weber, riqueza (classe), honra/prestígio (estamento) e poder organizado (partido) são dimensões analiticamente distintas que não coincidem automaticamente.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_45_soc_estratificacao_movimentos",
+    "lessonId": "esp_17_soc_e1_p2",
     "wrongReasons": [
       "Você marcou \"Capital financeiro, capital escolar institucionalizado e capital genético, definidos por…\", o que diverge do critério da questão. A resposta correta estabelece: \"Classe (ordem econômica/mercado), Status ou estamento (prestígio e estilo de vida) e Partido…\"",
       "",
@@ -11597,7 +11597,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A sociologia da violência rejeita a criminalização da pobreza e o punitivismo isolado, demonstrando a concentração da letalidade em jovens negros periféricos e a necessidade de políticas integradas.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_46_soc_genero_racismo_violencia",
+    "lessonId": "esp_40_soc_frankfurt_habermas",
     "wrongReasons": [
       "",
       "Esta alternativa cai em distorção/restrição indevida (\"apenas\") ao afirmar \"As políticas públicas de juventude, urbanização periférica e geração de emprego são…\". O correto é: \"A violência articula desigualdades socioespaciais, racismo, crime organizado e fragilidade de…\"",
@@ -12017,7 +12017,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Ao distinguir a prévia ideação humana do instinto animal, Marx demonstra que o trabalho é a mediação originária que produz simultaneamente bens materiais, sociabilidade e consciência histórica.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_48_soc_trabalho_uberizacao",
+    "lessonId": "esp_38_soc_marx",
     "wrongReasons": [
       "Você marcou \"Sinônimo exclusivo de emprego assalariado formal regido por contrato mercantil…\", o que diverge do critério da questão. A resposta correta estabelece: \"Categoria fundante do ser social: atividade teleológica consciente pela qual o humano transforma a…\"",
       "",
@@ -12241,7 +12241,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A economia circular procura fechar os ciclos de materiais e energia desde a concepção dos bens, combatendo a obsolescência programada e reduzindo a pressão extrativa sobre os ecossistemas.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_10_soc_trabalho_ambiente",
+    "lessonId": "esp_48_soc_trabalho_uberizacao",
     "wrongReasons": [
       "Você marcou \"Estímulo sistemático à obsolescência programada de equipamentos eletroeletrônicos para…\", o que diverge do critério da questão. A resposta correta estabelece: \"Reaproveitamento contínuo de materiais, reparabilidade, reciclagem e concepção sustentável desde o…\"",
       "Esta alternativa cai em distorção/restrição indevida (\"apenas\") ao afirmar \"Manutenção do fluxo linear de extração e descarte, compensada apenas pela…\". O correto é: \"Reaproveitamento contínuo de materiais, reparabilidade, reciclagem e concepção sustentável…\"",
@@ -12465,7 +12465,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Rompendo com o etapismo das teorias da modernização, os dependentistas demonstraram que desenvolvimento central e subdesenvolvimento periférico são produzidos reciprocamente no interior do capitalismo global.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_11_soc_brasil",
+    "lessonId": "esp_49_soc_pensamento_brasileiro",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"Fenômeno restrito exclusivamente às economias agrárias pré-industriais, que…\". O correto é: \"Resultado estrutural da inserção subordinada da região na divisão internacional do trabalho e…\"",
       "Você marcou \"Reflexo temporário do excesso de intervenção estatal e de direitos trabalhistas, passível…\", o que diverge do critério da questão. A resposta correta estabelece: \"Resultado estrutural da inserção subordinada da região na divisão internacional do trabalho e no…\"",
@@ -12691,7 +12691,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Estadual RS nº 14.498/2014 — Institui o Plano de Empregos, Funções e Salários (regime CLT, quadros permanentes e em comissão, promoções e adicionais) da Fundação Liberato.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_01_lei14498",
+    "lessonId": "leg_14_lei14498_p2",
     "wrongReasons": [
       "Você marcou \"Quadro de Empregos Estatutários Permanentes e Quadro Especial de Funções Gratificadas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Quadro de Empregos Permanentes e Quadro de Empregos e de Funções em Comissão.\"",
       "Você marcou \"Quadro de Empregos Permanentes, Quadro Suplementar de Contratos Emergenciais e Quadro de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Quadro de Empregos Permanentes e Quadro de Empregos e de Funções em Comissão.\"",
@@ -12961,7 +12961,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Estadual RS nº 14.498/2014 — Institui o Plano de Empregos, Funções e Salários (regime CLT, quadros permanentes e em comissão, promoções e adicionais) da Fundação Liberato.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_01_lei14498",
+    "lessonId": "leg_14_lei14498_p2",
     "wrongReasons": [
       "",
       "A opção marcada informa \"12%\" (e \"18%\"), mas o enunciado exige \"10%\" (e \"360 horas\"). Correta: \"10% para especialização com mínimo de 360 horas/aula, 17% para mestrado e 27% para doutorado.\"",
@@ -13081,7 +13081,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Estadual RS nº 14.498/2014 — Institui o Plano de Empregos, Funções e Salários (regime CLT, quadros permanentes e em comissão, promoções e adicionais) da Fundação Liberato.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_01_lei14498",
+    "lessonId": "leg_14_lei14498_p2",
     "wrongReasons": [
       "A opção marcada informa \"365 dias\", mas o enunciado exige \"90 dias\". Correta: \"120 dias da publicação da Lei, ou 90 dias contados do retorno para empregados afastados.\"",
       "A opção marcada informa \"180 dias\" (e \"30 dias\"), mas o enunciado exige \"120 dias\" (e \"90 dias\"). Correta: \"120 dias da publicação da Lei, ou 90 dias contados do retorno para empregados afastados.\"",
@@ -13171,7 +13171,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_02_estatuto",
+    "lessonId": "leg_15_estatuto_p2",
     "wrongReasons": [
       "",
       "Você marcou \"médio técnico e tecnológico superior, além de cursos de extensão voltados à capacitação…\", o que diverge do critério da questão. A resposta correta estabelece: \"básico, médio, técnico e superior, bem como realizar pesquisa básica ou aplicada de caráter…\"",
@@ -13201,7 +13201,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_02_estatuto",
+    "lessonId": "leg_15_estatuto_p2",
     "wrongReasons": [
       "Você marcou \"à aprovação prévia do Conselho de Curadores em votação secreta anual, sendo vedada a…\", o que diverge do critério da questão. A resposta correta estabelece: \"à demonstração de real aptidão para o curso e manifesto aproveitamento do ensino nele ministrado.\"",
       "Você marcou \"à assinatura de termo de compromisso que obrigue o bolsista a permanecer vinculado como…\", o que diverge do critério da questão. A resposta correta estabelece: \"à demonstração de real aptidão para o curso e manifesto aproveitamento do ensino nele ministrado.\"",
@@ -13261,7 +13261,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_02_estatuto",
+    "lessonId": "leg_15_estatuto_p2",
     "wrongReasons": [
       "Você marcou \"o Diretor Executivo exerce mandato gratuito de três anos sem qualquer retribuição…\", o que diverge do critério da questão. A resposta correta estabelece: \"os conselheiros não são remunerados pela função no CTD, ressalvados os salários de seus empregos na…\"",
       "",
@@ -13411,7 +13411,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_14_lei14498_p2",
+    "lessonId": "leg_15_estatuto_p2",
     "wrongReasons": [
       "",
       "A opção marcada informa \"45 dias\", mas o enunciado exige \"30 dias\". Correta: \"férias de 30 dias, gratificação natalina, vantagens de Acordo Coletivo e reposição de…\"",
@@ -13471,7 +13471,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_02_estatuto",
+    "lessonId": "leg_15_estatuto_p2",
     "wrongReasons": [
       "Você marcou \"representar a Fundação ativa e passivamente em juízo ou fora dele, podendo delegar…\", o que diverge do critério da questão. A resposta correta estabelece: \"julgar em última instância e homologar o resultado dos concursos públicos de pessoal docente e…\"",
       "Você marcou \"convocar reuniões ordinárias e extraordinárias do Conselho Técnico Deliberativo e de…\", o que diverge do critério da questão. A resposta correta estabelece: \"julgar em última instância e homologar o resultado dos concursos públicos de pessoal docente e…\"",
@@ -13621,7 +13621,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_05_igualdade_fed",
+    "lessonId": "leg_19_igualdade_rs_p2",
     "wrongReasons": [
       "",
       "Você marcou \"as reservas de vagas em concursos públicos estaduais mantidas pelo Executivo, vedada sua…\", o que diverge do critério da questão. A resposta correta estabelece: \"os programas e as medidas especiais adotados pelo Estado e pela iniciativa privada para corrigir…\"",
@@ -13681,7 +13681,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_06_igualdade_rs",
+    "lessonId": "leg_19_igualdade_rs_p2",
     "wrongReasons": [
       "",
       "Você marcou \"o tratamento uniforme das desigualdades sociais sem recorte de gênero entre as demandas…\", o que diverge do critério da questão. A resposta correta estabelece: \"o combate específico às desigualdades que atingem as mulheres negras e ao racismo individual…\"",
@@ -13711,7 +13711,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_18_igualdade_fed_p2",
+    "lessonId": "leg_19_igualdade_rs_p2",
     "wrongReasons": [
       "Você marcou \"escolaridade e vínculo previdenciário, com enfoque de saúde voltado a hospitais da…\", o que diverge do critério da questão. A resposta correta estabelece: \"cor, etnia e gênero, além de incentivos específicos às comunidades remanescentes de quilombos.\"",
       "Você marcou \"idade e histórico laboral, assegurado às comunidades quilombolas o fornecimento de…\", o que diverge do critério da questão. A resposta correta estabelece: \"cor, etnia e gênero, além de incentivos específicos às comunidades remanescentes de quilombos.\"",
@@ -13741,7 +13741,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_18_igualdade_fed_p2",
+    "lessonId": "leg_19_igualdade_rs_p2",
     "wrongReasons": [
       "Você marcou \"hemoglobinopatias, anemia ferropriva e transtornos respiratórios crônicos.\", o que diverge do critério da questão. A resposta correta estabelece: \"doença falciforme, hemoglobinopatias, lúpus, hipertensão, diabetes e miomas.\"",
       "Você marcou \"doença falciforme, hipertensão arterial e cardiopatias congênitas infantis.\", o que diverge do critério da questão. A resposta correta estabelece: \"doença falciforme, hemoglobinopatias, lúpus, hipertensão, diabetes e miomas.\"",
@@ -13831,7 +13831,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Estadual RS nº 14.498/2014 — Institui o Plano de Empregos, Funções e Salários (regime CLT, quadros permanentes e em comissão, promoções e adicionais) da Fundação Liberato.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_05_igualdade_fed",
+    "lessonId": "leg_19_igualdade_rs_p2",
     "wrongReasons": [
       "Você marcou \"a realização de capacitação docente dirigida aos professores da Educação Infantil e das…\", o que diverge do critério da questão. A resposta correta estabelece: \"o desenvolvimento de programas de extensão universitária em tecnologias avançadas, assegurada a…\"",
       "Você marcou \"a atribuição às editoras privadas do encargo de produzir materiais didáticos sobre…\", o que diverge do critério da questão. A resposta correta estabelece: \"o desenvolvimento de programas de extensão universitária em tecnologias avançadas, assegurada a…\"",
@@ -14011,7 +14011,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_06_igualdade_rs",
+    "lessonId": "leg_19_igualdade_rs_p2",
     "wrongReasons": [
       "A opção marcada informa \"90 dias\", mas o enunciado exige \"120 dias\". Correta: \"120 dias após a data de sua publicação oficial.\"",
       "",
@@ -14039,7 +14039,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O texto contrapõe a formação integral (ciência, tecnologia, cultura e trabalho) ao adestramento mecânico, defendendo que essa integração supera a dualidade histórica entre ensino propedêutico e profissionalizante.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_12_coesao_p2",
+    "lessonId": "pt_01_interpretacao",
     "wrongReasons": [
       "Você marcou \"a superação da dualidade educacional depende da substituição integral do currículo…\", o que diverge do critério da questão. A resposta correta estabelece: \"a formação integral na EPT supera a dualidade estrutural ao articular ciência, cultura, tecnologia…\"",
       "Você marcou \"o Decreto Federal nº 12.603/2025 restringiu a atuação da Fundação Liberato ao ensino…\", o que diverge do critério da questão. A resposta correta estabelece: \"a formação integral na EPT supera a dualidade estrutural ao articular ciência, cultura, tecnologia…\"",
@@ -14151,7 +14151,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Ao escolher *\"adestramento\"* (termo ligado ao condicionamento mecânico) em vez de *formação* ou *capacitação*, o autor critica a redução da EPT a tarefas repetitivas e sem reflexão.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_12_coesao_p2",
+    "lessonId": "pt_05_classes_pronomes",
     "wrongReasons": [
       "Você marcou \"laudatório, valorizando a precisão motora exigida pelas indústrias de alta tecnologia…\", o que diverge do critério da questão. A resposta correta estabelece: \"crítico, associando a formação meramente instrumental à mecanização acrítica.\"",
       "Você marcou \"eufemístico, atenuando os impactos da repetição laboral sobre a saúde física do…\", o que diverge do critério da questão. A resposta correta estabelece: \"crítico, associando a formação meramente instrumental à mecanização acrítica.\"",
@@ -14179,7 +14179,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A conjunção temporal *\"Quando\"* situa o momento — e, contextualmente, a condição efetiva — em que a escola técnica supera a dualidade estrutural.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_20_conjuncoes_p2",
+    "lessonId": "pt_10_conjuncoes_relativos",
     "wrongReasons": [
       "Você marcou \"conformidade normativa, submetendo o projeto político-pedagógico à legislação trabalhista…\", o que diverge do critério da questão. A resposta correta estabelece: \"tempo associado a uma condição situacional para a superação da dualidade.\"",
       "Você marcou \"proporcionalidade progressiva, medindo o aumento simultâneo da carga horária em oficinas…\", o que diverge do critério da questão. A resposta correta estabelece: \"tempo associado a uma condição situacional para a superação da dualidade.\"",
@@ -14235,7 +14235,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Pressuposto é uma informação implicitada por marcas linguísticas: só se pode *superar* uma *histórica* dualidade se ela já existia previamente na trajetória educacional brasileira.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_32_implicitos_figuras",
+    "lessonId": "pt_11_interpretacao_p2",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"apenas\") ao afirmar \"a dualidade educacional foi instituída formalmente apenas após a edição do Decreto…\". O correto é: \"a separação entre ensino propedêutico e profissionalizante existiu no Brasil.\"",
       "Você marcou \"o ensino propedêutico das elites e a formação técnica são modalidades legalmente…\", o que diverge do critério da questão. A resposta correta estabelece: \"a separação entre ensino propedêutico e profissionalizante existiu no Brasil.\"",
@@ -14263,7 +14263,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O período conclusivo explicita que reconhecer a desigualdade de partida não leva à desistência da escola pública, mas à sua transformação em espaço democratizador do saber.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_12_coesao_p2",
+    "lessonId": "pt_01_interpretacao",
     "wrongReasons": [
       "Você marcou \"limitar o ingresso em escolas técnicas de excelência aos alunos que já dominam…\", o que diverge do critério da questão. A resposta correta estabelece: \"transformar a escola pública para democratizar o acesso ao saber sistematizado.\"",
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"atribuir o fracasso acadêmico exclusivamente à falta de empenho individual dos…\". O correto é: \"transformar a escola pública para democratizar o acesso ao saber sistematizado.\"",
@@ -14319,7 +14319,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na estrutura *\"não X, mas Y\"*, a conjunção tem valor adversativo de retificação, podendo ser substituída exatamente por *\"e sim\"* sem alterar o sentido ou a regência.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_25_regencia_verbal",
+    "lessonId": "pt_10_conjuncoes_relativos",
     "wrongReasons": [
       "Você marcou \"portanto (conclusiva), pois resume a consequência lógica do capital cultural.\", o que diverge do critério da questão. A resposta correta estabelece: \"e sim (adversativa retificativa).\"",
       "Você marcou \"conquanto (concessiva), já que restringe o papel social da escola pública.\", o que diverge do critério da questão. A resposta correta estabelece: \"e sim (adversativa retificativa).\"",
@@ -14347,7 +14347,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O pronome *\"a\"* retoma o objeto direto *\"a escola pública\"*; ao ligar-se a *\"transformar\"*, perde-se o *-r* final do infinitivo e o pronome assume a forma **-la** (*transformá-la*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_02_coesao_implicitos",
+    "lessonId": "pt_28_coesao_referencial",
     "wrongReasons": [
       "Você marcou \"\"essa desigualdade de partida\", flexionando-se no feminino para concordar com o…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"a escola pública\", assumindo a forma -la após verbo terminado em -r.\"",
       "",
@@ -14403,7 +14403,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "As aspas indicam que o autor não endossa a noção de que o sucesso escolar seja natural, marcando distanciamento crítico em face dessa ideologia.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_12_coesao_p2",
+    "lessonId": "pt_11_interpretacao_p2",
     "wrongReasons": [
       "Você marcou \"corrigir impropriedade ortográfica herdada de traduções antigas da obra de Pierre…\", o que diverge do critério da questão. A resposta correta estabelece: \"sinalizar distanciamento crítico diante de um conceito questionado pelo autor.\"",
       "",
@@ -14515,7 +14515,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O parágrafo percorre a evolução da organização produtiva (Taylorismo e Toyotismo) até a *\"uberização\"*, destacando o controle algorítmico e a perda de direitos trabalhistas.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_35_coesao_conectores_paragrafo",
+    "lessonId": "pt_01_interpretacao",
     "wrongReasons": [
       "Você marcou \"a substituição integral das garantias da CLT por contratos coletivos negociados no…\", o que diverge do critério da questão. A resposta correta estabelece: \"a transição dos modelos produtivos até a precarização laboral nas plataformas digitais.\"",
       "Você marcou \"o fim do controle patronal sobre o ritmo de trabalho a partir da adoção de algoritmos…\", o que diverge do critério da questão. A resposta correta estabelece: \"a transição dos modelos produtivos até a precarização laboral nas plataformas digitais.\"",
@@ -14543,7 +14543,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*\"Embora\"* é conjunção subordinativa concessiva: admite um fato contrário (o discurso de empreendedorismo), mas prevalece a constatação da oração principal (jornadas extensas e perda de direitos).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_37_conjuncoes_concessao_causa_proporcao",
+    "lessonId": "pt_10_conjuncoes_relativos",
     "wrongReasons": [
       "Você marcou \"consecutiva, apontando o efeito inevitável do Toyotismo sobre a duração da jornada de…\", o que diverge do critério da questão. A resposta correta estabelece: \"concessiva, apresentando um argumento contrário que não impede o fato principal.\"",
       "Você marcou \"proporcional, relacionando o avanço do empreendedorismo ao aumento imediato dos salários…\", o que diverge do critério da questão. A resposta correta estabelece: \"concessiva, apresentando um argumento contrário que não impede o fato principal.\"",
@@ -14571,7 +14571,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A conjunção adversativa *\"mas\"* evidencia o contraste entre o que as plataformas prometem (autonomia total) e o que praticam (controle rígido por algoritmos).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_20_conjuncoes_p2",
+    "lessonId": "pt_10_conjuncoes_relativos",
     "wrongReasons": [
       "Você marcou \"explicação justificativa, detalhando como a produção enxuta superou a antiga esteira…\", o que diverge do critério da questão. A resposta correta estabelece: \"adversidade, opondo a promessa de autonomia ao controle algorítmico efetivo.\"",
       "Você marcou \"adição enfática, somando duas características convergentes do discurso oficial…\", o que diverge do critério da questão. A resposta correta estabelece: \"adversidade, opondo a promessa de autonomia ao controle algorítmico efetivo.\"",
@@ -14627,7 +14627,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*\"Invisíveis\"* atua metaforicamente para descrever metas e regras algorítmicas opacas, pouco transparentes ao trabalhador que a elas se submete.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_12_coesao_p2",
+    "lessonId": "pt_03_lexico",
     "wrongReasons": [
       "Você marcou \"catacrese, suprindo a ausência de termo próprio na língua para nomear jornadas extensas.\", o que diverge do critério da questão. A resposta correta estabelece: \"metáfora, sugerindo opacidade e falta de transparência nos critérios de controle.\"",
       "",
@@ -14655,7 +14655,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O pretérito perfeito (*passou*) marca a transição histórica já concluída, enquanto o presente (*prometem, mantêm*) atualiza o debate para o funcionamento contemporâneo da *\"uberização\"*.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_14_ortografia_p2",
+    "lessonId": "pt_21_verbos_modos",
     "wrongReasons": [
       "",
       "Você marcou \"caracterizar ações futuras condicionadas à revogação integral dos direitos trabalhistas.\", o que diverge do critério da questão. A resposta correta estabelece: \"contrapor um processo histórico consolidado à dinâmica atual das plataformas.\"",
@@ -14711,7 +14711,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Ao contrapor o *\"discurso oficial\"* de empreendedorismo ao controle algorítmico e à perda de direitos da CLT, o texto permite inferir que tal discurso mascara a precarização e a subordinação.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_32_implicitos_figuras",
+    "lessonId": "pt_11_interpretacao_p2",
     "wrongReasons": [
       "Você marcou \"A transição do Taylorismo para o Toyotismo ampliou a proteção prevista na CLT.\", o que diverge do critério da questão. A resposta correta estabelece: \"O rótulo de empreendedorismo oculta uma relação de subordinação e precarização.\"",
       "Você marcou \"A utilização de algoritmos suprimiu as jornadas extensas no trabalho por aplicativos.\", o que diverge do critério da questão. A resposta correta estabelece: \"O rótulo de empreendedorismo oculta uma relação de subordinação e precarização.\"",
@@ -14739,7 +14739,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Ratificar* significa confirmar, homologar ou validar ato ou norma já existente; não deve ser confundido com *retificar*, que significa corrigir ou emendar.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_14_ortografia_p2",
+    "lessonId": "pt_13_lexico_p2",
     "wrongReasons": [
       "",
       "Você marcou \"corrigir, suprimindo eventuais inconsistências materiais identificadas no documento.\", o que diverge do critério da questão. A resposta correta estabelece: \"confirmar, validando oficialmente o texto regimental sem alterá-lo.\"",
@@ -14767,7 +14767,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Retificar* significa corrigir ou consertar algo incorreto (como um erro de cronograma em edital). Nos demais itens, o contexto pede *ratificar* (confirmar/manter sem alteração).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_14_ortografia_p2",
+    "lessonId": "pt_13_lexico_p2",
     "wrongReasons": [
       "",
       "Você marcou \"\"A Lei nº 13.146/2015 veio retificar, isto é, confirmar sem ressalvas os princípios de…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"A comissão organizadora publicou nota para retificar o erro material no cronograma do Edital nº…\"",
@@ -14795,7 +14795,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Censo* (com *c*) refere-se ao levantamento estatístico/demográfico, e *senso* (com *s*) designa juízo ou percepção. Já *sessão* indica reunião deliberativa, *seção* significa divisão/departamento, e *cessão* expressa ato de ceder.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_14_ortografia_p2",
+    "lessonId": "pt_13_lexico_p2",
     "wrongReasons": [
       "Você marcou \"\"O senso demográfico do IBGE orienta a Lei nº 12.288/2010, enquanto o censo comum…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"O censo do IBGE orienta a Lei nº 12.288/2010, pois o senso crítico combate desigualdades.\"\"",
       "Você marcou \"\"Na seção plenária do Conselho, debateu-se o senso escolar para ampliar as vagas na…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"O censo do IBGE orienta a Lei nº 12.288/2010, pois o senso crítico combate desigualdades.\"\"",
@@ -14823,7 +14823,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Sessão* designa o tempo de duração de uma reunião ou assembleia; *cessão* (de *ceder*) indica transferência ou outorga de uso; e *seção* corresponde a setor, parte ou subdivisão administrativa.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_14_ortografia_p2",
+    "lessonId": "pt_13_lexico_p2",
     "wrongReasons": [
       "Você marcou \"divisão orgânica da fundação, concessão de direito trabalhista e encontro presencial de…\", o que diverge do critério da questão. A resposta correta estabelece: \"reunião deliberativa, transferência de uso e subdivisão institucional.\"",
       "Você marcou \"intervalo de tempo parlamentar, repartição acadêmica e anulação definitiva de convênio…\", o que diverge do critério da questão. A resposta correta estabelece: \"reunião deliberativa, transferência de uso e subdivisão institucional.\"",
@@ -14851,7 +14851,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Discriminar* significa diferenciar, segregar com preconceito (ou especificar/distinguir itens); *descriminar* significa inocentar, absolver de crime ou retirar o caráter criminoso de uma conduta.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_14_ortografia_p2",
+    "lessonId": "pt_13_lexico_p2",
     "wrongReasons": [
       "",
       "Você marcou \"\"A escola pública deve descriminar candidatos por critérios socioeconômicos para aplicar…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"É vedado discriminar estudantes com deficiência no processo seletivo da escola técnica.\"\"",
@@ -14907,7 +14907,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Eminente* qualifica pessoa ilustre ou de destaque intelectual; trocá-lo por *iminente* gera impropriedade vocabular, pois *iminente* significa algo na iminência de ocorrer.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_14_ortografia_p2",
+    "lessonId": "pt_13_lexico_p2",
     "wrongReasons": [
       "Você marcou \"manutenção integral do sentido original, por serem vocábulos sinônimos perfeitos na norma…\", o que diverge do critério da questão. A resposta correta estabelece: \"erro semântico, pois iminente indica algo prestes a acontecer, não notável.\"",
       "",
@@ -14935,7 +14935,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Efêmera* significa passageira, fugaz ou transitória; portanto, seu antônimo contextual é *perene* (duradoura, permanente). As demais opções apresentam sinônimos ou termos semanticamente próximos a *efêmera*.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_20_conjuncoes_p2",
+    "lessonId": "pt_03_lexico",
     "wrongReasons": [
       "Você marcou \"volátil, uma vez que se altera com grande facilidade.\", o que diverge do critério da questão. A resposta correta estabelece: \"perene, pois designa o que permanece duradouro.\"",
       "Você marcou \"contingente, porque depende de condições imediatas.\", o que diverge do critério da questão. A resposta correta estabelece: \"perene, pois designa o que permanece duradouro.\"",
@@ -15075,7 +15075,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Quando o prefixo termina em vogal e a segunda palavra começa com *r* ou *s*, dobram-se essas consoantes sem hífen (*antirracista*, *corresponsável*); vogais diferentes unem-se sem hífen (*infraestrutura, socioeconômico, autoavaliação*). Já *inter-regional* e *sub-região* exigem hífen.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_39_hifen_acentuacao_hiatos",
+    "lessonId": "pt_14_ortografia_p2",
     "wrongReasons": [
       "Você marcou \"anti-racista, infra-estrutura, sócio-econômico, auto-avaliação.\", o que diverge do critério da questão. A resposta correta estabelece: \"antirracista, infraestrutura, socioeconômico, autoavaliação.\"",
       "Você marcou \"anti-racista, infraestrutura, socioeconômico, interregionalidade.\", o que diverge do critério da questão. A resposta correta estabelece: \"antirracista, infraestrutura, socioeconômico, autoavaliação.\"",
@@ -15327,7 +15327,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A locução prepositiva *a fim de* (separado) indica finalidade (= *para*). O adjetivo *afim* (junto) expressa afinidade, semelhança ou parentesco (*\"áreas afins\"*).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_14_ortografia_p2",
+    "lessonId": "pt_05_classes_pronomes",
     "wrongReasons": [
       "",
       "Você marcou \"\"Os docentes de Sociologia e de Filosofia atuam em áreas de conhecimento a fim no…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"O Estado edita políticas públicas a fim de assegurar direitos sociais básicos.\"\"",
@@ -15355,7 +15355,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O verbo *chegar* exige preposição *a* (ideia de movimento/destino), legitimando *aonde*. Nos verbos que indicam permanência ou lugar fixo (*lecionar em, estar inscrito em, funcionar em*), usa-se *onde*; para tempo (*período histórico*), recomenda-se *em que* ou *no qual*.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_36_relativos_cujo_onde_avancado",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Você marcou \"\"A escola técnica aonde lecionam os professores concursados localiza-se no município de…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"Aonde pretende chegar a reforma trabalhista diante da precarização digital?\"\"",
       "",
@@ -15383,7 +15383,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Tráfico* designa comércio ilícito (correto em D), enquanto *tráfego* refere-se a trânsito/circulação (erro em E). Em C, cabe *mandato* (período de exercício político); em A, *flagrante violação* (evidente, manifesta, e não *fragrante* = perfumada); e em B, *descriminou-o* (inocentou-o).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_14_ortografia_p2",
+    "lessonId": "pt_03_lexico",
     "wrongReasons": [
       "Nesta opção, *flagrante violação* (evidente, manifesta, e não *fragrante* = perfumada);.",
       "E em B, *descriminou-o* (inocentou-o).",
@@ -15411,7 +15411,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Substantivos cognatos de verbos com radicais terminados em *-d* ou *-nd* (*incluir/includ-*, *compreender*, *estender*, *pretender*) mantêm a grafia com *s* (*inclusão, compreensão, extensão, pretensão*). Já *concessão* liga-se a *conceder* (-ced-), *exceção* grafa-se com *ç*, e *paralisação* mantém o *s* do radical *paralis-*.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_20_conjuncoes_p2",
+    "lessonId": "pt_04_ortografia",
     "wrongReasons": [
       "",
       "Você marcou \"Substantivos abstratos como exceção e concessão empregam ss por derivarem diretamente de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Derivados de verbos em -d ou -nd, como inclusão e compreensão, grafam-se com s.\"",
@@ -15579,7 +15579,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A voz passiva sintética forma-se com verbo transitivo direto no mesmo tempo original (*formulou*), pronome apassivador *se* e concordância com o sujeito paciente singular (*o conceito de ação social*).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_17_concordancia_p2",
+    "lessonId": "pt_06_vozes",
     "wrongReasons": [
       "Você marcou \"\"Formularam-se, na tradição da sociologia compreensiva, o conceito de ação social.\"\", o que diverge do critério da questão. A resposta correta estabelece: \"\"Formulou-se, em sua sociologia compreensiva, o conceito de ação social.\"\"",
       "Você marcou \"\"Formular-se-á, dentro da sociologia compreensiva clássica, o conceito de ação social.\"\", o que diverge do critério da questão. A resposta correta estabelece: \"\"Formulou-se, em sua sociologia compreensiva, o conceito de ação social.\"\"",
@@ -15607,7 +15607,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Com verbo transitivo direto (*garantir*), *se* é pronome apassivador e o verbo concorda com o sujeito paciente (*direitos*). Com verbo transitivo indireto regido por preposição (*tratar de*), *se* indetermina o sujeito e o verbo fica invariavelmente na 3ª pessoa do singular.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_17_concordancia_p2",
+    "lessonId": "pt_23_concordancia_impessoais_se",
     "wrongReasons": [
       "Você marcou \"Em I, ocorre voz ativa com sujeito indeterminado; em II, verifica-se voz passiva…\", o que diverge do critério da questão. A resposta correta estabelece: \"Em I, o se é pronome apassivador (sujeito paciente direitos); em II, é índice de indeterminação do…\"",
       "Você marcou \"Em I, o se é índice de indeterminação do sujeito, razão pela qual o verbo deveria…\", o que diverge do critério da questão. A resposta correta estabelece: \"Em I, o se é pronome apassivador (sujeito paciente direitos); em II, é índice de indeterminação do…\"",
@@ -15691,7 +15691,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Verbos terminados em *-r*, *-s* ou *-z* perdem a consoante final antes de *o/a/os/as*, que assumem as formas *-lo/-la/-los/-las* (*revisar + as → revisá-las*). Em C e D, terminações nasais exigem *-no/-nas*; em E, o futuro do presente não admite ênclise.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_34_colocacao_pronominal",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "",
       "O emprego de \"os dados sensíveis\" nesta alternativa não atende ao critério pedido no enunciado; a forma adequada está em \"as normas\" (\"A autoridade nacional precisa revisar as normas → A autoridade nacional precisa…).",
@@ -15719,7 +15719,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O advérbio de sentido negativo (*Jamais*) atrai o pronome átono para antes do verbo (próclise obrigatória). Nas demais, há erro por início de oração com pronome átono (E) ou posposição apesar de palavras atrativas (*que*, *embora*, *em + gerúndio*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_34_colocacao_pronominal",
+    "lessonId": "pt_15_pronomes_p2",
     "wrongReasons": [
       "Você marcou \"\"Os estudiosos que dedicam-se à obra de Pierre Bourdieu investigam a reprodução das…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"Jamais se reduz o capital cultural apenas à posse formal de diplomas escolares.\"\"",
       "Você marcou \"\"Em tratando-se da violência simbólica, o poder legitima-se sem necessidade de coerção…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"Jamais se reduz o capital cultural apenas à posse formal de diplomas escolares.\"\"",
@@ -15803,7 +15803,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Derivados seguem os verbos primitivos: *veio → interveio*; *teve → manteve*. Nas demais ocorrem desvios: *intervieram* (A), *absteve/obteve* (C), *convier* (D) e *sobrevier* (E).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_16_vozes_p2",
+    "lessonId": "pt_21_verbos_modos",
     "wrongReasons": [
       "Nas demais ocorrem desvios: *intervieram* (A), *absteve/obteve* (C), *convier* (D) e *sobrevier* (E).",
       "",
@@ -15831,7 +15831,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Os verbos derivados de *ter* e *vir* levam acento agudo na 3ª pessoa do singular (*mantém, contém, provém*) e circunflexo na 3ª pessoa do plural (*mantêm, contêm, provêm*), concordando aqui com *As teses*.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_16_vozes_p2",
+    "lessonId": "pt_14_ortografia_p2",
     "wrongReasons": [
       "Você marcou \"Todas são palavras oxítonas terminadas na vogal nasal em, razão pela qual recebem acento…\", o que diverge do critério da questão. A resposta correta estabelece: \"Concordam com o sujeito plural As teses, recebendo circunflexo na 3ª pessoa do plural do presente…\"",
       "",
@@ -15971,7 +15971,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Orações finais (*para que...*) e subjetivas após expressões de necessidade/exigência (*é indispensável que...*) requerem o emprego do modo subjuntivo.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_16_vozes_p2",
+    "lessonId": "pt_21_verbos_modos",
     "wrongReasons": [
       "Você marcou \"Exprimem fatos concluídos e comprovados antes mesmo da promulgação do texto…\", o que diverge do critério da questão. A resposta correta estabelece: \"Indicam finalidade e exigência introduzidas pelas expressões para que e é indispensável que.\"",
       "Você marcou \"Traduzem ações habituais no presente do indicativo independentemente da presença de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Indicam finalidade e exigência introduzidas pelas expressões para que e é indispensável que.\"",
@@ -15999,7 +15999,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na retomada simultânea de dois termos já mencionados no discurso, **este(a)** refere-se ao mais próximo (*modernidade líquida*) e **aquele(a)** ao mais distante (*modernidade sólida*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_16_vozes_p2",
+    "lessonId": "pt_01_interpretacao",
     "wrongReasons": [
       "Você marcou \"Esta refere-se a um conceito ainda não mencionado no texto, enquanto aquela retoma o nome…\", o que diverge do critério da questão. A resposta correta estabelece: \"Esta retoma o termo mais próximo (modernidade líquida); aquela, o mais distante (modernidade…\"",
       "",
@@ -16027,7 +16027,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O relativo *onde* deve retomar apenas lugar físico ou espaço concreto (*a instituição*). Para política pública, reunião, critérios ou debate, deve-se empregar *em que / na qual / nos quais*.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_36_relativos_cujo_onde_avancado",
+    "lessonId": "pt_29_pronomes_relativos",
     "wrongReasons": [
       "",
       "Você marcou \"\"Esse é um debate sociológico onde todos os pesquisadores precisam considerar as…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"A Fundação Liberato é a instituição onde se desenvolvem projetos de pesquisa aplicada.\"\"",
@@ -16055,7 +16055,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na conversão da voz passiva analítica para a ativa, o agente da passiva (*intelectuais críticos*) passa a sujeito, e a locução *tinham sido defendidas* (pretérito mais-que-perfeito composto) passa a **tinham defendido**.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_16_vozes_p2",
+    "lessonId": "pt_06_vozes",
     "wrongReasons": [
       "",
       "Você marcou \"\"Intelectuais críticos defenderam as políticas de ações afirmativas ao longo de todo o…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"Intelectuais críticos tinham defendido as políticas de ações afirmativas desde o século XX.\"\"",
@@ -16111,7 +16111,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Com os auxiliares *ter* e *haver* na voz ativa, usam-se os particípios regulares (*tinha entregado, havia aceitado*); na voz passiva com *ser*, empregam-se os irregulares (*foram entregues, haviam sido aceitos, tinham sido impressas, foram suspensos*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_23_concordancia_impessoais_se",
+    "lessonId": "pt_21_verbos_modos",
     "wrongReasons": [
       "Você marcou \"\"A diretoria executiva tinha entregue o balanço patrimonial ao Conselho de Curadores…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"As declarações de escolaridade foram entregues e os requerimentos haviam sido aceitos.\"\"",
       "Você marcou \"\"O setor de protocolo havia aceito todos os pedidos de revisão apresentados pelos…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"As declarações de escolaridade foram entregues e os requerimentos haviam sido aceitos.\"\"",
@@ -16251,7 +16251,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Com expressões partitivas (*a maior parte de, a maioria de*) seguidas de plural, aceita-se singular ou plural no verbo, desde que haja coerência no período. Em A, D e D há choque de concordância nominal/verbal; em C, *desigualdade* não concorda com *permanecem estruturais*.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_22_concordancia_verbal_geral",
+    "lessonId": "pt_07_concordancia",
     "wrongReasons": [
       "Nesta opção, D e D há choque de concordância nominal/verbal;.",
       "",
@@ -16335,7 +16335,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Quando o substantivo vem determinado por artigo ou pronome (*a cobrança*), o predicativo concorda em gênero e número (**É proibida a cobrança**). Sem determinante (*cobrança, entrada*), permanece invariável no masculino singular (*É proibido, não é permitido*).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_24_concordancia_nominal",
+    "lessonId": "pt_17_concordancia_p2",
     "wrongReasons": [
       "Você marcou \"\"É necessário a criação de recursos didáticos acessíveis em todas as instituições…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"É proibida a cobrança de taxas extras para garantir acessibilidade na escola.\"\"",
       "Você marcou \"\"Para compreender o Estatuto da Pessoa com Deficiência, é bom a leitura integral dos…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"É proibida a cobrança de taxas extras para garantir acessibilidade na escola.\"\"",
@@ -16363,7 +16363,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em função reforçativa (*próprio, mesmo*), os termos concordam em gênero e número com o referente (*eles mesmos*). Em B e D, *só* no sentido de \"sozinhos/sozinhas\" é adjetivo e flexiona-se (*sós*); em A e C, exige-se *mesmas*.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_17_concordancia_p2",
+    "lessonId": "pt_07_concordancia",
     "wrongReasons": [
       "Nesta opção, e C, exige-se *mesmas*.",
       "Nesta opção, e D, *só* no sentido de \"sozinhos/sozinhas\" é adjetivo e flexiona-se (*sós*);.",
@@ -16419,7 +16419,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Quando o sujeito é o relativo *que*, o verbo concorda com o antecedente (*eu → elaborei*). Quando é *quem*, a gramática normativa faculta a 3ª pessoa do singular (*apresentou*) ou a concordância com o antecedente (*apresentei*).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_29_pronomes_relativos",
+    "lessonId": "pt_22_concordancia_verbal_geral",
     "wrongReasons": [
       "",
       "Você marcou \"Em I, o verbo deveria estar obrigatoriamente na terceira pessoa do singular (elaborou)…\", o que diverge do critério da questão. A resposta correta estabelece: \"Com que, o verbo concorda com o antecedente (eu); com quem, aceita-se a 3ª pessoa ou a concordância…\"",
@@ -16475,7 +16475,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A posposição do sujeito não altera a regra geral: o verbo deve concordar com seu sujeito (*vinte questões → Restam*). Nas demais, os sujeitos plurais pospostos impõem *Ocorreram*, *Surgiram*, *Faltavam* e *Chegaram*.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_22_concordancia_verbal_geral",
+    "lessonId": "pt_23_concordancia_impessoais_se",
     "wrongReasons": [
       "Você marcou \"\"Ocorreu, na última década, diversas mobilizações urbanas vinculadas à defesa do…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"Restam ainda vinte questões sobre movimentos sociais para a revisão final.\"\"",
       "Você marcou \"\"Surgiu, após a expansão das redes digitais, novas formas de organização coletiva na…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"Restam ainda vinte questões sobre movimentos sociais para a revisão final.\"\"",
@@ -16531,7 +16531,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Com sujeito no singular referente a coisa (*O principal desafio*) e predicativo no plural (*as desigualdades*), o verbo **ser** concorda preferencialmente no plural (**são**). Em B, exige-se *Bateram*; em E, *é muito*; em D, *é dia vinte*.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_17_concordancia_p2",
+    "lessonId": "pt_23_concordancia_impessoais_se",
     "wrongReasons": [
       "",
       "Nesta opção, exige-se *Bateram*;.",
@@ -16559,7 +16559,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Nomes próprios no plural precedidos de artigo plural (*Os Estados Unidos, As Minas Gerais*) levam o verbo ao plural (**mantêm**, *investem*, *concentram*). Sem artigo (*Campinas, Alagoas*), o verbo permanece no singular (*sedia, possui*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_17_concordancia_p2",
+    "lessonId": "pt_22_concordancia_verbal_geral",
     "wrongReasons": [
       "",
       "Você marcou \"\"Os Estados Unidos investe parcela expressiva do orçamento em pesquisa tecnológica…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"Os Estados Unidos mantêm investimentos expressivos em educação técnica e tecnológica.\"\"",
@@ -16699,7 +16699,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Expressões como *cada um dos*, *nenhum dos*, *qual de nós* e *algum de vós* (com o primeiro termo no singular) exigem o verbo na 3ª pessoa do singular (**entregou**, *sabe*, *concorreu*, *conhece*, *sabia*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_17_concordancia_p2",
+    "lessonId": "pt_22_concordancia_verbal_geral",
     "wrongReasons": [
       "Você marcou \"\"Nenhum de nós sabíamos os detalhes da portaria publicada pela secretaria estadual.\"\", o que diverge do critério da questão. A resposta correta estabelece: \"\"Cada um dos candidatos convocados entregou a documentação comprobatória no prazo.\"\"",
       "Você marcou \"Qual de nós sabemos responder às exigências do edital sem estudo prévio?\", o que diverge do critério da questão. A resposta correta estabelece: \"\"Cada um dos candidatos convocados entregou a documentação comprobatória no prazo.\"\"",
@@ -16727,7 +16727,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A estrutura *um dos que* admite concordância no plural (com *os [sociólogos]*) ou no singular (com *um*). Já *haja vista* pode permanecer invariável com valor prepositivo (*haja vista os dados*), sendo *hajam vista* sempre incorreto.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_17_concordancia_p2",
+    "lessonId": "pt_07_concordancia",
     "wrongReasons": [
       "Você marcou \"Em I, a forma plural influenciaram é obrigatória, pois o antecedente imediato é…\", o que diverge do critério da questão. A resposta correta estabelece: \"Em I, aceitam-se tanto o plural quanto o singular; em II, Haja vista permanece invariável.\"",
       "Você marcou \"Em II, Haja vista deveria ir para o plural (Hajam vista), concordando com dados.\", o que diverge do critério da questão. A resposta correta estabelece: \"Em I, aceitam-se tanto o plural quanto o singular; em II, Haja vista permanece invariável.\"",
@@ -16839,7 +16839,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Quem se dedica, dedica-se **a** algo; antes dos substantivos femininos determinados *formação* e *pesquisa*, ocorre a fusão com o artigo definido (`à`). Não ocorre crase antes de verbos no infinitivo (*a formar*, *a fomentar*, *a partir*), pronome pessoal (*a ela*) ou substantivo masculino (*a prazo*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_26_crase_obrigatoria_proibida",
+    "lessonId": "pt_08_regencia_crase",
     "wrongReasons": [
       "Você marcou \"A Fundação Liberato dedica-se à formar profissionais críticos e à fomentar projetos de…\", o que diverge do critério da questão. A resposta correta estabelece: \"A instituição dedica-se à formação técnica integrada e à pesquisa aplicada.\"",
       "Você marcou \"O cronograma do Edital nº 001/2026 entrará em vigor à partir da publicação oficial no…\", o que diverge do critério da questão. A resposta correta estabelece: \"A instituição dedica-se à formação técnica integrada e à pesquisa aplicada.\"",
@@ -16867,7 +16867,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Direitos* é substantivo masculino plural, o que impede a ocorrência do artigo definido feminino *a* e, consequentemente, da crase (o correto é *alusão **a** direitos sociais*). Nos demais itens, o acento grave está corretamente empregado antes de substantivos femininos determinados e na locução adverbial feminina *às vezes*.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_27_crase_especiais",
+    "lessonId": "pt_26_crase_obrigatoria_proibida",
     "wrongReasons": [
       "Você marcou \"O cumprimento às normas da CLT assegura garantias trabalhistas fundamentais aos docentes…\", o que diverge do critério da questão. A resposta correta estabelece: \"O parecer jurídico faz alusão à direitos sociais assegurados pelo texto constitucional vigente.\"",
       "",
@@ -16923,7 +16923,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O verbo *obedecer* é transitivo indireto e exige a preposição *a*, que se funde ao *a* inicial do demonstrativo (`a + aquela = àquela`). Os verbos *visitar*, *consultar*, *analisar* e *adquirir* são transitivos diretos e não admitem preposição antes do complemento.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_27_crase_especiais",
+    "lessonId": "pt_40_crase_regencia_casos_corte",
     "wrongReasons": [
       "",
       "Você marcou \"Os pesquisadores da instituição visitaram àquela unidade escolar técnica no município de…\", o que diverge do critério da questão. A resposta correta estabelece: \"A comissão do concurso obedeceu àquela determinação da Lei Estadual nº 14.498/2014.\"",
@@ -16951,7 +16951,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "No sentido de ver/presenciar, *assistir* é transitivo indireto e exige a preposição *a* (*assistiram **ao** debate*, *assistiu **à** palestra*). No sentido de prestar assistência médica, constrói-se preferencialmente como transitivo direto (*assistiu o operário*, nunca *no operário*); e, no sentido de caber direito, exige objeto indireto com *a* (*assiste **ao** docente*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_18_crase_p2",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Você marcou \"Os estudantes de sociologia assistiram o documentário crítico sobre as transformações do…\", o que diverge do critério da questão. A resposta correta estabelece: \"Os servidores assistiram ao debate sobre o Decreto nº 12.603/2025 no auditório.\"",
       "Você marcou \"Esse direito trabalhista assiste o docente contratado pelo regime celetista, conforme…\", o que diverge do critério da questão. A resposta correta estabelece: \"Os servidores assistiram ao debate sobre o Decreto nº 12.603/2025 no auditório.\"",
@@ -16979,7 +16979,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na norma-padrão, o verbo *preferir* seleciona um objeto direto e um objeto indireto regido pela preposição *a* (*preferir algo **a** outra coisa*), dispensando advérbios intensificadores (*mais*, *muito mais*) e as locuções comparativas *do que* ou *que*.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_27_crase_especiais",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Você marcou \"Os candidatos preferem estudar pela legislação estadual atualizada que pelos manuais…\", o que diverge do critério da questão. A resposta correta estabelece: \"Os docentes preferiram o debate sociológico à exposição puramente teórica.\"",
       "Você marcou \"Muitos pesquisadores preferem mais a abordagem compreensiva de Max Weber do que o…\", o que diverge do critério da questão. A resposta correta estabelece: \"Os docentes preferiram o debate sociológico à exposição puramente teórica.\"",
@@ -17007,7 +17007,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "No sentido de almejar ou desejar, o verbo *aspirar* é transitivo indireto e rege a preposição *a* (*aspira **ao** reconhecimento*, *aspira **a** uma vaga*). Já no sentido de inalar/respirar, é transitivo direto (*aspirou **o** ar*).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_18_crase_p2",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Você marcou \"A comunidade acadêmica aspira na consolidação democrática da política nacional de…\", o que diverge do critério da questão. A resposta correta estabelece: \"O pesquisador aspira ao reconhecimento científico de sua tese sobre trabalho e alienação.\"",
       "Você marcou \"O candidato inscrito no Edital nº 001/2026 aspira pela nomeação imediata ao cargo de…\", o que diverge do critério da questão. A resposta correta estabelece: \"O pesquisador aspira ao reconhecimento científico de sua tese sobre trabalho e alienação.\"",
@@ -17035,7 +17035,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Quando empregados como verbos pronominais (*lembrar-se*, *esquecer-se*), exigem a preposição *de* (*lembrou-se **da** regra*, *lembraram-se **de** que*). Sem o pronome oblíquo átono, constroem-se como transitivos diretos, sem preposição (*lembraram o conceito*, *esqueceu o prazo*).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_08_regencia_crase",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Você marcou \"O encarregado de dados esqueceu-se o número exato do artigo da Lei nº 13.709/2018 durante…\", o que diverge do critério da questão. A resposta correta estabelece: \"O relator lembrou-se da regra de sigilo prevista na LGPD ao redigir o parecer.\"",
       "Você marcou \"Muitos estudantes lembraram do conceito de habitus formulado por Pierre Bourdieu na…\", o que diverge do critério da questão. A resposta correta estabelece: \"O relator lembrou-se da regra de sigilo prevista na LGPD ao redigir o parecer.\"",
@@ -17063,7 +17063,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na norma-padrão, os verbos que indicam destino ou movimento para um lugar (*chegar*, *ir*, *dirigir-se*, *comparecer*) regem a preposição *a* (*chegaram **à** sede*, *foi **à** biblioteca*, *compareceram **à** reunião*), e não a preposição *em*.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_18_crase_p2",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "",
       "Você marcou \"A delegação sindical chegou em Porto Alegre para protocolar a pauta de reivindicações…\", o que diverge do critério da questão. A resposta correta estabelece: \"Os candidatos chegaram à sede da escola técnica antes do fechamento dos portões.\"",
@@ -17147,7 +17147,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "No sentido de dar resposta a alguém ou a algo, *responder* é transitivo indireto e pede a preposição *a*. Antes do pronome indefinido *todas*, não ocorre artigo definido feminino, razão pela qual o acento grave é proibido (*respondeu **a** todas*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_26_crase_obrigatoria_proibida",
+    "lessonId": "pt_18_crase_p2",
     "wrongReasons": [
       "Você marcou \"A comissão de ética respondeu as indagações dos servidores dentro do prazo previsto no…\", o que diverge do critério da questão. A resposta correta estabelece: \"O professor respondeu a todas as dúvidas sobre o conceito de fato social.\"",
       "Você marcou \"O docente responsável respondeu à todas as arguições apresentadas pelos estudantes sobre…\", o que diverge do critério da questão. A resposta correta estabelece: \"O professor respondeu a todas as dúvidas sobre o conceito de fato social.\"",
@@ -17287,7 +17287,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Os verbos *pagar* e *perdoar* são transitivos diretos quando o complemento designa coisa (*pagou o adicional*, *pagou as verbas*, *pagou o boleto*) e transitivos indiretos com a preposição *a* quando se referem a pessoa (*pagou **ao** professor*, *perdoou **ao** servidor*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_08_regencia_crase",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Você marcou \"A instituição pública pagou o docente substituto dentro do calendário financeiro previsto…\", o que diverge do critério da questão. A resposta correta estabelece: \"O Estado pagou ao professor o adicional previsto na carreira técnica.\"",
       "Você marcou \"O empregador privado pagou às verbas rescisórias ao funcionário demitido sem justa causa.\", o que diverge do critério da questão. A resposta correta estabelece: \"O Estado pagou ao professor o adicional previsto na carreira técnica.\"",
@@ -17315,7 +17315,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Assistir* no sentido de presenciar rege preposição *a*, que se funde ao artigo plural de *transformações* (`às`). Os verbos *implicar* (acarretar) e *acarretar* são transitivos diretos e não aceitam a preposição *em*; em C, *obedecer* exige `às metas`.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_08_regencia_crase",
+    "lessonId": "pt_18_crase_p2",
     "wrongReasons": [
       "Você marcou \"Os pesquisadores assistiram as mudanças estruturais provocadas pela reestruturação…\", o que diverge do critério da questão. A resposta correta estabelece: \"A sociedade contemporânea assiste às transformações do mundo do trabalho.\"",
       "",
@@ -17343,7 +17343,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Os verbos *obedecer* e *desobedecer* são transitivos indiretos na norma-padrão, exigindo a preposição *a* (*obedeceu **às** orientações*, *obedeceu **às** diretrizes*, *desobedeceu **ao** regulamento*, *desobedecem **aos** preceitos*, *obedecer **aos** prazos*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_08_regencia_crase",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Você marcou \"A equipe pedagógica obedeceu as diretrizes curriculares da BNCC durante a elaboração dos…\", o que diverge do critério da questão. A resposta correta estabelece: \"O estudante obedeceu às orientações metodológicas previstas na BNCC.\"",
       "",
@@ -17399,7 +17399,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Topônimos que admitem artigo definido feminino recebem crase quando regidos pela preposição *a* (*volta **da** França → vai **à** França*). Nomes de lugares sem artigo (*Porto Alegre*, *Santa Catarina*, *Novo Hamburgo*, *Brasília*) não levam crase quando usados sem modificador (*volta **de** → vai **a***).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_08_regencia_crase",
+    "lessonId": "pt_18_crase_p2",
     "wrongReasons": [
       "Você marcou \"Os candidatos deslocaram-se à Porto Alegre para participar da etapa de avaliação didática…\", o que diverge do critério da questão. A resposta correta estabelece: \"A pesquisadora viajou à França para estudar a obra de Pierre Bourdieu.\"",
       "Você marcou \"Os estudantes técnicos viajaram à Novo Hamburgo com o objetivo de conhecer os…\", o que diverge do critério da questão. A resposta correta estabelece: \"A pesquisadora viajou à França para estudar a obra de Pierre Bourdieu.\"",
@@ -17455,7 +17455,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Após a preposição essencial *até* (com sentido de limite espacial ou temporal), diante de palavra feminina determinada, a crase é facultativa, aceitando-se tanto *até a sala* (preposição *até* + artigo *a*) quanto *até à sala* (locução prepositiva *até a* + artigo *a*).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_26_crase_obrigatoria_proibida",
+    "lessonId": "pt_27_crase_especiais",
     "wrongReasons": [
       "Você marcou \"obrigatório, uma vez que o verbo estender-se exige a preposição a seguida de artigo…\", o que diverge do critério da questão. A resposta correta estabelece: \"facultativo, pois até admite ou dispensa o acréscimo da preposição a antes do artigo feminino.\"",
       "",
@@ -17511,7 +17511,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Visar*, no sentido de \"dar visto, autenticar\", é transitivo direto (*visou **o** passaporte*). Os verbos *informar*, *notificar* e *avisar* exigem um complemento direto e outro indireto com *a* ou *de/sobre*, sendo incorreto construir ambos com preposição (*informou aos... pela*, *notificou ao... sobre*, *avisou aos... sobre*).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_08_regencia_crase",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Você marcou \"O edital retificador avisou aos candidatos sobre a alteração de horário da avaliação…\", o que diverge do critério da questão. A resposta correta estabelece: \"O candidato visou o passaporte antes da viagem para o congresso acadêmico.\"",
       "Você marcou \"A coordenação pedagógica informou aos responsáveis pela frequência irregular do estudante…\", o que diverge do critério da questão. A resposta correta estabelece: \"O candidato visou o passaporte antes da viagem para o congresso acadêmico.\"",
@@ -17539,7 +17539,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na ordem direta da oração, nunca se separa por vírgula única o sujeito (*Os estudantes de Sociologia*) de seu verbo (*analisaram*). Nas demais alternativas, as vírgulas isolam corretamente aposto explicativo (D), enumeração (E), oração adversativa (B) e adjunto adverbial antecipado (C).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_30_pontuacao_virgula_sintaxe",
+    "lessonId": "pt_09_pontuacao",
     "wrongReasons": [
       "",
       "Nas demais alternativas, as vírgulas isolam corretamente aposto explicativo (D), enumeração (E), oração adversativa (B) e adjunto adverbial antecipado (C).",
@@ -17595,7 +17595,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Embora a conjunção aditiva *e* normalmente dispense vírgula quando as orações têm o mesmo sujeito, a norma-padrão autoriza e recomenda a vírgula antes de *e* quando as orações coordenadas possuem sujeitos diferentes (*O Estado* e *a família*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_31_pontuacao_oracoes",
+    "lessonId": "pt_09_pontuacao",
     "wrongReasons": [
       "Você marcou \"incorreta, pois conjunções aditivas rejeitam pontuação antecedente.\", o que diverge do critério da questão. A resposta correta estabelece: \"correta, pois conecta orações coordenadas com sujeitos distintos.\"",
       "Você marcou \"facultativa por ritmo, pois as orações têm o mesmo sujeito elíptico.\", o que diverge do critério da questão. A resposta correta estabelece: \"correta, pois conecta orações coordenadas com sujeitos distintos.\"",
@@ -17623,7 +17623,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Anteposta ao verbo da oração, a conjunção *pois* atua como coordenativa explicativa (equivalente a *porque*), exigindo vírgula antes dela. Apenas quando vem posposta ao verbo e entre vírgulas é que *pois* assume valor conclusivo.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_31_pontuacao_oracoes",
+    "lessonId": "pt_19_pontuacao_p2",
     "wrongReasons": [
       "Você marcou \"proibida pela norma-padrão, uma vez que orações subordinadas causais iniciadas por pois…\", o que diverge do critério da questão. A resposta correta estabelece: \"obrigatória, pois o conectivo introduz uma oração coordenada explicativa.\"",
       "Você marcou \"facultativa, porque a conjunção pois aparece anteposta ao verbo da segunda oração com…\", o que diverge do critério da questão. A resposta correta estabelece: \"obrigatória, pois o conectivo introduz uma oração coordenada explicativa.\"",
@@ -17651,7 +17651,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Conjunções coordenativas conclusivas (*portanto*, *logo*, *por conseguinte*, *assim*), quando deslocadas do início da oração para o meio ou o fim do período, devem ser obrigatoriamente isoladas por vírgulas.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_19_pontuacao_p2",
+    "lessonId": "pt_31_pontuacao_oracoes",
     "wrongReasons": [
       "",
       "Esta alternativa cai em distorção/restrição indevida (\"sempre\") ao afirmar \"a vírgula dupla é facultativa sempre que uma oração explicativa interrompe o…\". O correto é: \"a conjunção coordenativa conclusiva foi deslocada para o interior da oração.\"",
@@ -17679,7 +17679,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O pronome relativo *onde* deve retomar exclusivamente antecedente que indique lugar físico (*a sala*). Quando o antecedente designa conceito, tempo, documento legal ou aspecto abstrato, deve-se empregar *em que*, *no qual* ou *na qual*.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_36_relativos_cujo_onde_avancado",
+    "lessonId": "pt_29_pronomes_relativos",
     "wrongReasons": [
       "Você marcou \"O conceito sociológico onde Pierre Bourdieu analisa as distinções simbólicas da escola…\", o que diverge do critério da questão. A resposta correta estabelece: \"A sala onde ocorreu o júri simulado de Sociologia situa-se no segundo andar.\"",
       "Você marcou \"A sociedade contemporânea atravessa um momento histórico onde a uberização reconfigura os…\", o que diverge do critério da questão. A resposta correta estabelece: \"A sala onde ocorreu o júri simulado de Sociologia situa-se no segundo andar.\"",
@@ -17707,7 +17707,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O pronome relativo *cujo* (e suas flexões) estabelece relação de posse entre o antecedente e o substantivo subsequente, concordando com este em gênero e número e jamais admitindo artigo definido após si (*cujo o*, *cuja a*, *cujas as* são incorretos). Em C, falta relação de posse, cabendo o relativo *que*.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_36_relativos_cujo_onde_avancado",
+    "lessonId": "pt_29_pronomes_relativos",
     "wrongReasons": [
       "Você marcou \"Sérgio Buarque de Holanda, cujo o livro clássico analisa o homem cordial, criticou as…\", o que diverge do critério da questão. A resposta correta estabelece: \"Émile Durkheim, cuja teoria analisa o fato social, consolidou a sociologia.\"",
       "Você marcou \"A instituição técnica cuja a diretora implementou as adaptações da LBI recebeu…\", o que diverge do critério da questão. A resposta correta estabelece: \"Émile Durkheim, cuja teoria analisa o fato social, consolidou a sociologia.\"",
@@ -17819,7 +17819,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A locução conjuntiva *visto que* (equivalente a *já que*, *uma vez que* e *porque*) introduz oração subordinada adverbial causal, apresentando a razão pela qual a escola notificou o Conselho Tutelar.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_31_pontuacao_oracoes",
+    "lessonId": "pt_10_conjuncoes_relativos",
     "wrongReasons": [
       "Você marcou \"final, apontando o objetivo institucional pretendido pela equipe diretiva ao acionar o…\", o que diverge do critério da questão. A resposta correta estabelece: \"causal, explicitando o motivo normativo que determinou a ação da escola.\"",
       "Você marcou \"concessivo, apresentando um obstáculo normativo que não impediu a ação administrativa…\", o que diverge do critério da questão. A resposta correta estabelece: \"causal, explicitando o motivo normativo que determinou a ação da escola.\"",
@@ -17875,7 +17875,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Desde que* (com o verbo no presente do subjuntivo, *ocorram*) atua como locução conjuntiva condicional sinônima de *caso*. A conjunção *se* exigiria o futuro do subjuntivo (*se ocorrerem*); *conforme* é conformativa; *posto que* é concessiva; e *à medida que* é proporcional.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_19_pontuacao_p2",
+    "lessonId": "pt_20_conjuncoes_p2",
     "wrongReasons": [
       "Você marcou \"Conforme ocorram três ausências consecutivas injustificadas, estabelecendo relação de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Desde que ocorram três ausências consecutivas injustificadas, mantendo o subjuntivo.\"",
       "Você marcou \"Se ocorram três ausências consecutivas injustificadas, mantendo-se a flexão verbal…\", o que diverge do critério da questão. A resposta correta estabelece: \"Desde que ocorram três ausências consecutivas injustificadas, mantendo o subjuntivo.\"",
@@ -17931,7 +17931,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*À medida que* (= *à proporção que*) é locução conjuntiva proporcional com crase obrigatória. Não deve ser confundida com *na medida em que* (locução causal, equivalente a *porque* / *uma vez que*), nem com o cruzamento inadequado *a medida em que*.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_27_crase_especiais",
+    "lessonId": "pt_20_conjuncoes_p2",
     "wrongReasons": [
       "Você marcou \"equivale semanticamente à expressão na medida em que, podendo substituí-la sem alteração…\", o que diverge do critério da questão. A resposta correta estabelece: \"indica simultaneidade progressiva entre dois processos, recebendo acento grave obrigatório.\"",
       "",
@@ -17959,7 +17959,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Os dois-pontos introduzem corretamente a enumeração explicativa que desdobra o termo sintaticamente completo *cinco violências*. Nos demais itens, o sinal de pontuação interrompe indevidamente a ligação direta entre verbo e complemento (A e E) ou entre sujeito e verbo (C e B).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_31_pontuacao_oracoes",
+    "lessonId": "pt_09_pontuacao",
     "wrongReasons": [
       "Você marcou \"A Lei Maria da Penha prevê em seu texto normativo: cinco formas distintas de violência…\", o que diverge do critério da questão. A resposta correta estabelece: \"A Lei nº 11.340/2006 tipifica cinco violências: física, psicológica, sexual, patrimonial e moral.\"",
       "Você marcou \"Na legislação protetiva vigente, caracterizam violência doméstica: as agressões de ordem…\", o que diverge do critério da questão. A resposta correta estabelece: \"A Lei nº 11.340/2006 tipifica cinco violências: física, psicológica, sexual, patrimonial e moral.\"",
@@ -18099,7 +18099,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O ponto e vírgula separa adequadamente itens coordenados de uma enumeração cujas partes já contêm vírgulas internas indicando a elipse (zeugma) do verbo *vale* e do substantivo *pontos*. Nos demais casos, o sinal rompe indevidamente a estrutura sintática básica entre sujeito, verbo e complementos.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_31_pontuacao_oracoes",
+    "lessonId": "pt_09_pontuacao",
     "wrongReasons": [
       "Você marcou \"Os critérios avaliativos do Edital nº 001/2026; exigem domínio articulado entre teoria e…\", o que diverge do critério da questão. A resposta correta estabelece: \"Língua Portuguesa vale dez pontos; Legislação, dez; Conhecimentos Específicos, setenta.\"",
       "Você marcou \"O pesquisador dedicou-se; intensamente ao levantamento documental sobre as relações…\", o que diverge do critério da questão. A resposta correta estabelece: \"Língua Portuguesa vale dez pontos; Legislação, dez; Conhecimentos Específicos, setenta.\"",
@@ -18211,7 +18211,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O adjunto adverbial de lugar de longa extensão (*Na sociedade em rede descrita por Manuel Castells*), deslocado para o início do período, deve ser separado da oração principal por vírgula antes do sujeito. Em A e D, falta a vírgula de fechamento do adjunto; em B, faltou a segunda vírgula da intercalação; e em E, a vírgula inicial separa indevidamente o núcleo do sujeito de seu complemento.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_30_pontuacao_virgula_sintaxe",
+    "lessonId": "pt_09_pontuacao",
     "wrongReasons": [
       "Nesta opção, e D, falta a vírgula de fechamento do adjunto;.",
       "Nesta opção, faltou a segunda vírgula da intercalação;.",
@@ -18361,7 +18361,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Estadual RS nº 14.498/2014 — Institui o Plano de Empregos, Funções e Salários (regime CLT, quadros permanentes e em comissão, promoções e adicionais) da Fundação Liberato.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_02_estatuto",
+    "lessonId": "leg_15_estatuto_p2",
     "wrongReasons": [
       "Você marcou \"O orçamento exclusivo destinado ao pagamento de gratificações mensais de comparecimento…\", o que diverge do critério da questão. A resposta correta estabelece: \"Um Fundo Especial destinado à renovação do equipamento da Fundação.\"",
       "Você marcou \"A reserva de contingência financeira vinculada diretamente à Secretaria Estadual da…\", o que diverge do critério da questão. A resposta correta estabelece: \"Um Fundo Especial destinado à renovação do equipamento da Fundação.\"",
@@ -18541,7 +18541,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_03_cf88",
+    "lessonId": "leg_16_cf88_p2",
     "wrongReasons": [
       "Você marcou \"A Constituição autoriza a vinculação automática entre a remuneração de professores da…\", o que diverge do critério da questão. A resposta correta estabelece: \"A remuneração e o subsídio somente são fixados ou alterados por lei específica, observada a…\"",
       "Você marcou \"A revisão geral anual da remuneração dos servidores públicos poderá adotar índices…\", o que diverge do critério da questão. A resposta correta estabelece: \"A remuneração e o subsídio somente são fixados ou alterados por lei específica, observada a…\"",
@@ -18571,7 +18571,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_03_cf88",
+    "lessonId": "leg_16_cf88_p2",
     "wrongReasons": [
       "Você marcou \"A autorização e a avaliação de qualidade das escolas privadas pelo Poder Público…\", o que diverge do critério da questão. A resposta correta estabelece: \"O ensino é livre à iniciativa privada mediante cumprimento das normas gerais e autorização e…\"",
       "Você marcou \"As comunidades indígenas terão assegurada a utilização de suas línguas maternas na etapa…\", o que diverge do critério da questão. A resposta correta estabelece: \"O ensino é livre à iniciativa privada mediante cumprimento das normas gerais e autorização e…\"",
@@ -18661,7 +18661,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "CLT (Decreto-Lei nº 5.452/1943, alt. pela Lei nº 13.467/2017) — Regulamenta duração da jornada de trabalho, intervalos de descanso, trabalho noturno e regras de concessão/fracionamento de férias.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_01_lei14498",
+    "lessonId": "leg_17_clt_p2",
     "wrongReasons": [
       "",
       "Você marcou \"Vinte horas semanais, admitido o acréscimo de até dez horas suplementares semanais…\", o que diverge do critério da questão. A resposta correta estabelece: \"Trinta horas semanais, sem possibilidade de horas suplementares semanais, ou vinte e seis horas…\"",
@@ -18691,7 +18691,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "CLT (Decreto-Lei nº 5.452/1943, alt. pela Lei nº 13.467/2017) — Regulamenta duração da jornada de trabalho, intervalos de descanso, trabalho noturno e regras de concessão/fracionamento de férias.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_04_clt",
+    "lessonId": "leg_17_clt_p2",
     "wrongReasons": [
       "Você marcou \"Aplica-se aos profissionais da área hospitalar e de vigilância patrimonial, sendo nula se…\", o que diverge do critério da questão. A resposta correta estabelece: \"Pode ser ajustada por acordo individual escrito, convenção ou acordo coletivo, abrangendo a…\"",
       "",
@@ -18721,7 +18721,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "CLT (Decreto-Lei nº 5.452/1943, alt. pela Lei nº 13.467/2017) — Regulamenta duração da jornada de trabalho, intervalos de descanso, trabalho noturno e regras de concessão/fracionamento de férias.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_24_pnept_p2",
+    "lessonId": "leg_17_clt_p2",
     "wrongReasons": [
       "Você marcou \"Qualquer comparecimento presencial do empregado à sede da empresa superior a um dia por…\", o que diverge do critério da questão. A resposta correta estabelece: \"O comparecimento às dependências do empregador para realizar atividades específicas que exijam a…\"",
       "Você marcou \"O teletrabalho se confunde juridicamente com o trabalho externo tradicional de vendedores…\", o que diverge do critério da questão. A resposta correta estabelece: \"O comparecimento às dependências do empregador para realizar atividades específicas que exijam a…\"",
@@ -18841,7 +18841,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_15_estatuto_p2",
+    "lessonId": "leg_23_ldb_p2",
     "wrongReasons": [
       "Você marcou \"O Conselho Escolar possui natureza consultiva, sendo presidido por representante externo…\", o que diverge do critério da questão. A resposta correta estabelece: \"O Conselho Escolar, deliberativo, reúne o Diretor como membro nato e representantes eleitos por…\"",
       "Você marcou \"O Fórum dos Conselhos Escolares reúne um representante do sistema de ensino e um de cada…\", o que diverge do critério da questão. A resposta correta estabelece: \"O Conselho Escolar, deliberativo, reúne o Diretor como membro nato e representantes eleitos por…\"",
@@ -18871,7 +18871,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_10_ldb",
+    "lessonId": "leg_23_ldb_p2",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"veda\") ao afirmar \"A legislação veda o aproveitamento de horas de trabalho em contrato de aprendizagem…\". O correto é: \"A oferta técnica de nível médio pode articular-se com a aprendizagem profissional com…\"",
       "Você marcou \"As atividades pedagógicas desenvolvidas na educação profissional técnica de nível médio…\", o que diverge do critério da questão. A resposta correta estabelece: \"A oferta técnica de nível médio pode articular-se com a aprendizagem profissional com…\"",
@@ -19141,7 +19141,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 11.340/2006 (Lei Maria da Penha) — Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher (5 formas de violência e medidas protetivas).",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_08_lbi",
+    "lessonId": "leg_21_lbi_p2",
     "wrongReasons": [
       "",
       "Você marcou \"Com a língua portuguesa escrita como primeira língua e Libras como segunda língua…\", o que diverge do critério da questão. A resposta correta estabelece: \"Em Libras como primeira língua e na modalidade escrita da língua portuguesa como segunda língua, em…\"",
@@ -19171,7 +19171,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 11.340/2006 (Lei Maria da Penha) — Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher (5 formas de violência e medidas protetivas).",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_08_lbi",
+    "lessonId": "leg_21_lbi_p2",
     "wrongReasons": [
       "",
       "Você marcou \"As pessoas jurídicas de direito privado, diferentemente dos órgãos da administração…\", o que diverge do critério da questão. A resposta correta estabelece: \"Veda-se discriminação em recrutamento, seleção, exames e permanência, bem como exigência de aptidão…\"",
@@ -19201,7 +19201,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 11.340/2006 (Lei Maria da Penha) — Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher (5 formas de violência e medidas protetivas).",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_08_lbi",
+    "lessonId": "leg_21_lbi_p2",
     "wrongReasons": [
       "Você marcou \"A recusa injustificada de adaptações razoáveis configura infração administrativa…\", o que diverge do critério da questão. A resposta correta estabelece: \"Configura discriminação em razão da deficiência a recusa de adaptações razoáveis e de fornecimento…\"",
       "Você marcou \"A pessoa com deficiência que preencher os requisitos legais para concorrer a reserva de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Configura discriminação em razão da deficiência a recusa de adaptações razoáveis e de fornecimento…\"",
@@ -19231,7 +19231,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 11.340/2006 (Lei Maria da Penha) — Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher (5 formas de violência e medidas protetivas).",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_09_lgpd",
+    "lessonId": "leg_22_lgpd_p2",
     "wrongReasons": [
       "Você marcou \"A tutela da saúde, em procedimento realizado por qualquer agente administrativo escolar…\", o que diverge do critério da questão. A resposta correta estabelece: \"Obrigação legal, políticas públicas pela administração, tutela da saúde por profissionais ou…\"",
       "",
@@ -19291,7 +19291,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_05_igualdade_fed",
+    "lessonId": "leg_18_igualdade_fed_p2",
     "wrongReasons": [
       "Você marcou \"A obrigatoriedade desse estudo abrange os estabelecimentos públicos de ensino médio…\", o que diverge do critério da questão. A resposta correta estabelece: \"É obrigatório no ensino fundamental e médio, públicos e privados, em todo o currículo, com fomento…\"",
       "",
@@ -19351,7 +19351,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Estadual RS nº 14.498/2014 — Institui o Plano de Empregos, Funções e Salários (regime CLT, quadros permanentes e em comissão, promoções e adicionais) da Fundação Liberato.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_18_igualdade_fed_p2",
+    "lessonId": "leg_19_igualdade_rs_p2",
     "wrongReasons": [
       "Você marcou \"As medidas estaduais de cooperação técnica para capacitação docente em relações raciais…\", o que diverge do critério da questão. A resposta correta estabelece: \"O Estado promoverá capacitação docente da educação infantil ao ensino técnico com cooperação…\"",
       "Você marcou \"A obrigação de conferir oportunidades de emprego a profissionais negros no audiovisual…\", o que diverge do critério da questão. A resposta correta estabelece: \"O Estado promoverá capacitação docente da educação infantil ao ensino técnico com cooperação…\"",
@@ -19439,7 +19439,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O texto contrapõe a mera reprodução de consensos e a transmissão vertical à escola como espaço de emancipação, dialogicidade e gestão democrática voltada à formação crítica.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_12_coesao_p2",
+    "lessonId": "pt_11_interpretacao_p2",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"rejeita\") ao afirmar \"A pedagogia contemporânea rejeita a socialização coletiva na escola, sustentando que…\". O correto é: \"A articulação entre gestão democrática e prática dialógica supera a visão meramente…\"",
       "",
@@ -19467,7 +19467,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "\"Embora\" é conjunção subordinativa concessiva que admite o ponto de partida durkheimiano para, em seguida, ampliar e contrapor a visão contemporânea da escola como espaço de disputa e emancipação.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_37_conjuncoes_concessao_causa_proporcao",
+    "lessonId": "pt_10_conjuncoes_relativos",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"rejeita\") ao afirmar \"Condicionalidade, sugerindo que a escola contemporânea rejeita processos de…\". O correto é: \"Concessão, contrapondo a ênfase na coesão moral à dimensão emancipatória da escola.\"",
       "Você marcou \"Causalidade, demonstrando que Durkheim originou o modelo vigente de gestão democrática.\", o que diverge do critério da questão. A resposta correta estabelece: \"Concessão, contrapondo a ênfase na coesão moral à dimensão emancipatória da escola.\"",
@@ -19523,7 +19523,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Ao citar o ideal freireano de dialogicidade e criticar a *\"transmissão vertical\"*, o texto alude à crítica de Paulo Freire à educação bancária, marcada pela unilateralidade sem diálogo.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_02_coesao_implicitos",
+    "lessonId": "pt_05_classes_pronomes",
     "wrongReasons": [
       "Você marcou \"À pedagogia histórico-crítica de Dermeval Saviani, por defender que a escola deve…\", o que diverge do critério da questão. A resposta correta estabelece: \"À educação bancária, em que o docente deposita saberes unilateralmente no estudante passivo.\"",
       "Você marcou \"À gestão democrática do ensino público, por pressupor a participação colegiada de…\", o que diverge do critério da questão. A resposta correta estabelece: \"À educação bancária, em que o docente deposita saberes unilateralmente no estudante passivo.\"",
@@ -19551,7 +19551,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Só faz sentido exigir *\"ultrapassar\"* a mera transmissão vertical porque essa prática existe na realidade escolar e mostra-se insuficiente para o objetivo crítico pretendido.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_32_implicitos_figuras",
+    "lessonId": "pt_11_interpretacao_p2",
     "wrongReasons": [
       "",
       "Você marcou \"A LDB determina que a formação crítica ocorra na disciplina de Sociologia, sem envolver…\", o que diverge do critério da questão. A resposta correta estabelece: \"A transmissão vertical ainda ocorre como prática escolar insuficiente para formar sujeitos críticos.\"",
@@ -19579,7 +19579,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Tanto o Estatuto da Igualdade Racial quanto a LBI enfrentam desigualdades históricas e barreiras sociais/atitudinais por meio de políticas de reparação, equidade e inclusão.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_12_coesao_p2",
+    "lessonId": "pt_01_interpretacao",
     "wrongReasons": [
       "Você marcou \"A defesa de que a igualdade formal na lei trabalhista assegura mobilidade social sem…\", o que diverge do critério da questão. A resposta correta estabelece: \"O reconhecimento de desigualdades e barreiras estruturais que demandam políticas públicas de…\"",
       "",
@@ -19691,7 +19691,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O texto explicita que Florestan Fernandes *\"desmontou o mito da democracia racial\"* ao demonstrar que a abolição formal não garantiu integração igualitária na sociedade de classes.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_12_coesao_p2",
+    "lessonId": "pt_11_interpretacao_p2",
     "wrongReasons": [
       "",
       "Você marcou \"O Estatuto da Igualdade Racial instituiu um sistema de segregação jurídica semelhante ao…\", o que diverge do critério da questão. A resposta correta estabelece: \"A suposta harmonia racial brasileira oculta o racismo estrutural e a exclusão socioeconômica da…\"",
@@ -19719,7 +19719,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O parágrafo conecta a crítica frankfurtiana da indústria cultural aos efeitos contemporâneos dos algoritmos e conclui apontando os marcos legais brasileiros de proteção de dados, educação digital e combate à violência.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_35_coesao_conectores_paragrafo",
+    "lessonId": "pt_01_interpretacao",
     "wrongReasons": [
       "",
       "Você marcou \"Os algoritmos das plataformas digitais superaram definitivamente os efeitos alienantes da…\", o que diverge do critério da questão. A resposta correta estabelece: \"Da padronização da indústria cultural à personalização algorítmica, riscos digitais atuais exigem…\"",
@@ -19859,7 +19859,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Ratificar* significa confirmar, validar. Nos distratores: *descriminar* significa inocentar (o correto seria *discriminar*); corrigir erro é *retificar*; violar norma é *infringir* (*infligir* é aplicar pena); e algo prestes a ocorrer é *iminente* (*eminente* significa elevado/ilustre).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_14_ortografia_p2",
+    "lessonId": "pt_13_lexico_p2",
     "wrongReasons": [
       "O emprego de \"inflige\" nesta alternativa não atende ao critério pedido no enunciado; a forma adequada está em \"ratificar\" (Ao analisar o Estatuto da Fundação Liberato, o Conselho Técnico Deliberativo decidiu…).",
       "",
@@ -19887,7 +19887,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Acerca de* = sobre, a respeito de; *a fim de* = com a finalidade de. Em A, o correto é *acerca das*; em E, o adjetivo plural é *afins* (semelhantes); em B, tempo decorrido exige *há cerca de*; em C, finalidade exige *a fim de*.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_14_ortografia_p2",
+    "lessonId": "pt_13_lexico_p2",
     "wrongReasons": [
       "Nesta opção, o correto é *acerca das*;.",
       "Nesta opção, tempo decorrido exige *há cerca de*;.",
@@ -19971,7 +19971,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Vogais diferentes não levam hífen (*autodiagnóstico*, *infraestrutura*), e o prefixo *co-* não usa hífen mesmo antes de vogal (*coeducação*). Erros nos distratores: *socioeconômica*, *autoestima*, *extraescolar*, *inter-racial* (r+r), *cogestão*, *antissocial*, *microeconomia*.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_39_hifen_acentuacao_hiatos",
+    "lessonId": "pt_14_ortografia_p2",
     "wrongReasons": [
       "O emprego de \"co-gestão\" nesta alternativa não atende ao critério pedido no enunciado; a forma adequada está em \"autodiagnóstico\" (O autodiagnóstico e a coeducação fortalecem a infraestrutura escolar.).",
       "",
@@ -19999,7 +19999,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Concessão*, *isenção* e *ascensão* estão grafados corretamente. Nos distratores, os erros são: *concurso* (não *concurço*), *compreensão* (não *compreenção*), *analisa* (de *análise*, com *s*) e *paralisa* (de *paralisia*, com *s*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_20_conjuncoes_p2",
+    "lessonId": "pt_04_ortografia",
     "wrongReasons": [
       "O emprego de \"burocratização\" nesta alternativa não atende ao critério pedido no enunciado; a forma adequada está em \"concessão\" (A concessão de direitos exige isenção e respeito à ascensão social.).",
       "O emprego de \"proteção\" nesta alternativa não atende ao critério pedido no enunciado; a forma adequada está em \"concessão\" (A concessão de direitos exige isenção e respeito à ascensão social.).",
@@ -20195,7 +20195,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Segregação* significa separação/isolamento de grupos; logo, no contexto escolar e urbano, seu oposto direto é *integração* ou *inclusão*.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_14_ortografia_p2",
+    "lessonId": "pt_03_lexico",
     "wrongReasons": [
       "Você marcou \"Discriminação indireta praticada por meio de critérios avaliativos desvinculados da…\", o que diverge do critério da questão. A resposta correta estabelece: \"Integração ou inclusão.\"",
       "Você marcou \"Fragmentação territorial e isolamento administrativo das unidades escolares situadas nas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Integração ou inclusão.\"",
@@ -20279,7 +20279,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Necessitar* é verbo transitivo indireto (*necessita de algo*), logo o *\"se\"* é índice de indeterminação do sujeito (IIS) e o verbo permanece no singular. Nos distratores, os verbos são transitivos diretos e *\"se\"* é partícula apassivadora, concordando com o sujeito plural.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_23_concordancia_impessoais_se",
+    "lessonId": "pt_16_vozes_p2",
     "wrongReasons": [
       "Você marcou \"Instituíram-se programas de educação digital nas escolas públicas por força da Lei…\", o que diverge do critério da questão. A resposta correta estabelece: \"Necessita-se de políticas públicas contínuas para combater a evasão no ensino médio.\"",
       "Você marcou \"Garantem-se às pessoas com deficiência adaptações razoáveis e tecnologia assistiva nos…\", o que diverge do critério da questão. A resposta correta estabelece: \"Necessita-se de políticas públicas contínuas para combater a evasão no ensino médio.\"",
@@ -20335,7 +20335,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na voz passiva analítica, o auxiliar *ser* assume o tempo e o modo do verbo principal da ativa (*aprovará* = futuro do presente do indicativo → *será aprovado*), e o antigo sujeito vira agente da passiva.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_22_concordancia_verbal_geral",
+    "lessonId": "pt_06_vozes",
     "wrongReasons": [
       "O emprego de \"foi aprovado\" nesta alternativa não atende ao critério pedido no enunciado; a forma adequada está em \"será aprovado\" (O novo Regimento Escolar será aprovado pelo Conselho Técnico Deliberativo por…).",
       "O emprego de \"teria sido aprovado\" nesta alternativa não atende ao critério pedido no enunciado; a forma adequada está em \"será aprovado\" (O novo Regimento Escolar será aprovado pelo Conselho Técnico Deliberativo por…).",
@@ -20363,7 +20363,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Promover* é verbo transitivo direto e *debates* é o sujeito paciente plural, exigindo verbo no plural (*Promoveram-se*). Nos distratores, os sujeitos plurais (*as barreiras*, *novas diretrizes*, *profundas contradições*, *dois instrumentos*) deveriam levar os verbos ao plural.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_17_concordancia_p2",
+    "lessonId": "pt_23_concordancia_impessoais_se",
     "wrongReasons": [
       "Você marcou \"Não se deve ignorar as barreiras atitudinais apontadas pela Lei Brasileira de Inclusão…\", o que diverge do critério da questão. A resposta correta estabelece: \"Promoveram-se debates sobre a ética protestante e o capitalismo weberiano.\"",
       "Você marcou \"Elaborou-se, durante a conferência estadual de educação profissional, novas diretrizes…\", o que diverge do critério da questão. A resposta correta estabelece: \"Promoveram-se debates sobre a ética protestante e o capitalismo weberiano.\"",
@@ -20447,7 +20447,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Não se admite ênclise em verbos no futuro do presente ou do pretérito do indicativo (*manterá-se* está errado; o padrão exige mesóclise: *manter-se-á*). Todas as demais opções empregam corretamente mesóclise, próclise com palavra negativa ou ênclise ao infinitivo.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_34_colocacao_pronominal",
+    "lessonId": "pt_21_verbos_modos",
     "wrongReasons": [
       "Você marcou \"As novas diretrizes da Política Nacional de Educação Digital aplicar-se-ão gradualmente…\", o que diverge do critério da questão. A resposta correta estabelece: \"A Fundação Liberato manterá-se comprometida com a pesquisa aplicada e a inclusão social.\"",
       "Você marcou \"A coordenação pedagógica não se oporia à implementação de metodologias ativas caso…\", o que diverge do critério da questão. A resposta correta estabelece: \"A Fundação Liberato manterá-se comprometida com a pesquisa aplicada e a inclusão social.\"",
@@ -20559,7 +20559,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Com o relativo **que**, o verbo concorda em pessoa e número com o antecedente (*nós* → *defendemos*). Em A, B, C e E há erro de concordância com o antecedente (*analisei/analisou*, *aprovaram*, *explica* e *defendemos*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_29_pronomes_relativos",
+    "lessonId": "pt_22_concordancia_verbal_geral",
     "wrongReasons": [
       "Nesta opção, B, C e E há erro de concordância com o antecedente (*analisei/analisou*, *aprovaram*, *explica* e *defendemos*).",
       "Você marcou \"Foram os conselheiros do CTD que aprovou por dois terços a proposta de atualização do…\", o que diverge do critério da questão. A resposta correta estabelece: \"Fomos nós que defendemos a gestão democrática no conselho escolar.\"",
@@ -20643,7 +20643,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Quando o adjetivo vem posposto a substantivos de gêneros diferentes (*a cultura* + *o pensamento*), ele deve ir para o masculino plural (*críticos*) ou concordar com o mais próximo (*crítico*), nunca para o feminino plural (*críticas*).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_17_concordancia_p2",
+    "lessonId": "pt_22_concordancia_verbal_geral",
     "wrongReasons": [
       "Você marcou \"O professor de Sociologia analisou profundo debate e reflexão coletiva sobre o processo…\", o que diverge do critério da questão. A resposta correta estabelece: \"O texto da BNCC valoriza a cultura e o pensamento críticas na escola.\"",
       "",
@@ -20671,7 +20671,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Onde* retoma lugar físico/espacial com verbo de permanência ou situação estática (*forma-se na Fundação Liberato*). Em A e B, não há ideia de lugar físico (exigem *em que / nas quais / no qual*); em C, *permanecer em* não admite *aonde* e *debate* não é lugar físico; em D, *encaminhar a* exigiria *aonde / à qual*.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_36_relativos_cujo_onde_avancado",
+    "lessonId": "pt_29_pronomes_relativos",
     "wrongReasons": [
       "Nesta opção, e B, não há ideia de lugar físico (exigem *em que / nas quais / no qual*);.",
       "Você marcou \"O período pós-abolição analisado por Florestan Fernandes foi o momento onde se consolidou…\", o que diverge do critério da questão. A resposta correta estabelece: \"A Fundação Liberato, onde se forma o técnico cidadão, valoriza a pesquisa.\"",
@@ -20755,7 +20755,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Implicar* no sentido de acarretar é verbo transitivo direto (*implica mudanças*). Nos distratores: não há crase antes de verbo (*visa a consolidar*); *assistir* (ver) rege *a* (*assistiram ao documentário*); *proceder* (realizar) rege *a* (*procedeu à análise*); e *aspirar* (desejar) rege *a* (*aspiram a um ambiente*).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_26_crase_obrigatoria_proibida",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Você marcou \"Os profissionais recém-ingressos na instituição aspiram um ambiente de trabalho pautado…\", o que diverge do critério da questão. A resposta correta estabelece: \"A adoção de tecnologias assistivas implica mudanças pedagógicas profundas.\"",
       "Você marcou \"A comissão permanente procedeu a análise detalhada dos diplomas apresentados para o…\", o que diverge do critério da questão. A resposta correta estabelece: \"A adoção de tecnologias assistivas implica mudanças pedagógicas profundas.\"",
@@ -20783,7 +20783,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na norma-padrão, quem prefere, prefere uma coisa **a** outra (*prefere metodologias ativas **a** aulas expositivas*), nunca *\"do que\"*. As demais alternativas apresentam regências perfeitamente corretas.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_08_regencia_crase",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Você marcou \"As instituições públicas e privadas de ensino devem obedecer às diretrizes da Lei…\", o que diverge do critério da questão. A resposta correta estabelece: \"A escola prefere metodologias ativas do que aulas meramente expositivas.\"",
       "Você marcou \"O gestor escolar não se esqueceu da necessidade de adaptar os fluxos digitais às…\", o que diverge do critério da questão. A resposta correta estabelece: \"A escola prefere metodologias ativas do que aulas meramente expositivas.\"",
@@ -20811,7 +20811,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Informar* admite objeto indireto de pessoa (*aos docentes*) + objeto direto de coisa (*o novo calendário*). Em E e D, verbos de movimento exigem preposição *a* (*chegou à*, *foi ao*); em B, *pagar* com objeto pessoa exige preposição *a* (*pagou aos fornecedores*); em A, há redundância de preposição (*informou aos conselheiros que...*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_08_regencia_crase",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Nesta opção, há redundância de preposição (*informou aos conselheiros que...*).",
       "Nesta opção, *pagar* com objeto pessoa exige preposição *a* (*pagou aos fornecedores*);.",
@@ -20839,7 +20839,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O adjetivo *compatível* rege a preposição **com** (*compatível **com** o princípio*), e não a preposição *a*. Os demais nomes (*acessível a*, *favorável a*, *direito a*, *avesso a*) estão com a regência correta.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_40_crase_regencia_casos_corte",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "",
       "Você marcou \"A prática pedagógica inclusiva deve ser acessível a todos os estudantes…\", o que diverge do critério da questão. A resposta correta estabelece: \"O regulamento interno é compatível ao princípio constitucional da igualdade.\"",
@@ -20867,7 +20867,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Destinar-se* exige preposição *a*, que se funde ao artigo *a* diante de substantivos femininos singulares determinados (*à qualificação* e *à inserção*). Em A, antes de plural indeterminado não há crase (*a comunidades*); em C e D, não ocorre crase antes dos pronomes indefinidos *todos* e *qualquer*; em E, não há crase antes de verbo no infinitivo (*a analisar*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_26_crase_obrigatoria_proibida",
+    "lessonId": "pt_18_crase_p2",
     "wrongReasons": [
       "Nesta opção, antes de plural indeterminado não há crase (*a comunidades*);.",
       "",
@@ -20951,7 +20951,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na alternativa E, sujeito, verbo e complementos estão ligados sem vírgula indevida. Em B e A, há vírgula proibida separando o sujeito do verbo; em D e C, há vírgula proibida separando o verbo do seu objeto direto.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_26_crase_obrigatoria_proibida",
+    "lessonId": "pt_31_pontuacao_oracoes",
     "wrongReasons": [
       "Você marcou \"O Conselho Técnico Deliberativo da Fundação Liberato, aprovou por maioria qualificada as…\", o que diverge do critério da questão. A resposta correta estabelece: \"A garantia de acessibilidade prevista na LBI obriga as escolas a eliminar barreiras.\"",
       "Nesta opção, e A, há vírgula proibida separando o sujeito do verbo;.",
@@ -20979,7 +20979,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A vírgula isola corretamente o adjunto adverbial deslocado no início do período (*Na teoria de Max Weber,*). Em B, faltou vírgula após o adjunto adverbial extenso; em C, faltaram vírgulas no aposto explicativo; em D, faltou fechar a intercalação (*, sem acordo formal,*); em E, faltou vírgula após a oração subordinada adverbial anteposta.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_18_crase_p2",
+    "lessonId": "pt_19_pontuacao_p2",
     "wrongReasons": [
       "",
       "Nesta opção, faltou vírgula após o adjunto adverbial extenso;.",
@@ -21007,7 +21007,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Entre vírgulas (I), a oração adjetiva é **explicativa**, generalizando a característica a todo o conjunto (*todos cumpriram 730 dias*). Sem vírgulas (II), torna-se **restritiva**, delimitando o grupo (*somente aqueles que cumpriram 730 dias*).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_18_crase_p2",
+    "lessonId": "pt_19_pontuacao_p2",
     "wrongReasons": [
       "Você marcou \"Em I, as vírgulas isolam um aposto que limita o universo aos empregados cedidos.\", o que diverge do critério da questão. A resposta correta estabelece: \"Em I, a oração é explicativa (todos cumpriram); em II, é restritiva (apenas parte cumpriu).\"",
       "Você marcou \"Em II, a falta de vírgulas gera erro por separar o sujeito composto de seu verbo.\", o que diverge do critério da questão. A resposta correta estabelece: \"Em I, a oração é explicativa (todos cumpriram); em II, é restritiva (apenas parte cumpriu).\"",
@@ -21035,7 +21035,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Os dois-pontos introduzem corretamente a enumeração anunciada pelo termo *\"dois critérios\"*. Os distratores empregam ponto e vírgula ou dois-pontos separando verbo e complemento, sujeito e verbo ou oração subordinada anteposta e principal.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_18_crase_p2",
+    "lessonId": "pt_09_pontuacao",
     "wrongReasons": [
       "Você marcou \"De acordo com a Constituição Federal de 1988, são princípios do ensino público…\", o que diverge do critério da questão. A resposta correta estabelece: \"Na Lei RS nº 14.498/2014, a promoção alterna dois critérios: antiguidade e merecimento.\"",
       "Você marcou \"Embora o algoritmo personalize o conteúdo exibido ao usuário; a indústria cultural mantém…\", o que diverge do critério da questão. A resposta correta estabelece: \"Na Lei RS nº 14.498/2014, a promoção alterna dois critérios: antiguidade e merecimento.\"",
@@ -21063,7 +21063,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Contudo*, *todavia*, *entretanto*, *porém* e *no entanto* são conjunções coordenativas adversativas que mantêm o verbo no indicativo (*persistem*). *Porquanto* é explicativa/causal; *destarte* é conclusiva; *embora* e *conquanto* são concessivas e exigiriam o modo subjuntivo (*persistam*).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_18_crase_p2",
+    "lessonId": "pt_10_conjuncoes_relativos",
     "wrongReasons": [
       "",
       "Você marcou \"Destarte, uma vez que funciona como conectivo conclusivo equivalente a portanto…\", o que diverge do critério da questão. A resposta correta estabelece: \"Todavia ou entretanto.\"",
@@ -21091,7 +21091,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Porquanto* equivale a *porque / pois*, indicando a causa ou justificativa pela qual os dados biométricos devem ser protegidos. Nos distratores, foram usadas conjunções adversativas (*todavia, no entanto*), concessiva (*conquanto*) e conclusiva (*logo*) de maneira logicamente inadequada à relação causal pretendida.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_18_crase_p2",
+    "lessonId": "pt_10_conjuncoes_relativos",
     "wrongReasons": [
       "O emprego de \"conquanto\" nesta alternativa não atende ao critério pedido no enunciado; a forma adequada está em \"porquanto\" (O Estado deve proteger dados biométricos, porquanto constituem dados pessoais…).",
       "O emprego de \"logo\" nesta alternativa não atende ao critério pedido no enunciado; a forma adequada está em \"porquanto\" (O Estado deve proteger dados biométricos, porquanto constituem dados pessoais…).",
@@ -21119,7 +21119,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "**Na medida em que** significa *uma vez que, porque* (causa); **à medida que** significa *à proporção que* (proporção). As formas híbridas *\"à medida em que\"* e *\"na medida que\"* não existem na norma-padrão.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_27_crase_especiais",
+    "lessonId": "pt_20_conjuncoes_p2",
     "wrongReasons": [
       "Você marcou \"À medida em que os algoritmos filtram conteúdos políticos, reduzem-se as oportunidades de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Na medida em que valoriza o diálogo, a prática freireana supera o ensino bancário.\"",
       "Você marcou \"O trabalhador enfrenta maior desgaste emocional na medida que aumentam as metas de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Na medida em que valoriza o diálogo, a prática freireana supera o ensino bancário.\"",
@@ -21147,7 +21147,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A conjunção concessiva *embora* exige flexão verbal no modo subjuntivo (*tenha promulgado*). Em A, *portanto que* não existe; em C, *conquanto* também exige subjuntivo (*tenha promulgado*); em E, *visto que* é causal; em B, *apesar de* exigiria infinitivo (*ter promulgado*).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_18_crase_p2",
+    "lessonId": "pt_20_conjuncoes_p2",
     "wrongReasons": [
       "Nesta opção, *portanto que* não existe;.",
       "Nesta opção, *apesar de* exigiria infinitivo (*ter promulgado*).",
@@ -21175,7 +21175,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Quem se refere, refere-se **a** algo → *o princípio **a que** me refiro*. Nos distratores faltaram as preposições exigidas pelos verbos ou houve uso impróprio de *onde*: *obedecer **a** que*, *tratar **de** que*, *comparecer **a** que* (*à qual*) e *basear-se **em** que* (*no qual*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_36_relativos_cujo_onde_avancado",
+    "lessonId": "pt_29_pronomes_relativos",
     "wrongReasons": [
       "Você marcou \"A Lei Federal nº 13.146/2015 é o marco legal que todos os estabelecimentos de ensino…\", o que diverge do critério da questão. A resposta correta estabelece: \"O princípio constitucional a que me refiro assegura a gestão democrática.\"",
       "",
@@ -21203,7 +21203,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O pronome relativo *cujo* concorda com o termo possuído (*Estatuto*) e **não admite artigo** posposto (*cujo o*, *cujas as*). Em C, além do artigo indevido (*a proteção*), não há regência que justifique a preposição *de*.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_36_relativos_cujo_onde_avancado",
+    "lessonId": "pt_29_pronomes_relativos",
     "wrongReasons": [
       "",
       "Você marcou \"A escola técnica, cujas as normas regimentais foram atualizadas pelo Conselho Técnico…\", o que diverge do critério da questão. A resposta correta estabelece: \"A Fundação Liberato, cujo Estatuto data de 1967, tem sede em Novo Hamburgo.\"",
@@ -21231,7 +21231,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Desde que* e *contanto que* são locuções conjuntivas condicionais e mantêm o verbo no presente do subjuntivo (*haja*). *Conquanto* e *embora* são concessivas (mudam o sentido); *conforme* é conformativa (além do erro com *haver*); e *portanto* é conclusiva.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_27_crase_especiais",
+    "lessonId": "pt_07_concordancia",
     "wrongReasons": [
       "Você marcou \"portanto haja concordância prévia do empregado formalizada perante a autoridade sindical…\", o que diverge do critério da questão. A resposta correta estabelece: \"contanto que haja concordância do empregado.\"",
       "Você marcou \"conforme haver concordância expressa do empregado durante o período concessivo anual.\", o que diverge do critério da questão. A resposta correta estabelece: \"contanto que haja concordância do empregado.\"",
@@ -21371,7 +21371,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Saviani, Frigotto e Ciavatta, a politecnia (ou educação tecnológica omnilateral) significa compreender os princípios científicos e sociais que fundamentam o conjunto dos processos produtivos, superando a fragmentação capitalista; já a polivalência toyotista apenas treina o trabalhador para operar simultaneamente diversas máquinas/tarefas sem ampliar sua compreensão crítica nem sua autonomia sobre o processo produtivo.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_27_didatica_historia_ept",
+    "lessonId": "esp_26_didatica_paulo_freire_saviani",
     "wrongReasons": [
       "",
       "Você marcou \"A polivalência propõe superar a divisão entre dirigentes e executores por meio da gestão…\", o que diverge do critério da questão. A resposta correta estabelece: \"A politecnia visa ao domínio dos fundamentos científicos das diversas modalidades produtivas…\"",
@@ -21763,7 +21763,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Inspirados por Bachelard, Bourdieu e colaboradores mostram que o objeto sociológico não é \"dado\" naturalmente no real; ele precisa ser conquistado contra a ilusão do saber imediato (sociologia espontânea/senso comum) mediante vigilância epistemológica, desnaturalização e construção teórica rigorosa.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_16_soc_d_p2",
+    "lessonId": "esp_39_soc_bourdieu",
     "wrongReasons": [
       "Você marcou \"Adote as explicações do senso comum e as categorias cotidianas dos informantes como dados…\", o que diverge do critério da questão. A resposta correta estabelece: \"Submeta as pré-noções naturalizadas à crítica e ao estranhamento sistemático, construindo o objeto…\"",
       "Você marcou \"Substitua a investigação empírica de campo por deduções filosóficas sobre a essência…\", o que diverge do critério da questão. A resposta correta estabelece: \"Submeta as pré-noções naturalizadas à crítica e ao estranhamento sistemático, construindo o objeto…\"",
@@ -21875,7 +21875,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Durkheim adota inicialmente o critério objetivo da generalidade média na espécie social correspondente e em certa fase de desenvolvimento (verificando também sua ligação com as condições de existência daquele tipo social). Por isso, para Durkheim, até uma certa taxa de criminalidade é \"normal\" (embora moralmente reprovável), pois ocorre em todas as sociedades e cumpre função de reforço dos sentimentos coletivos, tornando-se patológica apenas quando cresce de forma desmedida ou anômica.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_16_soc_d_p2",
+    "lessonId": "esp_36_soc_durkheim",
     "wrongReasons": [
       "Você marcou \"Corresponde ao ideal ético de justiça absoluta formulado pela filosofia política…\", o que diverge do critério da questão. A resposta correta estabelece: \"Ocorre na generalidade dos indivíduos daquela espécie social em determinada fase de sua evolução e…\"",
       "Você marcou \"Garante o crescimento econômico acelerado e a ampliação da produtividade industrial…\", o que diverge do critério da questão. A resposta correta estabelece: \"Ocorre na generalidade dos indivíduos daquela espécie social em determinada fase de sua evolução e…\"",
@@ -22015,7 +22015,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Norbert Elias rejeita a oposição estanque entre \"indivíduo\" (interno) e \"sociedade\" (externo). Por meio da noção de **figuração** (redes mutáveis de pessoas interdependentes, como numa dança ou jogo), explica como a monopolização estatal da violência e o adensamento das interdependências sociais moldam historicamente o autocontrole das pulsões (*habitus* civilizador).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_06_soc_contemporaneas",
+    "lessonId": "esp_41_soc_foucault_elias",
     "wrongReasons": [
       "Você marcou \"A sociedade constitui uma entidade metafísica autônoma anterior às pessoas concretas, que…\", o que diverge do critério da questão. A resposta correta estabelece: \"Indivíduo e sociedade compõem redes dinâmicas de interdependência em que controles externos se…\"",
       "Você marcou \"O indivíduo racional cria livremente as estruturas sociais por contratos voluntários, sem…\", o que diverge do critério da questão. A resposta correta estabelece: \"Indivíduo e sociedade compõem redes dinâmicas de interdependência em que controles externos se…\"",
@@ -22127,7 +22127,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Mauss, a dádiva constitui um **fato social total** que mobiliza a totalidade da sociedade e suas instituições; longe de ser gratuita ou puramente mercantil, ela envolve a obrigação social de **dar**, **receber** e **retribuir**, tecendo alianças, hierarquias, prestígio e coesão social.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_07_soc_cultura_midia",
+    "lessonId": "esp_36_soc_durkheim",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"Contratos mercantis estritamente monetários orientados exclusivamente pela…\". O correto é: \"Uma tríplice obrigação social — dar, receber e retribuir — que articula dimensões econômicas…\"",
       "",
@@ -22155,7 +22155,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em *A Distinção*, Bourdieu demonstra que \"o gosto classifica e classifica quem classifica\": as escolhas estéticas (música, arte, vestuário, culinária) são socialmente condicionadas pelo *habitus* de classe e pela distribuição desigual de capital cultural e econômico, operando como instrumento simbólico de distinção e reprodução social.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_19_soc_f_p2",
+    "lessonId": "esp_39_soc_bourdieu",
     "wrongReasons": [
       "Você marcou \"O gosto estético legítimo é um dom natural espontâneo distribuído aleatoriamente entre os…\", o que diverge do critério da questão. A resposta correta estabelece: \"As preferências culturais e o juízo de gosto funcionam como marcadores sociais de distinção…\"",
       "",
@@ -22183,7 +22183,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Walter Benjamin observa que a reprodutibilidade técnica destrói a \"aura\" ligada à tradição ritual (valor de culto) e amplia o valor de exposição, aproximando a arte das massas. Contudo, esse fenômeno é ambivalente: o comunismo responde com a politização da arte, enquanto o fascismo promove a estetização da política (transformando a própria guerra e a opressão em espetáculo estético).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_07_soc_cultura_midia",
+    "lessonId": "esp_40_soc_frankfurt_habermas",
     "wrongReasons": [
       "A opção marcada informa \"artísticas\", mas o enunciado exige \"arte\". Correta: \"Pela transição do \"valor de culto\" para o \"valor de exposição\" — abrindo potencial democrático…\"",
       "Você marcou \"Pela consolidação da autonomia pura da arte pela arte no espaço público, assegurando que…\", o que diverge do critério da questão. A resposta correta estabelece: \"Pela transição do \"valor de culto\" para o \"valor de exposição\" — abrindo potencial democrático de…\"",
@@ -22267,7 +22267,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A mobilidade é **vertical ascendente** quando há elevação de posição na hierarquia socioeconômica (renda, escolaridade, prestígio ocupacional) e **intergeracional** quando a comparação ocorre entre a posição dos filhos e a posição de origem dos pais.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_45_soc_estratificacao_movimentos",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "",
       "Você marcou \"Um operário metalúrgico que muda de empresa na mesma função técnica mantendo exatamente o…\", o que diverge do critério da questão. A resposta correta estabelece: \"A filha de trabalhadores rurais de baixa escolaridade que conclui o ensino superior e passa a…\"",
@@ -22295,7 +22295,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Dialogando criticamente com Bourdieu e Charles Taylor, Jessé Souza demonstra que a meritocracia oculta que as classes médias e dominantes transmitem no ambiente familiar desde a primeira infância disposições como disciplina de longo prazo, concentração, estímulo linguístico e autoestima — vantagens invisíveis convertidas em \"mérito\" na escola e no mercado, enquanto a \"ralé estrutural\" carece dessas condições prévias.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_08_soc_desigualdades",
+    "lessonId": "esp_49_soc_pensamento_brasileiro",
     "wrongReasons": [
       "Você marcou \"Ausência total de instituições escolares públicas e de programas federais de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Transmissão familiar invisível e pré-escolar de disposições afetivas, cognitivas, disciplinares e…\"",
       "Você marcou \"Igualdade efetiva de condições de partida entre as crianças brasileiras, o que…\", o que diverge do critério da questão. A resposta correta estabelece: \"Transmissão familiar invisível e pré-escolar de disposições afetivas, cognitivas, disciplinares e…\"",
@@ -22575,7 +22575,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Conforme a Constituição de 1988 e a Lei nº 9.709/1998, ambos são convocados pelo Congresso Nacional (Art. 49, XV): o **plebiscito** é uma consulta prévia à população antes da edição da lei ou ato (ex.: plebiscito de 1993 sobre forma e sistema de governo); o **referendo** ocorre posteriormente para confirmar ou rejeitar ato legislativo/administrativo já editado (ex.: referendo de 2005 sobre a comercialização de armas de fogo).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "esp_21_soc_h_p2",
+    "lessonId": "esp_40_soc_frankfurt_habermas",
     "wrongReasons": [
       "Você marcou \"Ambos são convocados por decreto presidencial para alterar cláusulas pétreas, exigindo…\", o que diverge do critério da questão. A resposta correta estabelece: \"O plebiscito é convocado antes do ato legislativo (autorização prévia), enquanto o referendo é…\"",
       "Você marcou \"A iniciativa popular independe de coleta de assinaturas nos estados, enquanto plebiscito…\", o que diverge do critério da questão. A resposta correta estabelece: \"O plebiscito é convocado antes do ato legislativo (autorização prévia), enquanto o referendo é…\"",
@@ -23364,9 +23364,9 @@ window.LIBERATO_QUESTIONS = [
     "lessonId": "leg_25_bncc_p2",
     "wrongReasons": [
       "Você marcou \"afasta o cumprimento das aprendizagens essenciais da BNCC do Ensino Médio quando a carga…\", o que diverge do critério da questão. A resposta correta estabelece: \"atende concluintes do Ensino Fundamental, com matrícula única na mesma instituição, conduzindo à…\"",
-      "Nesta opção, descreve a forma subsequente, enquanto as opções C e D referem-se à forma concomitante.",
-      "A opção B descreve a forma subsequente, enquanto as opções C e D referem-se à forma concomitante.",
-      "A opção B descreve a forma subsequente, enquanto as opções C e D referem-se à forma concomitante.",
+      "Esta opção descreve a forma subsequente (oferecida a quem já concluiu o Ensino Médio), e não a forma integrada.",
+      "Esta opção descreve a forma concomitante (matrículas distintas na mesma instituição), e não a forma integrada.",
+      "Esta opção descreve a forma concomitante interinstitucional (matrículas distintas em instituições diferentes), e não a forma integrada.",
       ""
     ]
   },
@@ -23391,7 +23391,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1200,
     "lawFootnote": "Base Nacional Comum Curricular (BNCC — Etapa Ensino Médio e EPT) — Documento normativo que define as aprendizagens essenciais, 10 competências gerais e áreas do conhecimento.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_24_pnept_p2",
+    "lessonId": "leg_25_bncc_p2",
     "wrongReasons": [
       "Você marcou \"limitar a carga horária da formação técnica a aulas teóricas expositivas em sala, vedando…\", o que diverge do critério da questão. A resposta correta estabelece: \"adotar o trabalho como princípio educativo e a pesquisa como princípio pedagógico, articulando a…\"",
       "Você marcou \"adotar o treinamento operacional de tarefas repetitivas como princípio organizador do…\", o que diverge do critério da questão. A resposta correta estabelece: \"adotar o trabalho como princípio educativo e a pesquisa como princípio pedagógico, articulando a…\"",
@@ -23481,7 +23481,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1200,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_03_cf88",
+    "lessonId": "leg_12_bncc",
     "wrongReasons": [
       "Você marcou \"os municípios detêm competência exclusiva para aprovar os referenciais curriculares do…\", o que diverge do critério da questão. A resposta correta estabelece: \"União, Estados, Distrito Federal e Municípios atuam em regime de colaboração para assegurar…\"",
       "Você marcou \"as instituições privadas de ensino não se sujeitam às aprendizagens essenciais da BNCC em…\", o que diverge do critério da questão. A resposta correta estabelece: \"União, Estados, Distrito Federal e Municípios atuam em regime de colaboração para assegurar…\"",
@@ -23595,7 +23595,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O uso de \"o Planalto\" (lugar/sede do Poder Executivo federal) para referir-se ao Presidente da República ou ao Governo Federal é um caso clássico de metonímia (continente pelo conteúdo / lugar pela instituição).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_36_relativos_cujo_onde_avancado",
+    "lessonId": "pt_38_figuras_ironia_paradoxo",
     "wrongReasons": [
       "Você marcou \"Atribuir ao relevo geográfico do Distrito Federal a capacidade jurídica de editar e…\", o que diverge do critério da questão. A resposta correta estabelece: \"Designar a Presidência da República por meio do lugar físico em que exerce suas funções.\"",
       "",
@@ -23651,7 +23651,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O elogio aparente (\"Que admirável eficiência...\") contrasta com os fatos relatados na sequência, invertendo o sentido literal para criticar a distância entre a lei escrita e a realidade social — traço típico da ironia.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_38_figuras_ironia_paradoxo",
+    "lessonId": "pt_17_concordancia_p2",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"substitui\") ao afirmar \"Metáfora pura, pois substitui integralmente o texto do Estatuto da Criança e do…\". O correto é: \"Ironia, ao elogiar aparentemente a eficácia legal para denunciar o descompasso entre a norma e…\"",
       "",
@@ -23763,7 +23763,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A retomada de um termo preposicionado anteposto (\"Aos conselhos escolares e à comunidade local\") pelo pronome átono (\"lhes\") é um pleonasmo sintático/estilístico aceito na língua culta com valor enfático.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_28_coesao_referencial",
+    "lessonId": "pt_07_concordancia",
     "wrongReasons": [
       "",
       "Você marcou \"Antítese discursiva, uma vez que coloca em oposição direta os interesses administrativos…\", o que diverge do critério da questão. A resposta correta estabelece: \"Pleonasmo estilístico, utilizado para enfatizar os sujeitos coletivos encarregados da fiscalização.\"",
@@ -23847,7 +23847,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O uso de \"a toga\" (vestimenta característica do juiz) para designar os próprios magistrados ou o Judiciário é uma metonímia (símbolo/instrumento pela pessoa ou instituição).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_36_relativos_cujo_onde_avancado",
+    "lessonId": "pt_38_figuras_ironia_paradoxo",
     "wrongReasons": [
       "",
       "Você marcou \"Suavizar, por meio de um termo cerimonial, as críticas direcionadas à demora na…\", o que diverge do critério da questão. A resposta correta estabelece: \"Referir-se aos magistrados e ao Poder Judiciário por meio de sua vestimenta simbólica.\"",
@@ -23931,7 +23931,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Como o dia tem apenas 24 horas, \"trabalhar vinte e cinco horas por dia\" é um exagero intencional (hipérbole) que reforça a ideia de sobrecarga e precarização extrema do trabalho.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_38_figuras_ironia_paradoxo",
+    "lessonId": "pt_32_implicitos_figuras",
     "wrongReasons": [
       "Você marcou \"Caracterizar um paradoxo cronológico, visto que a legislação trabalhista brasileira prevê…\", o que diverge do critério da questão. A resposta correta estabelece: \"Empregar hipérbole para enfatizar a exaustão e a sobrecarga extrema impostas ao trabalhador.\"",
       "Esta alternativa cai em distorção/restrição indevida (\"substitui\") ao afirmar \"Construir uma metonímia temporal que substitui a unidade de medida mensal pela…\". O correto é: \"Empregar hipérbole para enfatizar a exaustão e a sobrecarga extrema impostas ao trabalhador.\"",
@@ -24015,7 +24015,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "\"Ler Florestan Fernandes e Darcy Ribeiro\" substitui a obra pelo autor, constituindo um exemplo clássico de metonímia.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_38_figuras_ironia_paradoxo",
+    "lessonId": "pt_32_implicitos_figuras",
     "wrongReasons": [
       "",
       "Você marcou \"Prosopopeia, porque os nomes próprios dos sociólogos são utilizados para personificar as…\", o que diverge do critério da questão. A resposta correta estabelece: \"Metonímia, ao empregar o nome dos autores para designar as obras por eles escritas.\"",
@@ -24131,7 +24131,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Estadual RS nº 14.498/2014 — Institui o Plano de Empregos, Funções e Salários (regime CLT, quadros permanentes e em comissão, promoções e adicionais) da Fundação Liberato.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_01_lei14498",
+    "lessonId": "leg_14_lei14498_p2",
     "wrongReasons": [
       "A opção marcada informa \"40 horas\", mas o enunciado exige \"50%\" (e \"75%\"). Correta: \"O salário de 20h e 30h corresponde a 50% e 75% do de 40h, aplicando-se 30h ao Assistente…\"",
       "",
@@ -24161,7 +24161,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Estadual RS nº 14.498/2014 — Institui o Plano de Empregos, Funções e Salários (regime CLT, quadros permanentes e em comissão, promoções e adicionais) da Fundação Liberato.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_02_estatuto",
+    "lessonId": "leg_14_lei14498_p2",
     "wrongReasons": [
       "Você marcou \"Aos analistas técnicos e agentes técnicos com registro profissional, admitida majoração…\", o que diverge do critério da questão. A resposta correta estabelece: \"Aos analistas educacionais e agentes educacionais, ficando vedada a majoração das referidas cargas…\"",
       "Você marcou \"A qualquer emprego permanente da Fundação, inclusive Agente Administrativo, com majoração…\", o que diverge do critério da questão. A resposta correta estabelece: \"Aos analistas educacionais e agentes educacionais, ficando vedada a majoração das referidas cargas…\"",
@@ -24251,7 +24251,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Estadual RS nº 14.498/2014 — Institui o Plano de Empregos, Funções e Salários (regime CLT, quadros permanentes e em comissão, promoções e adicionais) da Fundação Liberato.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_01_lei14498",
+    "lessonId": "leg_14_lei14498_p2",
     "wrongReasons": [
       "Você marcou \"O Regulamento de Promoções e de Avaliação de Desempenho Funcional independe de decreto…\", o que diverge do critério da questão. A resposta correta estabelece: \"As promoções por antiguidade e merecimento ocorrem alternadamente, apurando-se a antiguidade pelo…\"",
       "Você marcou \"O merecimento é concedido sem avaliação funcional formal quando o empregado possuir mais…\", o que diverge do critério da questão. A resposta correta estabelece: \"As promoções por antiguidade e merecimento ocorrem alternadamente, apurando-se a antiguidade pelo…\"",
@@ -24731,7 +24731,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_02_estatuto",
+    "lessonId": "leg_15_estatuto_p2",
     "wrongReasons": [
       "Você marcou \"Priorizar o ensino técnico industrial com distinção por aptidão, admitindo critérios…\", o que diverge do critério da questão. A resposta correta estabelece: \"Ofertar educação profissional e tecnológica nos níveis básico, médio, técnico e superior e realizar…\"",
       "",
@@ -24761,7 +24761,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_02_estatuto",
+    "lessonId": "leg_15_estatuto_p2",
     "wrongReasons": [
       "Você marcou \"Ensino gratuito aos filhos de empregados permanentes da Fundação, condicionando-se o…\", o que diverge do critério da questão. A resposta correta estabelece: \"Ensino gratuito aos que provarem insuficiência de recursos financeiros e bolsas de estudo…\"",
       "Você marcou \"Financiamento estudantil reembolsável aos alunos sem recursos financeiros, condicionado…\", o que diverge do critério da questão. A resposta correta estabelece: \"Ensino gratuito aos que provarem insuficiência de recursos financeiros e bolsas de estudo…\"",
@@ -24791,7 +24791,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_02_estatuto",
+    "lessonId": "leg_15_estatuto_p2",
     "wrongReasons": [
       "Você marcou \"Pelos legados aceitos pelo Conselho de Curadores e pelas multas aplicadas aos…\", o que diverge do critério da questão. A resposta correta estabelece: \"Pelo produto de auxílios especiais, doações e contribuições particulares, além da receita da…\"",
       "",
@@ -25061,7 +25061,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Estadual RS nº 14.498/2014 — Institui o Plano de Empregos, Funções e Salários (regime CLT, quadros permanentes e em comissão, promoções e adicionais) da Fundação Liberato.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_14_lei14498_p2",
+    "lessonId": "leg_15_estatuto_p2",
     "wrongReasons": [
       "Você marcou \"Pode ser escolhido dentre profissionais sem vínculo empregatício prévio com a Fundação…\", o que diverge do critério da questão. A resposta correta estabelece: \"Sempre empregado, pode optar pela remuneração mais verba de representação, com férias de 30 dias…\"",
       "Você marcou \"Durante o exercício do cargo de Direção, o empregado fica sujeito ao regime estatutário…\", o que diverge do critério da questão. A resposta correta estabelece: \"Sempre empregado, pode optar pela remuneração mais verba de representação, com férias de 30 dias…\"",
@@ -25301,7 +25301,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_03_cf88",
+    "lessonId": "leg_16_cf88_p2",
     "wrongReasons": [
       "Você marcou \"A Administração Pública direta e indireta obedece aos princípios de legalidade…\", o que diverge do critério da questão. A resposta correta estabelece: \"Os princípios são legalidade, impessoalidade, moralidade, publicidade e eficiência, com concurso…\"",
       "Você marcou \"O prazo de validade do concurso público é de dois anos improrrogáveis, acarretando a…\", o que diverge do critério da questão. A resposta correta estabelece: \"Os princípios são legalidade, impessoalidade, moralidade, publicidade e eficiência, com concurso…\"",
@@ -25331,7 +25331,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_14_lei14498_p2",
+    "lessonId": "leg_16_cf88_p2",
     "wrongReasons": [
       "Você marcou \"A revisão geral anual da remuneração dos servidores públicos poderá adotar datas…\", o que diverge do critério da questão. A resposta correta estabelece: \"A lei reserva percentual para pessoas com deficiência, prevê contratações temporárias excepcionais…\"",
       "Esta alternativa cai em distorção/restrição indevida (\"dispensando\") ao afirmar \"O percentual de reserva de cargos e empregos públicos para pessoas com deficiência é…\". O correto é: \"A lei reserva percentual para pessoas com deficiência, prevê contratações temporárias…\"",
@@ -25361,7 +25361,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_03_cf88",
+    "lessonId": "leg_16_cf88_p2",
     "wrongReasons": [
       "Você marcou \"Os vencimentos dos cargos do Poder Legislativo e do Poder Judiciário podem ser superiores…\", o que diverge do critério da questão. A resposta correta estabelece: \"Nos Estados, o Executivo limita-se ao subsídio do Governador, podendo emenda estadual fixar como…\"",
       "Você marcou \"Os acréscimos pecuniários percebidos por servidor público devem ser computados e…\", o que diverge do critério da questão. A resposta correta estabelece: \"Nos Estados, o Executivo limita-se ao subsídio do Governador, podendo emenda estadual fixar como…\"",
@@ -25391,7 +25391,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_03_cf88",
+    "lessonId": "leg_16_cf88_p2",
     "wrongReasons": [
       "Você marcou \"É lícita a acumulação remunerada de três cargos públicos privativos de professor da rede…\", o que diverge do critério da questão. A resposta correta estabelece: \"A proibição de acumular estende-se a empregos e funções em autarquias, fundações, estatais e…\"",
       "Você marcou \"Permite-se a acumulação remunerada de dois cargos ou empregos privativos de profissionais…\", o que diverge do critério da questão. A resposta correta estabelece: \"A proibição de acumular estende-se a empregos e funções em autarquias, fundações, estatais e…\"",
@@ -25421,7 +25421,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_03_cf88",
+    "lessonId": "leg_16_cf88_p2",
     "wrongReasons": [
       "Você marcou \"A criação de subsidiárias das entidades da administração indireta depende de decreto…\", o que diverge do critério da questão. A resposta correta estabelece: \"Somente por lei específica cria-se autarquia e autoriza-se instituição de empresa pública…\"",
       "Você marcou \"A administração fazendária e seus servidores fiscais concorrem em igualdade hierárquica…\", o que diverge do critério da questão. A resposta correta estabelece: \"Somente por lei específica cria-se autarquia e autoriza-se instituição de empresa pública…\"",
@@ -25451,7 +25451,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_03_cf88",
+    "lessonId": "leg_16_cf88_p2",
     "wrongReasons": [
       "Você marcou \"O acesso dos usuários a registros administrativos e informações sobre atos de governo é…\", o que diverge do critério da questão. A resposta correta estabelece: \"A publicidade oficial tem caráter educativo, informativo ou de orientação social sem promoção…\"",
       "Você marcou \"As restrições impostas ao ocupante de cargo que possibilite acesso a informações…\", o que diverge do critério da questão. A resposta correta estabelece: \"A publicidade oficial tem caráter educativo, informativo ou de orientação social sem promoção…\"",
@@ -25481,7 +25481,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_03_cf88",
+    "lessonId": "leg_16_cf88_p2",
     "wrongReasons": [
       "Você marcou \"É permitida a percepção simultânea de proventos de aposentadoria de regime próprio com a…\", o que diverge do critério da questão. A resposta correta estabelece: \"O servidor efetivo pode ser readaptado por limitação física ou mental com remuneração de origem e…\"",
       "",
@@ -25541,7 +25541,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_03_cf88",
+    "lessonId": "leg_16_cf88_p2",
     "wrongReasons": [
       "Você marcou \"A inaplicabilidade da autonomia didático-científica e patrimonial às instituições de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Autonomia didático-científica, administrativa e financeira, indissociabilidade de ensino, pesquisa…\"",
       "Você marcou \"A faculdade de admitir professores estrangeiros em programas de pós-graduação…\", o que diverge do critério da questão. A resposta correta estabelece: \"Autonomia didático-científica, administrativa e financeira, indissociabilidade de ensino, pesquisa…\"",
@@ -25571,7 +25571,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_03_cf88",
+    "lessonId": "leg_16_cf88_p2",
     "wrongReasons": [
       "Você marcou \"Os programas suplementares de material didático-escolar, transporte, alimentação e…\", o que diverge do critério da questão. A resposta correta estabelece: \"Educação básica obrigatória dos 4 aos 17 anos, creche e pré-escola até 5 anos, AEE…\"",
       "Você marcou \"A educação básica obrigatória e gratuita abrange a faixa etária de seis a quatorze anos…\", o que diverge do critério da questão. A resposta correta estabelece: \"Educação básica obrigatória dos 4 aos 17 anos, creche e pré-escola até 5 anos, AEE…\"",
@@ -25661,7 +25661,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_03_cf88",
+    "lessonId": "leg_16_cf88_p2",
     "wrongReasons": [
       "Você marcou \"As cotas estaduais e municipais da contribuição social do salário-educação são…\", o que diverge do critério da questão. A resposta correta estabelece: \"A União aplica no mínimo 18% e Estados, DF e Municípios no mínimo 25% da receita de impostos em…\"",
       "A opção marcada informa \"Art. 212\", mas o enunciado exige \"18%\" (e \"25%\"). Correta: \"A União aplica no mínimo 18% e Estados, DF e Municípios no mínimo 25% da receita de impostos…\"",
@@ -25691,7 +25691,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_03_cf88",
+    "lessonId": "leg_16_cf88_p2",
     "wrongReasons": [
       "A opção marcada informa \"Art. 212-A\" (e \"25%\"), mas o enunciado exige \"23%\" (e \"70%\"). Correta: \"A União complementa no mínimo 23% (10 p.p. VAAF, mínimo 10,5 p.p. VAAT e 2,5 p.p.…\"",
       "A opção marcada informa \"20%\", mas o enunciado exige \"23%\" (e \"70%\"). Correta: \"A União complementa no mínimo 23% (10 p.p. VAAF, mínimo 10,5 p.p. VAAT e 2,5 p.p.…\"",
@@ -25871,7 +25871,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "CLT (Decreto-Lei nº 5.452/1943, alt. pela Lei nº 13.467/2017) — Regulamenta duração da jornada de trabalho, intervalos de descanso, trabalho noturno e regras de concessão/fracionamento de férias.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_04_clt",
+    "lessonId": "leg_17_clt_p2",
     "wrongReasons": [
       "",
       "Você marcou \"Para conclusão de serviços inadiáveis ou prevenção de prejuízo manifesto, o trabalho…\", o que diverge do critério da questão. A resposta correta estabelece: \"O excesso independe de norma coletiva, limitando-se a 12 horas em serviços inadiáveis, e a…\"",
@@ -25901,7 +25901,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "CLT (Decreto-Lei nº 5.452/1943, alt. pela Lei nº 13.467/2017) — Regulamenta duração da jornada de trabalho, intervalos de descanso, trabalho noturno e regras de concessão/fracionamento de férias.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_16_cf88_p2",
+    "lessonId": "leg_17_clt_p2",
     "wrongReasons": [
       "A opção marcada informa \"50%\", mas o enunciado exige \"40%\". Correta: \"Quem exerce atividade externa incompatível com fixação de horário anotada na CTPS e registro…\"",
       "Você marcou \"Todos os empregados em regime de teletrabalho, independentemente de prestarem serviços…\", o que diverge do critério da questão. A resposta correta estabelece: \"Quem exerce atividade externa incompatível com fixação de horário anotada na CTPS e registro…\"",
@@ -25931,7 +25931,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "CLT (Decreto-Lei nº 5.452/1943, alt. pela Lei nº 13.467/2017) — Regulamenta duração da jornada de trabalho, intervalos de descanso, trabalho noturno e regras de concessão/fracionamento de férias.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_20_maria_penha_p2",
+    "lessonId": "leg_17_clt_p2",
     "wrongReasons": [
       "",
       "A opção marcada informa \"220 horas\", mas o enunciado exige \"11 horas\" (e \"24 horas\"). Correta: \"O salário-hora do mensalista divide o salário por 30 vezes a duração diária, o descanso…\"",
@@ -25991,7 +25991,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "CLT (Decreto-Lei nº 5.452/1943, alt. pela Lei nº 13.467/2017) — Regulamenta duração da jornada de trabalho, intervalos de descanso, trabalho noturno e regras de concessão/fracionamento de férias.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_04_clt",
+    "lessonId": "leg_17_clt_p2",
     "wrongReasons": [
       "",
       "Você marcou \"Nos serviços permanentes de mecanografia, a cada 60 minutos de trabalho consecutivo…\", o que diverge do critério da questão. A resposta correta estabelece: \"Na mecanografia há repouso de 10 minutos a cada 90 minutos não deduzido da jornada; o trabalho…\"",
@@ -26051,7 +26051,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "CLT (Decreto-Lei nº 5.452/1943, alt. pela Lei nº 13.467/2017) — Regulamenta duração da jornada de trabalho, intervalos de descanso, trabalho noturno e regras de concessão/fracionamento de férias.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_14_lei14498_p2",
+    "lessonId": "leg_17_clt_p2",
     "wrongReasons": [
       "",
       "Você marcou \"O comparecimento habitual às dependências do empregador para atividades específicas que…\", o que diverge do critério da questão. A resposta correta estabelece: \"Retorno ao presencial pelo empregador exige transição mínima de 15 dias em aditivo, equipamentos…\"",
@@ -26201,7 +26201,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_05_igualdade_fed",
+    "lessonId": "leg_18_igualdade_fed_p2",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"Parcela da população nacional classificada exclusivamente por critérios fenotípicos…\". O correto é: \"Conjunto de pessoas que se autodeclaram pretas e pardas, conforme o quesito cor ou raça usado…\"",
       "Você marcou \"Conjunto de indivíduos que possuam ascendência africana comprovada por documentação civil…\", o que diverge do critério da questão. A resposta correta estabelece: \"Conjunto de pessoas que se autodeclaram pretas e pardas, conforme o quesito cor ou raça usado pelo…\"",
@@ -26231,7 +26231,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_05_igualdade_fed",
+    "lessonId": "leg_18_igualdade_fed_p2",
     "wrongReasons": [
       "Você marcou \"Criação de regime tributário diferenciado e isenção permanente de contribuições…\", o que diverge do critério da questão. A resposta correta estabelece: \"Inclusão nas políticas públicas de desenvolvimento econômico e social.\"",
       "",
@@ -26321,7 +26321,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_19_igualdade_rs_p2",
+    "lessonId": "leg_18_igualdade_fed_p2",
     "wrongReasons": [
       "Você marcou \"A capoeira é reconhecida como manifestação folclórica regional, sendo vedada sua…\", o que diverge do critério da questão. A resposta correta estabelece: \"A capoeira é reconhecida como desporto de criação nacional, sendo facultada a participação de…\"",
       "Você marcou \"A prática da capoeira integra o patrimônio imaterial de responsabilidade dos municípios…\", o que diverge do critério da questão. A resposta correta estabelece: \"A capoeira é reconhecida como desporto de criação nacional, sendo facultada a participação de…\"",
@@ -26381,7 +26381,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_19_igualdade_rs_p2",
+    "lessonId": "leg_18_igualdade_fed_p2",
     "wrongReasons": [
       "Você marcou \"O reconhecimento da propriedade definitiva depende da comprovação de aquisição onerosa…\", o que diverge do critério da questão. A resposta correta estabelece: \"Aos remanescentes das comunidades dos quilombos que estejam ocupando suas terras é reconhecida a…\"",
       "",
@@ -26441,7 +26441,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_19_igualdade_rs_p2",
+    "lessonId": "leg_18_igualdade_fed_p2",
     "wrongReasons": [
       "Você marcou \"A obrigatoriedade de coleta do segmento étnico-racial abrange os cadastros do Regime…\", o que diverge do critério da questão. A resposta correta estabelece: \"Os registros administrativos direcionados a órgãos públicos e empregadores privados devem conter…\"",
       "Você marcou \"A identificação étnico-racial prevista na lei utiliza classificação binária própria…\", o que diverge do critério da questão. A resposta correta estabelece: \"Os registros administrativos direcionados a órgãos públicos e empregadores privados devem conter…\"",
@@ -26501,7 +26501,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_19_igualdade_rs_p2",
+    "lessonId": "leg_18_igualdade_fed_p2",
     "wrongReasons": [
       "",
       "Você marcou \"O Estatuto determina que as agências de publicidade privadas submetam previamente todos…\", o que diverge do critério da questão. A resposta correta estabelece: \"Na produção de filmes e peças publicitárias contratadas por órgãos e entidades federais, devem…\"",
@@ -26531,7 +26531,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_05_igualdade_fed",
+    "lessonId": "leg_18_igualdade_fed_p2",
     "wrongReasons": [
       "Você marcou \"Trata-se de consórcio público de adesão compulsória para todos os Estados e Municípios…\", o que diverge do critério da questão. A resposta correta estabelece: \"Trata-se de forma de organização e articulação voltada à implementação de políticas e serviços para…\"",
       "Você marcou \"Constitui órgão autônomo do Poder Judiciário federal responsável pelo julgamento…\", o que diverge do critério da questão. A resposta correta estabelece: \"Trata-se de forma de organização e articulação voltada à implementação de políticas e serviços para…\"",
@@ -26561,7 +26561,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_05_igualdade_fed",
+    "lessonId": "leg_18_igualdade_fed_p2",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"A cada três anos, exclusivamente por amostragem restrita aos cargos efetivos…\". O correto é: \"A cada cinco anos, com o objetivo de identificar o percentual de ocupação por parte de…\"",
       "Você marcou \"Anualmente, mediante consolidação automática dos dados encaminhados pelas secretarias…\", o que diverge do critério da questão. A resposta correta estabelece: \"A cada cinco anos, com o objetivo de identificar o percentual de ocupação por parte de segmentos…\"",
@@ -26621,7 +26621,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_06_igualdade_rs",
+    "lessonId": "leg_19_igualdade_rs_p2",
     "wrongReasons": [
       "Você marcou \"As medidas estaduais de combate à intolerância religiosa condicionam-se à adesão formal…\", o que diverge do critério da questão. A resposta correta estabelece: \"O Estatuto combate a intolerância religiosa contra quaisquer religiões, devendo o Poder Público…\"",
       "Você marcou \"A tutela legal contra atos de intolerância religiosa aplica-se quando o fato ocorrer…\", o que diverge do critério da questão. A resposta correta estabelece: \"O Estatuto combate a intolerância religiosa contra quaisquer religiões, devendo o Poder Público…\"",
@@ -26711,7 +26711,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_18_igualdade_fed_p2",
+    "lessonId": "leg_19_igualdade_rs_p2",
     "wrongReasons": [
       "Você marcou \"A assistência médica específica para a população negra é assegurada na rede suplementar…\", o que diverge do critério da questão. A resposta correta estabelece: \"A saúde dos negros será garantida mediante políticas sociais e econômicas voltadas à prevenção e ao…\"",
       "Você marcou \"A legislação estadual atribui aos conselhos municipais de assistência social o custeio…\", o que diverge do critério da questão. A resposta correta estabelece: \"A saúde dos negros será garantida mediante políticas sociais e econômicas voltadas à prevenção e ao…\"",
@@ -26741,7 +26741,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Estadual RS nº 14.498/2014 — Institui o Plano de Empregos, Funções e Salários (regime CLT, quadros permanentes e em comissão, promoções e adicionais) da Fundação Liberato.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_18_igualdade_fed_p2",
+    "lessonId": "leg_19_igualdade_rs_p2",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"apenas\") ao afirmar \"A capacitação de lideranças sociais prevista no Estatuto destina-se apenas a…\". O correto é: \"O Estatuto prevê a inclusão da saúde da população negra na capacitação de lideranças para…\"",
       "Você marcou \"A participação de lideranças de movimentos sociais no controle social do SUS é vedada…\", o que diverge do critério da questão. A resposta correta estabelece: \"O Estatuto prevê a inclusão da saúde da população negra na capacitação de lideranças para controle…\"",
@@ -26771,7 +26771,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1200,
     "lawFootnote": "Lei Estadual RS nº 14.498/2014 — Institui o Plano de Empregos, Funções e Salários (regime CLT, quadros permanentes e em comissão, promoções e adicionais) da Fundação Liberato.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_18_igualdade_fed_p2",
+    "lessonId": "leg_19_igualdade_rs_p2",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"A capacitação dos profissionais da rede pública estadual exclui o enfrentamento ao…\". O correto é: \"O Estatuto institui políticas públicas de incentivo à pesquisa científica e tecnológica sobre…\"",
       "Você marcou \"O financiamento estadual de pesquisas epidemiológicas sobre a população negra…\", o que diverge do critério da questão. A resposta correta estabelece: \"O Estatuto institui políticas públicas de incentivo à pesquisa científica e tecnológica sobre saúde…\"",
@@ -27041,7 +27041,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 11.340/2006 (Lei Maria da Penha) — Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher (5 formas de violência e medidas protetivas).",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_07_maria_penha",
+    "lessonId": "leg_20_maria_penha_p2",
     "wrongReasons": [
       "40-A (incluído pela Lei nº 14.550/2023) da Lei nº 11.340/2006, configura violência doméstica e familiar contra a mulher qualquer ação ou omissão baseada no gênero no âmbito da unidade doméstica, da família ou em qualquer relação íntima de afeto, independentemente de coabitação, orientação sexual, causa ou motivação da violência.",
       "Você marcou \"A aplicação da lei exige que o agressor e a vítima mantenham coabitação atual no mesmo…\", o que diverge do critério da questão. A resposta correta estabelece: \"Aplica-se a ações baseadas no gênero nos âmbitos doméstico, familiar ou afetivo, sem exigir…\"",
@@ -27071,7 +27071,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 11.340/2006 (Lei Maria da Penha) — Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher (5 formas de violência e medidas protetivas).",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_07_maria_penha",
+    "lessonId": "leg_20_maria_penha_p2",
     "wrongReasons": [
       "Você marcou \"Violência psicológica configura-se na agressão verbal pública que caracterize crime…\", o que diverge do critério da questão. A resposta correta estabelece: \"Violência patrimonial envolve retenção, subtração ou destruição de objetos, documentos, bens ou…\"",
       "",
@@ -27101,7 +27101,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 11.340/2006 (Lei Maria da Penha) — Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher (5 formas de violência e medidas protetivas).",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_07_maria_penha",
+    "lessonId": "leg_20_maria_penha_p2",
     "wrongReasons": [
       "",
       "Você marcou \"A manutenção do vínculo trabalhista durante o afastamento decorrente de violência…\", o que diverge do critério da questão. A resposta correta estabelece: \"É assegurado à mulher acesso prioritário à remoção quando servidora pública e manutenção do vínculo…\"",
@@ -27131,7 +27131,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 11.340/2006 (Lei Maria da Penha) — Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher (5 formas de violência e medidas protetivas).",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_07_maria_penha",
+    "lessonId": "leg_20_maria_penha_p2",
     "wrongReasons": [
       "Você marcou \"O atendimento policial às vítimas deve ocorrer em delegacias especializadas durante o…\", o que diverge do critério da questão. A resposta correta estabelece: \"O atendimento será especializado, ininterrupto e preferencialmente por servidoras capacitadas…\"",
       "Você marcou \"A inquirição da vítima pela autoridade policial deve ocorrer na presença do agressor para…\", o que diverge do critério da questão. A resposta correta estabelece: \"O atendimento será especializado, ininterrupto e preferencialmente por servidoras capacitadas…\"",
@@ -27191,7 +27191,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 11.340/2006 (Lei Maria da Penha) — Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher (5 formas de violência e medidas protetivas).",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_07_maria_penha",
+    "lessonId": "leg_20_maria_penha_p2",
     "wrongReasons": [
       "Você marcou \"O juiz deve homologar de plano a renúncia apresentada por petição escrita nos autos, sem…\", o que diverge do critério da questão. A resposta correta estabelece: \"A renúncia à representação só será admitida perante o juiz, em audiência especialmente designada…\"",
       "Você marcou \"Os crimes de lesão corporal leve praticados contra mulher no âmbito doméstico dependem de…\", o que diverge do critério da questão. A resposta correta estabelece: \"A renúncia à representação só será admitida perante o juiz, em audiência especialmente designada…\"",
@@ -27221,7 +27221,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 11.340/2006 (Lei Maria da Penha) — Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher (5 formas de violência e medidas protetivas).",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_07_maria_penha",
+    "lessonId": "leg_20_maria_penha_p2",
     "wrongReasons": [
       "Você marcou \"É proibida a fixação de indenização civil por danos morais em favor da ofendida na…\", o que diverge do critério da questão. A resposta correta estabelece: \"É vedada a aplicação de penas de cesta básica ou outras de prestação pecuniária, bem como a…\"",
       "",
@@ -27251,7 +27251,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 11.340/2006 (Lei Maria da Penha) — Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher (5 formas de violência e medidas protetivas).",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_07_maria_penha",
+    "lessonId": "leg_20_maria_penha_p2",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"apenas\") ao afirmar \"A proteção do sigilo nominal aplica-se apenas na fase do inquérito policial…\". O correto é: \"O nome da ofendida será mantido em sigilo nos processos em que se apuram crimes praticados no…\"",
       "Você marcou \"A decretação de sigilo sobre o nome da ofendida depende de requerimento expresso da…\", o que diverge do critério da questão. A resposta correta estabelece: \"O nome da ofendida será mantido em sigilo nos processos em que se apuram crimes praticados no…\"",
@@ -27281,7 +27281,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 11.340/2006 (Lei Maria da Penha) — Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher (5 formas de violência e medidas protetivas).",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_07_maria_penha",
+    "lessonId": "leg_20_maria_penha_p2",
     "wrongReasons": [
       "",
       "Você marcou \"No prazo de cinco dias úteis, o juiz deverá remeter o expediente ao Ministério Público…\", o que diverge do critério da questão. A resposta correta estabelece: \"No prazo de quarenta e oito horas, caberá ao juiz conhecer do expediente e do pedido, decidir sobre…\"",
@@ -27311,7 +27311,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 11.340/2006 (Lei Maria da Penha) — Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher (5 formas de violência e medidas protetivas).",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_07_maria_penha",
+    "lessonId": "leg_20_maria_penha_p2",
     "wrongReasons": [
       "Você marcou \"O prazo máximo de vigência das medidas protetivas de urgência é fixado em cento e oitenta…\", o que diverge do critério da questão. A resposta correta estabelece: \"As medidas protetivas serão concedidas em juízo de cognição sumária a partir do depoimento ou…\"",
       "",
@@ -27341,7 +27341,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 11.340/2006 (Lei Maria da Penha) — Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher (5 formas de violência e medidas protetivas).",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_07_maria_penha",
+    "lessonId": "leg_20_maria_penha_p2",
     "wrongReasons": [
       "Você marcou \"A restrição do porte de armas aplica-se a civis, sem alcançar agentes de segurança…\", o que diverge do critério da questão. A resposta correta estabelece: \"Pode determinar afastamento do lar, alimentos provisionais, programas de reeducação e monitoração…\"",
       "Você marcou \"A suspensão de visitas aos dependentes menores compete ao juízo da vara cível de família…\", o que diverge do critério da questão. A resposta correta estabelece: \"Pode determinar afastamento do lar, alimentos provisionais, programas de reeducação e monitoração…\"",
@@ -27491,7 +27491,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 13.146/2015 (LBI — Estatuto da Pessoa com Deficiência) — Assegura inclusão escolar, acessibilidade, avaliação biopsicossocial e veda cobrança adicional em escolas privadas.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_23_ldb_p2",
+    "lessonId": "leg_21_lbi_p2",
     "wrongReasons": [
       "Você marcou \"A ausência do cordão de girassóis acarreta a presunção relativa de ausência de…\", o que diverge do critério da questão. A resposta correta estabelece: \"É instituído o cordão de fita com desenhos de girassóis como símbolo nacional de identificação de…\"",
       "Você marcou \"A utilização do cordão de girassóis desobriga a pessoa com deficiência da apresentação de…\", o que diverge do critério da questão. A resposta correta estabelece: \"É instituído o cordão de fita com desenhos de girassóis como símbolo nacional de identificação de…\"",
@@ -27521,7 +27521,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 13.146/2015 (LBI — Estatuto da Pessoa com Deficiência) — Assegura inclusão escolar, acessibilidade, avaliação biopsicossocial e veda cobrança adicional em escolas privadas.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_08_lbi",
+    "lessonId": "leg_21_lbi_p2",
     "wrongReasons": [
       "Você marcou \"Alteração compulsória do mobiliário urbano mediante autorização de conselho municipal de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Concepção de produtos, ambientes, programas e serviços para uso por todos, sem adaptação específica.\"",
       "",
@@ -27581,7 +27581,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 11.340/2006 (Lei Maria da Penha) — Cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher (5 formas de violência e medidas protetivas).",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_20_maria_penha_p2",
+    "lessonId": "leg_21_lbi_p2",
     "wrongReasons": [
       "Você marcou \"A deficiência intelectual ou mental torna o indivíduo absolutamente incapaz para os atos…\", o que diverge do critério da questão. A resposta correta estabelece: \"A deficiência não afeta a plena capacidade civil; a curatela é extraordinária e a decisão apoiada…\"",
       "Você marcou \"A tomada de decisão apoiada consiste em procedimento unilateral no qual o Ministério…\", o que diverge do critério da questão. A resposta correta estabelece: \"A deficiência não afeta a plena capacidade civil; a curatela é extraordinária e a decisão apoiada…\"",
@@ -27611,7 +27611,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 13.146/2015 (LBI — Estatuto da Pessoa com Deficiência) — Assegura inclusão escolar, acessibilidade, avaliação biopsicossocial e veda cobrança adicional em escolas privadas.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_18_igualdade_fed_p2",
+    "lessonId": "leg_21_lbi_p2",
     "wrongReasons": [
       "Você marcou \"A pessoa com deficiência é obrigada a fruir de todos os benefícios assistenciais e ações…\", o que diverge do critério da questão. A resposta correta estabelece: \"É vedada às operadoras de planos de saúde qualquer discriminação ou cobrança diferenciada em razão…\"",
       "Você marcou \"As empresas operadoras de planos de saúde privados podem recusar a adesão de pessoa com…\", o que diverge do critério da questão. A resposta correta estabelece: \"É vedada às operadoras de planos de saúde qualquer discriminação ou cobrança diferenciada em razão…\"",
@@ -27671,7 +27671,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 13.146/2015 (LBI — Estatuto da Pessoa com Deficiência) — Assegura inclusão escolar, acessibilidade, avaliação biopsicossocial e veda cobrança adicional em escolas privadas.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_08_lbi",
+    "lessonId": "leg_21_lbi_p2",
     "wrongReasons": [
       "Você marcou \"As pessoas jurídicas de direito público e privado são autorizadas a exigir aptidão física…\", o que diverge do critério da questão. A resposta correta estabelece: \"É garantido o trabalho de livre escolha, em igualdade de oportunidades, com suportes e tecnologias…\"",
       "Você marcou \"A restrição ao trabalho da pessoa com deficiência e a diferenciação remuneratória…\", o que diverge do critério da questão. A resposta correta estabelece: \"É garantido o trabalho de livre escolha, em igualdade de oportunidades, com suportes e tecnologias…\"",
@@ -27701,7 +27701,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 13.146/2015 (LBI — Estatuto da Pessoa com Deficiência) — Assegura inclusão escolar, acessibilidade, avaliação biopsicossocial e veda cobrança adicional em escolas privadas.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_16_cf88_p2",
+    "lessonId": "leg_21_lbi_p2",
     "wrongReasons": [
       "A opção marcada informa \"5%\", mas o enunciado exige \"3%\". Correta: \"Reserva de, no mínimo, 3% das unidades habitacionais, com prioridade na aquisição para moradia…\"",
       "A opção marcada informa \"2%\", mas o enunciado exige \"3%\". Correta: \"Reserva de, no mínimo, 3% das unidades habitacionais, com prioridade na aquisição para moradia…\"",
@@ -27851,7 +27851,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_15_estatuto_p2",
+    "lessonId": "leg_21_lbi_p2",
     "wrongReasons": [
       "Você marcou \"A conduta de reter ou utilizar cartão magnético de pessoa com deficiência destinado ao…\", o que diverge do critério da questão. A resposta correta estabelece: \"Reter ou utilizar cartão magnético ou documento de pessoa com deficiência destinado ao recebimento…\"",
       "Você marcou \"O crime de praticar, induzir ou incitar discriminação de pessoa em razão de sua…\", o que diverge do critério da questão. A resposta correta estabelece: \"Reter ou utilizar cartão magnético ou documento de pessoa com deficiência destinado ao recebimento…\"",
@@ -27911,7 +27911,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 13.709/2018 (LGPD) — Lei Geral de Proteção de Dados Pessoais; regula tratamento de dados comuns, sensíveis e de crianças/adolescentes sob fiscalização da ANPD.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_09_lgpd",
+    "lessonId": "leg_22_lgpd_p2",
     "wrongReasons": [
       "",
       "Você marcou \"Operador é a pessoa natural ou jurídica, de direito público ou privado, a quem competem…\", o que diverge do critério da questão. A resposta correta estabelece: \"Dado sensível refere-se a origem racial, religião, opinião política, sindicato, saúde, vida sexual…\"",
@@ -27971,7 +27971,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 13.709/2018 (LGPD) — Lei Geral de Proteção de Dados Pessoais; regula tratamento de dados comuns, sensíveis e de crianças/adolescentes sob fiscalização da ANPD.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_09_lgpd",
+    "lessonId": "leg_22_lgpd_p2",
     "wrongReasons": [
       "Você marcou \"A base legal da proteção do crédito depende de autorização judicial específica para cada…\", o que diverge do critério da questão. A resposta correta estabelece: \"O tratamento pode ser realizado para atender aos interesses legítimos do controlador ou de…\"",
       "Você marcou \"A execução de contrato firmado com o titular autoriza o tratamento de dados pessoais após…\", o que diverge do critério da questão. A resposta correta estabelece: \"O tratamento pode ser realizado para atender aos interesses legítimos do controlador ou de…\"",
@@ -28001,7 +28001,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 13.709/2018 (LGPD) — Lei Geral de Proteção de Dados Pessoais; regula tratamento de dados comuns, sensíveis e de crianças/adolescentes sob fiscalização da ANPD.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_09_lgpd",
+    "lessonId": "leg_22_lgpd_p2",
     "wrongReasons": [
       "Você marcou \"O consentimento para tratamento de dados pessoais sensíveis pode ser tácito ou inserido…\", o que diverge do critério da questão. A resposta correta estabelece: \"Sem fornecimento de consentimento do titular, o tratamento de dados sensíveis é admitido quando…\"",
       "Você marcou \"O legítimo interesse do controlador ou de terceiro constitui hipótese legal expressamente…\", o que diverge do critério da questão. A resposta correta estabelece: \"Sem fornecimento de consentimento do titular, o tratamento de dados sensíveis é admitido quando…\"",
@@ -28121,7 +28121,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 13.709/2018 (LGPD) — Lei Geral de Proteção de Dados Pessoais; regula tratamento de dados comuns, sensíveis e de crianças/adolescentes sob fiscalização da ANPD.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_09_lgpd",
+    "lessonId": "leg_22_lgpd_p2",
     "wrongReasons": [
       "Você marcou \"A revisão de decisões automatizadas prevista na LGPD exige obrigatoriamente que a…\", o que diverge do critério da questão. A resposta correta estabelece: \"O titular tem direito a solicitar a revisão de decisões tomadas unicamente com base em tratamento…\"",
       "Você marcou \"O controlador fica obrigado a revelar o código-fonte proprietário e os segredos comercial…\", o que diverge do critério da questão. A resposta correta estabelece: \"O titular tem direito a solicitar a revisão de decisões tomadas unicamente com base em tratamento…\"",
@@ -28181,7 +28181,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Estadual RS nº 14.498/2014 — Institui o Plano de Empregos, Funções e Salários (regime CLT, quadros permanentes e em comissão, promoções e adicionais) da Fundação Liberato.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_09_lgpd",
+    "lessonId": "leg_22_lgpd_p2",
     "wrongReasons": [
       "Você marcou \"Quando o operador contratado declarar unilateralmente por correio eletrônico que o país…\", o que diverge do critério da questão. A resposta correta estabelece: \"Quando o controlador oferecer e comprovar garantias de cumprimento dos princípios, dos direitos do…\"",
       "Você marcou \"Automaticamente para países membros da Organização das Nações Unidas, sem necessidade de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Quando o controlador oferecer e comprovar garantias de cumprimento dos princípios, dos direitos do…\"",
@@ -28301,7 +28301,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 9.394/1996 (LDB, atualizada pelas Leis nº 14.533/2023 e nº 14.811/2024) — Estabelece as diretrizes e bases da educação nacional, Educação Digital (PNED) e Segurança Escolar.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_16_cf88_p2",
+    "lessonId": "leg_23_ldb_p2",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"apenas\") ao afirmar \"Igualdade de condições para ingresso na educação superior sem abrangência da…\". O correto é: \"Pluralismo de ideias e de concepções pedagógicas; valorização do profissional da educação…\"",
       "Você marcou \"Gratuidade exclusiva do ensino fundamental em estabelecimentos oficiais; uniformidade de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Pluralismo de ideias e de concepções pedagógicas; valorização do profissional da educação escolar…\"",
@@ -28331,7 +28331,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 9.394/1996 (LDB, atualizada pelas Leis nº 14.533/2023 e nº 14.811/2024) — Estabelece as diretrizes e bases da educação nacional, Educação Digital (PNED) e Segurança Escolar.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_16_cf88_p2",
+    "lessonId": "leg_23_ldb_p2",
     "wrongReasons": [
       "Você marcou \"O atendimento educacional ao aluno da educação básica internado para tratamento de saúde…\", o que diverge do critério da questão. A resposta correta estabelece: \"O acesso à educação básica obrigatória é direito público subjetivo, e ao aluno internado por tempo…\"",
       "Você marcou \"A comprovação de negligência da autoridade competente para garantir o oferecimento do…\", o que diverge do critério da questão. A resposta correta estabelece: \"O acesso à educação básica obrigatória é direito público subjetivo, e ao aluno internado por tempo…\"",
@@ -28361,7 +28361,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 9.394/1996 (LDB, atualizada pelas Leis nº 14.533/2023 e nº 14.811/2024) — Estabelece as diretrizes e bases da educação nacional, Educação Digital (PNED) e Segurança Escolar.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_24_pnept_p2",
+    "lessonId": "leg_23_ldb_p2",
     "wrongReasons": [
       "Você marcou \"Compete à União assumir a oferta presencial do ensino médio técnico no território…\", o que diverge do critério da questão. A resposta correta estabelece: \"Cabe à União baixar normas gerais sobre cursos de graduação e pós-graduação; cabe aos Estados…\"",
       "",
@@ -28451,7 +28451,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "CLT (Decreto-Lei nº 5.452/1943, alt. pela Lei nº 13.467/2017) — Regulamenta duração da jornada de trabalho, intervalos de descanso, trabalho noturno e regras de concessão/fracionamento de férias.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_20_maria_penha_p2",
+    "lessonId": "leg_23_ldb_p2",
     "wrongReasons": [
       "",
       "Você marcou \"A Educação Física integrada à proposta pedagógica da escola é obrigatória para todos os…\", o que diverge do critério da questão. A resposta correta estabelece: \"Artes visuais, dança, música e teatro integram o componente Arte; Educação Física é facultativa ao…\"",
@@ -28481,7 +28481,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 8.069/1990 (ECA) — Estatuto da Criança e do Adolescente; define proteção integral, idades, trabalho do aprendiz (≥14), direitos escolares e deveres de comunicação ao Conselho Tutelar.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_05_igualdade_fed",
+    "lessonId": "leg_23_ldb_p2",
     "wrongReasons": [
       "",
       "Você marcou \"A educação alimentar e nutricional e os conteúdos sobre o processo de envelhecimento…\", o que diverge do critério da questão. A resposta correta estabelece: \"Filmes nacionais integram o currículo por no mínimo 2h mensais; história e cultura afro-brasileira…\"",
@@ -28541,7 +28541,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Estadual RS nº 14.498/2014 — Institui o Plano de Empregos, Funções e Salários (regime CLT, quadros permanentes e em comissão, promoções e adicionais) da Fundação Liberato.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_18_igualdade_fed_p2",
+    "lessonId": "leg_23_ldb_p2",
     "wrongReasons": [
       "",
       "Você marcou \"Conectividade Rural; Automação Industrial; Formação Docente em Mídias; e Segurança…\", o que diverge do critério da questão. A resposta correta estabelece: \"Inclusão Digital; Educação Digital Escolar; Capacitação e Especialização Digital; e Pesquisa e…\"",
@@ -28601,7 +28601,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1200,
     "lawFootnote": "Lei Estadual RS nº 14.498/2014 — Institui o Plano de Empregos, Funções e Salários (regime CLT, quadros permanentes e em comissão, promoções e adicionais) da Fundação Liberato.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_25_bncc_p2",
+    "lessonId": "leg_23_ldb_p2",
     "wrongReasons": [
       "",
       "Você marcou \"A identificação das competências digitais exigidas pela empregabilidade no eixo III…\", o que diverge do critério da questão. A resposta correta estabelece: \"O eixo de Capacitação e Especialização Digital volta-se à população em idade ativa em articulação…\"",
@@ -28631,7 +28631,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Base Nacional Comum Curricular (BNCC — Etapa Ensino Médio e EPT) — Documento normativo que define as aprendizagens essenciais, 10 competências gerais e áreas do conhecimento.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_25_bncc_p2",
+    "lessonId": "leg_23_ldb_p2",
     "wrongReasons": [
       "A opção marcada informa \"Art. 35-D\", mas o enunciado exige \"400 horas\" (e \"100 horas\"). Correta: \"A Formação Geral Básica tem carga horária mínima de 2.400 horas, admitindo-se nos cursos…\"",
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"A área de Ciências Humanas e Sociais Aplicadas passa a ser integrada exclusivamente…\". O correto é: \"A Formação Geral Básica tem carga horária mínima de 2.400 horas, admitindo-se nos cursos…\"",
@@ -28691,7 +28691,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 9.394/1996 (LDB, atualizada pelas Leis nº 14.533/2023 e nº 14.811/2024) — Estabelece as diretrizes e bases da educação nacional, Educação Digital (PNED) e Segurança Escolar.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_24_pnept_p2",
+    "lessonId": "leg_23_ldb_p2",
     "wrongReasons": [
       "Você marcou \"O conhecimento adquirido no trabalho ou na educação profissional não pode ser certificado…\", o que diverge do critério da questão. A resposta correta estabelece: \"Saberes da EPT e do trabalho podem ser avaliados e certificados para continuidade de estudos, e…\"",
       "Você marcou \"A educação profissional será desenvolvida de forma isolada em instituições especializadas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Saberes da EPT e do trabalho podem ser avaliados e certificados para continuidade de estudos, e…\"",
@@ -28721,7 +28721,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 9.394/1996 (LDB, atualizada pelas Leis nº 14.533/2023 e nº 14.811/2024) — Estabelece as diretrizes e bases da educação nacional, Educação Digital (PNED) e Segurança Escolar.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_03_cf88",
+    "lessonId": "leg_10_ldb",
     "wrongReasons": [
       "Você marcou \"Os sistemas de ensino não precisam assegurar professores com especialização adequada em…\", o que diverge do critério da questão. A resposta correta estabelece: \"Atende deficiência, TGD e altas habilidades/superdotação desde a educação infantil, prevendo…\"",
       "Você marcou \"Para estudantes com deficiência que não possam atingir o nível exigido para conclusão do…\", o que diverge do critério da questão. A resposta correta estabelece: \"Atende deficiência, TGD e altas habilidades/superdotação desde a educação infantil, prevendo…\"",
@@ -28781,7 +28781,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_16_cf88_p2",
+    "lessonId": "leg_23_ldb_p2",
     "wrongReasons": [
       "Você marcou \"As despesas com remuneração de pessoal docente em desvio de função ou em atividade alheia…\", o que diverge do critério da questão. A resposta correta estabelece: \"A União aplicará anualmente nunca menos de 18%, e os Estados, o DF e os Municípios nunca menos de…\"",
       "Você marcou \"Os gastos com programas suplementares de alimentação escolar (merenda), assistência…\", o que diverge do critério da questão. A resposta correta estabelece: \"A União aplicará anualmente nunca menos de 18%, e os Estados, o DF e os Municípios nunca menos de…\"",
@@ -28811,7 +28811,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1000,
     "lawFootnote": "Lei Estadual RS nº 14.498/2014 — Institui o Plano de Empregos, Funções e Salários (regime CLT, quadros permanentes e em comissão, promoções e adicionais) da Fundação Liberato.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_18_igualdade_fed_p2",
+    "lessonId": "leg_26_eca_p2",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"veda\") ao afirmar \"A lei faculta a capacitação do corpo docente e veda a divulgação preventiva à…\". O correto é: \"Municípios e DF, com Estados e União, elaboram protocolos com segurança, saúde e comunidade…\"",
       "Você marcou \"A elaboração dos protocolos de proteção escolar compete ao Ministério da Justiça, sem…\", o que diverge do critério da questão. A resposta correta estabelece: \"Municípios e DF, com Estados e União, elaboram protocolos com segurança, saúde e comunidade…\"",
@@ -28841,7 +28841,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Federal nº 9.394/1996 (LDB, atualizada pelas Leis nº 14.533/2023 e nº 14.811/2024) — Estabelece as diretrizes e bases da educação nacional, Educação Digital (PNED) e Segurança Escolar.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_20_maria_penha_p2",
+    "lessonId": "leg_26_eca_p2",
     "wrongReasons": [
       "A opção marcada informa \"Art. 146-A\" (e \"6 meses\"), mas o enunciado exige \"4 anos\". Correta: \"Bullying tem pena de multa (se não houver crime mais grave); cyberbullying sujeita o agente a…\"",
       "Você marcou \"Tanto o bullying presencial quanto o cyberbullying são punidos com pena pecuniária de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Bullying tem pena de multa (se não houver crime mais grave); cyberbullying sujeita o agente a…\"",
@@ -28871,7 +28871,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_20_maria_penha_p2",
+    "lessonId": "leg_26_eca_p2",
     "wrongReasons": [
       "",
       "Você marcou \"Limitou a causa de aumento de pena no crime de induzimento à automutilação aos casos…\", o que diverge do critério da questão. A resposta correta estabelece: \"Tornou hediondos o induzimento a suicídio/automutilação em rede digital, sequestro contra menor de…\"",
@@ -28901,7 +28901,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_11_pnept",
+    "lessonId": "leg_24_pnept_p2",
     "wrongReasons": [
       "",
       "Você marcou \"A substituição da educação geral básica propedêutica no ensino médio por treinamentos…\", o que diverge do critério da questão. A resposta correta estabelece: \"A formação integral e cidadã da população, com democratização, equidade no acesso e permanência…\"",
@@ -28961,7 +28961,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_11_pnept",
+    "lessonId": "leg_24_pnept_p2",
     "wrongReasons": [
       "Você marcou \"Padronização obrigatória de carga horária idêntica para todas as áreas tecnológicas do…\", o que diverge do critério da questão. A resposta correta estabelece: \"Gestão democrática, transparente e com participação social; construção de itinerários formativos…\"",
       "",
@@ -29021,7 +29021,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_11_pnept",
+    "lessonId": "leg_24_pnept_p2",
     "wrongReasons": [
       "",
       "Você marcou \"Os três eixos da PNEPT são financiamento privado, certificação internacional e ensino à…\", o que diverge do critério da questão. A resposta correta estabelece: \"Os três eixos são coordenação e articulação de políticas (vetor transversal), expansão de ofertas e…\"",
@@ -29051,7 +29051,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_11_pnept",
+    "lessonId": "leg_24_pnept_p2",
     "wrongReasons": [
       "Você marcou \"O Sistema de Avaliação da Educação Básica (Saeb) e o Exame Nacional de Desempenho dos…\", o que diverge do critério da questão. A resposta correta estabelece: \"O Censo Escolar da Educação Básica, o Censo da Educação Superior, o Sistema Nacional de Informações…\"",
       "",
@@ -29111,7 +29111,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_10_ldb",
+    "lessonId": "leg_24_pnept_p2",
     "wrongReasons": [
       "Você marcou \"A forma integrada da educação profissional técnica de nível médio destina-se a adultos…\", o que diverge do critério da questão. A resposta correta estabelece: \"A EPT técnica de nível médio desenvolve-se nas formas articulada (integrada ou concomitante) e…\"",
       "Você marcou \"A educação profissional técnica integrada na modalidade de Educação de Jovens e Adultos…\", o que diverge do critério da questão. A resposta correta estabelece: \"A EPT técnica de nível médio desenvolve-se nas formas articulada (integrada ou concomitante) e…\"",
@@ -29141,7 +29141,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Constituição Federal de 1988 (Art. 37 e Arts. 205 a 214) — Estabelece os princípios da Administração Pública (LIMPE), concursos, acumulação de cargos e os direitos/financiamento da Educação.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_11_pnept",
+    "lessonId": "leg_24_pnept_p2",
     "wrongReasons": [
       "",
       "Você marcou \"Os cursos sequenciais de estudos e os cursos livres empresariais, excluídos os cursos de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Os cursos superiores de tecnologia, bem como a especialização, o mestrado e o doutorado…\"",
@@ -29831,7 +29831,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_18_igualdade_fed_p2",
+    "lessonId": "leg_26_eca_p2",
     "wrongReasons": [
       "Você marcou \"A realização de exames no recém-nascido visando ao diagnóstico e terapêutica de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Os estabelecimentos de saúde de gestantes devem manter prontuários individuais por 18 anos e…\"",
       "",
@@ -29891,7 +29891,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_13_eca",
+    "lessonId": "leg_26_eca_p2",
     "wrongReasons": [
       "Você marcou \"A revisão da situação do acolhido ocorre mediante requerimento dos genitores destituídos…\", o que diverge do critério da questão. A resposta correta estabelece: \"Reavalia-se o acolhimento no máximo a cada 3 meses, e a permanência institucional não excederá 18…\"",
       "A opção marcada informa \"12 meses\" (e \"36 meses\"), mas o enunciado exige \"3 meses\" (e \"18 meses\"). Correta: \"Reavalia-se o acolhimento no máximo a cada 3 meses, e a permanência institucional não excederá…\"",
@@ -29951,7 +29951,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_14_lei14498_p2",
+    "lessonId": "leg_26_eca_p2",
     "wrongReasons": [
       "Você marcou \"Os irmãos maiores de idade podem adotar seus irmãos menores órfãos sem qualquer restrição…\", o que diverge do critério da questão. A resposta correta estabelece: \"É excepcional e irrevogável; podem adotar maiores de 18 anos (16 anos mais velhos que o adotando)…\"",
       "Você marcou \"A adoção pode ser revogada por decisão judicial consensual entre adotante e adotando após…\", o que diverge do critério da questão. A resposta correta estabelece: \"É excepcional e irrevogável; podem adotar maiores de 18 anos (16 anos mais velhos que o adotando)…\"",
@@ -30011,7 +30011,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_03_cf88",
+    "lessonId": "leg_13_eca",
     "wrongReasons": [
       "Você marcou \"Os valores culturais, artísticos e históricos do contexto social do educando integram as…\", o que diverge do critério da questão. A resposta correta estabelece: \"Incentivam-se pesquisas de calendário/metodologia, respeito aos valores culturais locais e ações…\"",
       "Você marcou \"O estímulo à pesquisa educacional no ensino médio técnico desobriga a adequação de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Incentivam-se pesquisas de calendário/metodologia, respeito aos valores culturais locais e ações…\"",
@@ -30071,7 +30071,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Lei Estadual RS nº 14.498/2014 — Institui o Plano de Empregos, Funções e Salários (regime CLT, quadros permanentes e em comissão, promoções e adicionais) da Fundação Liberato.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_13_eca",
+    "lessonId": "leg_26_eca_p2",
     "wrongReasons": [
       "Você marcou \"Redução compulsória da carga horária escolar regular para priorizar a jornada produtiva…\", o que diverge do critério da questão. A resposta correta estabelece: \"Respeito à condição peculiar de pessoa em desenvolvimento e capacitação profissional adequada ao…\"",
       "Você marcou \"Substituição da formação teórica geral por treinamento operacional imediato no posto de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Respeito à condição peculiar de pessoa em desenvolvimento e capacitação profissional adequada ao…\"",
@@ -30131,7 +30131,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_13_eca",
+    "lessonId": "leg_26_eca_p2",
     "wrongReasons": [
       "Você marcou \"Será obrigatória autorização judicial prévia na Vara da Infância e da Juventude, pois a…\", o que diverge do critério da questão. A resposta correta estabelece: \"Não será exigida autorização judicial, pois o menor de 16 anos viaja acompanhado de pessoa maior…\"",
       "Você marcou \"A professora acompanhante deve obter termo de guarda provisória perante o Conselho…\", o que diverge do critério da questão. A resposta correta estabelece: \"Não será exigida autorização judicial, pois o menor de 16 anos viaja acompanhado de pessoa maior…\"",
@@ -30161,7 +30161,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_22_lgpd_p2",
+    "lessonId": "leg_26_eca_p2",
     "wrongReasons": [
       "Você marcou \"O Conselho Tutelar possui competência ordinária para determinar o afastamento do convívio…\", o que diverge do critério da questão. A resposta correta estabelece: \"Aplicam-se medidas protetivas por omissão do Estado/pais ou conduta própria; o afastamento do…\"",
       "Você marcou \"A colocação em família substituta constitui a primeira medida protetiva indicada diante…\", o que diverge do critério da questão. A resposta correta estabelece: \"Aplicam-se medidas protetivas por omissão do Estado/pais ou conduta própria; o afastamento do…\"",
@@ -30191,7 +30191,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_18_igualdade_fed_p2",
+    "lessonId": "leg_26_eca_p2",
     "wrongReasons": [
       "Você marcou \"A internação provisória decretada antes da sentença judicial de apuração de ato…\", o que diverge do critério da questão. A resposta correta estabelece: \"Considera-se a idade à data do fato; criança infratora recebe apenas medida de proteção; internação…\"",
       "Você marcou \"Ao ato infracional praticado por criança de dez anos de idade aplicam-se as medidas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Considera-se a idade à data do fato; criança infratora recebe apenas medida de proteção; internação…\"",
@@ -30221,7 +30221,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_14_lei14498_p2",
+    "lessonId": "leg_26_eca_p2",
     "wrongReasons": [
       "A opção marcada informa \"Art. 112\", mas o enunciado exige \"6 meses\" (e \"6 meses\"). Correta: \"Prestação de serviços dura até 6 meses (máximo 8h/semana, sem prejuízo à escola); liberdade…\"",
       "",
@@ -30311,7 +30311,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_18_igualdade_fed_p2",
+    "lessonId": "leg_26_eca_p2",
     "wrongReasons": [
       "",
       "Esta alternativa cai em distorção/restrição indevida (\"veda\") ao afirmar \"O impedimento previsto no Art. 140 veda a atuação conjunta de marido e mulher no…\". O correto é: \"Impede cônjuges, ascendentes/descendentes, sogro e genro/nora, irmãos, cunhados (no cunhadio)…\"",
@@ -30341,7 +30341,7 @@ window.LIBERATO_QUESTIONS = [
     "baseRating": 1400,
     "lawFootnote": "Estatuto da Fundação Liberato (Decreto Estadual RS nº 18.446/1967, alterado pelo Decreto nº 52.101/2014) — Define fins, patrimônio, órgãos (CTD, Diretoria Executiva, Curadores) e regras de gestão.",
     "footnoteSpoilerGuard": false,
-    "lessonId": "leg_22_lgpd_p2",
+    "lessonId": "leg_26_eca_p2",
     "wrongReasons": [
       "",
       "Você marcou \"Deixar o encarregado de serviço de saúde de manter registro de gestantes pelo prazo de…\", o que diverge do critério da questão. A resposta correta estabelece: \"São crimes omitir identificação neonatal/prontuário (Art. 228), submeter a vexame (Art. 232)…\"",
@@ -30399,7 +30399,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Ao longo dos três parágrafos, o texto critica a dualidade histórica entre ensino propedêutico e profissionalizante mecânico, propõe a EPT baseada no trabalho como princípio educativo e condiciona sua efetivação a investimento, valorização docente e gestão democrática.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_35_coesao_conectores_paragrafo",
+    "lessonId": "pt_01_interpretacao",
     "wrongReasons": [
       "Você marcou \"o ensino propedêutico voltado às trajetórias acadêmicas deve ser suprimido das redes…\", o que diverge do critério da questão. A resposta correta estabelece: \"a Educação Profissional e Tecnológica supera a dualidade educacional histórica ao articular…\"",
       "Você marcou \"a separação entre concepção intelectual e execução técnica constitui exigência estrutural…\", o que diverge do critério da questão. A resposta correta estabelece: \"a Educação Profissional e Tecnológica supera a dualidade educacional histórica ao articular…\"",
@@ -30455,7 +30455,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Os dois-pontos anunciam o desdobramento especificativo da expressão \"dois polos aparentemente irreconciliáveis\", detalhando-os em \"de um lado...\" e \"de outro...\".",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_31_pontuacao_oracoes",
+    "lessonId": "pt_09_pontuacao",
     "wrongReasons": [
       "Você marcou \"sinalizar a transição do discurso indireto livre para uma citação literal extraída de…\", o que diverge do critério da questão. A resposta correta estabelece: \"introduzir uma enumeração explicativa que especifica os dois modelos educacionais mencionados antes.\"",
       "Você marcou \"separar o sujeito composto da oração principal de seu predicado nominal para evitar…\", o que diverge do critério da questão. A resposta correta estabelece: \"introduzir uma enumeração explicativa que especifica os dois modelos educacionais mencionados antes.\"",
@@ -30539,7 +30539,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A intercalação delimita semanticamente o que significa assumir o \"trabalho como princípio educativo\", afastando a interpretação restrita à mera empregabilidade imediata.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_19_pontuacao_p2",
+    "lessonId": "pt_03_lexico",
     "wrongReasons": [
       "Você marcou \"assinalar uma contradição lógica entre o princípio educativo do trabalho e a necessidade…\", o que diverge do critério da questão. A resposta correta estabelece: \"intercalar uma ressalva retificadora que impede a redução do conceito de trabalho educativo à…\"",
       "",
@@ -30595,7 +30595,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O verbo aspectual incoativo \"começa a\" aliado ao particípio \"superada\" pressupõe que a dicotomia vigorava anteriormente e que sua superação encontra-se em estágio inicial, não concluído.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_32_implicitos_figuras",
+    "lessonId": "pt_11_interpretacao_p2",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"rejeita\") ao afirmar \"o mercado de trabalho contemporâneo rejeita profissionais que possuam leitura…\". O correto é: \"a dicotomia entre formação propedêutica e profissionalizante existia previamente e sua…\"",
       "Você marcou \"a empregabilidade imediata dos egressos aumenta proporcionalmente quando se suprimem os…\", o que diverge do critério da questão. A resposta correta estabelece: \"a dicotomia entre formação propedêutica e profissionalizante existia previamente e sua superação…\"",
@@ -30651,7 +30651,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O texto afirma que, sem condições materiais e autonomia pedagógica, \"o discurso da formação integral corre o risco de converter-se em retórica vazia\", ou seja, promessa verbal sem realização concreta.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_12_coesao_p2",
+    "lessonId": "pt_11_interpretacao_p2",
     "wrongReasons": [
       "",
       "Você marcou \"a ausência de normas gramaticais padronizadas na redação oficial dos documentos…\", o que diverge do critério da questão. A resposta correta estabelece: \"um discurso formal desprovido de efetividade prática por carecer de suporte material e…\"",
@@ -30735,7 +30735,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Quem se articula, articula-se *a* algo (preposição *a*), e o termo regido \"leitura crítica\" admite artigo definido feminino *a*, resultando na crase (*a* + *a* = *à*).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_18_crase_p2",
+    "lessonId": "pt_08_regencia_crase",
     "wrongReasons": [
       "Você marcou \"da exigência exclusiva do substantivo \"crítica\", cuja presença torna obrigatório o acento…\", o que diverge do critério da questão. A resposta correta estabelece: \"da regência do verbo pronominal \"articular-se\", que exige a preposição a, combinada com o artigo…\"",
       "Você marcou \"da fusão entre o pronome pessoal oblíquo átono \"a\" e o artigo indefinido feminino que…\", o que diverge do critério da questão. A resposta correta estabelece: \"da regência do verbo pronominal \"articular-se\", que exige a preposição a, combinada com o artigo…\"",
@@ -30819,7 +30819,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O texto desconstrói a ideia de neutralidade digital ao mostrar como algoritmos produzem polarização e precarização laboral, defendendo regulação democrática, inclusão e educação crítica para construir cidadania digital.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_12_coesao_p2",
+    "lessonId": "pt_01_interpretacao",
     "wrongReasons": [
       "Você marcou \"a universalização da internet garantiu por si mesma a horizontalidade plena da esfera…\", o que diverge do critério da questão. A resposta correta estabelece: \"a cultura digital reconfigura desigualdades na esfera pública e no trabalho, demandando regulação…\"",
       "Você marcou \"a solução para os conflitos produzidos pela polarização algorítmica consiste em abandonar…\", o que diverge do critério da questão. A resposta correta estabelece: \"a cultura digital reconfigura desigualdades na esfera pública e no trabalho, demandando regulação…\"",
@@ -30959,7 +30959,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O texto afirma explicitamente que, segundo a análise de Castells sobre a sociedade em rede, a conectividade não elimina assimetrias anteriores, mas redefine a inclusão e a exclusão conforme infraestrutura, letramento e capital cultural.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_35_coesao_conectores_paragrafo",
+    "lessonId": "pt_11_interpretacao_p2",
     "wrongReasons": [
       "Você marcou \"limitar o conceito de capital cultural à habilidade técnica de programar softwares…\", o que diverge do critério da questão. A resposta correta estabelece: \"reconfigurar os critérios de inclusão e exclusão social com base no acesso desigual à…\"",
       "Você marcou \"inviabilizar qualquer análise sociológica sobre estratificação social devido à fluidez…\", o que diverge do critério da questão. A resposta correta estabelece: \"reconfigurar os critérios de inclusão e exclusão social com base no acesso desigual à…\"",
@@ -31015,7 +31015,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "\"Verniz\" remete metaforicamente a um acabamento superficial que dá boa aparência a algo ocultando sua substância real — no caso, o controle algorítmico e a transferência de riscos ao trabalhador.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_02_coesao_implicitos",
+    "lessonId": "pt_38_figuras_ironia_paradoxo",
     "wrongReasons": [
       "Você marcou \"uma hipérbole quantitativa destinada a superestimar a carga horária média cumprida pelos…\", o que diverge do critério da questão. A resposta correta estabelece: \"uma metáfora crítica que associa o discurso da flexibilidade a uma camada superficial destinada a…\"",
       "Você marcou \"um pleonasmo intencional que reforça a compatibilidade natural entre controle algorítmico…\", o que diverge do critério da questão. A resposta correta estabelece: \"uma metáfora crítica que associa o discurso da flexibilidade a uma camada superficial destinada a…\"",
@@ -31043,7 +31043,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O verbo \"oculta\" funciona como gatilho pressuposicional: só é possível ocultar algo que efetivamente existe (as formas sofisticadas de controle algorítmico da jornada).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_32_implicitos_figuras",
+    "lessonId": "pt_11_interpretacao_p2",
     "wrongReasons": [
       "",
       "Você marcou \"as formas tradicionais de emprego formal foram integralmente substituídas pelo trabalho…\", o que diverge do critério da questão. A resposta correta estabelece: \"existem mecanismos reais e complexos de controle algorítmico sobre a jornada de trabalho nesses…\"",
@@ -31183,7 +31183,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O pronome pessoal \"ela\" retoma o sujeito \"a técnica\", e o pronome relativo \"que\" retoma o antecedente \"escolhas políticas\", evitando repetições e mantendo a coesão referencial.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_29_pronomes_relativos",
+    "lessonId": "pt_28_coesao_referencial",
     "wrongReasons": [
       "Você marcou \"\"educação crítica\" e \"escolhas políticas\", caracterizando um caso de coesão catafórica…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"a técnica\" e \"escolhas políticas\", garantindo a continuidade referencial anafórica sem repetição…\"",
       "",
@@ -31211,7 +31211,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O texto conclui que a técnica cristaliza escolhas políticas capazes de aprofundar desigualdades ou ampliar a autonomia, dependendo de regulação democrática, inclusão socioinformacional e educação crítica.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_02_coesao_implicitos",
+    "lessonId": "pt_01_interpretacao",
     "wrongReasons": [
       "Você marcou \"da capacidade individual de cada trabalhador isolado negociar unilateralmente as…\", o que diverge do critério da questão. A resposta correta estabelece: \"das escolhas políticas, do marco regulatório e das condições sociais de apropriação que orientam…\"",
       "Você marcou \"da velocidade exclusiva com que as inovações de hardware substituem equipamentos…\", o que diverge do critério da questão. A resposta correta estabelece: \"das escolhas políticas, do marco regulatório e das condições sociais de apropriação que orientam…\"",
@@ -31239,7 +31239,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O sintagma \"Esse quadro\" encapsula (rotula e resume) toda a situação causal exposta na oração precedente, configurando uma anáfora encapsuladora ou sumarizadora.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_38_figuras_ironia_paradoxo",
+    "lessonId": "pt_28_coesao_referencial",
     "wrongReasons": [
       "Você marcou \"coesão sequencial temporal, visto que ordena cronologicamente os eventos responsáveis…\", o que diverge do critério da questão. A resposta correta estabelece: \"anáfora encapsuladora, pois sintetiza em um sintagma nominal todo o conteúdo proposicional do…\"",
       "Esta alternativa cai em distorção/restrição indevida (\"substitui\") ao afirmar \"hiperonímia catafórica, porque substitui um termo genérico anterior por uma lista…\". O correto é: \"anáfora encapsuladora, pois sintetiza em um sintagma nominal todo o conteúdo proposicional do…\"",
@@ -31267,7 +31267,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O pronome \"este\" antecipa a proposição que vem logo em seguida após os dois-pontos (\"nenhuma decisão orçamentária será homologada...\"), caracterizando coesão catafórica.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_31_pontuacao_oracoes",
+    "lessonId": "pt_28_coesao_referencial",
     "wrongReasons": [
       "Você marcou \"substituição por hiponímia, reduzindo o campo semântico de \"decisão orçamentária\" a um…\", o que diverge do critério da questão. A resposta correta estabelece: \"catáfora, pois o demonstrativo aponta para uma informação que só é explicitada após os dois-pontos.\"",
       "Você marcou \"anáfora pronominal direta, retomando o substantivo masculino \"conselho\" localizado no…\", o que diverge do critério da questão. A resposta correta estabelece: \"catáfora, pois o demonstrativo aponta para uma informação que só é explicitada após os dois-pontos.\"",
@@ -31295,7 +31295,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A vírgula marca a omissão do verbo \"elaboraram\" já expresso na primeira oração (zeugma, modalidade de elipse), evitando repetição desnecessária sem prejudicar o sentido.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_30_pontuacao_virgula_sintaxe",
+    "lessonId": "pt_31_pontuacao_oracoes",
     "wrongReasons": [
       "Você marcou \"silepse de número, estabelecendo concordância ideológica entre o sujeito plural \"os…\", o que diverge do critério da questão. A resposta correta estabelece: \"elipse verbal (zeugma), omitindo a forma \"elaboraram\" por ser facilmente recuperável pelo contexto…\"",
       "Você marcou \"catáfora pronominal, antecipando o complemento nominal do verbo \"elaboraram\" por meio da…\", o que diverge do critério da questão. A resposta correta estabelece: \"elipse verbal (zeugma), omitindo a forma \"elaboraram\" por ser facilmente recuperável pelo contexto…\"",
@@ -31351,7 +31351,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "\"Conquanto\" é conjunção subordinativa concessiva equivalente a \"embora\" e igualmente exige o modo subjuntivo (\"garanta\"). As demais introduzem explicação/causa (\"porquanto\", \"visto que\"), conclusão (\"portanto\") ou condição (\"contanto que\").",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_32_implicitos_figuras",
+    "lessonId": "pt_20_conjuncoes_p2",
     "wrongReasons": [
       "Você marcou \"Portanto, deslocando o foco argumentativo para a consequência necessária da legislação…\", o que diverge do critério da questão. A resposta correta estabelece: \"Conquanto, preservando o emprego do verbo \"garantir\" no modo subjuntivo.\"",
       "",
@@ -31379,7 +31379,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na norma padrão, o relativo \"onde\" só deve retomar lugar físico concreto (equivalente a \"em que lugar\"). Como \"resolução normativa\" é documento/noção abstrata, o correto é \"em que\" ou \"na qual\".",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_36_relativos_cujo_onde_avancado",
+    "lessonId": "pt_29_pronomes_relativos",
     "wrongReasons": [
       "O emprego de \"em que\" nesta alternativa não atende ao critério pedido no enunciado; a forma adequada está em \"onde\" (A resolução normativa onde constam os critérios de avaliação foi publicada no início…).",
       "",
@@ -31575,7 +31575,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O advérbio aspectual \"ainda\" pressupõe a continuidade de um estado prévio: tanto na afirmação quanto na negação (\"já não enfrenta\" / \"ainda não superou\"), assume-se que o problema existia antes.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_32_implicitos_figuras",
+    "lessonId": "pt_11_interpretacao_p2",
     "wrongReasons": [
       "Você marcou \"A defasagem tecnológica mencionada na frase limita-se às unidades escolares situadas nos…\", o que diverge do critério da questão. A resposta correta estabelece: \"A defasagem nos equipamentos de informática já existia em momento anterior ao da enunciação da…\"",
       "Você marcou \"A atualização dos equipamentos de informática já foi concluída em todas as escolas…\", o que diverge do critério da questão. A resposta correta estabelece: \"A defasagem nos equipamentos de informática já existia em momento anterior ao da enunciação da…\"",
@@ -31603,7 +31603,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Verbos factivos de reação emotiva ou avaliativa (como *lamentar*, *comemorar*, *sentir*) pressupõem a veracidade da oração completiva subordinada (\"a verba foi contingenciada\"), mantendo-a sob negação da oração principal.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_32_implicitos_figuras",
+    "lessonId": "pt_11_interpretacao_p2",
     "wrongReasons": [
       "Você marcou \"Os laboratórios permanecerão fechados durante todo o ano letivo em decorrência da…\", o que diverge do critério da questão. A resposta correta estabelece: \"A verba destinada à manutenção dos laboratórios foi efetivamente contingenciada.\"",
       "Você marcou \"Nenhum outro setor administrativo da escola sofreu redução de recursos financeiros no…\", o que diverge do critério da questão. A resposta correta estabelece: \"A verba destinada à manutenção dos laboratórios foi efetivamente contingenciada.\"",
@@ -31855,7 +31855,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O elogio aparente (\"Que exemplar eficiência administrativa\") contrasta frontalmente com a situação absurda narrada (faixa de inauguração em obra sem degraus após quatro anos), caracterizando a ironia crítica.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_38_figuras_ironia_paradoxo",
+    "lessonId": "pt_24_concordancia_nominal",
     "wrongReasons": [
       "Você marcou \"catacrese, ao empregar termos concretos do cotidiano da construção civil para substituir…\", o que diverge do critério da questão. A resposta correta estabelece: \"ironia, pois elogia aparentemente a eficiência administrativa para denunciar, pelo contraste, o…\"",
       "Você marcou \"pleonasmo expressivo, ao reiterar enfaticamente a rapidez com que os órgãos responsáveis…\", o que diverge do critério da questão. A resposta correta estabelece: \"ironia, pois elogia aparentemente a eficiência administrativa para denunciar, pelo contraste, o…\"",
@@ -31967,7 +31967,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "\"Imprescritível\" (in- + prescritível) refere-se àquilo que não prescreve, isto é, cujo direito de punir do Estado não se extingue com o passar do tempo. O pagamento de fiança refere-se a \"inafiançável\", e as demais alternativas trazem erros conceituais jurídicos e lexicais.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_36_relativos_cujo_onde_avancado",
+    "lessonId": "pt_05_classes_pronomes",
     "wrongReasons": [
       "Você marcou \"permite a conversão imediata da reclusão em prestação pecuniária alternativa.\", o que diverge do critério da questão. A resposta correta estabelece: \"não perde a possibilidade de punição pelo decurso do tempo legal.\"",
       "Você marcou \"admite o pagamento de fiança durante a fase preliminar do inquérito policial.\", o que diverge do critério da questão. A resposta correta estabelece: \"não perde a possibilidade de punição pelo decurso do tempo legal.\"",
@@ -32135,7 +32135,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em linguagem jurídica, \"ônus\" significa encargo, peso, gravame ou obrigação que recai sobre alguém. As demais opções invertem o sentido, apresentando-o como benefício, incentivo ou privilégio.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_12_coesao_p2",
+    "lessonId": "pt_20_conjuncoes_p2",
     "wrongReasons": [
       "Você marcou \"incentivo pedagógico voltado à capacitação de professores da rede pública.\", o que diverge do critério da questão. A resposta correta estabelece: \"encargo.\"",
       "Você marcou \"direito subjetivo irrestrito oponível às entidades privadas sem fins lucrativos.\", o que diverge do critério da questão. A resposta correta estabelece: \"encargo.\"",
@@ -32303,7 +32303,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "\"Combate\" (substantivo abstrato que indica ação) forma-se pela supressão da terminação do verbo \"combater\" (-er → -e), configurando derivação regressiva ou deverbal.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_13_lexico_p2",
+    "lessonId": "pt_05_classes_pronomes",
     "wrongReasons": [
       "Você marcou \"composição por aglutinação com fusão silábica de dois radicais preexistentes.\", o que diverge do critério da questão. A resposta correta estabelece: \"derivação regressiva (deverbal), resultante da redução da forma verbal infinitiva.\"",
       "Você marcou \"derivação sufixal por acréscimo de desinência nominal produtiva ao radical.\", o que diverge do critério da questão. A resposta correta estabelece: \"derivação regressiva (deverbal), resultante da redução da forma verbal infinitiva.\"",
@@ -32415,7 +32415,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "\"Mandado\" é a ordem judicial expedida por autoridade competente (correto na opção D). Os erros das demais são: E) \"sessão\" (reunião/tempo de duração), e não \"seção\"; A) \"mandato\" (exercício de poder político), e não \"mandado\"; B) \"discrição\" (reserva, prudência), e não \"descrição\"; C) \"vultosa\" (volumosa, expressiva), e não \"vultuosa\" (inchada, avermelhada no rosto).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_03_lexico",
+    "lessonId": "pt_13_lexico_p2",
     "wrongReasons": [
       "Você marcou \"O parlamentar teve seu mandado cassado após a conclusão do processo disciplinar…\", o que diverge do critério da questão. A resposta correta estabelece: \"O servidor público recebeu o mandado judicial de intimação emitido pela vara cível competente.\"",
       "Você marcou \"A comissão de ética agiu com absoluta descrição ao apurar as denúncias sigilosas no órgão.\", o que diverge do critério da questão. A resposta correta estabelece: \"O servidor público recebeu o mandado judicial de intimação emitido pela vara cível competente.\"",
@@ -32471,7 +32471,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "\"Desapercebido\" significa desprovido, desprevenido, desguarnecido; o termo correto para \"não notado, não percebido\" é \"despercebido\". Todas as demais alternativas empregam corretamente os homônimos/parônimos (\"cessão\" de ceder; \"censo\" de recenseamento; \"acerca\" de sobre; \"infringir\" de transgredir).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_03_lexico",
+    "lessonId": "pt_13_lexico_p2",
     "wrongReasons": [
       "O emprego de \"cessão\" nesta alternativa não atende ao critério pedido no enunciado; a forma adequada está em \"desapercebido\" (O relatório técnico passou desapercebido pelos membros do conselho.).",
       "O emprego de \"censo\" nesta alternativa não atende ao critério pedido no enunciado; a forma adequada está em \"desapercebido\" (O relatório técnico passou desapercebido pelos membros do conselho.).",
@@ -32499,7 +32499,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na opção D, deveria constar \"assento\" (lugar para sentar-se, cadeira parlamentar), pois \"acento\" refere-se a sinal gráfico ou inflexão vocal. As demais estão corretas: \"tráfego\" (circulação), \"senso\" (juízo, entendimento) e \"conserto\" (reparo mecânico).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_14_ortografia_p2",
+    "lessonId": "pt_13_lexico_p2",
     "wrongReasons": [
       "O emprego de \"conserto\" nesta alternativa não atende ao critério pedido no enunciado; a forma adequada está em \"acento\" (\"O vereador assumiu seu acento na comissão.\").",
       "Você marcou \"\"O acento circunflexo foi mantido em 'pôde' pelo Novo Acordo Ortográfico vigente.\"\", o que diverge do critério da questão. A resposta correta estabelece: \"\"O vereador assumiu seu acento na comissão.\"\"",
@@ -32891,12 +32891,12 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O verbo \"pôr\" mantém o acento diferencial frente à preposição \"por\" (opção D correta). Nos demais itens: A exige \"pôde\" (pretérito perfeito); E apresenta sujeito singular (\"uma norma\") incompatível com o plural \"vêm\" (correto: \"vem\"); C e E exigem formas plurais e singulares respectivamente (\"têm\" e \"mantém\").",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_39_hifen_acentuacao_hiatos",
+    "lessonId": "pt_14_ortografia_p2",
     "wrongReasons": [
       "Você marcou \"A instituição mantêm programas permanentes de assistência estudantil aos vulneráveis.\", o que diverge do critério da questão. A resposta correta estabelece: \"Foi necessário pôr em prática o plano emergencial para conter os danos da enchente.\"",
       "",
       "Você marcou \"Os vereadores tem discutido a criação de novas vagas para o ensino técnico estadual.\", o que diverge do critério da questão. A resposta correta estabelece: \"Foi necessário pôr em prática o plano emergencial para conter os danos da enchente.\"",
-      "O verbo \"pôr\" mantém o acento diferencial frente à preposição \"por\" (opção D correta).",
+      "Esta opção erra o emprego do acento diferencial ou verbal exigido pela norma-padrão; o verbo 'pôr' mantém o acento circunflexo para diferenciar-se da preposição 'por'.",
       "Você marcou \"O decreto anterior dispõe sobre uma norma que ainda vêm sendo aplicada nos tribunais.\", o que diverge do critério da questão. A resposta correta estabelece: \"Foi necessário pôr em prática o plano emergencial para conter os danos da enchente.\""
     ]
   },
@@ -32919,7 +32919,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O Novo Acordo eliminou o acento circunflexo nos hiatos \"ee\" de verbos como \"creem\", \"leem\", \"deem\" e \"veem\". Contudo, atenção: no verbo \"prover\" (3ª pessoa do plural do presente do indicativo), a forma correta sem acento em \"ee\" é \"proveem\" (sem acento mesmo, enquanto \"provêm\" com circunflexo é de \"provir\"!). Logo, \"proveem\" em E está perfeitamente correto!",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_20_conjuncoes_p2",
+    "lessonId": "pt_04_ortografia",
     "wrongReasons": [
       "Você marcou \"É fundamental que os órgãos públicos dêem ampla publicidade aos editais de licitação.\", o que diverge do critério da questão. A resposta correta estabelece: \"Os conselhos gestores proveem recursos às escolas técnicas.\"",
       "Você marcou \"As testemunhas vêem acompanhando os desdobramentos do inquérito civil público.\", o que diverge do critério da questão. A resposta correta estabelece: \"Os conselhos gestores proveem recursos às escolas técnicas.\"",
@@ -32975,7 +32975,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O trema foi abolido em palavras vernáculas (\"frequência\", \"consequência\", \"tranquilidade\" — invalidando E e B). Pelo Novo Acordo, hiatos precedidos de ditongo em paroxítonas perderam o acento agudo (\"feiura\" e \"baiuca\" grafam-se sem acento, invalidando D e A).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_39_hifen_acentuacao_hiatos",
+    "lessonId": "pt_14_ortografia_p2",
     "wrongReasons": [
       "Você marcou \"O município concluiu a restauração de uma antiga baiúca instalada perto da praça central.\", o que diverge do critério da questão. A resposta correta estabelece: \"A comissão analisou a frequência dos estudantes bolsistas no curso técnico integrado.\"",
       "Você marcou \"O motorista manteve a tranqüilidade durante a fiscalização realizada pelo órgão…\", o que diverge do critério da questão. A resposta correta estabelece: \"A comissão analisou a frequência dos estudantes bolsistas no curso técnico integrado.\"",
@@ -33003,7 +33003,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "\"Caráter\" é paroxítona terminada em \"r\", regra que obriga a acentuação gráfica (como \"repórter\", \"líder\", \"açúcar\"). Em C, \"inclusão\" leva til (sinal de nasalidade), não acento gráfico; em E, \"cidadania\" termina em \"a\" (paroxítonas terminadas em \"a\" não levam acento, não é hiato átono na terminação); em D, \"público\" é proparoxítona; em A, \"saúde\" é hiato, não ditongo aberto.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_39_hifen_acentuacao_hiatos",
+    "lessonId": "pt_04_ortografia",
     "wrongReasons": [
       "Nesta opção, \"saúde\" é hiato, não ditongo aberto.",
       "",
@@ -33059,7 +33059,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O sujeito \"Os pareceres técnicos\" está no plural, exigindo a forma plural \"provêm\" (acento circunflexo). Em B, \"leis\" (plural) exige \"contêm\"; em D, \"O conjunto\" (núcleo singular) exige \"mantém\"; em A, \"conselhos\" (plural) exige \"intervêm\"; em C, \"A população\" (singular) exige \"detém\".",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_22_concordancia_verbal_geral",
+    "lessonId": "pt_07_concordancia",
     "wrongReasons": [
       "Nesta opção, \"conselhos\" (plural) exige \"intervêm\";.",
       "Nesta opção, \"leis\" (plural) exige \"contêm\";.",
@@ -33115,7 +33115,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Os prefixos \"super-\", \"hiper-\" e \"inter-\" só recebem hífen diante de palavras iniciadas por \"h\" ou \"r\". Portanto, o correto é \"superpopulação\" (sem hífen). Já \"sub-região\" (sub- + r), \"sub-bacia\" (sub- + b), \"inter-racial\" (inter- + r) e \"hiper-realista\" (hiper- + r) exigem hífen.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_20_conjuncoes_p2",
+    "lessonId": "pt_14_ortografia_p2",
     "wrongReasons": [
       "Você marcou \"O instituto implantou um sistema hiper-realista de simulação para as oficinas técnicas.\", o que diverge do critério da questão. A resposta correta estabelece: \"A super-população carcerária preocupa a sociologia jurídica.\"",
       "Você marcou \"A sub-região metropolitana recebeu investimentos prioritários em saneamento básico.\", o que diverge do critério da questão. A resposta correta estabelece: \"A super-população carcerária preocupa a sociologia jurídica.\"",
@@ -33143,7 +33143,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Os prefixos tônicos e acentuados \"pré-\", \"pós-\" e \"pró-\" exigem sempre hífen quando mantêm tonicidade e sentido próprio (\"pré-requisito\", \"pós-graduação\", \"pró-reitoria\"). Nos demais: D) vogais diferentes juntam-se sem hífen (\"autoestima\"); E) \"co-\" suprime o \"h\" e junta-se (\"coabitação\"); A) \"malfeito\" grafa-se sem hífen (só usa hífen antes de vogal, \"h\" ou \"l\"); C) dobra-se o \"r\" sem hífen (\"contrarregra\").",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_39_hifen_acentuacao_hiatos",
+    "lessonId": "pt_14_ortografia_p2",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"sempre\") ao afirmar \"\"Mal-feito\" exige hífen porque o elemento \"mal\" sempre se separa de particípios…\". O correto é: \"\"Pré-requisito\" grafa-se com hífen porque o prefixo tônico \"pré-\" possui autonomia fonética e…\"",
       "",
@@ -33227,7 +33227,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O prefixo \"re-\" aglutina-se diretamente ao radical mesmo diante de \"e\" (\"reestruturação\"). Em \"extraescolar\" e \"bioética\", as vogais finais dos prefixos são diferentes das iniciais dos segundos elementos (\"a + e\" e \"o + e\"), unindo-se sem hífen.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_39_hifen_acentuacao_hiatos",
+    "lessonId": "pt_14_ortografia_p2",
     "wrongReasons": [
       "",
       "Você marcou \"A re-estruturação da matriz curricular contemplou a educação extraescolar e a bio-ética.\", o que diverge do critério da questão. A resposta correta estabelece: \"A reestruturação da matriz curricular contemplou a educação extraescolar e a bioética.\"",
@@ -33423,7 +33423,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em I, \"exceção\" (/e-se-sãw/) tem o grupo \"xc\" pronunciado como um único fonema /s/, portanto é dígrafo consonantal (correto). Em II, \"exclusão\" (/es-klu-zãw/ ou /eks-klu-zãw/) pronuncia tanto o \"x\" quanto o \"c\" (/k/), sendo encontro consonantal, não dígrafo (incorreto). Em III, \"dig-ni-da-de\" tem encontro consonantal separável em \"gn\" (correto).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_10_conjuncoes_relativos",
+    "lessonId": "pt_04_ortografia",
     "wrongReasons": [
       "Você marcou \"Todas as três.\", o que diverge do critério da questão. A resposta correta estabelece: \"Apenas I e III.\"",
       "Você marcou \"II e III, sem a I.\", o que diverge do critério da questão. A resposta correta estabelece: \"Apenas I e III.\"",
@@ -33591,7 +33591,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Quando o **a** antecede o pronome relativo \"que\" e pode ser substituído por \"aquela\" (retomando \"a segurança jurídica\"), classifica-se morfologicamente como pronome demonstrativo.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_29_pronomes_relativos",
+    "lessonId": "pt_15_pronomes_p2",
     "wrongReasons": [
       "",
       "Esta alternativa cai em distorção/restrição indevida (\"apenas\") ao afirmar \"Artigo definido feminino singular, utilizado apenas para determinar o pronome…\". O correto é: \"Pronome demonstrativo, equivalente a \"aquela\".\"",
@@ -33731,7 +33731,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em I, **como** equivale a \"conforme\" ou \"segundo\" (conjunção subordinativa conformativa). Em II, equivale a \"já que\" ou \"visto que\" (conjunção subordinativa causal, introduzindo o motivo da aplicação da sanção).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_20_conjuncoes_p2",
+    "lessonId": "pt_10_conjuncoes_relativos",
     "wrongReasons": [
       "Você marcou \"Causal em I e modal em II, considerando a ordem direta das orações subordinadas.\", o que diverge do critério da questão. A resposta correta estabelece: \"Conformativa em I e causal em II.\"",
       "Você marcou \"Comparativa em I e concessiva em II, visto que ambos os períodos expressam contraste…\", o que diverge do critério da questão. A resposta correta estabelece: \"Conformativa em I e causal em II.\"",
@@ -33787,7 +33787,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "**Indubitavelmente** significa \"sem dúvida, certamente\", classificando-se como advérbio de afirmação (incidindo sobre toda a declaração). **Gradualmente** expressa a maneira como a consolidação ocorre (\"de forma gradual\"), sendo advérbio de modo.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_12_coesao_p2",
+    "lessonId": "pt_07_concordancia",
     "wrongReasons": [
       "Você marcou \"Palavra denotativa de explicação e advérbio de lugar com valor metafórico no enunciado.\", o que diverge do critério da questão. A resposta correta estabelece: \"Advérbio de afirmação e advérbio de modo.\"",
       "Você marcou \"Advérbio de dúvida e advérbio de tempo contínuo, ambos modificando o substantivo \"gestão\".\", o que diverge do critério da questão. A resposta correta estabelece: \"Advérbio de afirmação e advérbio de modo.\"",
@@ -33899,7 +33899,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Embora tradicionalmente invariáveis, alguns advérbios admitem flexão de grau. O acréscimo do sufixo **-íssimo** a \"muito\" forma o grau superlativo absoluto sintético do advérbio.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_20_conjuncoes_p2",
+    "lessonId": "pt_15_pronomes_p2",
     "wrongReasons": [
       "",
       "Você marcou \"Comparativo de igualdade sintético, formado pelo acréscimo do sufixo nominal erudito.\", o que diverge do critério da questão. A resposta correta estabelece: \"Superlativo absoluto sintético do advérbio.\"",
@@ -33955,7 +33955,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em I, \"apenas\" incide sobre o verbo \"aplica\" (restringindo a ação praticada pelo sistema: só aplica, não reintegra). Em II, posicionado antes de \"a pena privativa de liberdade\", restringe o objeto direto (aplica somente essa modalidade de pena, e não outras).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_12_coesao_p2",
+    "lessonId": "pt_05_classes_pronomes",
     "wrongReasons": [
       "Você marcou \"Converte o sujeito determinado da primeira oração em sujeito indeterminado na segunda.\", o que diverge do critério da questão. A resposta correta estabelece: \"Altera o foco restritivo da sentença entre a ação verbal e o objeto direto.\"",
       "",
@@ -34123,7 +34123,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O advérbio de negação **Nunca** é fator obrigatório de próclise, atraindo o pronome \"se\" para antes do verbo (\"Nunca se admitiu\"). Nas demais opções, pronomes relativos (\"que\"), palavras negativas (\"Não\") e advérbios sem pausa (\"Certamente\", \"Talvez\") também exigiam próclise.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_29_pronomes_relativos",
+    "lessonId": "pt_34_colocacao_pronominal",
     "wrongReasons": [
       "Você marcou \"Os cidadãos que informaram-se sobre seus direitos digitais passaram a exigir maior…\", o que diverge do critério da questão. A resposta correta estabelece: \"Nunca se admitiu o tratamento ilícito de dados biométricos.\"",
       "Você marcou \"Certamente encaminhou-se a notificação preliminar ao encarregado pelo tratamento de dados.\", o que diverge do critério da questão. A resposta correta estabelece: \"Nunca se admitiu o tratamento ilícito de dados biométricos.\"",
@@ -34151,7 +34151,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Não se inicia período com pronome oblíquo átono (\"Lhe concederá\") nem se emprega ênclise com verbo no futuro do presente ou futuro do pretérito do indicativo. Assim, na ausência de fator proclítico, é obrigatória a mesóclise: **Conceder-lhe-á**.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_34_colocacao_pronominal",
+    "lessonId": "pt_21_verbos_modos",
     "wrongReasons": [
       "Você marcou \"Conceder-lo-á, adaptando o pronome à terminação consonantal do radical verbal.\", o que diverge do critério da questão. A resposta correta estabelece: \"Conceder-lhe-á.\"",
       "",
@@ -34179,7 +34179,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em D, a palavra negativa **Não** atrai corretamente o pronome \"se\" para antes do verbo auxiliar (\"Não se deve omitir\"). Nas alternativas A, B e E ocorre erro grave de ênclise ao particípio, e em C há ênclise indevida ao auxiliar apesar da presença do advérbio negativo \"não\".",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_34_colocacao_pronominal",
+    "lessonId": "pt_15_pronomes_p2",
     "wrongReasons": [
       "Você marcou \"Os gestores públicos tinham comprometido-se com a entrega do relatório de transparência.\", o que diverge do critério da questão. A resposta correta estabelece: \"Não se deve omitir a motivação dos atos administrativos.\"",
       "Você marcou \"Se o processo tivesse concluído-se no prazo legal, não haveria prescrição administrativa.\", o que diverge do critério da questão. A resposta correta estabelece: \"Não se deve omitir a motivação dos atos administrativos.\"",
@@ -34263,7 +34263,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Quem se refere, refere-se *a* algo; logo, a preposição *a* antecede corretamente o pronome relativo *que* (**a que**). Em A, não se usa artigo após \"cujo\"; em C, \"basear-se\" exige *em* (\"em que\") e não se trata de lugar físico (\"onde\"); em B, \"ingressar\" exige *em* (\"em que\"); e em D, \"aspirar\" (almejar) exige *a* (\"a que\").",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_36_relativos_cujo_onde_avancado",
+    "lessonId": "pt_29_pronomes_relativos",
     "wrongReasons": [
       "Nesta opção, não se usa artigo após \"cujo\";.",
       "Nesta opção, \"ingressar\" exige *em* (\"em que\");.",
@@ -34375,7 +34375,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Os pronomes de tratamento levam os verbos e os pronomes possessivos para a **3ª pessoa** (*encaminhou*, *seu*). As demais alternativas erram ao empregar formas verbais ou possessivos de 2ª pessoa (*deveis*, *vosso*, *assinastes*, *vossa*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_17_concordancia_p2",
+    "lessonId": "pt_22_concordancia_verbal_geral",
     "wrongReasons": [
       "Você marcou \"Vossa Magnificência, o Reitor da Universidade, proferiu vosso discurso na sessão solene.\", o que diverge do critério da questão. A resposta correta estabelece: \"Vossa Excelência encaminhou seu projeto ao plenário.\"",
       "Você marcou \"Comunico a Sua Senhoria que aguardo a vossa manifestação técnica sobre o processo…\", o que diverge do critério da questão. A resposta correta estabelece: \"Vossa Excelência encaminhou seu projeto ao plenário.\"",
@@ -34487,7 +34487,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na 3ª pessoa do singular (*você*), tanto o imperativo afirmativo quanto o negativo provêm do presente do subjuntivo: **Proteja**, **denuncie** e **não se omita** (com próclise obrigatória pela presença do advérbio \"não\").",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_34_colocacao_pronominal",
+    "lessonId": "pt_21_verbos_modos",
     "wrongReasons": [
       "Você marcou \"Proteja a infância, denuncia violações e não se omita nas decisões comunitárias do…\", o que diverge do critério da questão. A resposta correta estabelece: \"Proteja a infância, denuncie violações e não se omita.\"",
       "Você marcou \"Protege a infância, denuncia as violações e não te omitas perante os conselhos tutelares.\", o que diverge do critério da questão. A resposta correta estabelece: \"Proteja a infância, denuncie violações e não se omita.\"",
@@ -34515,7 +34515,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O verbo *reaver* é defectivo e conjuga-se como *haver* apenas nas formas em que este apresenta a letra *v*; no pretérito perfeito do indicativo, a 3ª pessoa do singular é **reouve** (assim como *houve*). Estão incorretas *reaveja* e *reavê* (formas inexistentes), *reaver* no futuro do subjuntivo (o correto seria *reouver*) e *Haviam* (verbo impessoal no sentido de existir).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_23_concordancia_impessoais_se",
+    "lessonId": "pt_21_verbos_modos",
     "wrongReasons": [
       "Você marcou \"Haviam muitos indícios documentais de fraude licitatória no relatório preliminar da…\", o que diverge do critério da questão. A resposta correta estabelece: \"O Estado reouve os valores desviados após a sentença.\"",
       "Você marcou \"A procuradoria reavê diariamente os valores bloqueados por decisões judiciais de…\", o que diverge do critério da questão. A resposta correta estabelece: \"O Estado reouve os valores desviados após a sentença.\"",
@@ -34543,7 +34543,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Embora *prover* siga *ver* no presente, ele é regular no pretérito perfeito do indicativo: **proveu** (e não *prouve*). Nas demais opções ocorrem erros de flexão: o futuro do subjuntivo de *requerer* é *requerer* (e não *requerir*); o presente do indicativo é *requeiro* (e não *requero*); e o pretérito perfeito é *requereram* (e não *requiseram*).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_20_conjuncoes_p2",
+    "lessonId": "pt_21_verbos_modos",
     "wrongReasons": [
       "",
       "Você marcou \"Quando o servidor requerir a licença-prêmio prevista no estatuto, a chefia analisará o…\", o que diverge do critério da questão. A resposta correta estabelece: \"A escola proveu as salas com recursos de acessibilidade.\"",
@@ -34571,7 +34571,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em D, o infinitivo possui sujeito próprio expresso no plural (\"os cidadãos\") antes da forma verbal, exigindo a flexão **exercerem**. Em B, A e E, há locuções verbais cujo verbo principal no infinitivo não deve ser flexionado; em C, o sujeito do infinitivo é singular (\"a sociedade civil\"), vedando o plural *fiscalizarem*.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_36_relativos_cujo_onde_avancado",
+    "lessonId": "pt_21_verbos_modos",
     "wrongReasons": [
       "Você marcou \"Não podemos deixarmos de cumprir as garantias fundamentais previstas na Constituição de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Para os cidadãos exercerem o voto, exige-se alistamento.\"",
       "Nesta opção, A e E, há locuções verbais cujo verbo principal no infinitivo não deve ser flexionado;.",
@@ -34599,7 +34599,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Com os auxiliares *ter* e *haver* (tempos compostos da voz ativa), emprega-se o particípio regular (*havia entregado*); com *ser* e *estar* (voz passiva), emprega-se o particípio irregular (*ser suspenso*). As demais opções invertem essa regra (*havia elegido*, *foram entregues*, *tinha isentado*, *foi impressa*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_23_concordancia_impessoais_se",
+    "lessonId": "pt_06_vozes",
     "wrongReasons": [
       "Você marcou \"A portaria ministerial foi imprimida no Diário Oficial da União com efeitos retroativos à…\", o que diverge do critério da questão. A resposta correta estabelece: \"O órgão havia entregado o laudo antes de o prazo ser suspenso.\"",
       "Você marcou \"Os documentos fiscais foram entregados à auditoria externa logo após o término do…\", o que diverge do critério da questão. A resposta correta estabelece: \"O órgão havia entregado o laudo antes de o prazo ser suspenso.\"",
@@ -34627,7 +34627,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O pretérito imperfeito do indicativo (**representava**) expressa ação habitual ou durativa no passado. O futuro do pretérito do indicativo (**comprometeria**) denota um fato eventual ou hipotético condicionado à circunstância apresentada (\"sem regulação estatal\").",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_12_coesao_p2",
+    "lessonId": "pt_21_verbos_modos",
     "wrongReasons": [
       "Você marcou \"Anterioridade a outro fato passado e ordem imperativa atenuada no discurso normativo.\", o que diverge do critério da questão. A resposta correta estabelece: \"Ação habitual passada e fato hipotético condicionado.\"",
       "",
@@ -34683,7 +34683,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em C, o gerúndio **Cumprindo** possui valor legítimo modal/causal (\"Ao cumprir / Por cumprir a lei\"), expressando meio ou condição simultânea à ação principal. As demais opções incorrem no vício de linguagem denominado gerundismo (locuções artificiais formadas por *ir + estar + gerúndio* para indicar futuro simples).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_12_coesao_p2",
+    "lessonId": "pt_21_verbos_modos",
     "wrongReasons": [
       "Você marcou \"Vamos estar analisando o recurso administrativo na sessão extraordinária da próxima…\", o que diverge do critério da questão. A resposta correta estabelece: \"Cumprindo a lei, o gestor garantiu a transparência.\"",
       "Você marcou \"A secretaria estadual vai estar enviando os certificados de conclusão aos candidatos…\", o que diverge do critério da questão. A resposta correta estabelece: \"Cumprindo a lei, o gestor garantiu a transparência.\"",
@@ -34739,7 +34739,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O objeto direto (\"as verbas públicas\") torna-se sujeito paciente plural, exigindo a flexão do verbo auxiliar modal (**devem**) e do particípio (**fiscalizadas**), mantendo-se o infinitivo *ser* invariável na locução passiva: **devem ser fiscalizadas**.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_17_concordancia_p2",
+    "lessonId": "pt_23_concordancia_impessoais_se",
     "wrongReasons": [
       "Você marcou \"As verbas públicas deve ser fiscalizadas pelos conselhos escolares na gestão democrática.\", o que diverge do critério da questão. A resposta correta estabelece: \"As verbas públicas devem ser fiscalizadas pelos conselhos escolares.\"",
       "",
@@ -34767,7 +34767,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O verbo ativo *aplicaria* encontra-se no futuro do pretérito do indicativo. Na transposição para a passiva analítica, o auxiliar *ser* vai para o futuro do pretérito do indicativo no plural, concordando com o sujeito paciente *Sanções administrativas*: **seriam aplicadas**.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_16_vozes_p2",
+    "lessonId": "pt_06_vozes",
     "wrongReasons": [
       "Você marcou \"Às empresas infratoras seria aplicada sanções administrativas pela autoridade nacional de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Sanções administrativas seriam aplicadas às empresas infratoras pela autoridade nacional.\"",
       "Você marcou \"Aplicar-se-iam sanções administrativas às empresas infratoras por parte da autoridade…\", o que diverge do critério da questão. A resposta correta estabelece: \"Sanções administrativas seriam aplicadas às empresas infratoras pela autoridade nacional.\"",
@@ -34795,7 +34795,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A locução passiva **tem sido legitimada** (pretérito perfeito composto do indicativo) perde o auxiliar da passiva (*sido*) ao retornar à voz ativa, convertendo-se em **tem legitimado**, mantendo-se o mesmo tempo e valor aspectual.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_16_vozes_p2",
+    "lessonId": "pt_06_vozes",
     "wrongReasons": [
       "Você marcou \"O sistema meritocrático legitimou de modo definitivo a reprodução das desigualdades…\", o que diverge do critério da questão. A resposta correta estabelece: \"O sistema meritocrático tem legitimado a reprodução das desigualdades sociais.\"",
       "Você marcou \"O sistema meritocrático havia legitimado historicamente a reprodução das desigualdades…\", o que diverge do critério da questão. A resposta correta estabelece: \"O sistema meritocrático tem legitimado a reprodução das desigualdades sociais.\"",
@@ -34851,7 +34851,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na voz passiva sintética, omite-se o agente da passiva (\"pelo Estado\"), mantém-se o verbo no futuro do presente concordando no plural com o sujeito paciente (\"os direitos fundamentais\") e aplica-se a mesóclise obrigatória no início do período: **Garantir-se-ão**.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_34_colocacao_pronominal",
+    "lessonId": "pt_06_vozes",
     "wrongReasons": [
       "Você marcou \"Garantem-se os direitos fundamentais da infância mediante atuação integrada dos conselhos.\", o que diverge do critério da questão. A resposta correta estabelece: \"Garantir-se-ão os direitos fundamentais da infância.\"",
       "Você marcou \"Garantirão-se os direitos fundamentais da infância em todo o território nacional.\", o que diverge do critério da questão. A resposta correta estabelece: \"Garantir-se-ão os direitos fundamentais da infância.\"",
@@ -34879,7 +34879,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na acepção de \"almejar, desejar\", o verbo *aspirar* é transitivo indireto (rege a preposição *a*). Como não possui objeto direto que possa assumir a função de sujeito paciente, a frase não admite transposição para a voz passiva. As alternativas E, D, B e D contêm verbos transitivos diretos perfeitamente passiváveis.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_25_regencia_verbal",
+    "lessonId": "pt_06_vozes",
     "wrongReasons": [
       "",
       "As alternativas E, D, B e D contêm verbos transitivos diretos perfeitamente passiváveis.",
@@ -34963,7 +34963,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A locução passiva *eram ignoradas* está no pretérito imperfeito do indicativo. Na passiva sintética, o verbo principal assume o pretérito imperfeito do indicativo no plural, concordando com o sujeito paciente *as reivindicações operárias*: **Ignoravam-se**.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_16_vozes_p2",
+    "lessonId": "pt_06_vozes",
     "wrongReasons": [
       "Você marcou \"Ignoraram-se as reivindicações operárias antes da consolidação das leis trabalhistas no…\", o que diverge do critério da questão. A resposta correta estabelece: \"Ignoravam-se as reivindicações operárias antes da consolidação das leis trabalhistas.\"",
       "Você marcou \"Tinham-se ignorado as reivindicações operárias antes da consolidação das leis…\", o que diverge do critério da questão. A resposta correta estabelece: \"Ignoravam-se as reivindicações operárias antes da consolidação das leis trabalhistas.\"",
@@ -35495,7 +35495,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em A, o sujeito composto (\"coragem e preparo técnico\") está posposto ao verbo; portanto, admitem-se tanto o plural (\"Faltaram\") quanto o singular (\"Faltou\", concordando com o núcleo mais próximo \"coragem\"). Em E, o sujeito é simples no plural (\"os projetos de lei\") -> \"Chegaram\"; em D, \"Existem\" é obrigatório; em B, \"Trata-se\" é obrigatório (VTI + índice de indeterminação); em C, \"Restam\" é obrigatório.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_23_concordancia_impessoais_se",
+    "lessonId": "pt_22_concordancia_verbal_geral",
     "wrongReasons": [
       "",
       "Nesta opção, \"Trata-se\" é obrigatório (VTI + índice de indeterminação);.",
@@ -35551,7 +35551,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Com a expressão partitiva \"Grande parte das relações...\", tanto o verbo quanto o predicativo/particípio podem concordar com o núcleo singular feminino \"parte\" (\"é marcada\") ou com o especificador plural feminino \"relações\" (\"são marcadas\").",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_22_concordancia_verbal_geral",
+    "lessonId": "pt_07_concordancia",
     "wrongReasons": [
       "",
       "Você marcou \"Exige-se a forma \"são marcadas\", visto que na voz passiva analítica a concordância do…\", o que diverge do critério da questão. A resposta correta estabelece: \"Admite-se tanto \"é marcada\" (concordando com \"Grande parte\") quanto \"são marcadas\" (concordando com…\"",
@@ -35607,7 +35607,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A expressão \"mais de um\" deixa o verbo no singular (\"sustenta\"), exceto quando há ideia de reciprocidade ou repetição da expressão (\"mais de um... mais de um...\"), o que não ocorre aqui. Na segunda oração, o sujeito é \"a miscigenação cultural\" (singular -> \"articulou\").",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_22_concordancia_verbal_geral",
+    "lessonId": "pt_17_concordancia_p2",
     "wrongReasons": [
       "",
       "A opção marcada informa \"articularam\", mas o enunciado exige \"articulou\". Correta: \"\"sustenta\" e \"articulou\", mantendo o primeiro verbo no singular pela regra de \"mais de um\" e o…\"",
@@ -35887,7 +35887,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em \"Cerca de 20% do corpo docente\", admite-se o plural (\"compareceram\", concordando com 20%) ou o singular (\"compareceu\", concordando com o especificador singular \"corpo docente\"). Em \"1,5 milhão de reais\", admite-se o singular (\"foi destinado\", concordando com \"1,5 milhão\", parte inteira 1) ou o plural (\"foram destinados\", concordando com \"de reais\").",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_07_concordancia",
+    "lessonId": "pt_22_concordancia_verbal_geral",
     "wrongReasons": [
       "Você marcou \"\"compareceram\" na primeira oração e \"foi\" na segunda, pois o verbo \"ser\" em valores…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"compareceu\" (ou \"compareceram\") na primeira oração e \"foi\" (ou \"foram\") na segunda, mantendo a…\"",
       "Você marcou \"\"compareceu\" na primeira oração e \"foram\" na segunda, considerando que \"corpo docente\" é…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"compareceu\" (ou \"compareceram\") na primeira oração e \"foi\" (ou \"foram\") na segunda, mantendo a…\"",
@@ -35971,7 +35971,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Com sujeito composto anteposto ao verbo, cujos núcleos (\"descaso\" e \"descontinuidade\") estão ligados por \"e\" e não são sinônimos estritos nem formam gradação, a concordância faz-se regularmente no plural (\"comprometem\").",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_36_relativos_cujo_onde_avancado",
+    "lessonId": "pt_22_concordancia_verbal_geral",
     "wrongReasons": [
       "Você marcou \"\"compromete\" ou \"comprometem\", visto que núcleos abstratos ligados pela conjunção \"e\"…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"comprometem\", pois quando o sujeito composto aparece anteposto ao verbo, a concordância ocorre…\"",
       "Você marcou \"\"compromete\", porque os dois núcleos do sujeito (\"descaso\" e \"descontinuidade\") pertencem…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"comprometem\", pois quando o sujeito composto aparece anteposto ao verbo, a concordância ocorre…\"",
@@ -36083,7 +36083,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Quando a expressão introduzida por \"com\" vem isolada por vírgulas (\"O diretor..., com toda a equipe diretiva,\"), ela funciona claramente como adjunto adverbial de companhia, devendo o verbo concordar apenas com o sujeito principal (\"O diretor... elaborou\"). Sem vírgulas, a gramática admite também o plural considerando \"com\" equivalente a \"e\".",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_07_concordancia",
+    "lessonId": "pt_22_concordancia_verbal_geral",
     "wrongReasons": [
       "Você marcou \"Emprega-se \"elaboraram\" por atração ao substantivo coletivo \"equipe diretiva\" antes do…\", o que diverge do critério da questão. A resposta correta estabelece: \"Prefere-se \"elaborou\", pois o termo com \"com\" está entre vírgulas como adjunto de companhia.\"",
       "Você marcou \"Exige-se \"elaboraram\", visto que a preposição \"com\" equivale à conjunção \"e\" e pluraliza…\", o que diverge do critério da questão. A resposta correta estabelece: \"Prefere-se \"elaborou\", pois o termo com \"com\" está entre vírgulas como adjunto de companhia.\"",
@@ -36195,7 +36195,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Quando o sujeito é singular e representa coisa/conceito (\"O problema central...\") e o predicativo é substantivo no plural (\"os baixos investimentos...\"), o verbo \"ser\" concorda preferencialmente com o predicativo no plural (\"são\"). Em B, \"um e outro\" admite singular ou plural; em C, \"nem um nem outro\" prefere singular (ou admite plural); em A, com reciprocidade (\"se abraçaram\"), o plural é obrigatório; em E, a presença da palavra \"dia\" exige o singular (\"Hoje é dia quinze\").",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_17_concordancia_p2",
+    "lessonId": "pt_22_concordancia_verbal_geral",
     "wrongReasons": [
       "Nesta opção, com reciprocidade (\"se abraçaram\"), o plural é obrigatório;.",
       "Nesta opção, \"um e outro\" admite singular ou plural;.",
@@ -36391,7 +36391,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A expressão \"haja vista\" pode ficar invariável (\"Haja vista as resoluções\"), ou variar o verbo apenas quando seguida de substantivo sem preposição (\"Hajam vista as resoluções\"), mas o particípio \"visto\" jamais se flexiona como em C (\"Haja vistos\"). Em B, o correto é \"leso-patrimônio\". Em A, \"pseudocientistas\" grafa-se sem hífen após o Acordo Ortográfico. Em D, o correto é \"eles próprios\".",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_17_concordancia_p2",
+    "lessonId": "pt_07_concordancia",
     "wrongReasons": [
       "Nesta opção, \"pseudocientistas\" grafa-se sem hífen após o Acordo Ortográfico.",
       "Nesta opção, o correto é \"leso-patrimônio\".",
@@ -36559,7 +36559,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "No sentido de ver ou presenciar, o verbo *assistir* é transitivo indireto e exige a preposição *a* (*assistiram ao debate*). Não se admite uso direto (*assistiram o seminário*), pronome *lhe* (*assistiu-lhe*, devendo ser *a ela*), ausência de crase antes de substantivo feminino determinado (*à conferência*) nem preposição *em* (*assistir em* significa morar).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_18_crase_p2",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "",
       "Você marcou \"Os pesquisadores da área de Sociologia assistiram o seminário estadual sobre mobilidade…\", o que diverge do critério da questão. A resposta correta estabelece: \"Os licenciandos assistiram ao debate sobre o Decreto nº 12.603/2025 no auditório.\"",
@@ -36615,7 +36615,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Obedecer* e *desobedecer* são transitivos indiretos e exigem a preposição *a* (*obedeceram às diretrizes*). Assim, são incorretos o emprego direto (*obedeceram o cronograma*, *desobedeceram as normas*), a substituição pelo pronome direto *o* (*obedeceu-o* em vez de *obedeceu-lhe*) e a regência com *por* (*pelo disposto*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_08_regencia_crase",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Você marcou \"Os participantes da conferência sociológica desobedeceram as normas regimentais previstas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Os gestores escolares obedeceram às diretrizes da Lei nº 9.394/1996.\"",
       "Você marcou \"A comissão organizadora do certame obedeceu pelo disposto no regimento interno da…\", o que diverge do critério da questão. A resposta correta estabelece: \"Os gestores escolares obedeceram às diretrizes da Lei nº 9.394/1996.\"",
@@ -36643,7 +36643,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Como *obedecer* rege a preposição *a*, ela deve anteceder o pronome relativo (*a que os servidores obedecem*). Em C, faltou a preposição (*a que*); em B, faltou o acento grave em *à qual*; em A, há duplo erro (*cujo* não admite artigo *os* e faltou *a*: *a cujo regulamento*); em D, usou-se a preposição inadequada *por*.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_36_relativos_cujo_onde_avancado",
+    "lessonId": "pt_29_pronomes_relativos",
     "wrongReasons": [
       "Nesta opção, há duplo erro (*cujo* não admite artigo *os* e faltou *a*: *a cujo regulamento*);.",
       "Nesta opção, faltou o acento grave em *à qual*;.",
@@ -36671,7 +36671,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na norma-padrão, *preferir* é transitivo direto e indireto com a preposição *a* (*preferir algo a outra coisa*), com crase quando o segundo termo é feminino determinado (*à abordagem*). Rejeitam-se a locução *do que* e os intensificadores redundantes (*mais*, *muito mais*), pois *preferir* já traz ideia de comparação e escolha superior.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_27_crase_especiais",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Você marcou \"A banca examinadora preferiu muito mais a objetividade normativa à redação ambígua dos…\", o que diverge do critério da questão. A resposta correta estabelece: \"Weber preferiu o método compreensivo à abordagem positivista de Durkheim.\"",
       "Você marcou \"A equipe pedagógica preferiu mais a avaliação formativa contínua ao exame classificatório…\", o que diverge do critério da questão. A resposta correta estabelece: \"Weber preferiu o método compreensivo à abordagem positivista de Durkheim.\"",
@@ -36783,7 +36783,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "No sentido de ter por objetivo ou finalidade, *visar* é transitivo indireto com preposição *a*, gerando crase diante de substantivo feminino determinado (*visa à proteção integral*). Em E e C, faltou a preposição *a* (*ao pleno*, *à consolidação*); em B, no sentido de rubricar/pôr visto, é transitivo direto (*visou o diploma*); em D, *visar* não admite o pronome *lhe* (*visam a elas*).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_18_crase_p2",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "",
       "Nesta opção, no sentido de rubricar/pôr visto, é transitivo direto (*visou o diploma*);.",
@@ -36839,7 +36839,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Quando pronominais (*esquecer-se*, *lembrar-se*), esses verbos são transitivos indiretos e exigem a preposição *de* (*esqueceu-se de mencionar*). Sem pronome reflexivo, são transitivos diretos (E: *esqueceu o prazo*). Em D e A, faltou a preposição *de* após o verbo pronominal; em C, empregou-se preposição incorreta (*a* em vez de *de*).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_08_regencia_crase",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Você marcou \"Os membros da banca esqueceram-se incluir a bibliografia complementar de Florestan…\", o que diverge do critério da questão. A resposta correta estabelece: \"O relator esqueceu-se de mencionar o artigo constitucional no parecer.\"",
       "",
@@ -36895,7 +36895,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Os verbos *pagar* e *perdoar* têm objeto direto de coisa (*o abono salarial*) e objeto indireto de pessoa regido pela preposição *a* (*aos servidores*). Em C e B, faltou a preposição antes dos complementos pessoais (*aos funcionários*, *ao servidor*); em A e E, inseriu-se preposição indevida antes de coisas (*o benefício*, *a infração*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_08_regencia_crase",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Nesta opção, e E, inseriu-se preposição indevida antes de coisas (*o benefício*, *a infração*).",
       "Você marcou \"A comissão disciplinar perdoou o servidor faltoso em virtude da justificativa médica…\", o que diverge do critério da questão. A resposta correta estabelece: \"A instituição pagou o abono salarial aos servidores dentro do prazo.\"",
@@ -36923,7 +36923,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Como *pagar* tem a coisa como objeto direto, apenas a coisa (*o salário*) pode atuar como sujeito da voz passiva (*foi pago*), nunca a pessoa (o que invalida D). Além disso, *perdoar* e *pagar* referidos a pessoas exigem o pronome indireto *lhes*, razão pela qual E está correta e A, B e D falham ao usar *os/los*.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_08_regencia_crase",
+    "lessonId": "pt_06_vozes",
     "wrongReasons": [
       "Você marcou \"Os trabalhadores cumpriram a jornada integral, mas a empregadora não os pagou no quinto…\", o que diverge do critério da questão. A resposta correta estabelece: \"O salário foi pago pontualmente, e a instituição perdoou-lhes o atraso.\"",
       "Você marcou \"Os estagiários reconheceram o equívoco administrativo, e a coordenação decidiu perdoá-los…\", o que diverge do critério da questão. A resposta correta estabelece: \"O salário foi pago pontualmente, e a instituição perdoou-lhes o atraso.\"",
@@ -36951,7 +36951,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em E, ambos os verbos transitivos indiretos estão acompanhados da preposição *a* antes do pronome relativo (*a que obedecemos* e *a que assistimos*). Em D, faltou *a* antes de *cujo* e *que*; em A, faltou *a* antes de *que* em *a que a comunidade desejava assistir*; em C, há dois desvios (*a que* e *visam ao*); em B, *assistir* exige *a*, e não *onde*.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_36_relativos_cujo_onde_avancado",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Nesta opção, faltou *a* antes de *que* em *a que a comunidade desejava assistir*;.",
       "Nesta opção, *assistir* exige *a*, e não *onde*.",
@@ -36979,7 +36979,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em B, *aspirar* (almejar) rege corretamente a preposição *a* com crase (*à formação*), e *preferir* articula seus complementos sem locução comparativa indevida (*a escola inclusiva à excludente*). Em A e D, faltou a preposição *a* após *aspirar*; em C, usou-se *do que*; em E, faltou *de* após *esquecer-se*.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_27_crase_especiais",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Nesta opção, e D, faltou a preposição *a* após *aspirar*;.",
       "",
@@ -37007,7 +37007,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Pagar* (referido à pessoa) exige objeto indireto pronominalizado por *lhe*, e *assistir* (presenciar) exige objeto indireto regido por *a* (*ao evento*). Em A, E e D, usou-se indevidamente o pronome direto (*o*, *los*) para pessoa; em C, usou-se *lhe* com *assistir* no sentido de presenciar, o que a norma-padrão rejeita (exige *a ela*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_08_regencia_crase",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Nesta opção, E e D, usou-se indevidamente o pronome direto (*o*, *los*) para pessoa;.",
       "",
@@ -37035,7 +37035,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em C, *aspirar* (almejar) e *obedecer* estão corretamente construídos como transitivos indiretos regidos pela preposição *a* (*à redução*, *ao pacto*). Em D, faltou o acento grave em *à expropriação*; em B e A, faltou a preposição *a* em *ao ritmo* e *ao regulamento*; em E, faltou a preposição *a* em *a melhores condições*.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_18_crase_p2",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"sempre\") ao afirmar \"Segundo Max Weber, a burocracia moderna exige que os agentes públicos obedeçam…\". O correto é: \"A classe trabalhadora aspira à redução da jornada e obedece ao pacto coletivo.\"",
       "Nesta opção, e A, faltou a preposição *a* em *ao ritmo* e *ao regulamento*;.",
@@ -37203,7 +37203,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Adesão* exige a preposição *a* (*às normas coletivas*), e o verbo *associar* vincula *a coesão social* *à adesão*. Em B e A, *submissão* e *adesão* exigem *a* (não *com*); em E, *crença* exige *em* (*na legitimidade*); em C, *resistência* rege *a* (não *contra*) e não há crase após *contra*.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_18_crase_p2",
+    "lessonId": "pt_40_crase_regencia_casos_corte",
     "wrongReasons": [
       "Você marcou \"A adesão dos jovens trabalhadores com os sindicatos tradicionais diminuiu diante da…\", o que diverge do critério da questão. A resposta correta estabelece: \"Durkheim associa a coesão social à adesão dos sujeitos às normas coletivas.\"",
       "Nesta opção, e A, *submissão* e *adesão* exigem *a* (não *com*);.",
@@ -37231,7 +37231,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O adjetivo *alheia* exige a preposição *a*, corretamente deslocada para antes do pronome relativo (*a que a escola está alheia*). Em C e A, faltou a preposição *a* exigida por *imune* e *propensos*; em B e E, *alheio* e *fiel* exigem *a*, e não *em*.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_29_pronomes_relativos",
+    "lessonId": "pt_40_crase_regencia_casos_corte",
     "wrongReasons": [
       "Você marcou \"A exclusão digital é um fenômeno que os estudantes de baixa renda mostram-se…\", o que diverge do critério da questão. A resposta correta estabelece: \"Os valores a que a escola está alheia afetam a convivência discente.\"",
       "Nesta opção, e E, *alheio* e *fiel* exigem *a*, e não *em*.",
@@ -37259,7 +37259,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O verbo *dirigir-se* exige preposição *a* e indica movimento em direção a lugar físico (*campus*), legitimando o emprego de *aonde*. Em A e B, *resolução* e *trajetória* não designam espaço físico (*que* e *em que*); em C, *discutir* é estático (*em que* / *na qual*); em E, *encaminhar-se* exige *a* (*ao qual* / *aonde*).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_36_relativos_cujo_onde_avancado",
+    "lessonId": "pt_08_regencia_crase",
     "wrongReasons": [
       "Nesta opção, e B, *resolução* e *trajetória* não designam espaço físico (*que* e *em que*);.",
       "Você marcou \"A trajetória sociológica onde Florestan Fernandes analisou a integração do negro…\", o que diverge do critério da questão. A resposta correta estabelece: \"O campus aonde os estudantes se dirigem fica em Novo Hamburgo.\"",
@@ -37287,7 +37287,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Obedecer* rege a preposição *a*, que antecede o relativo sem artigo (*a cujas regras*). Em D, *cujo* rejeita artigo definido (*cujo domínio*); em A, faltou *a* exigida por *alheios* (*a cujos*); em C, *dar-se conta* exige *de* (*de cuja*); em B, *fidelidade* exige *a* (*a cujo*).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_36_relativos_cujo_onde_avancado",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Nesta opção, faltou *a* exigida por *alheios* (*a cujos*);.",
       "Nesta opção, *fidelidade* exige *a* (*a cujo*).",
@@ -37315,7 +37315,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Os adjetivos *favorável* e *contrário* regem a preposição *a*, ocorrendo crase antes dos substantivos femininos determinados (*à proposta*, *à redução*). Em C, *referente* exige *a*; em A, *contrário* exige *a*; em B, *análogo* exige *a*; em E, *favorável* exige *a* (e não *por*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_40_crase_regencia_casos_corte",
+    "lessonId": "pt_08_regencia_crase",
     "wrongReasons": [
       "Nesta opção, *contrário* exige *a*;.",
       "Nesta opção, *análogo* exige *a*;.",
@@ -37371,7 +37371,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Necessidade* rege *de* (*de proteção*) e *proteção* rege *a* (*à mulher*). Em E, não há crase após a preposição *sobre*; em D, *aptidão* exige *para* ou *a* (não *por*); em C, *desacordo* exige *com* (não *contra*); em A, *respeito* exige *a* ou *por* (não *contra*).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_08_regencia_crase",
+    "lessonId": "pt_40_crase_regencia_casos_corte",
     "wrongReasons": [
       "Nesta opção, *respeito* exige *a* ou *por* (não *contra*).",
       "",
@@ -37399,7 +37399,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O particípio adjetivado *vinculado* rege a preposição *a*, com crase obrigatória antes de *as metas* (*vinculado às metas*). Em A, *perante* não admite preposição *a* nem crase (*perante as*); em D, *equivaler* exige *a*; em B e C, *subordinado* e *vinculadas* regem *a*, e não *sob*.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_26_crase_obrigatoria_proibida",
+    "lessonId": "pt_40_crase_regencia_casos_corte",
     "wrongReasons": [
       "Nesta opção, *perante* não admite preposição *a* nem crase (*perante as*);.",
       "Nesta opção, e C, *subordinado* e *vinculadas* regem *a*, e não *sob*.",
@@ -37427,7 +37427,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Apego* exige a preposição *a* (*às tradições*) e *busca* rege *de* (*de novas práticas*). Em C, não ocorre crase após a preposição *perante*; em D, *desrespeito* exige *a* ou *por* (não *contra*); em A, a correlação correta é *entre X e Y* (não *com*); em E, *propensão* exige *a* ou *para* (não *por*).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_40_crase_regencia_casos_corte",
+    "lessonId": "pt_08_regencia_crase",
     "wrongReasons": [
       "Nesta opção, a correlação correta é *entre X e Y* (não *com*);.",
       "",
@@ -37651,7 +37651,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Nomes de cidades que não admitem artigo definido feminino (quem volta, volta *de* Brasília e *de* Novo Hamburgo) não recebem crase quando usados sem determinantes. Em A, E, C e B, *Porto Alegre*, *Curitiba*, *Florianópolis* e *Recife* também repelem o artigo, tornando indevido o acento grave.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_08_regencia_crase",
+    "lessonId": "pt_27_crase_especiais",
     "wrongReasons": [
       "Nesta opção, E, C e B, *Porto Alegre*, *Curitiba*, *Florianópolis* e *Recife* também repelem o artigo, tornando indevido o acento grave.",
       "Esta alternativa cai em distorção/restrição indevida (\"apenas\") ao afirmar \"A comissão avaliadora retornou à Recife apenas após concluir as vistorias nos…\". O correto é: \"A comitiva retornou de Brasília e seguiu a Novo Hamburgo.\"",
@@ -37679,7 +37679,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Sem modificador, *Brasília* rejeita artigo e crase (*Foi a Brasília*); quando acompanhado de adjunto adnominal especificativo (*de Darcy Ribeiro*), o topônimo passa a exigir artigo definido, ocorrendo a crase (*aludiu à Brasília de Darcy Ribeiro*). O mesmo princípio invalida D e E (*à França*, *à Curitiba dos anos noventa*), enquanto B e C erram por crasear cidades sem especificação e um objeto direto (*visitar a Bahia*).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_08_regencia_crase",
+    "lessonId": "pt_27_crase_especiais",
     "wrongReasons": [
       "Você marcou \"O ensaio sociológico faz menção a Curitiba dos anos noventa e aos projetos de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Foi a Brasília e aludiu à Brasília de Darcy Ribeiro.\"",
       "Você marcou \"Os estudantes regressaram à São Paulo depois de visitar à Bahia histórica em atividade de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Foi a Brasília e aludiu à Brasília de Darcy Ribeiro.\"",
@@ -37707,7 +37707,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Os verbos *obedecer* e *referir-se* são transitivos indiretos e exigem preposição *a*, que se funde ao *a* inicial dos demonstrativos (*àquele decreto*, *àquela lei*). Em E, D e C, *analisar*, *homologar* e *consultar* são transitivos diretos (sem crase); em B, *assistir* (presenciar) exige *a* (*àquela palestra*).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_27_crase_especiais",
+    "lessonId": "pt_40_crase_regencia_casos_corte",
     "wrongReasons": [
       "",
       "Nesta opção, *assistir* (presenciar) exige *a* (*àquela palestra*).",
@@ -37735,7 +37735,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O verbo pronominal *vincular-se* exige preposição *a*, produzindo crase em *àquele projeto*; já *adotar* é transitivo direto, mantendo *aquela matriz* sem acento grave. Em B e D, faltou a crase exigida por *submeter-se* e *referir-se*; em E e A, houve crase indevida em objetos diretos de *compreender* e *adotar*.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_27_crase_especiais",
+    "lessonId": "pt_08_regencia_crase",
     "wrongReasons": [
       "Você marcou \"A equipe pedagógica adotou àquele modelo de avaliação contínua após ampla consulta aos…\", o que diverge do critério da questão. A resposta correta estabelece: \"A escola vincula-se àquele projeto e adota aquela matriz.\"",
       "Nesta opção, e D, faltou a crase exigida por *submeter-se* e *referir-se*;.",
@@ -37763,7 +37763,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O adjetivo *idêntica* exige a preposição *a*, que se contrai com o pronome demonstrativo feminino *a* (= *aquela norma*), resultando em *à que vigorava*. Nos demais itens, os termos *superior*, *análogo*, *equivale* e *contrária* também exigem preposição *a*, faltando o acento grave em *à que* e *à de*.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_18_crase_p2",
+    "lessonId": "pt_40_crase_regencia_casos_corte",
     "wrongReasons": [
       "Você marcou \"A interpretação jurídica apresentada pelo relator é contrária a que prevaleceu no…\", o que diverge do critério da questão. A resposta correta estabelece: \"Esta norma é idêntica à que vigorava em 1988.\"",
       "Você marcou \"A proteção conferida pelo artigo constitucional equivale a que o Estatuto da Criança…\", o que diverge do critério da questão. A resposta correta estabelece: \"Esta norma é idêntica à que vigorava em 1988.\"",
@@ -37791,7 +37791,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O verbo *obedecer* exige a preposição *a*, que se funde ao artigo integrante do relativo *a qual*, originando *à qual*. Em B e C, *adequar-se* e *alusão* exigem *a*, faltando a crase (*à qual*, *às quais*); em E e D, o relativo atua como sujeito (*a qual analisou*) e objeto direto (*as quais discutiram*), repelindo o acento grave.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_29_pronomes_relativos",
+    "lessonId": "pt_40_crase_regencia_casos_corte",
     "wrongReasons": [
       "",
       "Nesta opção, e C, *adequar-se* e *alusão* exigem *a*, faltando a crase (*à qual*, *às quais*);.",
@@ -37987,7 +37987,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Formas de tratamento como *Senhora* (acompanhadas de cargo ou especificação) admitem artigo definido feminino e recebem crase quando regidas por preposição *a* (*à Senhora Diretora*); já pronomes como *Vossa Excelência*, *Vossa Senhoria*, *Sua Excelência*, *Sua Senhoria* e *você* repelem artigo e jamais levam crase (o que invalida B, A, C e D).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_27_crase_especiais",
+    "lessonId": "pt_26_crase_obrigatoria_proibida",
     "wrongReasons": [
       "Você marcou \"O ofício interinstitucional foi endereçado à Sua Excelência, o Secretário Estadual de…\", o que diverge do critério da questão. A resposta correta estabelece: \"O requerimento foi entregue à Senhora Diretora e a Vossa Excelência.\"",
       "Você marcou \"A comissão entregou o relatório conclusivo à Vossa Senhoria antes do término da reunião…\", o que diverge do critério da questão. A resposta correta estabelece: \"O requerimento foi entregue à Senhora Diretora e a Vossa Excelência.\"",
@@ -38015,7 +38015,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Tanto *assistir* (no sentido de presenciar) quanto *obedecer* exigem a preposição *a*, que se contrai com o artigo definido feminino (*à palestra*, *à norma*). Em E, faltou crase em *à vaga* e *às disposições*; em B, faltou preposição em *ao seminário* e crase em *à teoria*; em D, faltou crase em *à orientação* e *à melhoria*; em C, usou-se crase proibida em *a várias* e omitiu-se em *à formação*.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_26_crase_obrigatoria_proibida",
+    "lessonId": "pt_18_crase_p2",
     "wrongReasons": [
       "",
       "Nesta opção, faltou preposição em *ao seminário* e crase em *à teoria*;.",
@@ -38043,7 +38043,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O verbo *pagar* tem complemento de coisa como objeto direto (*o auxílio*) e complemento de pessoa como objeto indireto regido por *a* (*à servidora*), enquanto *visar* (objetivar) exige *a* (*à equidade*). Em A e D, faltou crase nos objetos indiretos pessoais (*à funcionária*, *à estagiária*), além de C crasear indevidamente *visar* no sentido de rubricar; em E, faltou crase em *à ampliação* e sobrou em *a multa*; em B, *visar* (rubricar) é transitivo direto (*visou a folha*).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_08_regencia_crase",
+    "lessonId": "pt_18_crase_p2",
     "wrongReasons": [
       "Nesta opção, e D, faltou crase nos objetos indiretos pessoais (*à funcionária*, *à estagiária*), além de C crasear indevidamente *visar* no sentido de rubricar;.",
       "Nesta opção, *visar* (rubricar) é transitivo direto (*visou a folha*).",
@@ -38071,7 +38071,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A locução prepositiva feminina *à luz de* exige crase, o verbo *visar* (objetivar) rege preposição *a* com crase (*à cidadania*), e *respeitar* é transitivo direto (*a pluralidade*). Em B, faltou crase em *à Constituição* e preposição em *ao princípio*; em A, usou-se *do que* com *preferir*; em C, há crase singular antes de plural (*a desigualdades*) e falta *a* em *assistem ao*; em E, *consoante* não rege preposição *a* e não há crase antes de infinitivo (*a formar*).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_27_crase_especiais",
+    "lessonId": "pt_18_crase_p2",
     "wrongReasons": [
       "Nesta opção, usou-se *do que* com *preferir*;.",
       "Nesta opção, faltou crase em *à Constituição* e preposição em *ao princípio*;.",
@@ -38099,7 +38099,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Não se emprega vírgula entre o sujeito (*Os estabelecimentos de ensino*) e o verbo (*devem articular-se*), ainda que o sujeito seja longo ou composto. Nas alternativas D, C, E e B, há uma vírgula isolando indevidamente o sujeito do seu respectivo predicado.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_19_pontuacao_p2",
+    "lessonId": "pt_09_pontuacao",
     "wrongReasons": [
       "",
       "Nas alternativas D, C, E e B, há uma vírgula isolando indevidamente o sujeito do seu respectivo predicado.",
@@ -38127,7 +38127,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A alternativa B mantém a integridade sintática entre o sujeito (*A Lei nº 9.394/1996*) e o verbo (*estabelece*), bem como na oração subordinada substantiva objetiva direta seguinte. Em A, C, D e E, a vírgula separa indevidamente o sujeito (simples longo, oracional subjetivo ou encabeçado por pronome indefinido) do verbo principal.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_30_pontuacao_virgula_sintaxe",
+    "lessonId": "pt_09_pontuacao",
     "wrongReasons": [
       "Nesta opção, C, D e E, a vírgula separa indevidamente o sujeito (simples longo, oracional subjetivo ou encabeçado por pronome indefinido) do verbo principal.",
       "",
@@ -38155,7 +38155,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Quando um adjunto adverbial ou aposto se intercala entre o sujeito e o verbo, deve vir obrigatoriamente isolado por **duas** vírgulas (*, após amplo debate técnico,*). Em B e A, falta uma das vírgulas do par, o que deixa uma vírgula única separando sujeito e verbo; em E e C, há vírgulas indevidas imediatamente após o sujeito ou entre o verbo e seu objeto direto.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_30_pontuacao_virgula_sintaxe",
+    "lessonId": "pt_09_pontuacao",
     "wrongReasons": [
       "Você marcou \"O Conselho Nacional de Educação após amplo debate com entidades representativas dos…\", o que diverge do critério da questão. A resposta correta estabelece: \"O Conselho Nacional de Educação, após amplo debate técnico, homologou as diretrizes curriculares.\"",
       "Nesta opção, e A, falta uma das vírgulas do par, o que deixa uma vírgula única separando sujeito e verbo;.",
@@ -38183,7 +38183,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A alternativa E apresenta ordem direta sem qualquer vírgula entre o sujeito (*A sociologia de Max Weber*), o verbo (*analisa*) e o objeto direto (*os diferentes tipos de dominação legítima...*). As demais alternativas violam a regra proibitiva ao inserir vírgula entre sujeito e verbo.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_30_pontuacao_virgula_sintaxe",
+    "lessonId": "pt_09_pontuacao",
     "wrongReasons": [
       "Você marcou \"O aumento expressivo da precarização laboral nas plataformas digitais de trabalho…\", o que diverge do critério da questão. A resposta correta estabelece: \"A sociologia de Max Weber analisa os diferentes tipos de dominação legítima presentes nas…\"",
       "Você marcou \"A garantia de padrão de qualidade no ensino técnico e tecnológico, depende de…\", o que diverge do critério da questão. A resposta correta estabelece: \"A sociologia de Max Weber analisa os diferentes tipos de dominação legítima presentes nas…\"",
@@ -38211,7 +38211,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em I, as vírgulas isolam uma oração subordinada adjetiva explicativa, aplicando a propriedade a todo o conjunto dos docentes. Em II, a ausência de vírgulas caracteriza uma oração adjetiva restritiva, restringindo a participação apenas aos docentes que atuam na rede pública estadual. A mudança de pontuação altera o sentido jurídico e discursivo da frase.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_31_pontuacao_oracoes",
+    "lessonId": "pt_09_pontuacao",
     "wrongReasons": [
       "Você marcou \"Em I, a oração adjetiva restritiva limita o alcance do termo docentes àqueles vinculados…\", o que diverge do critério da questão. A resposta correta estabelece: \"Em I, a oração é adjetiva explicativa e refere-se a todos os docentes considerados; em II, é…\"",
       "Você marcou \"Em II, a ausência de vírgulas indica uma explicação acessória sobre o conjunto total dos…\", o que diverge do critério da questão. A resposta correta estabelece: \"Em I, a oração é adjetiva explicativa e refere-se a todos os docentes considerados; em II, é…\"",
@@ -38323,7 +38323,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Quando a conjunção coordenativa adversativa (*contudo, porém, entretanto, todavia*) ou conclusiva (*portanto, logo*) é deslocada para o interior da oração (após o sujeito ou o verbo), deve ser obrigatoriamente isolada por duas vírgulas: *; sua efetivação, contudo, demanda...*. Em D, C, B e A, falta uma ou ambas as vírgulas de isolamento da conjunção deslocada.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_19_pontuacao_p2",
+    "lessonId": "pt_31_pontuacao_oracoes",
     "wrongReasons": [
       "Você marcou \"A legislação educacional assegura a liberdade de cátedra docente; o projeto…\", o que diverge do critério da questão. A resposta correta estabelece: \"A LDB prevê a gestão democrática do ensino público; sua efetivação, contudo, demanda participação…\"",
       "Você marcou \"A comissão organizadora publicou o edital retificador no prazo legal; os candidatos…\", o que diverge do critério da questão. A resposta correta estabelece: \"A LDB prevê a gestão democrática do ensino público; sua efetivação, contudo, demanda participação…\"",
@@ -38379,7 +38379,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Adjuntos adverbiais longos deslocados para o início do período devem ser separados por vírgula (*Em consonância com os princípios estabelecidos pela Constituição Federal de 1988,*). Em A e B, falta a vírgula após o extenso adjunto adverbial inicial (e em B também faltam as vírgulas da explicativa reduzida). Em D, o adjunto intercalado reúne tempo e companhia sem pontuação interna adequada; em E, falta a segunda vírgula do adjunto adverbial intercalado.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_30_pontuacao_virgula_sintaxe",
+    "lessonId": "pt_09_pontuacao",
     "wrongReasons": [
       "Você marcou \"Durante a vigência do Decreto Federal nº 12.603/2025 que instituiu a Política Nacional de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Em consonância com os princípios estabelecidos pela Constituição Federal de 1988, a União e os…\"",
       "Você marcou \"Nas sociedades contemporâneas caracterizadas pela fluidez dos vínculos sociais descrita…\", o que diverge do critério da questão. A resposta correta estabelece: \"Em consonância com os princípios estabelecidos pela Constituição Federal de 1988, a União e os…\"",
@@ -38435,7 +38435,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em C, os dois-pontos anunciam corretamente uma enumeração explicativa dos quatro termos referentes às áreas do conhecimento. Em A e B, o uso de dois-pontos antes do último elemento ou após *e* é incorreto. Em E, não se empregam dois-pontos imediatamente antes de expressão explicativa como *ou seja* seguida de vírgula. Em D, os dois-pontos quebram a coordenação *do Estado e da família*.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_31_pontuacao_oracoes",
+    "lessonId": "pt_19_pontuacao_p2",
     "wrongReasons": [
       "Nesta opção, e B, o uso de dois-pontos antes do último elemento ou após *e* é incorreto.",
       "Você marcou \"Os objetivos fundamentais da República Federativa do Brasil incluem: construir uma…\", o que diverge do critério da questão. A resposta correta estabelece: \"A BNCC organiza o ensino médio em quatro áreas do conhecimento: Linguagens, Matemática, Ciências da…\"",
@@ -38463,7 +38463,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Os dois-pontos introduzem um aposto (*a evasão escolar no ensino técnico noturno*) que explica e especifica o conteúdo resumido na expressão catafórica *um problema central*.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_31_pontuacao_oracoes",
+    "lessonId": "pt_09_pontuacao",
     "wrongReasons": [
       "Você marcou \"Uma oração subordinada adverbial concessiva responsável por restringir o alcance…\", o que diverge do critério da questão. A resposta correta estabelece: \"Um aposto especificativo ou explicativo que esclarece o sentido da expressão um problema central.\"",
       "Você marcou \"Uma conjunção coordenativa conclusiva elíptica cuja função é resumir as causas econômicas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Um aposto especificativo ou explicativo que esclarece o sentido da expressão um problema central.\"",
@@ -38491,7 +38491,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Os dois-pontos introduzem a fala direta (discurso direto) logo após o verbo dicendi (*afirmou:*), sem a presença da conjunção integrante *que* (que caracterizaria discurso indireto, como ocorre erroneamente em D e B). Em A, os dois-pontos separam o adjunto adverbial do sujeito; em E, não se usam dois-pontos após a citação antes do verbo dicendi (usa-se vírgula).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_31_pontuacao_oracoes",
+    "lessonId": "pt_09_pontuacao",
     "wrongReasons": [
       "Nesta opção, os dois-pontos separam o adjunto adverbial do sujeito;.",
       "Você marcou \"Darcy Ribeiro, ao tratar da educação brasileira, afirmou a seguinte tese: que \"A crise da…\", o que diverge do critério da questão. A resposta correta estabelece: \"Ao tratar da educação brasileira, Darcy Ribeiro afirmou: \"A crise da educação no Brasil não é uma…\"",
@@ -38519,7 +38519,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Trata-se de um aposto resumitivo (ou recapitulativo): o pronome demonstrativo *esses* retoma e sintetiza toda a enumeração precedente, sendo separado dela por dois-pontos (ou travessão).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_31_pontuacao_oracoes",
+    "lessonId": "pt_09_pontuacao",
     "wrongReasons": [
       "Você marcou \"Indicar a omissão de uma oração condicional implícita no discurso jurídico-pedagógico.\", o que diverge do critério da questão. A resposta correta estabelece: \"Resumir e retomar anaforicamente os termos enumerados anteriormente.\"",
       "Você marcou \"Marcar a transição para um argumento adversativo que invalida a enumeração inicial.\", o que diverge do critério da questão. A resposta correta estabelece: \"Resumir e retomar anaforicamente os termos enumerados anteriormente.\"",
@@ -38547,7 +38547,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em A, o ponto e vírgula separa duas orações coordenadas extensas que já contêm vírgula interna (marcando inclusive a elipse do adjunto ou a estrutura paralela *No primeiro eixo...; no segundo...*). Em C, usa-se vírgula antes de *mas* em orações curtas; em E, enumeração simples usa vírgula; em D, separa adjunto adverbial curto do sujeito (usa-se vírgula); em B, separa aposto explicativo (usa-se vírgula).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_31_pontuacao_oracoes",
+    "lessonId": "pt_09_pontuacao",
     "wrongReasons": [
       "",
       "Nesta opção, separa aposto explicativo (usa-se vírgula).",
@@ -38575,7 +38575,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Não se emprega ponto e vírgula antes da conjunção aditiva *e* quando ela liga orações breves com o mesmo sujeito (*A comissão analisou... e deliberou...*), caso em que nem vírgula se usa. Nas demais alternativas, o ponto e vírgula separa períodos coordenados extensos, contrastivos ou com vírgulas internas, além de itens de enumeração longa (D).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_31_pontuacao_oracoes",
+    "lessonId": "pt_19_pontuacao_p2",
     "wrongReasons": [
       "Você marcou \"Na perspectiva durkheimiana, a solidariedade mecânica predomina em sociedades…\", o que diverge do critério da questão. A resposta correta estabelece: \"A comissão analisou os recursos administrativos; e deliberou, por unanimidade, pela manutenção…\"",
       "Você marcou \"O aluno tem direito à educação básica obrigatória; o poder público tem o dever de…\", o que diverge do critério da questão. A resposta correta estabelece: \"A comissão analisou os recursos administrativos; e deliberou, por unanimidade, pela manutenção…\"",
@@ -38603,7 +38603,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Os termos *o pleno desenvolvimento do educando*, *seu preparo para o exercício da cidadania* e *sua qualificação para o trabalho* são complementos coordenados do substantivo *finalidade* (ou objeto direto múltiplo da locução *tem por finalidade*), e o ponto e vírgula organiza claramente essa enumeração de itens extensos. A última vírgula antes de *tem* fecha o termo explicativo intercalado (não é erro).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_31_pontuacao_oracoes",
+    "lessonId": "pt_09_pontuacao",
     "wrongReasons": [
       "Você marcou \"A primeira e a segunda vírgulas são opcionais porque isolam um aposto especificativo de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Os sinais de ponto e vírgula separam coordenadamente os três complementos nominais/objetivos que…\"",
       "Você marcou \"O ponto e vírgula antes de seu preparo deveria ser substituído por dois-pontos para…\", o que diverge do critério da questão. A resposta correta estabelece: \"Os sinais de ponto e vírgula separam coordenadamente os três complementos nominais/objetivos que…\"",
@@ -38631,7 +38631,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em A, os dois-pontos introduzem a enumeração das três formas de capital, e o ponto e vírgula separa adequadamente os itens enumerados que já contêm vírgula interna (orações/termos explicativos reduzidos). Em B, D, E e C, há uso indevido de ponto e vírgula ou vírgula antes de objeto direto ou após *como* e *e*.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_31_pontuacao_oracoes",
+    "lessonId": "pt_09_pontuacao",
     "wrongReasons": [
       "",
       "Nesta opção, D, E e C, há uso indevido de ponto e vírgula ou vírgula antes de objeto direto ou após *como* e *e*.",
@@ -38659,7 +38659,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A conjunção **conquanto** é subordinativa **concessiva** (equivalente a *embora*, *ainda que*, *mesmo que*), exigindo verbo no subjuntivo (*garanta*) e expressando um fato contrário ao esperado que não impede a ocorrência da oração principal. É erro frequente confundi-la com *portanto* (conclusiva) ou *porquanto* (causal/explicativa).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_37_conjuncoes_concessao_causa_proporcao",
+    "lessonId": "pt_10_conjuncoes_relativos",
     "wrongReasons": [
       "Você marcou \"Proporção, podendo ser substituída por à medida que, indicando simultaneidade gradual.\", o que diverge do critério da questão. A resposta correta estabelece: \"Concessão, podendo ser substituída por embora, sem alteração de sentido.\"",
       "Você marcou \"Conclusão, podendo ser substituída por portanto, mantendo a mesma relação lógica.\", o que diverge do critério da questão. A resposta correta estabelece: \"Concessão, podendo ser substituída por embora, sem alteração de sentido.\"",
@@ -38687,7 +38687,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na gramática normativa tradicional (e nas bancas de concurso como a Legalle), **posto que** é conjunção **concessiva** (sinônimo de *embora*, *ainda que*) e rege verbo no **subjuntivo** (*enfrentasse*). Nas demais alternativas, *posto que* foi usado coloquialmente no sentido de *visto que / porque* (causal), o que é considerado desvio pela norma-padrão em provas de concurso.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_37_conjuncoes_concessao_causa_proporcao",
+    "lessonId": "pt_10_conjuncoes_relativos",
     "wrongReasons": [
       "Você marcou \"O docente solicitou revisão do parecer técnico, posto que o relatório da comissão…\", o que diverge do critério da questão. A resposta correta estabelece: \"O estudante concluiu o curso técnico com louvor, posto que enfrentasse severas dificuldades…\"",
       "Você marcou \"A instituição ampliou a oferta de vagas no turno noturno, posto que havia elevada demanda…\", o que diverge do critério da questão. A resposta correta estabelece: \"O estudante concluiu o curso técnico com louvor, posto que enfrentasse severas dificuldades…\"",
@@ -38715,7 +38715,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Como o verbo *veda* está no modo indicativo e a relação é de ressalva/oposição entre orações coordenadas, exige-se conjunção coordenativa adversativa (*todavia*, *porém*, *contudo*, *entretanto*, *no entanto*). As concessivas *conquanto* e *ainda que* exigiriam subjuntivo (*vede*). *Porquanto* é causal/explicativa e *por conseguinte* é conclusiva.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_37_conjuncoes_concessao_causa_proporcao",
+    "lessonId": "pt_20_conjuncoes_p2",
     "wrongReasons": [
       "Você marcou \"porquanto\", o que diverge do critério da questão. A resposta correta estabelece: \"todavia\"",
       "Você marcou \"por conseguinte\", o que diverge do critério da questão. A resposta correta estabelece: \"todavia\"",
@@ -38743,7 +38743,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "As conjunções *embora*, *ainda que*, *mesmo que* e *não obstante* preservam o sentido **concessivo** de *apesar de que*. Já *visto que* estabelece relação de **causa** (alterando a lógica argumentativa da frase).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_37_conjuncoes_concessao_causa_proporcao",
+    "lessonId": "pt_10_conjuncoes_relativos",
     "wrongReasons": [
       "",
       "Você marcou \"Mesmo que a escola disponha de laboratório moderno, faltam técnicos de apoio.\", o que diverge do critério da questão. A resposta correta estabelece: \"Visto que a escola dispõe de laboratório moderno, faltam técnicos de apoio.\"",
@@ -38771,7 +38771,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Entretanto* é conjunção coordenativa adversativa, sinônima de *porém*, *contudo*, *todavia* e *no entanto*, podendo aparecer intercalada entre vírgulas após o verbo. *Portanto* e *por conseguinte* são conclusivas; *porquanto* é explicativa/causal; *conquanto* é concessiva.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_31_pontuacao_oracoes",
+    "lessonId": "pt_10_conjuncoes_relativos",
     "wrongReasons": [
       "Você marcou \"por conseguinte\", o que diverge do critério da questão. A resposta correta estabelece: \"entretanto\"",
       "Você marcou \"portanto\", o que diverge do critério da questão. A resposta correta estabelece: \"entretanto\"",
@@ -38827,7 +38827,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em A, *logo* introduz uma dedução/conclusão lógica decorrente da premissa anterior. Em C e E, *porquanto* e *visto que* têm valor causal; em D, *conquanto* é concessiva; em B, *a fim de que* é final.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_37_conjuncoes_concessao_causa_proporcao",
+    "lessonId": "pt_10_conjuncoes_relativos",
     "wrongReasons": [
       "",
       "Nesta opção, *a fim de que* é final.",
@@ -38855,7 +38855,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Posposta ao verbo e isolada por vírgulas (*sofreu, pois, retenção*), a conjunção *pois* é coordenativa **conclusiva** (sinônimo de *portanto*). Anteposta à oração (*, pois descumpriu*), é **explicativa/causal** (sinônimo de *porque*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_31_pontuacao_oracoes",
+    "lessonId": "pt_10_conjuncoes_relativos",
     "wrongReasons": [
       "Você marcou \"Em ambos os períodos, pois possui valor conclusivo, podendo ser substituído por porquanto…\", o que diverge do critério da questão. A resposta correta estabelece: \"Em I, pois é conclusiva (equivale a portanto); em II, é explicativa ou causal (equivale a porque).\"",
       "",
@@ -38911,7 +38911,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Porquanto* significa *porque / visto que / já que* e mantém a relação de causa/explicação com o verbo no indicativo (*valoriza*). *Conquanto* é concessiva, *contanto que* é condicional, *à medida que* é proporcional e *para que* é final.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_37_conjuncoes_concessao_causa_proporcao",
+    "lessonId": "pt_20_conjuncoes_p2",
     "wrongReasons": [
       "Você marcou \"à medida que\", o que diverge do critério da questão. A resposta correta estabelece: \"porquanto\"",
       "Você marcou \"para que\", o que diverge do critério da questão. A resposta correta estabelece: \"porquanto\"",
@@ -38939,7 +38939,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "**Na medida em que** tem valor **causal** (equivalente a *visto que*, *já que*, *porque*), perfeitamente empregado em E. **À medida que** tem valor **proporcional** (simultaneidade gradual). As formas híbridas *à medida em que* (A) e *na medida que* (C) são desvios gramaticais; em D e B, os valores causal e proporcional foram trocados.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_10_conjuncoes_relativos",
+    "lessonId": "pt_20_conjuncoes_p2",
     "wrongReasons": [
       "As formas híbridas *à medida em que* (A) e *na medida que* (C) são desvios gramaticais;.",
       "Você marcou \"Na medida em que os estudantes avançam nos projetos de pesquisa aplicada, suas…\", o que diverge do critério da questão. A resposta correta estabelece: \"A escola técnica contribui para a mobilidade social, na medida em que promove qualificação gratuita…\"",
@@ -39023,7 +39023,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A locução **desde que** (com verbo no subjuntivo ou particípio condicional: *desde que [seja] formalizada*) expressa **condição** (equivalente a *se*, *contanto que*). Em C, *porquanto* é causal/explicativa; em B, *embora* é concessiva; em A, *a fim de que* é final; em D, *à proporção que* é proporcional.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_10_conjuncoes_relativos",
+    "lessonId": "pt_20_conjuncoes_p2",
     "wrongReasons": [
       "Nesta opção, *a fim de que* é final;.",
       "Nesta opção, *embora* é concessiva;.",
@@ -39135,7 +39135,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A locução **à medida que** introduz oração subordinada adverbial **proporcional**, expressando simultaneidade e variação gradual entre os dois processos (*maior fragmentação* e *acentuação da alienação*).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_37_conjuncoes_concessao_causa_proporcao",
+    "lessonId": "pt_20_conjuncoes_p2",
     "wrongReasons": [
       "Você marcou \"Finalidade, explicitando o objetivo histórico perseguido pelos detentores dos meios de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Proporção, indicando dois processos que progridem simultaneamente.\"",
       "Você marcou \"Concessão, indicando um obstáculo superado pelo avanço da divisão técnica do trabalho.\", o que diverge do critério da questão. A resposta correta estabelece: \"Proporção, indicando dois processos que progridem simultaneamente.\"",
@@ -39163,7 +39163,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A correlação **quanto mais... tanto mais...** é a estrutura prototípica de **proporção** na língua portuguesa. Em C e E, *ao passo que* e *enquanto* expressam contraste/oposição (equivalente a *ao contrário de*). Em B e D, *na medida em que* e *como* anteposto têm valor causal.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_37_conjuncoes_concessao_causa_proporcao",
+    "lessonId": "pt_20_conjuncoes_p2",
     "wrongReasons": [
       "",
       "Nesta opção, e D, *na medida em que* e *como* anteposto têm valor causal.",
@@ -39191,7 +39191,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A locução **ao passo que** é polissêmica na norma culta: quando contrapõe realidades divergentes (como em I, universalização vs. disparidades), assume valor de **oposição/contraste** (equivalente a *enquanto / mas*); quando relaciona processos que variam concomitantemente em grau (como em II, elevação da qualificação e ampliação de projetos), equivale a *à medida que*, expressando **proporção**.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_37_conjuncoes_concessao_causa_proporcao",
+    "lessonId": "pt_20_conjuncoes_p2",
     "wrongReasons": [
       "Você marcou \"Em ambos os períodos, a locução possui valor conclusivo e pode ser substituída por…\", o que diverge do critério da questão. A resposta correta estabelece: \"Em I, expressa contraste ou oposição; em II, expressa proporcionalidade simultânea.\"",
       "",
@@ -39219,7 +39219,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em A, *onde* retoma o substantivo concreto de lugar físico *laboratórios tecnológicos* (*nos quais / em que* os alunos desenvolvem...). Em B (texto legal), C (momento histórico), D (situação) e E (reunião/evento), os antecedentes não são lugares físicos estáticos, devendo-se usar *em que* ou *no qual / na qual*.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_36_relativos_cujo_onde_avancado",
+    "lessonId": "pt_29_pronomes_relativos",
     "wrongReasons": [
       "",
       "Nesta opção (texto legal), os antecedentes não são lugares físicos estáticos, devendo-se usar *em que* ou *no qual / na qual*.",
@@ -39247,7 +39247,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em C, o antecedente é lugar geográfico (*o município*) e o verbo da oração subordinada exige preposição *a/para* indicando movimento/destino (*encaminhados a/para o município*), legitimando o uso de **aonde**. Nos demais itens, os antecedentes são abstratos ou temporais (*conjuntura, data, ensaio, etapa histórica*), proibindo *onde* ou *aonde*.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_36_relativos_cujo_onde_avancado",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "O emprego de \"em que\" nesta alternativa não atende ao critério pedido no enunciado; a forma adequada está em \"para o qual\" (Os estudantes visitaram o município para o qual foram encaminhados os recursos da…).",
       "O emprego de \"na qual\" nesta alternativa não atende ao critério pedido no enunciado; a forma adequada está em \"para o qual\" (Os estudantes visitaram o município para o qual foram encaminhados os recursos da…).",
@@ -39275,7 +39275,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Processo legislativo* não constitui espaço físico/geográfico; trata-se de procedimento institucional/jurídico, exigindo o emprego de *em que* ou *no qual* (ou *mediante o qual*), e nunca *onde*. Em D, B, A e C, os antecedentes (*prédio, cidade, sala, território*) são lugares físicos reais.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_15_pronomes_p2",
+    "lessonId": "pt_29_pronomes_relativos",
     "wrongReasons": [
       "Você marcou \"A sala de aula onde se realizam as oficinas de sociologia aplicada conta com recursos…\", o que diverge do critério da questão. A resposta correta estabelece: \"O processo legislativo onde se aprovou a Lei nº 14.811/2024 contou com participação de entidades…\"",
       "Você marcou \"A cidade onde nasceu o sociólogo Florestan Fernandes sediou o congresso nacional sobre…\", o que diverge do critério da questão. A resposta correta estabelece: \"O processo legislativo onde se aprovou a Lei nº 14.811/2024 contou com participação de entidades…\"",
@@ -39303,7 +39303,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O verbo *destinar-se* rege a preposição **a** (*destinar-se a algum lugar*). Como o antecedente é lugar geográfico (*região*) e há ideia de direcionamento/destino, emprega-se **aonde** (= *à qual* / *para onde*).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_29_pronomes_relativos",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Você marcou \"cuja\", o que diverge do critério da questão. A resposta correta estabelece: \"aonde\"",
       "Você marcou \"cujo\", o que diverge do critério da questão. A resposta correta estabelece: \"aonde\"",
@@ -39359,7 +39359,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Obra* pertence ao *autor* (relação de posse/autoria) e exerce a função de núcleo do sujeito de *fundamenta* (sem preposição exigida). Logo, o pronome relativo deve concordar com o termo seguinte feminino singular (*obra*): **cuja** obra. *Que a* é forma coloquial inadequada; *cujo a* é agramatical; *de cuja* e *do qual a* inserem preposição inexistente na regência do sujeito.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_29_pronomes_relativos",
+    "lessonId": "pt_40_crase_regencia_casos_corte",
     "wrongReasons": [
       "",
       "Você marcou \"que a\", o que diverge do critério da questão. A resposta correta estabelece: \"cuja\"",
@@ -39387,7 +39387,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Quem adere, adere **a** algo (*aderir às conclusões*). Portanto, a preposição *a* migra obrigatoriamente para antes do pronome relativo: **a cujas** conclusões. Em A (*fazer referência a* → *a cujos*), B (*concordar com* → *com cuja*), C (*responder a* → *a cujas*) e D (*obedecer a* → *a cujos*), faltou a preposição exigida pela regência.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_29_pronomes_relativos",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Nesta opção (*fazer referência a* → *a cujos*), faltou a preposição exigida pela regência.",
       "Nesta opção (*concordar com* → *com cuja*), faltou a preposição exigida pela regência.",
@@ -39527,7 +39527,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Após preposições polissílabas como **mediante**, **perante**, **entre**, **contra** e **sob**, deve-se empregar **o qual / a qual / os quais / as quais** (*mediante as quais*), e não *que* (como em A, D e E). Em C, a regência de *firmar acordo* é com a preposição *com* ou *sobre* (e *protocolo contra o qual* distorce o sentido de proteção).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_29_pronomes_relativos",
+    "lessonId": "pt_17_concordancia_p2",
     "wrongReasons": [
       "Após preposições polissílabas como **mediante**, **perante**, **entre**, **contra** e **sob**, deve-se empregar **o qual / a qual / os quais / as quais** (*mediante as quais*), e não *que* (como em A, D e E).",
       "",
@@ -39555,7 +39555,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Quem luta, luta **por** algo; logo, a preposição *por* antepõe-se corretamente ao relativo *que* (*por que lutam*, equivalente a *pelas quais lutam*). Em A (*referir-se a* → *a que*), C (*precisar de* → *de que*), D (*aludir a* → *a que*) e E (*aspirar a*, no sentido de almejar → *a que*), ocorreu omissão indevida da preposição exigida pelo verbo.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_29_pronomes_relativos",
+    "lessonId": "pt_25_regencia_verbal",
     "wrongReasons": [
       "Nesta opção (*referir-se a* → *a que*), ocorreu omissão indevida da preposição exigida pelo verbo.",
       "",
@@ -39583,7 +39583,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O verbo *recorrer* (no sentido de lançar mão de, utilizar) é transitivo indireto e exige a preposição **a** (*recorrer a uma metodologia*). Portanto, a forma correta seria *a metodologia de pesquisa **a que** (ou **à qual**) o sociólogo recorreu*. Em A (*fazer jus a*), B (*apoiar-se em*), D (*dialogar com*) e E (*tratar de*), todas as regências estão corretas.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "pt_29_pronomes_relativos",
+    "lessonId": "pt_08_regencia_crase",
     "wrongReasons": [
       "Nesta opção (*fazer jus a*), todas as regências estão corretas.",
       "Nesta opção (*apoiar-se em*), todas as regências estão corretas.",
@@ -39639,7 +39639,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Só ocorre crase antes de *a qual* quando o termo regente da oração subordinada exige a preposição **a** (*submetidos **a** algo* + *a qual* = **à qual**). Em A (*consultar*), B (*formular*), C (*sujeito de instituiu*) e E (*defender*), os verbos ou a função sintática não exigem a preposição *a*, tornando a crase proibida.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_29_pronomes_relativos",
+    "lessonId": "pt_40_crase_regencia_casos_corte",
     "wrongReasons": [
       "Nesta opção (*consultar*), os verbos ou a função sintática não exigem a preposição *a*, tornando a crase proibida.",
       "Nesta opção (*formular*), os verbos ou a função sintática não exigem a preposição *a*, tornando a crase proibida.",
@@ -39751,7 +39751,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A alternativa E respeita todas as normas: *Embora* (concessiva) corretamente seguido de subjuntivo (*avance*) e vírgula separando a oração adverbial anteposta; *cujos princípios* (relativo de posse sem artigo definido, entre vírgulas por formar adjetiva explicativa); e ausência de vírgula entre o sujeito (*a legislação trabalhista*) e o verbo (*assegura*). Em D, há *cuja a* e *conquanto* usado como adversativa/aditiva deslocada; em A, há vírgula separando sujeito e verbo e *onde* retomando *projetos* (não é lugar físico); em B, há *pois;* errado e omissão da preposição exigida por *recorrer* (*a cujas pesquisas*); em C, há uso impróprio de *à medida que* e vírgula entre o verbo *fiscalizar* e seu objeto direto *as redes privadas*.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "pt_29_pronomes_relativos",
+    "lessonId": "pt_09_pontuacao",
     "wrongReasons": [
       "Nesta opção, há vírgula separando sujeito e verbo e *onde* retomando *projetos* (não é lugar físico);.",
       "Nesta opção, há *pois;* errado e omissão da preposição exigida por *recorrer* (*a cujas pesquisas*);.",
@@ -40591,7 +40591,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Bourdieu e Passeron, a ação pedagógica exerce violência simbólica ao impor como legítimo o arbítrio cultural das classes dominantes; quem herda esse capital cultural familiar é premiado como \"talentoso\", naturalizando a exclusão social.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_13_didatica_a_p2",
+    "lessonId": "esp_39_soc_bourdieu",
     "wrongReasons": [
       "",
       "Você marcou \"Condicionamento operante programado, que reforça diferencialmente as condutas verbais dos…\", o que diverge do critério da questão. A resposta correta estabelece: \"Violência simbólica, que legitima a cultura das classes dominantes como padrão universal e converte…\"",
@@ -40703,7 +40703,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Há uma relação de coerência e concretização progressiva: o PPP expressa o projeto macro da escola; o Plano de Ensino/Curso organiza objetivos, conteúdos, métodos e avaliação para um componente/período; e o Plano de Aula detalha as situações didáticas cotidianas.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_28_didatica_curriculo_ppp",
+    "lessonId": "esp_26_didatica_paulo_freire_saviani",
     "wrongReasons": [
       "Você marcou \"Os três documentos operam de maneira estanque e independente, evitando que decisões de…\", o que diverge do critério da questão. A resposta correta estabelece: \"O PPP orienta as diretrizes institucionais globais, que se desdobram nos objetivos e unidades do…\"",
       "",
@@ -40843,7 +40843,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na multidisciplinaridade há apenas justaposição sem cooperação; na transdisciplinaridade busca-se a superação total das fronteiras disciplinares; já a interdisciplinaridade implica interação efetiva, troca de conceitos/métodos e enriquecimento mútuo entre disciplinas diante de um problema comum.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_28_didatica_curriculo_ppp",
+    "lessonId": "esp_32_didatica_interdisciplinaridade",
     "wrongReasons": [
       "Você marcou \"O isolamento epistemológico rigoroso de cada componente curricular para preservar a…\", o que diverge do critério da questão. A resposta correta estabelece: \"A reciprocidade e o diálogo metodológico ou conceitual entre disciplinas que se interpenetram para…\"",
       "Você marcou \"A transferência mecânica do conteúdo programático de uma disciplina para outra no horário…\", o que diverge do critério da questão. A resposta correta estabelece: \"A reciprocidade e o diálogo metodológico ou conceitual entre disciplinas que se interpenetram para…\"",
@@ -42187,7 +42187,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Huizinga, o jogo é uma atividade livre/voluntária vivida num \"círculo mágico\" temporário com regras próprias; Brougère acrescenta que a cultura lúdica pressupõe decisão do jogador e significação compartilhada.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_02_didatica_metodologias",
+    "lessonId": "esp_32_didatica_interdisciplinaridade",
     "wrongReasons": [
       "Você marcou \"A obrigatoriedade rígida de participação sob ameaça de perda de pontuação na média…\", o que diverge do critério da questão. A resposta correta estabelece: \"A adesão voluntária e a presença de um espaço simbólico próprio com regras aceitas pelos…\"",
       "Você marcou \"A utilização exclusiva de jogos digitais comerciais de alta complexidade gráfica…\", o que diverge do critério da questão. A resposta correta estabelece: \"A adesão voluntária e a presença de um espaço simbólico próprio com regras aceitas pelos…\"",
@@ -42271,7 +42271,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A prática integra a função educativa e prazerosa do lúdico, a mediação formativa do erro (Piaget/Vygotsky), o cuidado com o clima afetivo (Wallon) e a diversidade de linguagens expressivas (Gardner).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_31_didatica_cognicao_aprendizagem",
+    "lessonId": "esp_30_didatica_avaliacao",
     "wrongReasons": [
       "Você marcou \"Reservar as atividades lúdicas às séries iniciais da educação infantil, tratando a…\", o que diverge do critério da questão. A resposta correta estabelece: \"Propor simulações lúdicas problematizadoras em equipe com devolutiva contínua, acolhimento…\"",
       "",
@@ -42299,7 +42299,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Durkheim, o fato social caracteriza-se pela exterioridade (existe fora das consciências individuais), coercitividade (impõe-se ao indivíduo mediante sanções legais ou difusas) e generalidade (é comum à maioria do grupo ou coletivo). As demais opções misturam conceitos de Weber (B), Marx (E), economia clássica (A) e Giddens (D).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_05_soc_classicos",
+    "lessonId": "esp_36_soc_durkheim",
     "wrongReasons": [
       "As demais opções misturam conceitos de Weber (B), Marx (E), economia clássica (A) e Giddens (D).",
       "As demais opções misturam conceitos de Weber (B), Marx (E), economia clássica (A) e Giddens (D).",
@@ -42495,7 +42495,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Enquanto a mais-valia absoluta resulta do prolongamento da jornada de trabalho, a mais-valia relativa decorre do incremento da produtividade (via cooperação, manufatura ou maquinofatura), diminuindo o tempo de trabalho socialmente necessário para produzir os bens de subsistência e aumentando a fração de trabalho excedente dentro da mesma jornada.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "esp_18_soc_e2_p2",
+    "lessonId": "esp_38_soc_marx",
     "wrongReasons": [
       "",
       "Você marcou \"da mecanização progressiva das unidades fabris, uma vez que o capital constante transfere…\", o que diverge do critério da questão. A resposta correta estabelece: \"do aumento da produtividade do trabalho que reduz o tempo de trabalho necessário, ampliando o…\"",
@@ -42582,8 +42582,8 @@ window.LIBERATO_QUESTIONS = [
     "lessonId": "esp_39_soc_bourdieu",
     "wrongReasons": [
       "Você marcou \"na posse de títulos financeiros negociados em bolsas de valores internacionais que…\", o que diverge do critério da questão. A resposta correta estabelece: \"nos diplomas e títulos escolares que conferem reconhecimento oficial, comparabilidade e garantia…\"",
-      "Bourdieu distingue três estados do capital cultural: incorporado (disposições duráveis no corpo/mente, opção B), objetivado (bens culturais materiais, opção C) e institucionalizado (certificados e diplomas escolares que sancionam juridicamente o capital, opção D).",
-      "Bourdieu distingue três estados do capital cultural: incorporado (disposições duráveis no corpo/mente, opção B), objetivado (bens culturais materiais, opção C) e institucionalizado (certificados e diplomas escolares que sancionam juridicamente o capital, opção D).",
+      "Esta opção descreve o capital cultural no estado incorporado (disposições duráveis no corpo e na mente), e não no estado institucionalizado (diplomas e títulos).",
+      "Esta opção descreve o capital cultural no estado objetivado (bens culturais materiais, como livros e obras de arte), e não no estado institucionalizado.",
       "",
       "Nesta opção, descreve o capital social."
     ]
@@ -42663,7 +42663,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Benjamin, a \"aura\" é a manifestação única de uma distância, associada à autenticidade do \"aqui e agora\" e ao valor de culto da obra tradicional. Sua perda pela reprodutibilidade técnica desloca a ênfase para o valor de exposição, modificando a percepção coletiva e abrindo possibilidades políticas emancipatórias (ou de estetização da política pelo fascismo).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_18_soc_e2_p2",
+    "lessonId": "esp_40_soc_frankfurt_habermas",
     "wrongReasons": [
       "Você marcou \"seu valor de exposição pública e de sua capacidade de alcançar simultaneamente grandes…\", o que diverge do critério da questão. A resposta correta estabelece: \"sua autenticidade vinculada ao \"aqui e agora\" de uma existência única, abrindo espaço para a…\"",
       "Você marcou \"seu caráter comercial no mercado de entretenimento, tornando as produções…\", o que diverge do critério da questão. A resposta correta estabelece: \"sua autenticidade vinculada ao \"aqui e agora\" de uma existência única, abrindo espaço para a…\"",
@@ -42691,7 +42691,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Habermas diagnostica como patologia da modernidade a \"colonização do mundo da vida\": os subsistemas econômicos (meio dinheiro) e administrativo-estatais (meio poder), regidos pela racionalidade instrumental, invadem esferas da reprodução cultural, integração social e socialização que deveriam operar pelo agir comunicativo orientado ao entendimento.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_18_soc_e2_p2",
+    "lessonId": "esp_40_soc_frankfurt_habermas",
     "wrongReasons": [
       "Você marcou \"da incapacidade genética da linguagem humana de formular argumentos racionais passíveis…\", o que diverge do critério da questão. A resposta correta estabelece: \"da colonização do mundo da vida pelos imperativos sistêmicos do dinheiro e do poder administrativo…\"",
       "Você marcou \"da retração histórica da esfera pública burguesa provocada pela consolidação dos…\", o que diverge do critério da questão. A resposta correta estabelece: \"da colonização do mundo da vida pelos imperativos sistêmicos do dinheiro e do poder administrativo…\"",
@@ -42831,7 +42831,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Castells, o espaço dos fluxos é a organização material das práticas sociais de tempo compartilhado que funcionam por meio de fluxos (redes financeiras, informacionais, tecnológicas), frequentemente desconectadas e dominantes sobre o espaço dos lugares, onde a maioria das pessoas vive sua experiência enraizada fisicamente.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_18_soc_e2_p2",
+    "lessonId": "esp_42_soc_modernidade_redes",
     "wrongReasons": [
       "Você marcou \"o espaço dos lugares concentra os nós decisórios da economia financeira global, enquanto…\", o que diverge do critério da questão. A resposta correta estabelece: \"a organização material de práticas sociais simultâneas à distância por meio de redes digitais passa…\"",
       "Você marcou \"o espaço dos fluxos integra de modo simétrico os trabalhadores informais, atenuando os…\", o que diverge do critério da questão. A resposta correta estabelece: \"a organização material de práticas sociais simultâneas à distância por meio de redes digitais passa…\"",
@@ -43195,7 +43195,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Durkheim define a educação como socialização metódica da nova geração, visando constituir o \"ser social\" mediante o desenvolvimento de estados físicos, intelectuais e morais requeridos pela sociedade global (coesão comum) e pelo meio específico (divisão do trabalho) em que o indivíduo atuará.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_45_soc_estratificacao_movimentos",
+    "lessonId": "esp_36_soc_durkheim",
     "wrongReasons": [
       "Você marcou \"Garantir a emancipação individual plena frente às coerções morais da coletividade…\", o que diverge do critério da questão. A resposta correta estabelece: \"Suscitar e desenvolver na criança estados físicos, intelectuais e morais exigidos tanto pela…\"",
       "Você marcou \"Subordinar os laços de integração social coletiva à competição econômica individualizada…\", o que diverge do critério da questão. A resposta correta estabelece: \"Suscitar e desenvolver na criança estados físicos, intelectuais e morais exigidos tanto pela…\"",
@@ -43223,7 +43223,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Bourdieu, o *habitus* é um sistema de disposições duráveis (estruturas estruturadas predispostas a funcionar como estruturas estruturantes), incorporado durante a socialização em determinadas condições materiais e simbólicas, que orienta gostos, percepções e práticas sem depender de cálculo consciente contínuo.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_45_soc_estratificacao_movimentos",
+    "lessonId": "esp_39_soc_bourdieu",
     "wrongReasons": [
       "",
       "Você marcou \"Consiste em um conjunto de normas jurídicas escritas e formalmente codificadas pelo…\", o que diverge do critério da questão. A resposta correta estabelece: \"É um sistema de disposições duráveis e transponíveis que funciona como princípio gerador e…\"",
@@ -43279,7 +43279,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em *Economia e Sociedade*, Weber distingue três dimensões da estratificação: a classe (ordem econômica, determinada pela situação de mercado e posse de bens/oportunidades de renda), o estamento/grupo de status (ordem social, baseada na honra social, prestígio e estilo de vida) e o partido (ordem política, voltado à conquista ou influência sobre o poder comunitário).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_45_soc_estratificacao_movimentos",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"Capital cultural, capital simbólico e habitus institucionalizado, categorias que…\". O correto é: \"Classe, estamento (ou grupo de status) e partido, definidos respectivamente pela situação no…\"",
       "Você marcou \"Infraestrutura econômica, superestrutura jurídica e luta de classes revolucionária…\", o que diverge do critério da questão. A resposta correta estabelece: \"Classe, estamento (ou grupo de status) e partido, definidos respectivamente pela situação no…\"",
@@ -43307,7 +43307,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na teoria marxista, as classes sociais definem-se estruturalmente pela relação com os meios de produção (burguesia detentora dos meios de produção versus proletariado que vende sua força de trabalho), relação a partir da qual se opera a exploração e a extração de mais-valia.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_45_soc_estratificacao_movimentos",
+    "lessonId": "esp_05_soc_classicos",
     "wrongReasons": [
       "Você marcou \"Posição ocupada pelos indivíduos na distribuição das taxas de escolaridade formal e no…\", o que diverge do critério da questão. A resposta correta estabelece: \"Relação estabelecida pelos agentes com a propriedade ou não propriedade dos meios de produção…\"",
       "Você marcou \"Hierarquia jurídico-estamental herdada por nascimento e consagrada por títulos…\", o que diverge do critério da questão. A resposta correta estabelece: \"Relação estabelecida pelos agentes com a propriedade ou não propriedade dos meios de produção…\"",
@@ -43335,7 +43335,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Bourdieu distingue três estados do capital cultural: incorporado (disposições duráveis ligadas ao corpo e à mente, adquiridas por longo trabalho de assimilação e socialização familiar), objetivado (bens culturais materiais como livros e quadros) e institucionalizado (diplomas e certificações escolares).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_45_soc_estratificacao_movimentos",
+    "lessonId": "esp_39_soc_bourdieu",
     "wrongReasons": [
       "Você marcou \"Bens materiais de valor cultural, como bibliotecas particulares, obras de arte…\", o que diverge do critério da questão. A resposta correta estabelece: \"Disposições duráveis do organismo — como domínio linguístico, postura corporal e referências…\"",
       "",
@@ -43391,7 +43391,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em *A Ralé Brasileira*, Jessé Souza argumenta que a desigualdade brasileira tem raízes sociais e morais profundas, ligadas à transmissão desigual de capitais culturais e emocionais (disposições para o pensamento abstrato, concentração e planejamento futuro) necessárias à competição capitalista, algo mascarado pelo mito meritocrático.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_20_soc_g_p2",
+    "lessonId": "esp_49_soc_pensamento_brasileiro",
     "wrongReasons": [
       "Você marcou \"Insuficiência conjuntural de programas estatais de transferência direta de renda…\", o que diverge do critério da questão. A resposta correta estabelece: \"Herança familiar precária de capital cultural e de disposições psicossociais valorizadas pelo…\"",
       "Você marcou \"Retração estrutural dos postos de trabalho no setor industrial exportador brasileiro…\", o que diverge do critério da questão. A resposta correta estabelece: \"Herança familiar precária de capital cultural e de disposições psicossociais valorizadas pelo…\"",
@@ -43419,7 +43419,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Davis e Moore argumentaram que a estratificação é funcionalmente inevitável porque cargos mais importantes e que exigem longo treinamento precisam oferecer maiores recompensas para atrair talentos. Críticos (como Melvin Tumin) destacaram que a tese ignora barreiras de poder, herança de privilégios e o critério arbitrário do que é \"funcionalmente importante\".",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_45_soc_estratificacao_movimentos",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "Você marcou \"Propõe que a estratificação social deriva do prestígio estamental atribuído por…\", o que diverge do critério da questão. A resposta correta estabelece: \"Defende que recompensas desiguais são funcionalmente necessárias para motivar indivíduos capazes a…\"",
       "Você marcou \"Sustenta que a desigualdade resulta da apropriação coercitiva do excedente por uma classe…\", o que diverge do critério da questão. A resposta correta estabelece: \"Defende que recompensas desiguais são funcionalmente necessárias para motivar indivíduos capazes a…\"",
@@ -43587,7 +43587,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Bourdieu, a violência simbólica é uma forma de dominação exercida com a cumplicidade inconsciente (adesão dóxica) dos próprios dominados, por meio de categorias de percepção e pensamento que fazem com que relações históricas de poder pareçam naturais e legítimas.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_45_soc_estratificacao_movimentos",
+    "lessonId": "esp_39_soc_bourdieu",
     "wrongReasons": [
       "",
       "Você marcou \"Refere-se às manifestações discursivas de hostilidade proferidas nos meios digitais…\", o que diverge do critério da questão. A resposta correta estabelece: \"É uma violência suave, insensível e frequentemente invisível para suas próprias vítimas, exercida…\"",
@@ -43643,7 +43643,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Foucault mostra que o suplício público (punição exemplar sobre o corpo do condenado como afirmação da soberania do rei) cede lugar na modernidade ao poder disciplinar — marcado pelo panoptismo, pela vigilância hierárquica, pela sanção normalizadora e pelo exame — cujo alvo é adestrar a \"alma\" e produzir corpos dóceis e úteis.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "esp_08_soc_desigualdades",
+    "lessonId": "esp_41_soc_foucault_elias",
     "wrongReasons": [
       "",
       "Você marcou \"A dissociação entre o exercício do poder estatal e o controle sobre o corpo humano…\", o que diverge do critério da questão. A resposta correta estabelece: \"O deslocamento do suplício público espetacular sobre o corpo para tecnologias disciplinares de…\"",
@@ -43699,7 +43699,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Durkheim argumenta que o crime é \"normal\" (existe em todas as sociedades) e funcional em dois sentidos: a punição ao crime reaviva e fortalece os sentimentos morais da consciência coletiva, e a flexibilidade necessária para que o desvio exista também permite a inovação moral (como exemplifica com Sócrates).",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "esp_20_soc_g_p2",
+    "lessonId": "esp_36_soc_durkheim",
     "wrongReasons": [
       "Você marcou \"Neutraliza os indivíduos socialmente desviantes segundo leis naturais de seleção social…\", o que diverge do critério da questão. A resposta correta estabelece: \"Reafirma os sentimentos coletivos por meio da reação punitiva e mantém abertos os caminhos para a…\"",
       "Você marcou \"Impulsiona a expansão econômica dos serviços privados de vigilância patrimonial e…\", o que diverge do critério da questão. A resposta correta estabelece: \"Reafirma os sentimentos coletivos por meio da reação punitiva e mantém abertos os caminhos para a…\"",
@@ -43839,7 +43839,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Foucault rejeita a visão simplista de que o poder apenas \"diz não\" ao sexo (hipótese repressiva). Ele mostra que, a partir dos séculos XVII–XIX, houve uma verdadeira \"explosão discursiva\" sobre o sexo — via confissão, medicina, psiquiatria, pedagogia e demografia — tornando a sexualidade um dispositivo central do poder disciplinar e da biopolítica.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_46_soc_genero_racismo_violencia",
+    "lessonId": "esp_41_soc_foucault_elias",
     "wrongReasons": [
       "Você marcou \"Substituição definitiva das normas morais e pedagógicas sobre a infância por políticas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Incitação discursiva, classificação científica, vigilância médica e gestão biopolítica das…\"",
       "",
@@ -43867,7 +43867,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Silvio Almeida distingue três concepções do racismo: individualista (patologia ética/psicológica), institucional (reproduzido pelo funcionamento das instituições e seus critérios de poder) e estrutural — que explica os anteriores ao mostrar que o racismo é parte da estrutura social (econômica, política, jurídica e ideológica) que constitui a normalidade da sociedade.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_46_soc_genero_racismo_violencia",
+    "lessonId": "esp_50_soc_pensamento_negro_ensino",
     "wrongReasons": [
       "Você marcou \"Manifesta-se sob a forma de desvios éticos individuais ou preconceitos psicológicos…\", o que diverge do critério da questão. A resposta correta estabelece: \"Integra a própria organização econômica, política e jurídica da sociedade, funcionando como…\"",
       "Você marcou \"Resulta da conduta intencional de dirigentes preconceituosos em repartições públicas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Integra a própria organização econômica, política e jurídica da sociedade, funcionando como…\"",
@@ -43895,7 +43895,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Florestan Fernandes e Kabengele Munanga demonstram que o mito da democracia racial, ao exaltar uma suposta convivência harmônica e ausência de preconceito pela mestiçagem, oculta a exclusão socioeconômica da população negra pós-abolição e bloqueia o reconhecimento político do racismo como problema estrutural.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_46_soc_genero_racismo_violencia",
+    "lessonId": "esp_11_soc_brasil",
     "wrongReasons": [
       "Você marcou \"Promover a reparação histórica efetiva da população negra recém-liberta por meio da…\", o que diverge do critério da questão. A resposta correta estabelece: \"Mascarar a persistência do preconceito e das desigualdades raciais estruturais sob a aparência de…\"",
       "Você marcou \"Instituir juridicamente um sistema formal de segregação espacial e proibição de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Mascarar a persistência do preconceito e das desigualdades raciais estruturais sob a aparência de…\"",
@@ -43923,7 +43923,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O conceito de \"amefricanidade\", elaborado por Lélia Gonzalez, incorpora toda a experiência histórica de resistência, criatividade cultural e contribuição africana e indígena na formação das sociedades americanas, criticando o racismo por denegação à brasileira e destacando o papel central das mulheres negras na cultura e na política.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_46_soc_genero_racismo_violencia",
+    "lessonId": "esp_50_soc_pensamento_negro_ensino",
     "wrongReasons": [
       "Você marcou \"A criação de um projeto separatista territorial voltado ao retorno compulsório dos…\", o que diverge do critério da questão. A resposta correta estabelece: \"O reconhecimento da presença histórica e estruturante das culturas africanas e indígenas na…\"",
       "",
@@ -43979,7 +43979,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O taylorismo separa o trabalho intelectual de planejamento (concentrado na gerência científica) da execução manual fragmentada e cronometrada pelo operário, reduzindo a \"vadiagem\" no chão de fábrica.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_22_soc_i_p2",
+    "lessonId": "esp_48_soc_trabalho_uberizacao",
     "wrongReasons": [
       "Você marcou \"A eliminação completa dos níveis intermediários de supervisão técnica nas fábricas…\", o que diverge do critério da questão. A resposta correta estabelece: \"A dissociação rigorosa entre planejamento gerencial e execução operária, apoiada no estudo…\"",
       "Você marcou \"A integração imediata entre concepção intelectual e execução manual no próprio posto do…\", o que diverge do critério da questão. A resposta correta estabelece: \"A dissociação rigorosa entre planejamento gerencial e execução operária, apoiada no estudo…\"",
@@ -44035,7 +44035,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Gramsci observa que o fordismo (\"a hegemonia nasce na fábrica\") combina coerção e consenso (altos salários e campanhas moralizadoras) para moldar um novo nexo psicofísico adaptado à disciplina industrial.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_22_soc_i_p2",
+    "lessonId": "esp_44_soc_ideologia_midia_consumo",
     "wrongReasons": [
       "",
       "Você marcou \"A racionalização industrial norte-americana preservou as estruturas aristocráticas e…\", o que diverge do critério da questão. A resposta correta estabelece: \"A hegemonia nasce na fábrica e exige a criação de um novo tipo humano, regulando hábitos cotidianos…\"",
@@ -44427,7 +44427,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Ao poupar trabalho vivo proporcionalmente ao investimento em capital constante, a acumulação capitalista gera desemprego estrutural e mantém um exército industrial de reserva que pressiona salários e disciplina os ativos.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_22_soc_i_p2",
+    "lessonId": "esp_38_soc_marx",
     "wrongReasons": [
       "Você marcou \"O desaparecimento gradual das crises cíclicas de realização do valor, uma vez que a…\", o que diverge do critério da questão. A resposta correta estabelece: \"A formação e recomposição contínua de uma superpopulação relativa (exército industrial de reserva)…\"",
       "Você marcou \"A eliminação definitiva da concorrência intercapitalista, garantindo que a mecanização…\", o que diverge do critério da questão. A resposta correta estabelece: \"A formação e recomposição contínua de uma superpopulação relativa (exército industrial de reserva)…\"",
@@ -44511,7 +44511,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Weber observa que a ascese intramundana puritana legitimou o trabalho como vocação (*Beruf*), mas o capitalismo triunfante dispensou o suporte religioso e aprisionou os indivíduos na lógica impessoal da racionalidade instrumental.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_22_soc_i_p2",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "Você marcou \"Comunidade fraterna baseada na dádiva recíproca e no ócio contemplativo, na qual a…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"Jaula de ferro\" (stahlhartes Gehäuse) que impõe aos indivíduos o imperativo da eficiência e do…\"",
       "Você marcou \"Estrutura produtiva amplamente imune aos processos de burocratização estatal e…\", o que diverge do critério da questão. A resposta correta estabelece: \"\"Jaula de ferro\" (stahlhartes Gehäuse) que impõe aos indivíduos o imperativo da eficiência e do…\"",
@@ -44539,7 +44539,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Durkheim reconhece que a divisão do trabalho não gera solidariedade automaticamente: sem normas morais compartilhadas (anomia) ou quando barreiras de classe impedem a igualdade de oportunidades (divisão forçada), ela produz conflito e desintegração.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_22_soc_i_p2",
+    "lessonId": "esp_36_soc_durkheim",
     "wrongReasons": [
       "Você marcou \"O Estado amplia excessivamente as garantias previdenciárias e educacionais, impedindo que…\", o que diverge do critério da questão. A resposta correta estabelece: \"Falta regulamentação moral entre funções especializadas ou ocorre imposição de ocupações…\"",
       "",
@@ -44595,7 +44595,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Beck aponta que na modernidade reflexiva os riscos produzidos pela sociedade industrial (radiação, aquecimento global, contaminação química) escapam às fronteiras nacionais e de cálculo securitário, gerando politização ecológica.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_22_soc_i_p2",
+    "lessonId": "esp_42_soc_modernidade_redes",
     "wrongReasons": [
       "Você marcou \"A ciência positiva tradicional manteve monopólio indiscutível de legitimidade social para…\", o que diverge do critério da questão. A resposta correta estabelece: \"Os próprios êxitos da modernização técnico-industrial produzem riscos globais invisíveis e difíceis…\"",
       "",
@@ -44623,7 +44623,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Baseado na química agrícola de Liebig e nos escritos de Marx sobre a renda da terra, Foster mostra que a agricultura capitalista intensiva e a urbanização rompem a reposição natural dos nutrientes da terra, gerando crises ecológicas.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_22_soc_i_p2",
+    "lessonId": "esp_38_soc_marx",
     "wrongReasons": [
       "Você marcou \"Explicar a degradação dos ecossistemas a partir do crescimento demográfico natural da…\", o que diverge do critério da questão. A resposta correta estabelece: \"Romper a interação metabólica sustentável entre humanidade e natureza pela separação campo-cidade…\"",
       "Você marcou \"Preservar o equilíbrio dos ciclos de nutrientes do solo mediante a concentração urbana…\", o que diverge do critério da questão. A resposta correta estabelece: \"Romper a interação metabólica sustentável entre humanidade e natureza pela separação campo-cidade…\"",
@@ -45015,7 +45015,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Marini, diante da troca desigual no mercado mundial, o capitalismo dependente recorre à violação do valor da força de trabalho (salários insuficientes para reprodução, jornadas extenuantes e intensificação laboral), divorciando produção e consumo interno.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_23_soc_j1_p2",
+    "lessonId": "esp_49_soc_pensamento_brasileiro",
     "wrongReasons": [
       "Você marcou \"Elevação contínua dos salários reais acima da produtividade média industrial para ampliar…\", o que diverge do critério da questão. A resposta correta estabelece: \"Remuneração da força de trabalho abaixo do seu valor de reprodução, combinada ao prolongamento da…\"",
       "",
@@ -45043,7 +45043,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Apoiando-se em Pierre Bourdieu e Charles Taylor, Jessé Souza argumenta que o patrimonialismo serve como ideologia para demonizar o Estado e ocultar os mecanismos modernos e impessoais de reprodução da desigualdade de classe e raça no Brasil.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_11_soc_brasil",
+    "lessonId": "esp_49_soc_pensamento_brasileiro",
     "wrongReasons": [
       "Você marcou \"Pela eliminação progressiva das classes sociais no Brasil após a redemocratização de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Pela reprodução moderna de privilégios de classe e disposições incorporadas (habitus) que…\"",
       "",
@@ -45211,7 +45211,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Silvio Almeida, diferentemente das concepções individualista e meramente institucional, o racismo estrutural explica que as instituições são racistas porque a própria estrutura social — econômica, política e subjetiva — é historicamente racializada.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_23_soc_j1_p2",
+    "lessonId": "esp_50_soc_pensamento_negro_ensino",
     "wrongReasons": [
       "Você marcou \"O racismo configura um desvio psicológico ou patologia moral de sujeitos isolados…\", o que diverge do critério da questão. A resposta correta estabelece: \"O racismo integra a própria organização econômica, política e ideológica da sociedade…\"",
       "Você marcou \"A superação do racismo independe de políticas públicas afirmativas e reformas…\", o que diverge do critério da questão. A resposta correta estabelece: \"O racismo integra a própria organização econômica, política e ideológica da sociedade…\"",
@@ -45295,7 +45295,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Durkheim entende a educação como fato social integrador: cabe à escola formar simultaneamente a base moral comum (coesão) e as disposições técnicas diferenciadas requeridas pelos distintos meios profissionais na solidariedade orgânica.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_23_soc_j1_p2",
+    "lessonId": "esp_36_soc_durkheim",
     "wrongReasons": [
       "Você marcou \"Garantir a emancipação radical dos estudantes contra as normas coletivas da sociedade…\", o que diverge do critério da questão. A resposta correta estabelece: \"Constituir o \"ser social\" nas novas gerações, transmitindo valores comuns indispensáveis à coesão e…\"",
       "Você marcou \"Promover a desescolarização progressiva das sociedades industriais complexas, devolvendo…\", o que diverge do critério da questão. A resposta correta estabelece: \"Constituir o \"ser social\" nas novas gerações, transmitindo valores comuns indispensáveis à coesão e…\"",
@@ -45323,7 +45323,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A escola trata desiguais culturalmente como se fossem iguais na partida: ao exigir e premiar o *habitus* e o capital cultural (incorporado, objetivado e institucionalizado) das elites como mérito inato, consagra a reprodução social.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_23_soc_j1_p2",
+    "lessonId": "esp_39_soc_bourdieu",
     "wrongReasons": [
       "Você marcou \"Adota critérios estritamente aleatórios na atribuição de notas e diplomas acadêmicos…\", o que diverge do critério da questão. A resposta correta estabelece: \"Valoriza como se fossem \"dons naturais\" disposições linguísticas e estéticas pertencentes ao…\"",
       "Você marcou \"Transmite um currículo rigorosamente neutro e universal que compensa de modo automático…\", o que diverge do critério da questão. A resposta correta estabelece: \"Valoriza como se fossem \"dons naturais\" disposições linguísticas e estéticas pertencentes ao…\"",
@@ -45463,7 +45463,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na concepção bancária, o professor é o único detentor do saber e o aluno um depósito passivo; isso reproduz o silenciamento e a adaptação passiva à ordem opressora, ao passo que a educação libertadora parte do diálogo e da práxis.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_23_soc_j1_p2",
+    "lessonId": "esp_26_didatica_paulo_freire_saviani",
     "wrongReasons": [
       "Você marcou \"Prioriza o trabalho coletivo em círculos de cultura voltados à leitura crítica da…\", o que diverge do critério da questão. A resposta correta estabelece: \"Trata o educando como recipiente passivo de depósitos informacionais do educador, anestesiando a…\"",
       "",
@@ -45491,7 +45491,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Saviani reconhece que a escola sofre determinações sociais (como apontam os reprodutivistas), mas afirma seu caráter contraditório: socializar o saber objetivo historicamente produzido fortalece os trabalhadores na disputa pela transformação social.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_23_soc_j1_p2",
+    "lessonId": "esp_52_soc_comparacao_reproducao_emancipacao",
     "wrongReasons": [
       "Você marcou \"A formação escolar das classes trabalhadoras deve concentrar-se no adestramento técnico…\", o que diverge do critério da questão. A resposta correta estabelece: \"A apropriação rigorosa do saber sistematizado pelas camadas populares é instrumento fundamental de…\"",
       "",
@@ -47003,7 +47003,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O plano de ensino (ou plano de disciplina/curso) é o nível intermediário de planejamento que concretiza as diretrizes do PPP em um componente curricular ou área do conhecimento para determinado período letivo, detalhando objetivos, unidades temáticas, métodos e avaliação, que depois se especificam nos planos de aula.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_28_didatica_curriculo_ppp",
+    "lessonId": "esp_26_didatica_paulo_freire_saviani",
     "wrongReasons": [
       "Você marcou \"Registrar retrospectivamente as ocorrências comportamentais da turma ao final do bimestre…\", o que diverge do critério da questão. A resposta correta estabelece: \"Desdobrar os objetivos do projeto pedagógico em unidades didáticas, conteúdos, procedimentos…\"",
       "Você marcou \"Definir as políticas macroeconômicas de financiamento educacional da União, estabelecendo…\", o que diverge do critério da questão. A resposta correta estabelece: \"Desdobrar os objetivos do projeto pedagógico em unidades didáticas, conteúdos, procedimentos…\"",
@@ -47059,7 +47059,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na concepção de práxis pedagógica, teoria e prática mantêm relação dialética indissociável: o professor age com intencionalidade fundamentada em referenciais teóricos, mas analisa criticamente a realidade concreta dos estudantes para reconstruir sua própria prática.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_14_didatica_b_p2",
+    "lessonId": "esp_26_didatica_paulo_freire_saviani",
     "wrongReasons": [
       "",
       "Você marcou \"Espaço de transmissão neutra e linear dos conteúdos científicos clássicos, no qual as…\", o que diverge do critério da questão. A resposta correta estabelece: \"Atividade social intencional na qual a teoria orienta criticamente a ação educativa e é…\"",
@@ -47759,7 +47759,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Um bom Estudo de Caso apresenta um dilema autêntico e aberto (sem resposta trivial pré-fabricada), com informações contextuais relevantes para que os estudantes analisem o problema sob múltiplos ângulos teóricos, ponderem riscos/consequências e justifiquem suas escolhas.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_29_didatica_metodologias_ativas",
+    "lessonId": "esp_27_didatica_historia_ept",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"apenas\") ao afirmar \"Apresentar apenas dados superficiais e conclusões moralizantes explícitas ao final…\". O correto é: \"Retratar um dilema real ou verossímil marcado por complexidade e múltiplas possibilidades de…\"",
       "Você marcou \"Descrever situações puramente fantasiosas e desprovidas de coerência técnica ou…\", o que diverge do critério da questão. A resposta correta estabelece: \"Retratar um dilema real ou verossímil marcado por complexidade e múltiplas possibilidades de…\"",
@@ -48711,7 +48711,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Wallon atribui papel central ao ato motor (em suas dimensões instrumental/prática e expressiva/tônica) e mostra que a emoção tem base corporal/tônica, funcionando como ponte comunicativa inicial e componente integrante do processo cognitivo e atencional.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_13_didatica_a_p2",
+    "lessonId": "esp_31_didatica_cognicao_aprendizagem",
     "wrongReasons": [
       "Você marcou \"As emoções são reações orgânicas puramente privadas e incomunicáveis, razão pela qual o…\", o que diverge do critério da questão. A resposta correta estabelece: \"A motricidade possui dimensão expressiva e instrumental, e o tônus muscular sustenta a vida…\"",
       "",
@@ -49159,7 +49159,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A promoção da metacognição e da autorregulação ocorre quando o estudante assume papel ativo nas três fases cíclicas do processo: planejamento (antes da tarefa), monitoramento/controle (durante a execução) e autoavaliação reflexiva das estratégias empregadas (após a tarefa).",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_13_didatica_a_p2",
+    "lessonId": "esp_27_didatica_historia_ept",
     "wrongReasons": [
       "Você marcou \"Entregar roteiros fechados de resolução passo a passo e impedir que o aluno modifique a…\", o que diverge do critério da questão. A resposta correta estabelece: \"Estimular o estudante a planejar metas, monitorar o progresso durante a tarefa e avaliar a eficácia…\"",
       "",
@@ -49215,7 +49215,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na multidisciplinaridade há justaposição de disciplinas diversas em torno de um tema sem cooperação ou interação real entre elas; na pluridisciplinaridade há justaposição de disciplinas geralmente vizinhas com algum grau de cooperação/coordenação e troca de informações, porém sem modificação ou enriquecimento mútuo profundo de seus referenciais internos.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_32_didatica_interdisciplinaridade",
+    "lessonId": "esp_31_didatica_cognicao_aprendizagem",
     "wrongReasons": [
       "Você marcou \"Interdisciplinaridade estrutural e à transdisciplinaridade epistêmica, pois a mera…\", o que diverge do critério da questão. A resposta correta estabelece: \"Multidisciplinaridade (justaposição sem cooperação) e à pluridisciplinaridade (justaposição com…\"",
       "Você marcou \"Multidisciplinaridade integradora e à intradisciplinaridade restrita, caracterizadas pela…\", o que diverge do critério da questão. A resposta correta estabelece: \"Multidisciplinaridade (justaposição sem cooperação) e à pluridisciplinaridade (justaposição com…\"",
@@ -49271,7 +49271,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A transdisciplinaridade situa-se além da interdisciplinaridade: atravessa (\"trans\") as disciplinas e transcende suas fronteiras rígidas, articulando saberes científicos, culturais e humanos em uma visão integradora e complexa do conhecimento.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_32_didatica_interdisciplinaridade",
+    "lessonId": "esp_31_didatica_cognicao_aprendizagem",
     "wrongReasons": [
       "Você marcou \"Pluridisciplinaridade coordenada, definida pela organização sequencial de pré-requisitos…\", o que diverge do critério da questão. A resposta correta estabelece: \"Transdisciplinaridade.\"",
       "",
@@ -49299,7 +49299,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A interdisciplinaridade escolar não anula os saberes disciplinares específicos, mas os coloca em diálogo ativo por meio de planejamento integrado, problematização compartilhada e construção conjunta de sentidos e sínteses entre as áreas envolvidas.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_28_didatica_curriculo_ppp",
+    "lessonId": "esp_32_didatica_interdisciplinaridade",
     "wrongReasons": [
       "",
       "Você marcou \"Dividir o semestre em blocos isolados para cada disciplina cumprir sua parte sem…\", o que diverge do critério da questão. A resposta correta estabelece: \"Articular problematização comum e planejamento integrado, preservando o diálogo entre as…\"",
@@ -49383,7 +49383,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O jogo educativo e a atividade lúdica equilibram a dimensão livre/prazerosa da brincadeira com a intencionalidade pedagógica. Para Vygotsky, a situação imaginária e as regras do brincar impulsionam o pensamento simbólico e o autocontrole (autorregulação), constituindo poderoso mediador do desenvolvimento.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_32_didatica_interdisciplinaridade",
+    "lessonId": "esp_31_didatica_cognicao_aprendizagem",
     "wrongReasons": [
       "Você marcou \"Converte a aprendizagem em disputas competitivas orientadas por recompensas materiais…\", o que diverge do critério da questão. A resposta correta estabelece: \"Integra prazer e intencionalidade educativa, mobilizando imaginação, regras e autorregulação no…\"",
       "Você marcou \"Suprime a necessidade de mediação docente e regras explícitas, visto que a intervenção…\", o que diverge do critério da questão. A resposta correta estabelece: \"Integra prazer e intencionalidade educativa, mobilizando imaginação, regras e autorregulação no…\"",
@@ -49498,7 +49498,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O artigo (\"o\", \"a\", \"um\", \"uma\") funciona como um holofote: qualquer palavra que entra debaixo dele vira um nome na frase. Substantivar é transformar um verbo ou adjetivo em nome usando um artigo antes. Exemplo: \"o olhar calmo\".",
     "difficulty": 1,
     "baseRating": 950,
-    "lessonId": "pt_18_crase_p2",
+    "lessonId": "pt_05_classes_pronomes",
     "wrongReasons": [
       "Você marcou \"Porque modifica a intensidade do verbo principal.\", o que diverge do critério da questão. A resposta correta estabelece: \"Porque vem acompanhado do artigo \"o\" como nome.\"",
       "",
@@ -49585,7 +49585,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Às vezes, não existe ou não usamos um único adesivo de qualidade, então juntamos duas palavras para fazer o mesmo serviço em dupla. Locução adjetiva é uma dupla de palavras (preposição + nome) que qualifica um substantivo. Exemplo: \"bolo de milho\".",
     "difficulty": 1,
     "baseRating": 950,
-    "lessonId": "pt_03_lexico",
+    "lessonId": "pt_05_classes_pronomes",
     "wrongReasons": [
       "Você marcou \"a expressão marca o momento em que comeram.\", o que diverge do critério da questão. A resposta correta estabelece: \"duas palavras juntas qualificam o nome bolo.\"",
       "Você marcou \"duas palavras juntas indicam o lugar do lanche.\", o que diverge do critério da questão. A resposta correta estabelece: \"duas palavras juntas qualificam o nome bolo.\"",
@@ -49875,7 +49875,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A conjunção aditiva é como o sinal de \"+\" na matemática: pega duas ideias ou ações e soma tudo no mesmo pacote. Conjunção aditiva une orações ou termos expressando acréscimo de informações. Exemplo: \"lavei e sequei\".",
     "difficulty": 1,
     "baseRating": 950,
-    "lessonId": "pt_20_conjuncoes_p2",
+    "lessonId": "pt_10_conjuncoes_relativos",
     "wrongReasons": [
       "Você marcou \"opõe a primeira tarefa à segunda como contraste.\", o que diverge do critério da questão. A resposta correta estabelece: \"liga duas ações independentes somando uma à outra.\"",
       "Você marcou \"caracteriza o estado dos pratos depois de lavados.\", o que diverge do critério da questão. A resposta correta estabelece: \"liga duas ações independentes somando uma à outra.\"",
@@ -49904,7 +49904,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Pense no \"mas\" como o freio de mão da frase: você vinha esperando um resultado (\"lembrar tudo\") e a história vira para o lado oposto. Conjunção adversativa liga ideias que contrastam ou quebram uma expectativa. Exemplo: \"tentei, mas errei\".",
     "difficulty": 1,
     "baseRating": 950,
-    "lessonId": "pt_20_conjuncoes_p2",
+    "lessonId": "pt_10_conjuncoes_relativos",
     "wrongReasons": [
       "Você marcou \"explicação detalhada sobre o caminho até a rua.\", o que diverge do critério da questão. A resposta correta estabelece: \"quebra de expectativa ou contraste entre os fatos.\"",
       "",
@@ -50600,7 +50600,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O pronome \"isso\" funciona como um cesto que recolhe uma frase inteira que já foi dita antes, sem precisar repetir a história toda. Em redação, retoma ideias anteriores já apresentadas. Exemplo: \"isso resolveu tudo\".",
     "difficulty": 1,
     "baseRating": 950,
-    "lessonId": "pt_15_pronomes_p2",
+    "lessonId": "pt_07_concordancia",
     "wrongReasons": [
       "Você marcou \"uma ideia futura que ainda será explicada depois.\", o que diverge do critério da questão. A resposta correta estabelece: \"toda a situação anterior de o pneu furar.\"",
       "Você marcou \"o caminho alternativo escolhido pelo motorista.\", o que diverge do critério da questão. A resposta correta estabelece: \"toda a situação anterior de o pneu furar.\"",
@@ -50716,7 +50716,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "\"Cujo/cuja\" é uma ponte de posse que significa \"do qual / da qual\": liga o dono antes dele ao bem depois dele (sem colocar artigo \"o/a\" logo após \"cujo\"). Exemplo: \"vizinha cujo filho\".",
     "difficulty": 1,
     "baseRating": 950,
-    "lessonId": "pt_29_pronomes_relativos",
+    "lessonId": "pt_36_relativos_cujo_onde_avancado",
     "wrongReasons": [
       "Você marcou \"Comparação: o cachorro é parecido com o outro.\", o que diverge do critério da questão. A resposta correta estabelece: \"Posse: o cachorro pertence à vizinha citada antes.\"",
       "Você marcou \"Causa: o cachorro fugiu porque a vizinha saiu.\", o que diverge do critério da questão. A resposta correta estabelece: \"Posse: o cachorro pertence à vizinha citada antes.\"",
@@ -51354,7 +51354,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O infinitivo (\"-ar, -er, -ir\") é o nome de batismo do verbo, como ele aparece no dicionário antes de vestir roupa de presente, passado ou futuro. Pode até atuar como substantivo na frase. Exemplo: \"caminhar faz bem\".",
     "difficulty": 1,
     "baseRating": 950,
-    "lessonId": "pt_06_vozes",
+    "lessonId": "pt_21_verbos_modos",
     "wrongReasons": [
       "Você marcou \"exige que o leitor saia andando imediatamente.\", o que diverge do critério da questão. A resposta correta estabelece: \"apresenta a ação em estado puro, sem marcar tempo.\"",
       "",
@@ -51441,7 +51441,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O particípio tem dupla cidadania: nasce de um verbo, mas adora trabalhar como adjetivo grudado no nome (\"carta escrita, porta fechada\"), concordando em gênero e número. Exemplo: \"carta escrita ontem\".",
     "difficulty": 1,
     "baseRating": 950,
-    "lessonId": "pt_05_classes_pronomes",
+    "lessonId": "pt_21_verbos_modos",
     "wrongReasons": [
       "",
       "Você marcou \"pronome substituindo a pessoa que escreveu.\", o que diverge do critério da questão. A resposta correta estabelece: \"adjetivo caracterizando o substantivo carta.\"",
@@ -51731,7 +51731,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Guarde a dupla imbatível: complemento sem preposição vira \"o/a\", enquanto complemento com \"a/para\" (objeto indireto) vira \"lhe\"! Por isso, \"obedecer a algo\" pede \"obedecer-lhe\". Exemplo: \"eu lhe obedeci\".",
     "difficulty": 1,
     "baseRating": 950,
-    "lessonId": "pt_25_regencia_verbal",
+    "lessonId": "pt_05_classes_pronomes",
     "wrongReasons": [
       "Você marcou \"\"Obedeça-se.\", pois o sinal obedece a si mesmo.\", o que diverge do critério da questão. A resposta correta estabelece: \"\"Obedeça-lhe.\", pois \"lhe\" retoma termo com \"a\".\"",
       "Esta alternativa cai em distorção/restrição indevida (\"substitui\") ao afirmar \"\"Obedeça-o.\", pois \"o\" substitui qualquer termo masculino.\". O correto é: \"\"Obedeça-lhe.\", pois \"lhe\" retoma termo com \"a\".\"",
@@ -52777,7 +52777,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Quando pesquisa um universo próximo ao seu, o sociólogo precisa exercer vigilância epistemológica e estranhamento deliberado para não tomar pressupostos compartilhados como dados evidentes sem análise.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_35_soc_metodos_pesquisa",
+    "lessonId": "esp_43_soc_antropologia_cultura",
     "wrongReasons": [
       "Você marcou \"ocultar seus objetivos de pesquisa para obter depoimentos livres de restrições.\", o que diverge do critério da questão. A resposta correta estabelece: \"exercitar o distanciamento reflexivo para estranhar códigos que já lhe são óbvios.\"",
       "Você marcou \"rejeitar o registro em diário de campo para evitar interferir na rotina local.\", o que diverge do critério da questão. A resposta correta estabelece: \"exercitar o distanciamento reflexivo para estranhar códigos que já lhe são óbvios.\"",
@@ -53001,7 +53001,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Inspirado em Gaston Bachelard, Bourdieu defende a ruptura com as pré-noções do senso comum por meio da construção teórica e metodológica do objeto de pesquisa e da vigilância epistemológica constante.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_16_soc_d_p2",
+    "lessonId": "esp_39_soc_bourdieu",
     "wrongReasons": [
       "Você marcou \"privilegiar relatos impressionistas em detrimento da construção explícita de hipóteses.\", o que diverge do critério da questão. A resposta correta estabelece: \"construir o objeto científico com vigilância conceitual e crítica às pré-noções comuns.\"",
       "Você marcou \"adotar as categorias do debate midiático como conceitos analíticos prontos para uso.\", o que diverge do critério da questão. A resposta correta estabelece: \"construir o objeto científico com vigilância conceitual e crítica às pré-noções comuns.\"",
@@ -53141,7 +53141,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Superar o etnocentrismo e a naturalização exige relativizar o próprio padrão cultural, contextualizar historicamente as práticas sociais e analisar criticamente as assimetrias de poder entre grupos.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_16_soc_d_p2",
+    "lessonId": "esp_43_soc_antropologia_cultura",
     "wrongReasons": [
       "",
       "Você marcou \"hierarquizar as culturas conforme o grau de desenvolvimento tecnológico e industrial.\", o que diverge do critério da questão. A resposta correta estabelece: \"compreender os valores de cada grupo em seu contexto histórico e nas relações de poder.\"",
@@ -53169,7 +53169,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A pesquisa qualitativa reflexiva reconhece que o pesquisador integra a situação de campo; observar como o grupo reage à sua presença fornece pistas valiosas sobre normas, receios e relações de poder internas.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_35_soc_metodos_pesquisa",
+    "lessonId": "esp_43_soc_antropologia_cultura",
     "wrongReasons": [
       "Você marcou \"uma falha metodológica que invalida de modo irreversível os registros do diário.\", o que diverge do critério da questão. A resposta correta estabelece: \"um dado reflexivo relevante para analisar as dinâmicas de interação e confiança local.\"",
       "Você marcou \"um motivo para substituir o trabalho presencial por questionários enviados pelo correio.\", o que diverge do critério da questão. A resposta correta estabelece: \"um dado reflexivo relevante para analisar as dinâmicas de interação e confiança local.\"",
@@ -53225,7 +53225,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A ética na pesquisa social exige informar claramente objetivos e riscos aos participantes (consentimento livre e esclarecido), respeitar sua autonomia de recusa e resguardar o anonimato e a integridade dos colaboradores.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_35_soc_metodos_pesquisa",
+    "lessonId": "esp_43_soc_antropologia_cultura",
     "wrongReasons": [
       "",
       "Você marcou \"divulgar os nomes reais dos informantes para assegurar a verificabilidade jornalística.\", o que diverge do critério da questão. A resposta correta estabelece: \"obter consentimento livre e esclarecido dos participantes e proteger sua confidencialidade.\"",
@@ -53309,7 +53309,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Émile Durkheim, o fato social caracteriza-se por três propriedades fundamentais: coercitividade (impõe-se ao indivíduo por meio de sanções legais ou difusas), exterioridade (existe fora das consciências individuais, precedendo o sujeito) e generalidade (repete-se na maioria dos membros do grupo por ser coletivo). As demais alternativas misturam conceitos de Weber, Marx e Bauman ou atribuem ao fato social um caráter subjetivo que Durkheim rejeita.",
     "difficulty": 1,
     "baseRating": 1050,
-    "lessonId": "esp_17_soc_e1_p2",
+    "lessonId": "esp_36_soc_durkheim",
     "wrongReasons": [
       "Você marcou \"Intencionalidade subjetiva do agente individual, flexibilidade normativa diante das…\", o que diverge do critério da questão. A resposta correta estabelece: \"Coercitividade exercida por sanções sociais sobre o indivíduo, exterioridade em relação às…\"",
       "Você marcou \"Racionalidade instrumental voltada a fins econômicos, legitimação carismática das…\", o que diverge do critério da questão. A resposta correta estabelece: \"Coercitividade exercida por sanções sociais sobre o indivíduo, exterioridade em relação às…\"",
@@ -53365,7 +53365,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na tipologia de Durkheim, a integração regula os tipos egoísta (baixa integração) e altruísta (alta integração), enquanto a regulação normativa define os tipos anômico (baixa regulação) e fatalista (excesso de regulação). O suicídio anômico emerge em contextos de anomia, como crises ou booms econômicos abruptos, quando as regras coletivas perdem eficácia para conter expectativas ilimitadas.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_36_soc_durkheim",
+    "lessonId": "esp_05_soc_classicos",
     "wrongReasons": [
       "Você marcou \"o indivíduo encontra-se excessivamente integrado a um grupo coeso, a ponto de sacrificar…\", o que diverge do critério da questão. A resposta correta estabelece: \"crises econômicas ou períodos de súbita prosperidade desorganizam as normas sociais vigentes…\"",
       "Você marcou \"a fragilidade dos vínculos familiares e comunitários isola o sujeito de laços afetivos…\", o que diverge do critério da questão. A resposta correta estabelece: \"crises econômicas ou períodos de súbita prosperidade desorganizam as normas sociais vigentes…\"",
@@ -53701,7 +53701,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Marx, o valor da força de trabalho corresponde ao tempo socialmente necessário para sua reprodução. A mais-valia absoluta cresce com a extensão física da jornada de trabalho (mantido o tempo de trabalho necessário). Já a mais-valia relativa aumenta quando inovações técnicas e organizacionais elevam a produtividade nos ramos ligados aos bens de subsistência, encurtando o tempo de trabalho necessário e ampliando o excedente dentro da mesma jornada.",
     "difficulty": 1,
     "baseRating": 1050,
-    "lessonId": "esp_06_soc_contemporaneas",
+    "lessonId": "esp_38_soc_marx",
     "wrongReasons": [
       "Você marcou \"A mais-valia absoluta ocorre mediante a redução direta dos salários abaixo do custo de…\", o que diverge do critério da questão. A resposta correta estabelece: \"A mais-valia absoluta vem do prolongamento da jornada de trabalho; a relativa provém do aumento da…\"",
       "Você marcou \"A mais-valia absoluta é extraída no setor agrário por meio da renda da terra, ao passo…\", o que diverge do critério da questão. A resposta correta estabelece: \"A mais-valia absoluta vem do prolongamento da jornada de trabalho; a relativa provém do aumento da…\"",
@@ -53813,7 +53813,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na tradição marxiana, uma classe existe 'em si' pela posição comum ocupada nas relações de produção diante do capital (por exemplo, trabalhadores assalariados sem meios de produção). Contudo, ela se constitui como 'classe para si' somente quando, por meio da luta prática e da organização política, toma consciência de seus interesses comuns antagônicos e atua como sujeito histórico coletivo.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_06_soc_contemporaneas",
+    "lessonId": "esp_38_soc_marx",
     "wrongReasons": [
       "Você marcou \"a classe em si designa os proprietários de terras feudais em declínio, enquanto a classe…\", o que diverge do critério da questão. A resposta correta estabelece: \"a classe em si corresponde à condição objetiva diante do capital, e a classe para si emerge com…\"",
       "",
@@ -54149,7 +54149,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Walter Benjamin observa que a reprodução técnica em série desvincula a obra de sua existência única no tempo e no espaço — provocando a perda da 'aura' — e substitui seu valor de culto ritual pelo valor de exposição. Esse processo democratiza a recepção e possui potencial emancipatório ('politização da arte', ligada ao comunismo), embora também possa ser capturado pelo fascismo por meio da 'estetização da política'.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_18_soc_e2_p2",
+    "lessonId": "esp_40_soc_frankfurt_habermas",
     "wrongReasons": [
       "Você marcou \"fortalece o valor de culto sagrado das obras originais ao restringir sua circulação a…\", o que diverge do critério da questão. A resposta correta estabelece: \"provoca o declínio da 'aura' e desloca a arte para o valor de exposição, abrindo tensão entre…\"",
       "A opção marcada informa \"arte.\", mas o enunciado exige \"arte\" (e \"arte\"). Correta: \"provoca o declínio da 'aura' e desloca a arte para o valor de exposição, abrindo tensão entre…\"",
@@ -54485,7 +54485,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Giddens, embora toda ação humana tenha monitoramento reflexivo, na modernidade a reflexividade assume caráter radicalizado: nenhuma prática ou tradição está imune à revisão contínua diante de novos dados e saberes sociológicos, econômicos ou médicos. Contudo, longe de produzir certeza absoluta, essa revisão permanente gera contingência e dúvida metodológica generalizada.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_18_soc_e2_p2",
+    "lessonId": "esp_42_soc_modernidade_redes",
     "wrongReasons": [
       "Você marcou \"o acúmulo progressivo do conhecimento científico conduz a certezas definitivas e…\", o que diverge do critério da questão. A resposta correta estabelece: \"as práticas sociais são constantemente examinadas e reformadas à luz de informações renovadas sobre…\"",
       "Você marcou \"as tradições ancestrais passam a orientar as escolhas individuais de maneira automática…\", o que diverge do critério da questão. A resposta correta estabelece: \"as práticas sociais são constantemente examinadas e reformadas à luz de informações renovadas sobre…\"",
@@ -54541,7 +54541,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Giddens, com a 'sexualidade plástica' (desvinculada da reprodução obrigatória) e a destradicionalização da família, emerge o 'relacionamento puro': uma relação ingressada por si mesma e mantida enquanto oferece satisfação mútua. Embora envolva maior instabilidade e contingência, Giddens vê nela um potencial democrático baseado na confiança negociada e na igualdade entre parceiros.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_18_soc_e2_p2",
+    "lessonId": "esp_42_soc_modernidade_redes",
     "wrongReasons": [
       "Você marcou \"a intimidade contemporânea mantém-se subordinada ao patrimônio familiar e à divisão…\", o que diverge do critério da questão. A resposta correta estabelece: \"os vínculos afetivos são mantidos pelo que proporcionam às partes, abrindo espaço para negociação…\"",
       "",
@@ -55017,7 +55017,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Adorno e Horkheimer preferiram 'indústria cultural' porque os bens culturais não brotam espontaneamente das massas, mas são fabricados industrialmente de cima para baixo com fins lucrativos e conformistas.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_44_soc_ideologia_midia_consumo",
+    "lessonId": "esp_40_soc_frankfurt_habermas",
     "wrongReasons": [
       "Você marcou \"Emerge de modo espontâneo das tradições populares urbanas para expressar reivindicações…\", o que diverge do critério da questão. A resposta correta estabelece: \"É planejada de cima para baixo segundo a lógica industrial do lucro, integrando os consumidores à…\"",
       "",
@@ -55045,7 +55045,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na teoria frankfurtiana, a padronização assegura previsibilidade comercial, enquanto a pseudoindividualização cria a ilusão de novidade e escolha pessoal por meio de detalhes superficiais.",
     "difficulty": 1,
     "baseRating": 1050,
-    "lessonId": "esp_44_soc_ideologia_midia_consumo",
+    "lessonId": "esp_40_soc_frankfurt_habermas",
     "wrongReasons": [
       "Você marcou \"Vanguarda estética, comprometida com o rompimento radical das convenções linguísticas e…\", o que diverge do critério da questão. A resposta correta estabelece: \"Padronização e a pseudoindividualização, que oferecem aparência de escolha nova dentro de modelos…\"",
       "Você marcou \"Autonomia artística, orientada pela recusa deliberada às exigências comerciais e aos…\", o que diverge do critério da questão. A resposta correta estabelece: \"Padronização e a pseudoindividualização, que oferecem aparência de escolha nova dentro de modelos…\"",
@@ -55073,7 +55073,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Benjamin observou que a reprodutibilidade técnica dissolve a aura (o aqui e agora único da obra tradicional), deslocando seu valor de culto para o valor de exposição e abrindo potencial de politização crítica.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_07_soc_cultura_midia",
+    "lessonId": "esp_40_soc_frankfurt_habermas",
     "wrongReasons": [
       "Você marcou \"Preserva intacta a aura sagrada do objeto artístico original, reforçando seu caráter…\", o que diverge do critério da questão. A resposta correta estabelece: \"Destrói a aura da obra singular, abrindo espaço para a democratização da recepção e para usos…\"",
       "Esta alternativa cai em distorção/restrição indevida (\"impede\") ao afirmar \"Impede o desenvolvimento de linguagens políticas críticas ao subordinar o olhar…\". O correto é: \"Destrói a aura da obra singular, abrindo espaço para a democratização da recepção e para usos…\"",
@@ -55101,7 +55101,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Marcuse mostrou que a racionalidade tecnológica e a abundância consumista geram 'falsas necessidades' que integram o indivíduo ao sistema, atrofiando a dimensão crítica da oposição.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_07_soc_cultura_midia",
+    "lessonId": "esp_40_soc_frankfurt_habermas",
     "wrongReasons": [
       "Você marcou \"Os sindicatos assumem o controle das fábricas e redirecionam a tecnologia para reduzir a…\", o que diverge do critério da questão. A resposta correta estabelece: \"A satisfação de falsas necessidades de consumo promove uma conformidade confortável que enfraquece…\"",
       "Você marcou \"As universidades públicas ampliam o pensamento negativo e estimulam rupturas radicais com…\", o que diverge do critério da questão. A resposta correta estabelece: \"A satisfação de falsas necessidades de consumo promove uma conformidade confortável que enfraquece…\"",
@@ -55129,7 +55129,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na teoria de Guy Debord, a sociedade do espetáculo designa o estágio em que a mercadoria ocupa toda a vida social e as relações humanas passam a ser mediadas por imagens e aparências espetacularizadas.",
     "difficulty": 1,
     "baseRating": 1050,
-    "lessonId": "esp_44_soc_ideologia_midia_consumo",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "Você marcou \"Cultura cívica participativa, em que os cidadãos utilizam símbolos visuais para…\", o que diverge do critério da questão. A resposta correta estabelece: \"Sociedade do espetáculo, em que a aparência e a representação midiática subordinam a experiência…\"",
       "Você marcou \"Esfera pública burguesa, na qual a imprensa impressa assegura o debate racional entre…\", o que diverge do critério da questão. A resposta correta estabelece: \"Sociedade do espetáculo, em que a aparência e a representação midiática subordinam a experiência…\"",
@@ -55157,7 +55157,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Adorno, a semiformação ocorre quando a formação cultural (Bildung) é substituída pelo consumo passivo de conteúdos padronizados e simplificados, gerando adaptação ao existente em vez de pensamento crítico.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_44_soc_ideologia_midia_consumo",
+    "lessonId": "esp_40_soc_frankfurt_habermas",
     "wrongReasons": [
       "",
       "Você marcou \"Recusam a escolarização formal e desenvolvem saberes tradicionais autônomos nas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Acumulam informações fragmentadas e bens culturais digeridos pelo mercado, sem desenvolver…\"",
@@ -55297,7 +55297,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Marx e Engels, a classe que detém os meios de produção material também controla os meios de produção intelectual, universalizando seus interesses particulares sob a aparência de verdades eternas e naturais.",
     "difficulty": 1,
     "baseRating": 1050,
-    "lessonId": "esp_44_soc_ideologia_midia_consumo",
+    "lessonId": "esp_38_soc_marx",
     "wrongReasons": [
       "",
       "Você marcou \"Reúne o conjunto neutro de normas técnicas necessárias para coordenar a produção…\", o que diverge do critério da questão. A resposta correta estabelece: \"Apresenta os interesses particulares da classe dominante como se fossem interesses universais e…\"",
@@ -55325,7 +55325,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na análise marxiana, a alienação ocorre em quatro níveis interligados: estranhamento diante do produto, do próprio ato de trabalhar, da essência humana genérica e dos outros seres humanos.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_07_soc_cultura_midia",
+    "lessonId": "esp_38_soc_marx",
     "wrongReasons": [
       "Você marcou \"Participa diretamente das decisões estratégicas sobre o destino social dos bens…\", o que diverge do critério da questão. A resposta correta estabelece: \"Não se reconhece no produto que cria nem controla o processo produtivo, tornando-se estranho à…\"",
       "",
@@ -55353,7 +55353,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "No fetichismo da mercadoria, os produtos do trabalho humano parecem dotados de vida e valor próprios no mercado, ocultando as relações sociais e a exploração do trabalho que lhes deram origem.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_19_soc_f_p2",
+    "lessonId": "esp_38_soc_marx",
     "wrongReasons": [
       "Você marcou \"Os consumidores atribuem poderes sobrenaturais religiosos aos objetos artesanais…\", o que diverge do critério da questão. A resposta correta estabelece: \"As relações sociais entre produtores privados assumem a aparência fantasmagórica de relações…\"",
       "Você marcou \"Os trabalhadores passam a administrar coletivamente as cadeias produtivas globais…\", o que diverge do critério da questão. A resposta correta estabelece: \"As relações sociais entre produtores privados assumem a aparência fantasmagórica de relações…\"",
@@ -55409,7 +55409,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Althusser, os AIE funcionam predominantemente pela ideologia (e secundariamente pela sanção), interpelando os indivíduos e reproduzindo as condições subjetivas necessárias às relações sociais existentes.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_44_soc_ideologia_midia_consumo",
+    "lessonId": "esp_39_soc_bourdieu",
     "wrongReasons": [
       "Você marcou \"Atuam prioritariamente por meio da violência física e da coerção penal aplicada pelas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Interpelam os indivíduos como sujeitos, internalizando normas, saberes e papéis adequados às…\"",
       "Você marcou \"Operam de maneira neutra acima das divisões de classe, assegurando mobilidade social…\", o que diverge do critério da questão. A resposta correta estabelece: \"Interpelam os indivíduos como sujeitos, internalizando normas, saberes e papéis adequados às…\"",
@@ -55521,7 +55521,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Apresentar escolhas políticas e distributivas como 'técnicas' ou 'inevitáveis' é um mecanismo ideológico clássico (tecnocracia/naturalização), pois oculta alternativas possíveis e interesses em disputa.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_19_soc_f_p2",
+    "lessonId": "esp_40_soc_frankfurt_habermas",
     "wrongReasons": [
       "",
       "Você marcou \"Ampliar a participação deliberativa dos cidadãos ao traduzir conceitos econômicos…\", o que diverge do critério da questão. A resposta correta estabelece: \"Despolitizar escolhas sociais conflitivas, ocultando seus interesses subjacentes sob uma aparência…\"",
@@ -55577,7 +55577,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Bauman, na sociedade de consumidores ninguém se torna sujeito sem antes converter-se em mercadoria vendável (nos currículos, redes sociais e relações), marcada pela fugacidade e pela constante renovação.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_44_soc_ideologia_midia_consumo",
+    "lessonId": "esp_42_soc_modernidade_redes",
     "wrongReasons": [
       "Você marcou \"Estabelecem vínculos afetivos duradouros e estáveis, protegidos das oscilações rápidas do…\", o que diverge do critério da questão. A resposta correta estabelece: \"São pressionados a se transformar em mercadorias atraentes, gerenciando sua imagem para manter…\"",
       "Você marcou \"Valorizam a permanência dos objetos e a poupança de longo prazo como fundamentos morais…\", o que diverge do critério da questão. A resposta correta estabelece: \"São pressionados a se transformar em mercadorias atraentes, gerenciando sua imagem para manter…\"",
@@ -55633,7 +55633,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Bourdieu, o gosto não é inato nem neutro: é moldado pela socialização (habitus) e pelo volume de capital cultural e econômico, legitimando distinções e hierarquias de classe.",
     "difficulty": 1,
     "baseRating": 1050,
-    "lessonId": "esp_07_soc_cultura_midia",
+    "lessonId": "esp_39_soc_bourdieu",
     "wrongReasons": [
       "Você marcou \"Independe da origem familiar e escolar dos sujeitos, distribuindo-se aleatoriamente pelas…\", o que diverge do critério da questão. A resposta correta estabelece: \"É socialmente estruturado pelo habitus e pelo capital cultural, funcionando como mecanismo de…\"",
       "Você marcou \"Resulta de predisposições inatas de sensibilidade estética que distinguem naturalmente…\", o que diverge do critério da questão. A resposta correta estabelece: \"É socialmente estruturado pelo habitus e pelo capital cultural, funcionando como mecanismo de…\"",
@@ -55717,7 +55717,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Castells definiu a autocomunicação de massa como a comunicação gerada por sujeitos conectados (blogs, redes sociais, vídeos) capaz de alcançar grandes públicos, alterando o ecossistema midiático tradicional.",
     "difficulty": 1,
     "baseRating": 1050,
-    "lessonId": "esp_44_soc_ideologia_midia_consumo",
+    "lessonId": "esp_42_soc_modernidade_redes",
     "wrongReasons": [
       "Você marcou \"Os antigos conglomerados de televisão aberta recuperam o controle unidirecional sobre os…\", o que diverge do critério da questão. A resposta correta estabelece: \"Usuários individuais podem produzir e difundir mensagens para audiências globais em plataformas…\"",
       "Você marcou \"A infraestrutura descentralizada da internet garante automaticamente igualdade econômica…\", o que diverge do critério da questão. A resposta correta estabelece: \"Usuários individuais podem produzir e difundir mensagens para audiências globais em plataformas…\"",
@@ -55829,7 +55829,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Byung-Chul Han argumenta que a sociedade do desempenho substitui o 'não poder' disciplinar pelo 'poder ilimitado', levando o indivíduo a explorar a si mesmo até a exaustão psíquica.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_07_soc_cultura_midia",
+    "lessonId": "esp_42_soc_modernidade_redes",
     "wrongReasons": [
       "",
       "Você marcou \"Solidariedade coletiva ampliada entre profissionais autônomos que compartilham metas de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Autoexploração voluntária sob aparência de liberdade, desencadeando esgotamento psíquico, ansiedade…\"",
@@ -55941,7 +55941,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Han, a psicopolítica digital seduz em vez de proibir: os indivíduos compartilham voluntariamente seus dados, emoções e preferências em busca de prazer e visibilidade, permitindo uma governança sutil da psique.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_44_soc_ideologia_midia_consumo",
+    "lessonId": "esp_06_soc_contemporaneas",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"impede\") ao afirmar \"Impede o uso de tecnologias móveis fora do horário comercial por meio de sanções…\". O correto é: \"Induz os sujeitos a se exporem e fornecerem dados voluntariamente por meio da gratificação, do…\"",
       "Você marcou \"Restringe a coleta de informações aos registros censitários oficiais obtidos…\", o que diverge do critério da questão. A resposta correta estabelece: \"Induz os sujeitos a se exporem e fornecerem dados voluntariamente por meio da gratificação, do…\"",
@@ -56053,7 +56053,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na teoria interacionista de George Herbert Mead, após a fase do jogo com papéis específicos (outros significativos), a criança aprende a considerar simultaneamente as expectativas e regras organizadas de toda a comunidade, formando o conceito de outro generalizado.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_45_soc_estratificacao_movimentos",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "Você marcou \"consciência coletiva mecânica, típica de sociedades sem divisão do trabalho.\", o que diverge do critério da questão. A resposta correta estabelece: \"outro generalizado, que sintetiza as atitudes e regras do grupo social como um todo.\"",
       "",
@@ -56081,7 +56081,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O controle social informal atua por meio de sanções difusas no convívio cotidiano (aprovação, olhares de reprovação, fofoca, exclusão simbólica ou elogios), reforçando normas internalizadas na socialização, ao contrário do controle formal exercido por leis, polícia e tribunais.",
     "difficulty": 1,
     "baseRating": 1050,
-    "lessonId": "esp_45_soc_estratificacao_movimentos",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "Você marcou \"controle social formal, exercido por tribunais superiores e forças armadas nacionais.\", o que diverge do critério da questão. A resposta correta estabelece: \"controle social informal, operado por sanções difusas como elogios, críticas e ridicularização.\"",
       "Você marcou \"mobilidade horizontal, marcada pela mudança de residência sem alteração de renda.\", o que diverge do critério da questão. A resposta correta estabelece: \"controle social informal, operado por sanções difusas como elogios, críticas e ridicularização.\"",
@@ -56109,7 +56109,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Bourdieu, o habitus é simultaneamente estrutura estruturada (incorporada a partir das condições objetivas de existência e socialização de classe) e estrutura estruturante (princípio gerador de práticas, gostos e classificações), evitando tanto o determinismo mecânico quanto o subjetivismo voluntarista.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_45_soc_estratificacao_movimentos",
+    "lessonId": "esp_39_soc_bourdieu",
     "wrongReasons": [
       "",
       "Você marcou \"corresponde a um conjunto de leis escritas que regulam a herança patrimonial entre…\", o que diverge do critério da questão. A resposta correta estabelece: \"funciona como estrutura estruturada e estruturante, articulando condicionamentos de classe e…\"",
@@ -56193,7 +56193,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Diferente das castas (hereditariedade religiosa e endogamia rígida) e dos estamentos (privilégios jurídicos e linhagem), a sociedade de classes baseia-se em posições econômicas e de mercado, apresentando igualdade jurídica formal e possibilidade teórica de mobilidade social.",
     "difficulty": 1,
     "baseRating": 1050,
-    "lessonId": "esp_45_soc_estratificacao_movimentos",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "Você marcou \"critérios religiosos hereditários que proíbem o casamento entre membros de grupos…\", o que diverge do critério da questão. A resposta correta estabelece: \"posições econômicas relativas à propriedade e ao mercado, permitindo formalmente a mobilidade…\"",
       "",
@@ -56221,7 +56221,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Marx, as classes sociais definem-se objetivamente pela posição nas relações de produção: de um lado, a burguesia detentora dos meios de produção; de outro, o proletariado que, despossuído desses meios, vende sua força de trabalho, gerando mais-valia apropriada pelos proprietários.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_08_soc_desigualdades",
+    "lessonId": "esp_17_soc_e1_p2",
     "wrongReasons": [
       "Você marcou \"o grau de prestígio simbólico atribuído às profissões liberais pelas instituições…\", o que diverge do critério da questão. A resposta correta estabelece: \"a relação dos grupos com a propriedade dos meios de produção e a apropriação da mais-valia.\"",
       "Você marcou \"a diferença no nível de escolaridade formal obtida pelos trabalhadores no ensino…\", o que diverge do critério da questão. A resposta correta estabelece: \"a relação dos grupos com a propriedade dos meios de produção e a apropriação da mais-valia.\"",
@@ -56249,7 +56249,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Max Weber distingue três dimensões da estratificação: a classe (vinculada às chances econômicas no mercado), o estamento ou grupo de status (ligado à honra social, estilo de vida e prestígio) e o partido (organização voltada à conquista e exercício do poder político).",
     "difficulty": 1,
     "baseRating": 1050,
-    "lessonId": "esp_45_soc_estratificacao_movimentos",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "",
       "Você marcou \"infraestrutura (base material produtiva), superestrutura (ideologia jurídica) e…\", o que diverge do critério da questão. A resposta correta estabelece: \"classe (ordem econômica e situação de mercado), status (ordem social e honra/prestígio) e partido…\"",
@@ -56361,7 +56361,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Críticos da teoria funcionalista de Davis e Moore (como Melvin Tumin e teóricos do conflito) apontam que a estratificação não premia apenas talento e esforço funcionais, pois poder herdado, riqueza familiar, monopólios profissionais e discriminações restringem oportunidades e legitimam desigualdades.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_45_soc_estratificacao_movimentos",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "Você marcou \"exagera o papel da luta de classes ao negar a existência de qualificações técnicas…\", o que diverge do critério da questão. A resposta correta estabelece: \"desconsidera a influência do poder herdado, dos privilégios familiares e das barreiras de classe na…\"",
       "Você marcou \"comprova empiricamente que as profissões socialmente mais úteis recebem proporcionalmente…\", o que diverge do critério da questão. A resposta correta estabelece: \"desconsidera a influência do poder herdado, dos privilégios familiares e das barreiras de classe na…\"",
@@ -56389,7 +56389,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na análise de Bourdieu e Passeron, o sistema escolar trata como 'dom natural' ou mérito individual o domínio de códigos culturais e linguísticos (capital cultural) previamente transmitidos no ambiente familiar das classes dominantes, legitimando a desigualdade sob aparência neutra.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_20_soc_g_p2",
+    "lessonId": "esp_39_soc_bourdieu",
     "wrongReasons": [
       "Você marcou \"os currículos oficiais privilegiam saberes práticos populares em detrimento da cultura…\", o que diverge do critério da questão. A resposta correta estabelece: \"a instituição escolar exige e valoriza códigos linguísticos e disposições culturais desigualmente…\"",
       "Você marcou \"as avaliações nacionais mensuram capacidades cognitivas inatas independentemente do…\", o que diverge do critério da questão. A resposta correta estabelece: \"a instituição escolar exige e valoriza códigos linguísticos e disposições culturais desigualmente…\"",
@@ -56417,7 +56417,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Os conceitos de precariado e uberização descrevem formas contemporâneas de trabalho flexível e plataformizado marcadas por ausência de vínculos protetivos, rendimentos instáveis, longas jornadas e transferência dos custos e riscos operacionais para quem trabalha.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_45_soc_estratificacao_movimentos",
+    "lessonId": "esp_48_soc_trabalho_uberizacao",
     "wrongReasons": [
       "",
       "Você marcou \"consolidação do emprego assalariado por tempo indeterminado com ampliação dos benefícios…\", o que diverge do critério da questão. A resposta correta estabelece: \"expansão de ocupações marcadas por instabilidade contratual, perda de proteção previdenciária e…\"",
@@ -56529,7 +56529,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Silvio Almeida, o racismo estrutural não é uma patologia individual nem um desvio excepcional das instituições: ele integra a própria estrutura histórica, econômica, política e jurídica da sociedade, reproduzindo desigualdades de forma sistemática.",
     "difficulty": 1,
     "baseRating": 1050,
-    "lessonId": "esp_46_soc_genero_racismo_violencia",
+    "lessonId": "esp_50_soc_pensamento_negro_ensino",
     "wrongReasons": [
       "",
       "Você marcou \"um conjunto de atitudes preconceituosas restritas às interações interpessoais privadas…\", o que diverge do critério da questão. A resposta correta estabelece: \"um elemento constitutivo da organização política, econômica e jurídica da sociedade que naturaliza…\"",
@@ -56557,7 +56557,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A crítica sociológica ao mito da democracia racial (de Florestan Fernandes a Hasenbalg e Abdias Nascimento) mostrou que a ausência de segregação legal formal não impediu a marginalização pós-abolição nem a reprodução contínua de desigualdades raciais de renda, educação e poder.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_45_soc_estratificacao_movimentos",
+    "lessonId": "esp_11_soc_brasil",
     "wrongReasons": [
       "Você marcou \"a miscigenação demográfica garantiu acesso proporcional de brancos e negros aos estratos…\", o que diverge do critério da questão. A resposta correta estabelece: \"a ideologia da harmonia racial encobriu mecanismos persistentes de exclusão e desigualdade de…\"",
       "Você marcou \"a ausência de leis segregacionistas explícitas após a abolição promoveu rápida…\", o que diverge do critério da questão. A resposta correta estabelece: \"a ideologia da harmonia racial encobriu mecanismos persistentes de exclusão e desigualdade de…\"",
@@ -56613,7 +56613,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Lélia Gonzalez articulou de maneira pioneira raça, classe, gênero e psicanálise para revelar como a 'neurose cultural brasileira' e o mito da democracia racial ocultam a dupla ou tripla discriminação vivida pelas mulheres negras (em papéis como o da 'mulata', da 'mãe preta' e da trabalhadora doméstica).",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_46_soc_genero_racismo_violencia",
+    "lessonId": "esp_50_soc_pensamento_negro_ensino",
     "wrongReasons": [
       "Você marcou \"a integração igualitária das mulheres negras nos postos de comando sindical durante o…\", o que diverge do critério da questão. A resposta correta estabelece: \"o modo como o racismo e o sexismo, articulados no mito da democracia racial, estruturam papéis…\"",
       "",
@@ -56669,7 +56669,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A segregação socioespacial não é mero reflexo passivo da renda: ela ativa mecanismos de exclusão ao concentrar infraestrutura, empregos, lazer e serviços públicos em áreas valorizadas e empurrar populações de baixa renda para periferias precárias ou enclaves fortificados.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_45_soc_estratificacao_movimentos",
+    "lessonId": "esp_39_soc_bourdieu",
     "wrongReasons": [
       "",
       "Você marcou \"a formação de condomínios fechados e periferias precárias decorre de preferências…\", o que diverge do critério da questão. A resposta correta estabelece: \"o espaço urbano expressa e reforça hierarquias de classe e raça por meio do acesso desigual à…\"",
@@ -56753,7 +56753,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Nancy Fraser define gênero e raça como dimensões bivalentes, pois sofrem injustiças tanto socioeconômicas (má distribuição) quanto culturais/simbólicas (falso reconhecimento). Por isso, propõe articular redistribuição e reconhecimento sob o princípio normativo da paridade de participação.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_46_soc_genero_racismo_violencia",
+    "lessonId": "esp_40_soc_frankfurt_habermas",
     "wrongReasons": [
       "Você marcou \"priorize a afirmação cultural das identidades minoritárias como etapa anterior e autônoma…\", o que diverge do critério da questão. A resposta correta estabelece: \"articule simultaneamente a transformação da estrutura político-econômica e a desconstrução dos…\"",
       "",
@@ -56893,7 +56893,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Manuel Castells destaca que os movimentos sociais em rede da era digital costumam emergir da indignação compartilhada via comunicação horizontal na internet, articulando o espaço autônomo digital com a ocupação concreta de praças e ruas sem lideranças formais centralizadas.",
     "difficulty": 1,
     "baseRating": 1050,
-    "lessonId": "esp_45_soc_estratificacao_movimentos",
+    "lessonId": "esp_42_soc_modernidade_redes",
     "wrongReasons": [
       "Você marcou \"a dependência de comandos partidários centralizados que definem previamente todas as…\", o que diverge do critério da questão. A resposta correta estabelece: \"a combinação entre comunicação horizontal na internet e ocupação simbólica de espaços públicos…\"",
       "",
@@ -56977,7 +56977,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Henri Lefebvre e David Harvey, o direito à cidade vai muito além da liberdade individual de acesso aos recursos urbanos existentes: trata-se de um direito coletivo de reinventar e gerir democraticamente a cidade, subordinando o valor de troca imobiliário ao valor de uso social.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_45_soc_estratificacao_movimentos",
+    "lessonId": "esp_48_soc_trabalho_uberizacao",
     "wrongReasons": [
       "Você marcou \"a ampliação da circulação metropolitana mediante a substituição de áreas residenciais…\", o que diverge do critério da questão. A resposta correta estabelece: \"o direito coletivo dos cidadãos de participar democraticamente da produção, do uso e da…\"",
       "Você marcou \"a garantia individual de acesso facilitado ao financiamento habitacional privado em…\", o que diverge do critério da questão. A resposta correta estabelece: \"o direito coletivo dos cidadãos de participar democraticamente da produção, do uso e da…\"",
@@ -57117,7 +57117,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Segundo Pierre Bourdieu, a violência simbólica é uma violência suave, invisível e insensível para suas próprias vítimas, exercida pelas vias da comunicação e do conhecimento — ou melhor, do desconhecimento —, na medida em que os dominados aplicam à dominação esquemas mentais produzidos por ela, naturalizando-a.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_46_soc_genero_racismo_violencia",
+    "lessonId": "esp_39_soc_bourdieu",
     "wrongReasons": [
       "Você marcou \"atua por meio de coerção jurídica explícita que obriga os subalternizados a obedecerem…\", o que diverge do critério da questão. A resposta correta estabelece: \"impõe significados e hierarquias legítimas com a adesão inconsciente dos dominados, que reconhecem…\"",
       "Você marcou \"depende da imposição de censura policial direta sobre manifestações culturais populares…\", o que diverge do critério da questão. A resposta correta estabelece: \"impõe significados e hierarquias legítimas com a adesão inconsciente dos dominados, que reconhecem…\"",
@@ -57145,7 +57145,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na famosa definição weberiana em 'A política como vocação' e 'Economia e sociedade', o Estado é a comunidade humana que, dentro de determinado território, reivindica com êxito o monopólio da violência física legítima.",
     "difficulty": 1,
     "baseRating": 1050,
-    "lessonId": "esp_46_soc_genero_racismo_violencia",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "Você marcou \"controle consensual da opinião pública por meio da educação básica gratuita e dos meios…\", o que diverge do critério da questão. A resposta correta estabelece: \"monopólio do uso legítimo da força física dentro de um determinado território politicamente…\"",
       "Você marcou \"direito de tributar o comércio exterior para financiar programas de assistência social…\", o que diverge do critério da questão. A resposta correta estabelece: \"monopólio do uso legítimo da força física dentro de um determinado território politicamente…\"",
@@ -57173,7 +57173,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na teoria da anomia (ou da tensão) de Robert Merton, a sociedade difunde amplamente metas culturais de sucesso material (como o 'sonho americano'), mas distribui de forma desigual os meios legítimos para atingi-las, gerando pressões para adaptações desviantes como a 'inovação'.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_20_soc_g_p2",
+    "lessonId": "esp_36_soc_durkheim",
     "wrongReasons": [
       "Você marcou \"herança genética de instintos agressivos que se manifestam com maior frequência em…\", o que diverge do critério da questão. A resposta correta estabelece: \"discrepância entre as metas culturais de sucesso valorizadas pela sociedade e os meios…\"",
       "Esta alternativa cai em distorção/restrição indevida (\"impede\") ao afirmar \"ausência generalizada de normas culturais compartilhadas que impede os indivíduos de…\". O correto é: \"discrepância entre as metas culturais de sucesso valorizadas pela sociedade e os meios…\"",
@@ -57369,7 +57369,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Max Weber, em 'A política como vocação', o Estado moderno é uma comunidade humana que, dentro de determinado território, reivindica com sucesso o monopólio do uso legítimo da força física.",
     "difficulty": 1,
     "baseRating": 1050,
-    "lessonId": "esp_09_soc_estado_politica",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "Você marcou \"A gestão direta da economia nacional por meio do planejamento estatal centralizado de…\", o que diverge do critério da questão. A resposta correta estabelece: \"O monopólio do uso legítimo da força física para garantir a execução das normas jurídicas em seu…\"",
       "Você marcou \"A superação das desigualdades de classe mediante a distribuição equitativa dos bens…\", o que diverge do critério da questão. A resposta correta estabelece: \"O monopólio do uso legítimo da força física para garantir a execução das normas jurídicas em seu…\"",
@@ -57453,7 +57453,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na perspectiva marxista, o Estado não é um árbitro neutro, mas um aparelho que expressa e organiza a dominação da classe economicamente dominante, gerindo os negócios comuns da burguesia.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_21_soc_h_p2",
+    "lessonId": "esp_38_soc_marx",
     "wrongReasons": [
       "Você marcou \"uma instância neutra situada acima dos conflitos sociais, encarregada de arbitrar…\", o que diverge do critério da questão. A resposta correta estabelece: \"uma expressão da dominação política de classe, atuando para administrar os interesses comuns da…\"",
       "Você marcou \"um pacto consensual celebrado livremente entre proprietários e operários com o objetivo…\", o que diverge do critério da questão. A resposta correta estabelece: \"uma expressão da dominação política de classe, atuando para administrar os interesses comuns da…\"",
@@ -57565,7 +57565,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Gramsci define o Estado ampliado como 'sociedade política + sociedade civil', ou seja, hegemonia revestida de coerção. A sociedade civil inclui escolas, igrejas, sindicatos e mídia, onde se disputa o consenso cultural e político.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_21_soc_h_p2",
+    "lessonId": "esp_44_soc_ideologia_midia_consumo",
     "wrongReasons": [
       "Você marcou \"setor produtivo estatal voltado à indústria de base e parlamento bicameral responsável…\", o que diverge do critério da questão. A resposta correta estabelece: \"sociedade política, correspondente aos aparelhos de coerção e governo, e sociedade civil, esfera…\"",
       "Você marcou \"poder executivo centralizado nas capitais nacionais e corporações multinacionais que…\", o que diverge do critério da questão. A resposta correta estabelece: \"sociedade política, correspondente aos aparelhos de coerção e governo, e sociedade civil, esfera…\"",
@@ -57593,7 +57593,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Nos três tipos puros weberianos (tradicional, carismática e racional-legal), a dominação racional-legal repousa na crença na validade de estatutos legais e na competência funcional objetiva, tendo na burocracia seu quadro administrativo mais puro.",
     "difficulty": 1,
     "baseRating": 1050,
-    "lessonId": "esp_21_soc_h_p2",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "Você marcou \"carismática, sustentada pela devoção afetiva às qualidades extraordinárias de um líder.\", o que diverge do critério da questão. A resposta correta estabelece: \"racional-legal, típica do Estado burocrático moderno e de sua administração impessoal.\"",
       "Você marcou \"tradicional, alicerçada no respeito contínuo aos costumes e à santidade das ordens…\", o que diverge do critério da questão. A resposta correta estabelece: \"racional-legal, típica do Estado burocrático moderno e de sua administração impessoal.\"",
@@ -57621,7 +57621,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A dominação carismática baseia-se no reconhecimento de qualidades excepcionais de um líder. Por ser pessoal e extracotidiana, enfrenta crises na sucessão e tende à 'rotinização do carisma' em formas tradicionais ou racional-legais.",
     "difficulty": 1,
     "baseRating": 1050,
-    "lessonId": "esp_21_soc_h_p2",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "Você marcou \"depende de eleições proporcionais frequentes para renovar periodicamente o mandato dos…\", o que diverge do critério da questão. A resposta correta estabelece: \"está ligada à pessoa do líder e às provas de seu dom excepcional, enfrentando o desafio da…\"",
       "Você marcou \"exige a elaboração contínua de códigos jurídicos escritos que inviabilizam decisões…\", o que diverge do critério da questão. A resposta correta estabelece: \"está ligada à pessoa do líder e às provas de seu dom excepcional, enfrentando o desafio da…\"",
@@ -57649,7 +57649,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Weber, a burocracia moderna caracteriza-se por impessoalidade, hierarquia de cargos, competência técnica, normas escritas, remuneração fixa em dinheiro e separação entre meios administrativos e patrimônio pessoal do funcionário.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_21_soc_h_p2",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "",
       "Você marcou \"a escolha dos servidores públicos baseada em laços de parentesco e fidelidade pessoal ao…\", o que diverge do critério da questão. A resposta correta estabelece: \"a separação rigorosa entre o cargo público e a esfera privada do funcionário, associada à…\"",
@@ -57677,7 +57677,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Foucault recusa a ideia de poder como posse ou mera repressão estatal. Em sua analítica, o poder é relacional, capilar e produtivo: circula pelas instituições (escolas, prisões, hospitais) e produz saberes e subjetividades.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_21_soc_h_p2",
+    "lessonId": "esp_41_soc_foucault_elias",
     "wrongReasons": [
       "Você marcou \"um bem jurídico concentrado nas mãos dos governantes e cedido aos cidadãos por intermédio…\", o que diverge do critério da questão. A resposta correta estabelece: \"uma rede capilar de relações estratégicas que atravessa todo o corpo social, produzindo saberes…\"",
       "Você marcou \"uma força essencialmente repressiva e negativa que atua impondo proibições legais a…\", o que diverge do critério da questão. A resposta correta estabelece: \"uma rede capilar de relações estratégicas que atravessa todo o corpo social, produzindo saberes…\"",
@@ -57705,7 +57705,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Bourdieu, a violência simbólica é uma coerção suave e invisível que se exerce com a cumplicidade inconsciente de quem a sofre, pois os dominados aplicam às estruturas de dominação esquemas cognitivos gerados por essa própria dominação.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_21_soc_h_p2",
+    "lessonId": "esp_39_soc_bourdieu",
     "wrongReasons": [
       "Você marcou \"o aparelho policial do Estado utiliza armamento não letal para dispersar manifestações…\", o que diverge do critério da questão. A resposta correta estabelece: \"os dominados incorporam categorias de percepção produzidas pelos dominantes, reconhecendo como…\"",
       "Você marcou \"grupos opositores promovem campanhas difamatórias nos meios de comunicação digitais…\", o que diverge do critério da questão. A resposta correta estabelece: \"os dominados incorporam categorias de percepção produzidas pelos dominantes, reconhecendo como…\"",
@@ -57733,7 +57733,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Raymundo Faoro descreve o estamento burocrático como uma camada político-administrativa que controla o Estado desde a herança ibérica, apropriando-se da coisa pública de modo patrimonialista e tutelando a sociedade civil.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_21_soc_h_p2",
+    "lessonId": "esp_49_soc_pensamento_brasileiro",
     "wrongReasons": [
       "Você marcou \"consolidação precoce de uma burocracia impessoal e meritocrática imune às pressões de…\", o que diverge do critério da questão. A resposta correta estabelece: \"permanência de um estamento burocrático que dirige a esfera estatal confundindo interesses públicos…\"",
       "Você marcou \"autonomia histórica dos movimentos operários urbanos na condução das políticas de…\", o que diverge do critério da questão. A resposta correta estabelece: \"permanência de um estamento burocrático que dirige a esfera estatal confundindo interesses públicos…\"",
@@ -57761,7 +57761,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Foucault, enquanto o poder soberano clássico sintetizava-se em 'fazer morrer e deixar viver', a biopolítica moderna passa a 'fazer viver e deixar morrer', regulando natalidade, mortalidade, saúde pública e demografia da população.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_21_soc_h_p2",
+    "lessonId": "esp_41_soc_foucault_elias",
     "wrongReasons": [
       "Você marcou \"renúncia do Estado ao controle sanitário e demográfico, transferindo a gestão da saúde…\", o que diverge do critério da questão. A resposta correta estabelece: \"passagem de um poder focado no direito soberano de causar a morte para tecnologias políticas…\"",
       "",
@@ -57929,7 +57929,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Wanderley Guilherme dos Santos define 'cidadania regulada' como aquela cujas raízes não estão em um código de valores políticos universais, mas em um sistema de estratificação ocupacional: é cidadão quem possui profissão reconhecida em lei e carteira assinada.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_21_soc_h_p2",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "Você marcou \"universalizados a todos os residentes no território nacional, independentemente de…\", o que diverge do critério da questão. A resposta correta estabelece: \"vinculados à inserção em ocupações reconhecidas e regulamentadas pelo Estado, cuja comprovação…\"",
       "Você marcou \"definidos a partir de negociações autônomas entre sindicatos livres e federações…\", o que diverge do critério da questão. A resposta correta estabelece: \"vinculados à inserção em ocupações reconhecidas e regulamentadas pelo Estado, cuja comprovação…\"",
@@ -58125,7 +58125,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A democracia deliberativa de Habermas apoia-se na razão comunicativa e na circulação entre esfera pública autônoma (onde se formam opiniões) e instituições representativas, vinculando a legitimidade jurídica ao debate público racional e inclusivo.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_21_soc_h_p2",
+    "lessonId": "esp_40_soc_frankfurt_habermas",
     "wrongReasons": [
       "Você marcou \"da agregação matemática de preferências privadas individuais expressas em pesquisas de…\", o que diverge do critério da questão. A resposta correta estabelece: \"de processos argumentativos institucionalizados na esfera pública e no sistema político que…\"",
       "Você marcou \"da preservação de uma identidade ética homogênea da nação, capaz de subordinar os…\", o que diverge do critério da questão. A resposta correta estabelece: \"de processos argumentativos institucionalizados na esfera pública e no sistema político que…\"",
@@ -58293,7 +58293,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em 'Globalização: as consequências humanas', Bauman argumenta que a mobilidade se tornou um valor estratificador: enquanto os 'turistas' (elites globais) circulam livremente e se desvinculam de responsabilidades locais, os 'vagabundos' enfrentam barreiras rígidas e precariedade.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_47_soc_estado_democracia",
+    "lessonId": "esp_18_soc_e2_p2",
     "wrongReasons": [
       "Você marcou \"distribuição equitativa do direito de migrar entre trabalhadores não qualificados do Sul…\", o que diverge do critério da questão. A resposta correta estabelece: \"polarização entre elites extraterritoriais com ampla liberdade de circulação e maiorias locais…\"",
       "Você marcou \"dissolução das diferenças culturais locais por meio do acesso universal e gratuito às…\", o que diverge do critério da questão. A resposta correta estabelece: \"polarização entre elites extraterritoriais com ampla liberdade de circulação e maiorias locais…\"",
@@ -58321,7 +58321,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Manuel Castells, na sociedade em rede, a morfologia social baseada em fluxos informacionais digitais transforma a economia, o Estado e os movimentos sociais; o poder passa a depender da capacidade de programar redes e conectar nós estratégicos.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_21_soc_h_p2",
+    "lessonId": "esp_42_soc_modernidade_redes",
     "wrongReasons": [
       "Você marcou \"da posse concentrada de grandes extensões de terras agricultáveis e da exploração direta…\", o que diverge do critério da questão. A resposta correta estabelece: \"da capacidade de programar e conectar fluxos de informação, capital e comunicação em redes digitais…\"",
       "A opção marcada informa \"artesanal\", mas o enunciado exige \"articulam\". Correta: \"da capacidade de programar e conectar fluxos de informação, capital e comunicação em redes…\"",
@@ -58349,7 +58349,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Ulrich Beck destaca que, na sociedade de risco (modernidade tardia), os perigos produzidos pela própria modernização técnico-industrial (riscos nucleares, químicos, climáticos, financeiros) são globais, invisíveis ao senso comum imediato e ultrapassam as fronteiras do Estado-nação.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_21_soc_h_p2",
+    "lessonId": "esp_42_soc_modernidade_redes",
     "wrongReasons": [
       "Você marcou \"os riscos contemporâneos decorrem sobretudo de catástrofes naturais pré-industriais…\", o que diverge do critério da questão. A resposta correta estabelece: \"os perigos ecológicos, nucleares e financeiros gerados pelo próprio desenvolvimento industrial…\"",
       "Você marcou \"o avanço científico e tecnológico superou definitivamente os efeitos colaterais da…\", o que diverge do critério da questão. A resposta correta estabelece: \"os perigos ecológicos, nucleares e financeiros gerados pelo próprio desenvolvimento industrial…\"",
@@ -58573,7 +58573,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Propostas como o 'universalismo de chegada' (Joaquín Herrera Flores) e a 'hermenêutica diatópica' (Boaventura de Sousa Santos) buscam superar o falso dilema entre universalismo abstrato etnocêntrico e relativismo absoluto, promovendo diálogos entre diferentes culturas em torno da dignidade humana.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_47_soc_estado_democracia",
+    "lessonId": "esp_43_soc_antropologia_cultura",
     "wrongReasons": [
       "Você marcou \"a imposição unilateral dos padrões jurídicos ocidentais sobre todas as sociedades não…\", o que diverge do critério da questão. A resposta correta estabelece: \"a construção de um universalismo de chegada por meio do diálogo intercultural, como propõe a…\"",
       "Você marcou \"a aceitação acrítica de práticas que violam a integridade física de grupos vulneráveis…\", o que diverge do critério da questão. A resposta correta estabelece: \"a construção de um universalismo de chegada por meio do diálogo intercultural, como propõe a…\"",
@@ -58629,7 +58629,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Émile Durkheim, em 'Da Divisão do Trabalho Social', as sociedades modernas estruturam-se pela solidariedade orgânica, na qual a especialização das tarefas torna os indivíduos mutuamente interdependentes.",
     "difficulty": 1,
     "baseRating": 1050,
-    "lessonId": "esp_22_soc_i_p2",
+    "lessonId": "esp_36_soc_durkheim",
     "wrongReasons": [
       "",
       "Você marcou \"Solidariedade mecânica, sustentada pela semelhança de crenças e pela consciência coletiva.\", o que diverge do critério da questão. A resposta correta estabelece: \"Solidariedade orgânica, marcada pela diferenciação individual e pela cooperação funcional.\"",
@@ -58657,7 +58657,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O taylorismo fundamenta-se na gerência científica, separando quem planeja (gerência/engenharia) de quem executa (operários) e decompondo cada movimento por meio do estudo de tempos e movimentos.",
     "difficulty": 1,
     "baseRating": 1050,
-    "lessonId": "esp_22_soc_i_p2",
+    "lessonId": "esp_48_soc_trabalho_uberizacao",
     "wrongReasons": [
       "Você marcou \"Incentivar a autogestão operária para que as equipes decidam livremente o ritmo produtivo.\", o que diverge do critério da questão. A resposta correta estabelece: \"Separar o planejamento intelectual da execução manual por meio da cronometragem de tarefas.\"",
       "",
@@ -58741,7 +58741,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em 'Manuscritos Econômico-Filosóficos', Marx define o trabalho alienado (ou estranhado) como a condição em que o produto, o ato de produzir e a própria essência genérica humana aparecem como forças estranhas ao trabalhador.",
     "difficulty": 1,
     "baseRating": 1050,
-    "lessonId": "esp_22_soc_i_p2",
+    "lessonId": "esp_38_soc_marx",
     "wrongReasons": [
       "Você marcou \"Solidariedade mecânica derivada da baixa diferenciação funcional das ocupações rurais.\", o que diverge do critério da questão. A resposta correta estabelece: \"Alienação do trabalho, na qual o produtor não se reconhece no objeto que produz.\"",
       "Você marcou \"Desencantamento do mundo provocado pelo avanço da racionalidade instrumental científica.\", o que diverge do critério da questão. A resposta correta estabelece: \"Alienação do trabalho, na qual o produtor não se reconhece no objeto que produz.\"",
@@ -59049,7 +59049,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Marx, o fetichismo da mercadoria ocorre porque o trabalho social dos produtores aparece invertido no mercado como uma propriedade natural das coisas (valor de troca), ocultando as relações sociais de exploração.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_22_soc_i_p2",
+    "lessonId": "esp_38_soc_marx",
     "wrongReasons": [
       "Você marcou \"Os operários utilizam ferramentas artesanais próprias e controlam o destino dos bens.\", o que diverge do critério da questão. A resposta correta estabelece: \"As relações sociais entre produtores assumem a aparência fantasmagórica de relação entre coisas.\"",
       "Você marcou \"O Estado regula diretamente os preços dos bens essenciais por meio de planejamento…\", o que diverge do critério da questão. A resposta correta estabelece: \"As relações sociais entre produtores assumem a aparência fantasmagórica de relação entre coisas.\"",
@@ -59105,7 +59105,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Weber identifica a empresa capitalista moderna e a burocracia como expressões da ação racional com relação a fins, organizadas por normas impessoais, competência técnica, previsibilidade e cálculo sistemático.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_22_soc_i_p2",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "",
       "Você marcou \"Laços afetivos comunitários e lealdade tradicional transmitida entre gerações de mestres.\", o que diverge do critério da questão. A resposta correta estabelece: \"Regras impessoais, cálculo racional de meios e fins e hierarquia formal de competências.\"",
@@ -59161,7 +59161,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Ulrich Beck, na sociedade de risco, ameaças como radiação nuclear, contaminação química e colapso climático são subprodutos do próprio desenvolvimento científico-industrial, possuindo alcance global e transgeracional.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_22_soc_i_p2",
+    "lessonId": "esp_42_soc_modernidade_redes",
     "wrongReasons": [
       "Você marcou \"Decorrem de fenômenos naturais imprevisíveis sem relação com a intervenção humana.\", o que diverge do critério da questão. A resposta correta estabelece: \"São fabricados pelo próprio avanço técnico-industrial e transcendem fronteiras nacionais.\"",
       "Você marcou \"Permanecem restritos às áreas fabris onde se concentram as indústrias químicas pesadas.\", o que diverge do critério da questão. A resposta correta estabelece: \"São fabricados pelo próprio avanço técnico-industrial e transcendem fronteiras nacionais.\"",
@@ -59385,7 +59385,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Durkheim, na divisão anômica do trabalho, a rápida diferenciação industrial supera a capacidade das normas morais e jurídicas de regular as relações entre capital e trabalho, produzindo crises e desorganização social.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_22_soc_i_p2",
+    "lessonId": "esp_36_soc_durkheim",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"impede\") ao afirmar \"A solidariedade mecânica impede a criação de novas profissões técnicas nas…\". O correto é: \"As funções especializadas carecem de regulação moral e jurídica, gerando conflitos e…\"",
       "Você marcou \"O excesso de regulamentação sindical paralisa a mobilidade entre funções produtivas.\", o que diverge do critério da questão. A resposta correta estabelece: \"As funções especializadas carecem de regulação moral e jurídica, gerando conflitos e desagregação.\"",
@@ -59525,7 +59525,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A 'ruptura metabólica' (metabolic rift) refere-se à interrupção do intercâmbio orgânico entre humanidade e natureza provocada pela separação cidade-campo e pela extração acelerada de nutrientes e recursos para atender à acumulação de capital.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_22_soc_i_p2",
+    "lessonId": "esp_38_soc_marx",
     "wrongReasons": [
       "Você marcou \"A adaptação harmônica dos ciclos biogeoquímicos às demandas da industrialização urbana.\", o que diverge do critério da questão. A resposta correta estabelece: \"A quebra da interação sustentável entre sociedade humana e natureza pela lógica acumulativa.\"",
       "Você marcou \"O aumento da fertilidade natural do solo promovido pela concentração fundiária em…\", o que diverge do critério da questão. A resposta correta estabelece: \"A quebra da interação sustentável entre sociedade humana e natureza pela lógica acumulativa.\"",
@@ -59721,7 +59721,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em Marx, apenas o trabalho vivo (capital variável) cria novo valor; ao substituir trabalhadores por máquinas (capital constante), o capitalista busca vantagem competitiva, mas tende a comprimir a base de extração de mais-valor.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_22_soc_i_p2",
+    "lessonId": "esp_38_soc_marx",
     "wrongReasons": [
       "Você marcou \"O aumento automático das taxas de lucro porque as máquinas criam mais-valor de modo…\", o que diverge do critério da questão. A resposta correta estabelece: \"A diminuição relativa do trabalho vivo gerador de valor, pressionando a taxa de lucro para baixo.\"",
       "",
@@ -59805,7 +59805,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em 'As Metamorfoses da Questão Social', Robert Castel mostra que a erosão do emprego estável e protegido desestrutura a integração social, produzindo zonas de vulnerabilidade e desfiliação que combinam precariedade laboral e isolamento relacional.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_22_soc_i_p2",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "Você marcou \"Ampliação excessiva dos benefícios previdenciários públicos aos trabalhadores jovens.\", o que diverge do critério da questão. A resposta correta estabelece: \"Precarização do trabalho articulada à fragilização dos vínculos comunitários e protetivos.\"",
       "Você marcou \"Escolha deliberada das novas gerações por carreiras autônomas fora da seguridade social.\", o que diverge do critério da questão. A resposta correta estabelece: \"Precarização do trabalho articulada à fragilização dos vínculos comunitários e protetivos.\"",
@@ -59917,7 +59917,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Gilberto Freyre, a família patriarcal concentrava funções econômicas, religiosas e políticas. Entre a casa-grande e a senzala estabeleceu-se uma dinâmica paradoxal de extrema assimetria senhorial combinada com proximidade doméstica e interpenetração cultural.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_11_soc_brasil",
+    "lessonId": "esp_49_soc_pensamento_brasileiro",
     "wrongReasons": [
       "",
       "Você marcou \"uma divisão territorial estanque que inviabilizou qualquer forma de contato linguístico…\", o que diverge do critério da questão. A resposta correta estabelece: \"um complexo sociocultural marcado simultaneamente pela violência da dominação senhorial e por…\"",
@@ -60057,7 +60057,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Sérgio Buarque, os povos ibéricos desenvolveram uma 'cultura da personalidade' baseada no valor próprio do indivíduo, na frouxidão das instituições impessoais e na ética da aventura em detrimento da ética do trabalho disciplinado e racionalizado.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_11_soc_brasil",
+    "lessonId": "esp_37_soc_weber",
     "wrongReasons": [
       "Você marcou \"a disciplina coletiva imposta por guildas mercantis e a subordinação do indivíduo às…\", o que diverge do critério da questão. A resposta correta estabelece: \"a autonomia individual, o personalismo e a rejeição a hierarquias fundamentadas na obediência cega…\"",
       "Você marcou \"o trabalho metódico e regular como vocação moral superior aos vínculos de lealdade…\", o que diverge do critério da questão. A resposta correta estabelece: \"a autonomia individual, o personalismo e a rejeição a hierarquias fundamentadas na obediência cega…\"",
@@ -60085,7 +60085,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Sérgio Buarque contrasta o 'ladrilhador' espanhol (planejamento geométrico rígido, domínio racional do espaço e centralidade da cidade) com o 'semeador' português (traçado irregular, pragmatismo, adaptação orgânica à paisagem e subordinação da cidade ao mundo rural).",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_11_soc_brasil",
+    "lessonId": "esp_49_soc_pensamento_brasileiro",
     "wrongReasons": [
       "",
       "Você marcou \"impôs malhas viárias em formato de tabuleiro de xadrez como afirmação deliberada da…\", o que diverge do critério da questão. A resposta correta estabelece: \"orientou-se pelo improviso, pela adaptação pragmática ao relevo e pelo predomínio dos interesses…\"",
@@ -60113,7 +60113,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Inspirado em Max Weber, Sérgio Buarque mostra que no Estado patrimonial não há separação nítida entre o patrimônio público e o privado: o funcionário patrimonial trata a gestão pública como assunto de interesse particular, ligado a favores, compadrio e lealdades familiares.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_11_soc_brasil",
+    "lessonId": "esp_49_soc_pensamento_brasileiro",
     "wrongReasons": [
       "Você marcou \"o funcionalismo público adota critérios meritocráticos rigorosos para impedir a…\", o que diverge do critério da questão. A resposta correta estabelece: \"o aparelho estatal é apropriado como extensão do domínio privado e familiar dos governantes e…\"",
       "Você marcou \"os movimentos sindicais urbanos assumem o controle direto das assembleias legislativas…\", o que diverge do critério da questão. A resposta correta estabelece: \"o aparelho estatal é apropriado como extensão do domínio privado e familiar dos governantes e…\"",
@@ -60141,7 +60141,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em 'Nossa revolução', Sérgio Buarque argumenta que o Brasil vivia um lento e profundo processo de erosão das bases agrárias e patriarcais (acelerado pela abolição de 1888, pela urbanização e pelo desenvolvimento econômico), abrindo caminho para formas mais impessoais e democráticas de convivência.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_11_soc_brasil",
+    "lessonId": "esp_49_soc_pensamento_brasileiro",
     "wrongReasons": [
       "Você marcou \"na restauração dos valores patriarcais rurais como barreira moral contra o avanço do…\", o que diverge do critério da questão. A resposta correta estabelece: \"no processo lento de liquidação da herança agrária e personalista impulsionado pela urbanização…\"",
       "",
@@ -60225,7 +60225,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Caio Prado Jr. criticou a tese da existência de 'restos feudais' no campo brasileiro. Para ele, a grande empresa agrária exportadora sempre foi capitalista em sua essência mercantil, e os trabalhadores rurais eram, sobretudo, empregados assalariados ou semiproletários, e não servos feudais.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_11_soc_brasil",
+    "lessonId": "esp_49_soc_pensamento_brasileiro",
     "wrongReasons": [
       "",
       "Você marcou \"a estrutura fundiária colonial reproduziu em larga escala os laços de servidão medieval e…\", o que diverge do critério da questão. A resposta correta estabelece: \"o campo brasileiro articulou-se desde a origem ao capitalismo mercantil, tornando inadequada a…\"",
@@ -60421,7 +60421,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A 'dupla articulação' em Florestan Fernandes descreve como o capitalismo dependente combina a transferência de excedentes para as economias centrais (dependência externa) com a superexploração do trabalho e a segregação social no plano interno.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_11_soc_brasil",
+    "lessonId": "esp_49_soc_pensamento_brasileiro",
     "wrongReasons": [
       "",
       "Você marcou \"expansão equitativa do mercado consumidor interno e autonomia tecnológica plena das…\", o que diverge do critério da questão. A resposta correta estabelece: \"subordinação econômica aos centros capitalistas hegemônicos externos e intensa concentração de…\"",
@@ -60561,7 +60561,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Darcy Ribeiro sintetizou sua crítica em frase célebre: 'A crise da educação no Brasil não é uma crise; é um projeto'. Para ele, o descaso com a escola pública e a negação do tempo integral atendiam ao interesse das elites em perpetuar a desigualdade, exigindo projetos emancipadores como os CIEPs e a UnB.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_11_soc_brasil",
+    "lessonId": "esp_49_soc_pensamento_brasileiro",
     "wrongReasons": [
       "Você marcou \"resulta da falta de vocação intelectual das camadas populares para o ensino superior…\", o que diverge do critério da questão. A resposta correta estabelece: \"não é uma falha acidental, mas um projeto histórico das elites para manter os privilégios e a…\"",
       "Você marcou \"decorre do excesso de investimentos estatais na escola pública gratuita em detrimento da…\", o que diverge do critério da questão. A resposta correta estabelece: \"não é uma falha acidental, mas um projeto histórico das elites para manter os privilégios e a…\"",
@@ -60645,7 +60645,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Abdias Nascimento demonstra que o 'genocídio' no Brasil assumiu feições físicas, culturais e ideológicas: políticas de imigração para branquear o país, apagamento estatístico e cultural, folclorização das religiões afro-brasileiras e marginalização sistemática da população negra.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_11_soc_brasil",
+    "lessonId": "esp_50_soc_pensamento_negro_ensino",
     "wrongReasons": [
       "Você marcou \"na adoção oficial de leis de segregação territorial nos moldes das antigas colônias…\", o que diverge do critério da questão. A resposta correta estabelece: \"na destruição simbólica, cultural, demográfica e socioeconômica do povo negro por meio da…\"",
       "Você marcou \"no apoio estatal irrestrito às religiões de matriz africana como forma de preservar a…\", o que diverge do critério da questão. A resposta correta estabelece: \"na destruição simbólica, cultural, demográfica e socioeconômica do povo negro por meio da…\"",
@@ -60841,7 +60841,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Lélia Gonzalez, a 'neurose cultural brasileira' manifesta-se na denegação do racismo (o mito da democracia racial) e na atribuição ambivalente de papéis à mulher negra: exaltada sexualmente como 'mulata' no carnaval, explorada no cotidiano como 'doméstica' e romantizada como 'mãe preta', que apesar da subalternidade transmitiu valores culturais africanos.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_49_soc_pensamento_brasileiro",
+    "lessonId": "esp_50_soc_pensamento_negro_ensino",
     "wrongReasons": [
       "Você marcou \"a superação do passado escravista mediante a valorização igualitária da mulher negra nos…\", o que diverge do critério da questão. A resposta correta estabelece: \"o recalque coletivo da matriz africana na identidade nacional, combinado com a naturalização da…\"",
       "",
@@ -61121,7 +61121,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A formação omnilateral e a politecnia, centrais na EPT crítica brasileira (Saviani, Frigotto, Ciavatta, Ramos), buscam superar a histórica dualidade educacional — que separava ensino propedêutico para as elites e treino técnico para trabalhadores — integrando trabalho, ciência, tecnologia e cultura.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_23_soc_j1_p2",
+    "lessonId": "esp_26_didatica_paulo_freire_saviani",
     "wrongReasons": [
       "",
       "Você marcou \"restringir o currículo das escolas técnicas ao treinamento operacional imediato voltado…\", o que diverge do critério da questão. A resposta correta estabelece: \"superar a dualidade estrutural entre trabalho manual e intelectual, articulando ciência…\"",
@@ -61177,7 +61177,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A concepção de racismo estrutural sustenta que o racismo não é uma anomalia psicológica ou moral pontual, mas parte constituinte da ordem social, política e econômica que naturaliza vantagens para grupos brancos e desvantagens sistemáticas para populações negras e indígenas.",
     "difficulty": 1,
     "baseRating": 1050,
-    "lessonId": "esp_23_soc_j1_p2",
+    "lessonId": "esp_50_soc_pensamento_negro_ensino",
     "wrongReasons": [
       "Você marcou \"as práticas discriminatórias decorrem de atitudes isoladas de indivíduos preconceituosos…\", o que diverge do critério da questão. A resposta correta estabelece: \"o racismo integra a própria organização econômica, política, jurídica e institucional da sociedade…\"",
       "Você marcou \"a legislação trabalhista e educacional republicana garantiu igualdade material plena…\", o que diverge do critério da questão. A resposta correta estabelece: \"o racismo integra a própria organização econômica, política, jurídica e institucional da sociedade…\"",
@@ -61233,7 +61233,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Bourdieu e Passeron, a escola não é neutra: ao consagrar a cultura, a linguagem e o habitus das classes dominantes como padrão universal de avaliação, legitima a exclusão das camadas populares sob a aparência de mérito individual ('ideologia do dom').",
     "difficulty": 1,
     "baseRating": 1050,
-    "lessonId": "esp_23_soc_j1_p2",
+    "lessonId": "esp_39_soc_bourdieu",
     "wrongReasons": [
       "Você marcou \"distribui igualmente o capital cultural dominante entre estudantes de diferentes classes…\", o que diverge do critério da questão. A resposta correta estabelece: \"valoriza e cobra o capital cultural herdado pelas classes dominantes como se fosse mérito ou…\"",
       "Você marcou \"adota avaliações estritamente técnicas capazes de neutralizar a influência do ambiente…\", o que diverge do critério da questão. A resposta correta estabelece: \"valoriza e cobra o capital cultural herdado pelas classes dominantes como se fosse mérito ou…\"",
@@ -61380,7 +61380,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho"
+    "lessonId": "esp_37_soc_weber"
   },
   {
     "id": "SOC_V23_005",
@@ -61408,7 +61408,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho"
+    "lessonId": "esp_38_soc_marx"
   },
   {
     "id": "SOC_V23_006",
@@ -61436,7 +61436,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho"
+    "lessonId": "esp_36_soc_durkheim"
   },
   {
     "id": "SOC_V23_007",
@@ -61464,7 +61464,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_52_soc_comparacao_reproducao_emancipacao"
+    "lessonId": "esp_39_soc_bourdieu"
   },
   {
     "id": "SOC_V23_008",
@@ -61492,7 +61492,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_52_soc_comparacao_reproducao_emancipacao"
+    "lessonId": "esp_44_soc_ideologia_midia_consumo"
   },
   {
     "id": "SOC_V23_009",
@@ -61520,7 +61520,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_52_soc_comparacao_reproducao_emancipacao"
+    "lessonId": "esp_26_didatica_paulo_freire_saviani"
   },
   {
     "id": "SOC_V23_010",
@@ -61548,7 +61548,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_52_soc_comparacao_reproducao_emancipacao"
+    "lessonId": "esp_26_didatica_paulo_freire_saviani"
   },
   {
     "id": "SOC_V23_011",
@@ -61576,7 +61576,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_40_soc_frankfurt_habermas"
   },
   {
     "id": "SOC_V23_012",
@@ -61632,7 +61632,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_41_soc_foucault_elias"
   },
   {
     "id": "SOC_V23_014",
@@ -61660,7 +61660,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes"
+    "lessonId": "esp_49_soc_pensamento_brasileiro"
   },
   {
     "id": "SOC_V23_015",
@@ -61688,7 +61688,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes"
+    "lessonId": "esp_49_soc_pensamento_brasileiro"
   },
   {
     "id": "SOC_V23_016",
@@ -61716,7 +61716,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes"
+    "lessonId": "esp_50_soc_pensamento_negro_ensino"
   },
   {
     "id": "SOC_V23_017",
@@ -61744,7 +61744,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos"
+    "lessonId": "esp_48_soc_trabalho_uberizacao"
   },
   {
     "id": "SOC_V23_018",
@@ -61772,7 +61772,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos"
+    "lessonId": "esp_49_soc_pensamento_brasileiro"
   },
   {
     "id": "SOC_V23_019",
@@ -61800,7 +61800,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_56_soc_comparacao_desigualdades_direitos"
+    "lessonId": "esp_50_soc_pensamento_negro_ensino"
   },
   {
     "id": "SOC_V23_020",
@@ -61856,7 +61856,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho"
+    "lessonId": "esp_36_soc_durkheim"
   },
   {
     "id": "SOC_V23_022",
@@ -61884,7 +61884,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho"
+    "lessonId": "esp_37_soc_weber"
   },
   {
     "id": "SOC_V23_023",
@@ -61912,7 +61912,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho"
+    "lessonId": "esp_38_soc_marx"
   },
   {
     "id": "SOC_V23_024",
@@ -61940,7 +61940,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_52_soc_comparacao_reproducao_emancipacao"
+    "lessonId": "esp_39_soc_bourdieu"
   },
   {
     "id": "SOC_V23_025",
@@ -61996,7 +61996,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_52_soc_comparacao_reproducao_emancipacao"
+    "lessonId": "esp_36_soc_durkheim"
   },
   {
     "id": "SOC_V23_027",
@@ -62024,7 +62024,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_43_soc_antropologia_cultura"
   },
   {
     "id": "SOC_V23_028",
@@ -62052,7 +62052,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_41_soc_foucault_elias"
   },
   {
     "id": "SOC_V23_029",
@@ -62080,7 +62080,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_42_soc_modernidade_redes"
   },
   {
     "id": "SOC_V23_030",
@@ -62108,7 +62108,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_42_soc_modernidade_redes"
   },
   {
     "id": "SOC_V23_031",
@@ -62136,7 +62136,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes"
+    "lessonId": "esp_49_soc_pensamento_brasileiro"
   },
   {
     "id": "SOC_V23_032",
@@ -62164,7 +62164,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes"
+    "lessonId": "esp_49_soc_pensamento_brasileiro"
   },
   {
     "id": "SOC_V23_033",
@@ -62248,7 +62248,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos"
+    "lessonId": "esp_48_soc_trabalho_uberizacao"
   },
   {
     "id": "SOC_V23_036",
@@ -62304,7 +62304,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_56_soc_comparacao_desigualdades_direitos"
+    "lessonId": "esp_48_soc_trabalho_uberizacao"
   },
   {
     "id": "SOC_V23_038",
@@ -62360,7 +62360,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_56_soc_comparacao_desigualdades_direitos"
+    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho"
   },
   {
     "id": "SOC_V23_040",
@@ -62416,7 +62416,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho"
+    "lessonId": "esp_37_soc_weber"
   },
   {
     "id": "SOC_V23_042",
@@ -62444,7 +62444,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho"
+    "lessonId": "esp_38_soc_marx"
   },
   {
     "id": "SOC_V23_043",
@@ -62472,7 +62472,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_52_soc_comparacao_reproducao_emancipacao"
+    "lessonId": "esp_39_soc_bourdieu"
   },
   {
     "id": "SOC_V23_044",
@@ -62500,7 +62500,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_40_soc_frankfurt_habermas"
   },
   {
     "id": "SOC_V23_045",
@@ -62612,7 +62612,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_56_soc_comparacao_desigualdades_direitos"
+    "lessonId": "esp_37_soc_weber"
   },
   {
     "id": "SOC_V23_049",
@@ -62668,7 +62668,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_37_soc_weber"
   },
   {
     "id": "SOC_V23_051",
@@ -62696,7 +62696,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes"
+    "lessonId": "esp_37_soc_weber"
   },
   {
     "id": "SOC_V23_052",
@@ -62892,7 +62892,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho"
+    "lessonId": "esp_34_soc_surgimento_positivismo"
   },
   {
     "id": "SOC_V23_059",
@@ -62960,8 +62960,8 @@ window.LIBERATO_QUESTIONS = [
     "prompt": "Ao comparar o diagnóstico sobre as **crises da sociedade industrial** em **Émile Durkheim** e **Karl Marx**, qual distinção teórica é rigorosamente correta?",
     "options": [
       "Para Durkheim, a crise resulta de anomia e regulação moral insuficiente da divisão do trabalho; para Marx, decorre de contradições estruturais da acumulação capitalista.",
-      "Para Durkheim, a crise expressa a contradição insolúvel entre forças produtivas e propriedade privada; para Marx, decorre apenas de falhas morais na educação cívica.",
-      "Ambos atribuem a desorganização industrial ao excesso de solidariedade mecânica nas metrópoles europeias, propondo a restauração das corporações medievais.",
+      "Para Durkheim, a crise expressa a contradição insolúvel entre forças produtivas e propriedade privada; para Marx, decorre apenas de falhas morais na educação cívica, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
+      "Ambos atribuem a desorganização industrial ao excesso de solidariedade mecânica nas metrópoles europeias, propondo a restauração das corporações medievais, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
       "Para Marx, o conflito trabalhista é patologia passageira corrigível por regulação ética estatal; para Durkheim, exige a abolição revolucionária da propriedade privada.",
       "Ambos descartam a divisão social do trabalho como categoria explicativa relevante, centrando a análise exclusivamente no sentido subjetivo da ação individual."
     ],
@@ -62969,10 +62969,10 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Durkheim interpreta a crise industrial como forma anormal (anomia/divisão forçada) sanável por regulação moral e corporações profissionais; Marx vê a crise e o conflito de classes como estruturais ao modo de produção capitalista.",
     "wrongReasons": [
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Para Durkheim, a crise expressa a contradição insolúvel entre forças produtivas e pro…). Durkheim interpreta a crise industrial como forma anormal (anomia/divisão forçada) sanável por regulação moral e corporações profissionais; Marx vê a crise e o conflito de classes como estruturais ao modo de produção capitalista.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos atribuem a desorganização industrial ao excesso de solidariedade mecânica nas m…). Durkheim interpreta a crise industrial como forma anormal (anomia/divisão forçada) sanável por regulação moral e corporações profissionais; Marx vê a crise e o conflito de classes como estruturais ao modo de produção capitalista.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Para Marx, o conflito trabalhista é patologia passageira corrigível por regulação éti…). Durkheim interpreta a crise industrial como forma anormal (anomia/divisão forçada) sanável por regulação moral e corporações profissionais; Marx vê a crise e o conflito de classes como estruturais ao modo de produção capitalista.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos descartam a divisão social do trabalho como categoria explicativa relevante, ce…). Durkheim interpreta a crise industrial como forma anormal (anomia/divisão forçada) sanável por regulação moral e corporações profissionais; Marx vê a crise e o conflito de classes como estruturais ao modo de produção capitalista."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Durkheim interpreta a crise industrial como forma anormal (anomia/divisão forçada) sanável por regulação moral e corporações profissionais; Marx vê a crise e o conflito de classes como estruturais ao modo de produção capitalista.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Durkheim interpreta a crise industrial como forma anormal (anomia/divisão forçada) sanável por regulação moral e corporações profissionais; Marx vê a crise e o conflito de classes como estruturais ao modo de produção capitalista.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Durkheim interpreta a crise industrial como forma anormal (anomia/divisão forçada) sanável por regulação moral e corporações profissionais; Marx vê a crise e o conflito de classes como estruturais ao modo de produção capitalista.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Durkheim interpreta a crise industrial como forma anormal (anomia/divisão forçada) sanável por regulação moral e corporações profissionais; Marx vê a crise e o conflito de classes como estruturais ao modo de produção capitalista."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -62987,20 +62987,20 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Comparando **Karl Marx** e **Max Weber** acerca da **gênese do capitalismo moderno ocidental**, assinale a análise precisa:",
     "options": [
-      "Weber substitui a análise econômica por determinismo estritamente teológico, negando qualquer papel às instituições jurídicas e à técnica contábil.",
+      "Weber substitui a análise econômica por determinismo estritamente teológico, negando qualquer papel às instituições jurídicas e à técnica contábil, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
       "Enquanto Marx enfatiza a acumulação primitiva e a separação entre produtores e meios de produção, Weber analisa a afinidade eletiva entre ética protestante, racionalização e cálculo capitalista.",
-      "Ambos sustentam que o capitalismo ocidental nasceu unicamente da expansão colonial ibérica no século XVI, sem relação com mudanças culturais ou institucionais.",
+      "Ambos sustentam que o capitalismo ocidental nasceu unicamente da expansão colonial ibérica no século XVI, sem relação com mudanças culturais ou institucionais, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
       "Para Marx, o espírito do capitalismo deriva da ascese intramundana calvinista; para Weber, a religião constitui mero reflexo superestrutural da luta de classes.",
       "Weber e Marx convergem ao definir o capitalismo pela simples busca gananciosa por lucro presente em mercadores de todas as civilizações antigas."
     ],
     "answer": 1,
     "explanation": "Marx analisa a gênese histórica pela expropriação e trabalho assalariado; Weber investiga a afinidade eletiva entre a ascese intramundana protestante e o ethos racional-metódico do capitalismo moderno (sem negar fatores econômicos).",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Weber substitui a análise econômica por determinismo estritamente teológico, negando …). Marx analisa a gênese histórica pela expropriação e trabalho assalariado; Weber investiga a afinidade eletiva entre a ascese intramundana protestante e o ethos racional-metódico do capitalismo moderno (sem negar fatores econômicos).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Marx analisa a gênese histórica pela expropriação e trabalho assalariado; Weber investiga a afinidade eletiva entre a ascese intramundana protestante e o ethos racional-metódico do capitalismo moderno (sem negar fatores econômicos).",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos sustentam que o capitalismo ocidental nasceu unicamente da expansão colonial ib…). Marx analisa a gênese histórica pela expropriação e trabalho assalariado; Weber investiga a afinidade eletiva entre a ascese intramundana protestante e o ethos racional-metódico do capitalismo moderno (sem negar fatores econômicos).",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Para Marx, o espírito do capitalismo deriva da ascese intramundana calvinista; para W…). Marx analisa a gênese histórica pela expropriação e trabalho assalariado; Weber investiga a afinidade eletiva entre a ascese intramundana protestante e o ethos racional-metódico do capitalismo moderno (sem negar fatores econômicos).",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Weber e Marx convergem ao definir o capitalismo pela simples busca gananciosa por luc…). Marx analisa a gênese histórica pela expropriação e trabalho assalariado; Weber investiga a afinidade eletiva entre a ascese intramundana protestante e o ethos racional-metódico do capitalismo moderno (sem negar fatores econômicos)."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Marx analisa a gênese histórica pela expropriação e trabalho assalariado; Weber investiga a afinidade eletiva entre a ascese intramundana protestante e o ethos racional-metódico do capitalismo moderno (sem negar fatores econômicos).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Marx analisa a gênese histórica pela expropriação e trabalho assalariado; Weber investiga a afinidade eletiva entre a ascese intramundana protestante e o ethos racional-metódico do capitalismo moderno (sem negar fatores econômicos).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Marx analisa a gênese histórica pela expropriação e trabalho assalariado; Weber investiga a afinidade eletiva entre a ascese intramundana protestante e o ethos racional-metódico do capitalismo moderno (sem negar fatores econômicos)."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -63015,8 +63015,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Embora **Émile Durkheim** e **Pierre Bourdieu** investiguem a **interiorização de disposições sociais**, qual diferença distingue *consciência coletiva* de *habitus*?",
     "options": [
-      "Durkheim analisa a escola como aparelho de violência simbólica a serviço do capital cultural dominante, enquanto Bourdieu a vê como instância neutra de coesão moral.",
-      "O *habitus* de Bourdieu designa crenças religiosas pré-modernas da solidariedade mecânica, enquanto a consciência coletiva explica exclusivamente gostos estéticos de classe.",
+      "Durkheim analisa a escola como aparelho de violência simbólica a serviço do capital cultural dominante, enquanto Bourdieu a vê como instância neutra de coesão moral, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
+      "O *habitus* de Bourdieu designa crenças religiosas pré-modernas da solidariedade mecânica, enquanto a consciência coletiva explica exclusivamente gostos estéticos de classe, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
       "Em Durkheim, a consciência coletiva enfatiza integração moral compartilhada pela sociedade; em Bourdieu, o *habitus* incorpora posições desiguais de classe e reproduz distinções simbólicas nos campos.",
       "Ambos rejeitam a influência da socialização familiar primária na formação das disposições práticas dos indivíduos na vida escolar.",
       "Em Bourdieu, o *habitus* opera apenas por coerção jurídica estatal explícita; em Durkheim, a consciência coletiva depende de escolha racional utilitarista."
@@ -63024,15 +63024,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 2,
     "explanation": "Durkheim associa consciência coletiva à coesão moral integradora; Bourdieu formula o *habitus* em chave relacional e conflitiva, ligando disposições incorporadas às posições de classe e à reprodução de capitais.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Durkheim analisa a escola como aparelho de violência simbólica a serviço do capital c…). Durkheim associa consciência coletiva à coesão moral integradora; Bourdieu formula o *habitus* em chave relacional e conflitiva, ligando disposições incorporadas às posições de classe e à reprodução de capitais.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (O *habitus* de Bourdieu designa crenças religiosas pré-modernas da solidariedade mecâ…). Durkheim associa consciência coletiva à coesão moral integradora; Bourdieu formula o *habitus* em chave relacional e conflitiva, ligando disposições incorporadas às posições de classe e à reprodução de capitais.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Durkheim associa consciência coletiva à coesão moral integradora; Bourdieu formula o *habitus* em chave relacional e conflitiva, ligando disposições incorporadas às posições de classe e à reprodução de capitais.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Durkheim associa consciência coletiva à coesão moral integradora; Bourdieu formula o *habitus* em chave relacional e conflitiva, ligando disposições incorporadas às posições de classe e à reprodução de capitais.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos rejeitam a influência da socialização familiar primária na formação das disposi…). Durkheim associa consciência coletiva à coesão moral integradora; Bourdieu formula o *habitus* em chave relacional e conflitiva, ligando disposições incorporadas às posições de classe e à reprodução de capitais.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Em Bourdieu, o *habitus* opera apenas por coerção jurídica estatal explícita; em Durk…). Durkheim associa consciência coletiva à coesão moral integradora; Bourdieu formula o *habitus* em chave relacional e conflitiva, ligando disposições incorporadas às posições de classe e à reprodução de capitais."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Durkheim associa consciência coletiva à coesão moral integradora; Bourdieu formula o *habitus* em chave relacional e conflitiva, ligando disposições incorporadas às posições de classe e à reprodução de capitais.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Durkheim associa consciência coletiva à coesão moral integradora; Bourdieu formula o *habitus* em chave relacional e conflitiva, ligando disposições incorporadas às posições de classe e à reprodução de capitais."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_52_soc_comparacao_reproducao_emancipacao"
+    "lessonId": "esp_36_soc_durkheim"
   },
   {
     "id": "SOC_V23_064",
@@ -63043,8 +63043,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "No campo das pedagogias críticas brasileiras, qual contraponto diferencia com precisão **Paulo Freire** e **Dermeval Saviani**?",
     "options": [
-      "Freire defende a transmissão bancária de conteúdos clássicos, enquanto Saviani propõe substituir todas as disciplinas escolares por círculos de cultura espontâneos.",
-      "Freire classifica sua abordagem como pedagogia tecnicista de eficiência operacional, enquanto Saviani adere ao espontaneísmo escolanovista não diretivo.",
+      "Freire defende a transmissão bancária de conteúdos clássicos, enquanto Saviani propõe substituir todas as disciplinas escolares por círculos de cultura espontâneos, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
+      "Freire classifica sua abordagem como pedagogia tecnicista de eficiência operacional, enquanto Saviani adere ao espontaneísmo escolanovista não diretivo, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
       "Ambos rejeitam o caráter político da prática pedagógica, defendendo a neutralidade científica do currículo na educação básica.",
       "Saviani concentra-se na socialização crítica do saber sistematizado em cinco momentos articulados à prática social, enquanto Freire prioriza a dialogicidade, temas geradores e conscientização contra a educação bancária.",
       "Saviani nega a relevância dos saberes elaborados pela humanidade para a classe trabalhadora, priorizando exclusivamente o senso comum imediato."
@@ -63052,15 +63052,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 3,
     "explanation": "Ambos são críticos e emancipatórios, mas com métodos próprios: Freire centra-se na dialogicidade e tematização da realidade; Saviani enfatiza a apropriação crítica do saber sistematizado como instrumento de luta.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Freire defende a transmissão bancária de conteúdos clássicos, enquanto Saviani propõe…). Ambos são críticos e emancipatórios, mas com métodos próprios: Freire centra-se na dialogicidade e tematização da realidade; Saviani enfatiza a apropriação crítica do saber sistematizado como instrumento de luta.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Freire classifica sua abordagem como pedagogia tecnicista de eficiência operacional, …). Ambos são críticos e emancipatórios, mas com métodos próprios: Freire centra-se na dialogicidade e tematização da realidade; Saviani enfatiza a apropriação crítica do saber sistematizado como instrumento de luta.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos rejeitam o caráter político da prática pedagógica, defendendo a neutralidade ci…). Ambos são críticos e emancipatórios, mas com métodos próprios: Freire centra-se na dialogicidade e tematização da realidade; Saviani enfatiza a apropriação crítica do saber sistematizado como instrumento de luta.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Ambos são críticos e emancipatórios, mas com métodos próprios: Freire centra-se na dialogicidade e tematização da realidade; Saviani enfatiza a apropriação crítica do saber sistematizado como instrumento de luta.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Ambos são críticos e emancipatórios, mas com métodos próprios: Freire centra-se na dialogicidade e tematização da realidade; Saviani enfatiza a apropriação crítica do saber sistematizado como instrumento de luta.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Ambos são críticos e emancipatórios, mas com métodos próprios: Freire centra-se na dialogicidade e tematização da realidade; Saviani enfatiza a apropriação crítica do saber sistematizado como instrumento de luta.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Saviani nega a relevância dos saberes elaborados pela humanidade para a classe trabal…). Ambos são críticos e emancipatórios, mas com métodos próprios: Freire centra-se na dialogicidade e tematização da realidade; Saviani enfatiza a apropriação crítica do saber sistematizado como instrumento de luta."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Ambos são críticos e emancipatórios, mas com métodos próprios: Freire centra-se na dialogicidade e tematização da realidade; Saviani enfatiza a apropriação crítica do saber sistematizado como instrumento de luta."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_52_soc_comparacao_reproducao_emancipacao"
+    "lessonId": "esp_26_didatica_paulo_freire_saviani"
   },
   {
     "id": "SOC_V23_065",
@@ -63080,15 +63080,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 4,
     "explanation": "Althusser acentua a força estrutural da interpelação ideológica na reprodução capitalista; Gramsci, além da crítica, formula a disputa contra-hegemônica e a escola unitária.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Gramsci restringe a hegemonia à coerção armada estatal, ao passo que Althusser desvin…). Althusser acentua a força estrutural da interpelação ideológica na reprodução capitalista; Gramsci, além da crítica, formula a disputa contra-hegemônica e a escola unitária.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Gramsci nega que a escola participe da disputa pela hegemonia cultural, atribuindo es…). Althusser acentua a força estrutural da interpelação ideológica na reprodução capitalista; Gramsci, além da crítica, formula a disputa contra-hegemônica e a escola unitária.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Althusser formula o projeto da escola unitária politécnica para superar a dualidade e…). Althusser acentua a força estrutural da interpelação ideológica na reprodução capitalista; Gramsci, além da crítica, formula a disputa contra-hegemônica e a escola unitária.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos adotam a perspectiva funcionalista parsoniana de que a escola seleciona talento…). Althusser acentua a força estrutural da interpelação ideológica na reprodução capitalista; Gramsci, além da crítica, formula a disputa contra-hegemônica e a escola unitária.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Althusser acentua a força estrutural da interpelação ideológica na reprodução capitalista; Gramsci, além da crítica, formula a disputa contra-hegemônica e a escola unitária.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Althusser acentua a força estrutural da interpelação ideológica na reprodução capitalista; Gramsci, além da crítica, formula a disputa contra-hegemônica e a escola unitária.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Althusser acentua a força estrutural da interpelação ideológica na reprodução capitalista; Gramsci, além da crítica, formula a disputa contra-hegemônica e a escola unitária.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Althusser acentua a força estrutural da interpelação ideológica na reprodução capitalista; Gramsci, além da crítica, formula a disputa contra-hegemônica e a escola unitária.",
       ""
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_52_soc_comparacao_reproducao_emancipacao"
+    "lessonId": "esp_44_soc_ideologia_midia_consumo"
   },
   {
     "id": "SOC_V23_066",
@@ -63100,8 +63100,8 @@ window.LIBERATO_QUESTIONS = [
     "prompt": "No interior da **Escola de Frankfurt**, qual divergência clássica opõe **Theodor Adorno** e **Walter Benjamin** diante da cultura técnica de massas?",
     "options": [
       "Adorno enfatiza o caráter regressivo e conformista da indústria cultural, enquanto Benjamin identifica na perda da aura pela reprodutibilidade técnica também um potencial democratizante e politizador.",
-      "Benjamin condena o cinema como instrumento irremediavelmente alienante, enquanto Adorno celebra a padronização radiofônica como força democrática.",
-      "Ambos defendem a preservação elitista da aura cultual das obras clássicas como barreira contra o acesso popular às artes.",
+      "Benjamin condena o cinema como instrumento irremediavelmente alienante, enquanto Adorno celebra a padronização radiofônica como força democrática, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
+      "Ambos defendem a preservação elitista da aura cultual das obras clássicas como barreira contra o acesso popular às artes, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
       "Benjamin analisa apenas a literatura medieval, enquanto Adorno restringe sua crítica à arquitetura urbana pós-moderna.",
       "Adorno e Benjamin convergem ao sustentar que o mercado cultural garante plena autonomia estética aos produtores artísticos."
     ],
@@ -63109,14 +63109,14 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Adorno mantém diagnóstico severo sobre a indústria cultural e a semiformação; Benjamin enxerga ambivalência na reprodutibilidade técnica, vendo no cinema potencial crítico e emancipatório.",
     "wrongReasons": [
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Benjamin condena o cinema como instrumento irremediavelmente alienante, enquanto Ador…). Adorno mantém diagnóstico severo sobre a indústria cultural e a semiformação; Benjamin enxerga ambivalência na reprodutibilidade técnica, vendo no cinema potencial crítico e emancipatório.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos defendem a preservação elitista da aura cultual das obras clássicas como barrei…). Adorno mantém diagnóstico severo sobre a indústria cultural e a semiformação; Benjamin enxerga ambivalência na reprodutibilidade técnica, vendo no cinema potencial crítico e emancipatório.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Benjamin analisa apenas a literatura medieval, enquanto Adorno restringe sua crítica …). Adorno mantém diagnóstico severo sobre a indústria cultural e a semiformação; Benjamin enxerga ambivalência na reprodutibilidade técnica, vendo no cinema potencial crítico e emancipatório.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Adorno e Benjamin convergem ao sustentar que o mercado cultural garante plena autonom…). Adorno mantém diagnóstico severo sobre a indústria cultural e a semiformação; Benjamin enxerga ambivalência na reprodutibilidade técnica, vendo no cinema potencial crítico e emancipatório."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Adorno mantém diagnóstico severo sobre a indústria cultural e a semiformação; Benjamin enxerga ambivalência na reprodutibilidade técnica, vendo no cinema potencial crítico e emancipatório.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Adorno mantém diagnóstico severo sobre a indústria cultural e a semiformação; Benjamin enxerga ambivalência na reprodutibilidade técnica, vendo no cinema potencial crítico e emancipatório.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Adorno mantém diagnóstico severo sobre a indústria cultural e a semiformação; Benjamin enxerga ambivalência na reprodutibilidade técnica, vendo no cinema potencial crítico e emancipatório.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Adorno mantém diagnóstico severo sobre a indústria cultural e a semiformação; Benjamin enxerga ambivalência na reprodutibilidade técnica, vendo no cinema potencial crítico e emancipatório."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_40_soc_frankfurt_habermas"
   },
   {
     "id": "SOC_V23_067",
@@ -63127,24 +63127,24 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "De que modo **Jürgen Habermas** dialoga criticamente com o diagnóstico de **Max Weber** sobre a **racionalização moderna**?",
     "options": [
-      "Habermas confirma que toda racionalidade moderna reduz-se à razão instrumental, concluindo pelo abandono definitivo do projeto iluminista.",
+      "Habermas confirma que toda racionalidade moderna reduz-se à razão instrumental, concluindo pelo abandono definitivo do projeto iluminista, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
       "Habermas recusa o pessimismo da 'gaiola de ferro' ao distinguir a racionalidade instrumental (sistemas) da racionalidade comunicativa voltada ao entendimento no mundo da vida.",
-      "Weber defende a esfera pública deliberativa livre de coerções como solução para a burocracia, tese refutada por Habermas em favor do carisma.",
+      "Weber defende a esfera pública deliberativa livre de coerções como solução para a burocracia, tese refutada por Habermas em favor do carisma, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
       "Ambos definem a modernidade como retorno às cosmovisões mágico-religiosas tradicionais como fundamento da legitimidade jurídica.",
       "Habermas substitui a linguagem e o discurso argumentativo pela burocracia tecnocrática como único critério válido de legitimidade democrática."
     ],
     "answer": 1,
     "explanation": "Habermas amplia o conceito weberiano de racionalidade ao introduzir a razão comunicativa, diagnosticando a 'colonização do mundo da vida' sem abrir mão do potencial emancipatório da modernidade.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Habermas confirma que toda racionalidade moderna reduz-se à razão instrumental, concl…). Habermas amplia o conceito weberiano de racionalidade ao introduzir a razão comunicativa, diagnosticando a 'colonização do mundo da vida' sem abrir mão do potencial emancipatório da modernidade.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Habermas amplia o conceito weberiano de racionalidade ao introduzir a razão comunicativa, diagnosticando a 'colonização do mundo da vida' sem abrir mão do potencial emancipatório da modernidade.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Weber defende a esfera pública deliberativa livre de coerções como solução para a bur…). Habermas amplia o conceito weberiano de racionalidade ao introduzir a razão comunicativa, diagnosticando a 'colonização do mundo da vida' sem abrir mão do potencial emancipatório da modernidade.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos definem a modernidade como retorno às cosmovisões mágico-religiosas tradicionai…). Habermas amplia o conceito weberiano de racionalidade ao introduzir a razão comunicativa, diagnosticando a 'colonização do mundo da vida' sem abrir mão do potencial emancipatório da modernidade.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Habermas substitui a linguagem e o discurso argumentativo pela burocracia tecnocrátic…). Habermas amplia o conceito weberiano de racionalidade ao introduzir a razão comunicativa, diagnosticando a 'colonização do mundo da vida' sem abrir mão do potencial emancipatório da modernidade."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Habermas amplia o conceito weberiano de racionalidade ao introduzir a razão comunicativa, diagnosticando a 'colonização do mundo da vida' sem abrir mão do potencial emancipatório da modernidade.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Habermas amplia o conceito weberiano de racionalidade ao introduzir a razão comunicativa, diagnosticando a 'colonização do mundo da vida' sem abrir mão do potencial emancipatório da modernidade.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Habermas amplia o conceito weberiano de racionalidade ao introduzir a razão comunicativa, diagnosticando a 'colonização do mundo da vida' sem abrir mão do potencial emancipatório da modernidade."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_40_soc_frankfurt_habermas"
   },
   {
     "id": "SOC_V23_068",
@@ -63155,8 +63155,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Qual diferença analítica separa o **homem cordial** de **Sérgio Buarque de Holanda** do **patrimonialismo** de **Raymundo Faoro**?",
     "options": [
-      "Ambos definem o homem cordial como sinônimo de polidez institucional que consolidou precocemente a impessoalidade burocrática no Brasil.",
-      "Faoro atribui o atraso brasileiro à afetividade doméstica da família patriarcal, enquanto Sérgio Buarque centra-se exclusivamente na formação do estamento militar português.",
+      "Ambos definem o homem cordial como sinônimo de polidez institucional que consolidou precocemente a impessoalidade burocrática no Brasil, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
+      "Faoro atribui o atraso brasileiro à afetividade doméstica da família patriarcal, enquanto Sérgio Buarque centra-se exclusivamente na formação do estamento militar português, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
       "Sérgio Buarque foca na herança afetiva/familiar que dificulta a impessoalidade pública, enquanto Faoro analisa a continuidade histórica de um estamento burocrático estatal que tutela a sociedade desde Portugal.",
       "Sérgio Buarque adota o materialismo marxista ortodoxo de luta de classes, enquanto Faoro utiliza exclusivamente o funcionalismo durkheimiano.",
       "Faoro afirma que o estamento burocrático desapareceu com a abolição em 1888, ao passo que Sérgio Buarque localiza sua origem na industrialização paulista de 1950."
@@ -63164,15 +63164,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 2,
     "explanation": "Ambos dialogam com Weber, mas Sérgio Buarque enfatiza o ethos afetivo/privado (homem cordial) nas raízes sociais, enquanto Faoro destaca a autonomia histórica do estamento político-burocrático.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos definem o homem cordial como sinônimo de polidez institucional que consolidou p…). Ambos dialogam com Weber, mas Sérgio Buarque enfatiza o ethos afetivo/privado (homem cordial) nas raízes sociais, enquanto Faoro destaca a autonomia histórica do estamento político-burocrático.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Faoro atribui o atraso brasileiro à afetividade doméstica da família patriarcal, enqu…). Ambos dialogam com Weber, mas Sérgio Buarque enfatiza o ethos afetivo/privado (homem cordial) nas raízes sociais, enquanto Faoro destaca a autonomia histórica do estamento político-burocrático.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Ambos dialogam com Weber, mas Sérgio Buarque enfatiza o ethos afetivo/privado (homem cordial) nas raízes sociais, enquanto Faoro destaca a autonomia histórica do estamento político-burocrático.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Ambos dialogam com Weber, mas Sérgio Buarque enfatiza o ethos afetivo/privado (homem cordial) nas raízes sociais, enquanto Faoro destaca a autonomia histórica do estamento político-burocrático.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Sérgio Buarque adota o materialismo marxista ortodoxo de luta de classes, enquanto Fa…). Ambos dialogam com Weber, mas Sérgio Buarque enfatiza o ethos afetivo/privado (homem cordial) nas raízes sociais, enquanto Faoro destaca a autonomia histórica do estamento político-burocrático.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Faoro afirma que o estamento burocrático desapareceu com a abolição em 1888, ao passo…). Ambos dialogam com Weber, mas Sérgio Buarque enfatiza o ethos afetivo/privado (homem cordial) nas raízes sociais, enquanto Faoro destaca a autonomia histórica do estamento político-burocrático."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Ambos dialogam com Weber, mas Sérgio Buarque enfatiza o ethos afetivo/privado (homem cordial) nas raízes sociais, enquanto Faoro destaca a autonomia histórica do estamento político-burocrático.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Ambos dialogam com Weber, mas Sérgio Buarque enfatiza o ethos afetivo/privado (homem cordial) nas raízes sociais, enquanto Faoro destaca a autonomia histórica do estamento político-burocrático."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes"
+    "lessonId": "esp_49_soc_pensamento_brasileiro"
   },
   {
     "id": "SOC_V23_069",
@@ -63183,8 +63183,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Contrastando **Gilberto Freyre** e **Florestan Fernandes** sobre as **relações raciais no Brasil**, assinale a leitura sociológica correta:",
     "options": [
-      "Freyre concentrou sua pesquisa na integração do negro à indústria paulista do século XX, enquanto Florestan estudou exclusivamente o engenho colonial pernambucano.",
-      "Florestan Fernandes defendeu a democracia racial como conquista consolidada no século XIX, tese posteriormente refutada por Gilberto Freyre em *Casa-Grande & Senzala*.",
+      "Freyre concentrou sua pesquisa na integração do negro à indústria paulista do século XX, enquanto Florestan estudou exclusivamente o engenho colonial pernambucano, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
+      "Florestan Fernandes defendeu a democracia racial como conquista consolidada no século XIX, tese posteriormente refutada por Gilberto Freyre em *Casa-Grande & Senzala*, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
       "Ambos explicaram as desigualdades entre negros e brancos por fatores climáticos e determinismo genético herdado do darwinismo social.",
       "Freyre enfatizou a miscigenação e a plasticidade cultural na casa-grande (alimentando a visão de harmonia racial), enquanto Florestan demonstrou que o pós-abolição perpetuou racismo estrutural e exclusão de classe.",
       "Ambos rejeitaram qualquer relação entre o passado escravista e as formas contemporâneas de estratificação social brasileira."
@@ -63192,15 +63192,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 3,
     "explanation": "Freyre valorizou a hibridização cultural sob o patriarcado (lida como base do mito da democracia racial); Florestan realizou pesquisa empírica em São Paulo desmontando esse mito.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Freyre concentrou sua pesquisa na integração do negro à indústria paulista do século …). Freyre valorizou a hibridização cultural sob o patriarcado (lida como base do mito da democracia racial); Florestan realizou pesquisa empírica em São Paulo desmontando esse mito.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Florestan Fernandes defendeu a democracia racial como conquista consolidada no século…). Freyre valorizou a hibridização cultural sob o patriarcado (lida como base do mito da democracia racial); Florestan realizou pesquisa empírica em São Paulo desmontando esse mito.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos explicaram as desigualdades entre negros e brancos por fatores climáticos e det…). Freyre valorizou a hibridização cultural sob o patriarcado (lida como base do mito da democracia racial); Florestan realizou pesquisa empírica em São Paulo desmontando esse mito.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Freyre valorizou a hibridização cultural sob o patriarcado (lida como base do mito da democracia racial); Florestan realizou pesquisa empírica em São Paulo desmontando esse mito.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Freyre valorizou a hibridização cultural sob o patriarcado (lida como base do mito da democracia racial); Florestan realizou pesquisa empírica em São Paulo desmontando esse mito.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Freyre valorizou a hibridização cultural sob o patriarcado (lida como base do mito da democracia racial); Florestan realizou pesquisa empírica em São Paulo desmontando esse mito.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos rejeitaram qualquer relação entre o passado escravista e as formas contemporâne…). Freyre valorizou a hibridização cultural sob o patriarcado (lida como base do mito da democracia racial); Florestan realizou pesquisa empírica em São Paulo desmontando esse mito."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Freyre valorizou a hibridização cultural sob o patriarcado (lida como base do mito da democracia racial); Florestan realizou pesquisa empírica em São Paulo desmontando esse mito."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes"
+    "lessonId": "esp_49_soc_pensamento_brasileiro"
   },
   {
     "id": "SOC_V23_070",
@@ -63220,15 +63220,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 4,
     "explanation": "A uberização radicaliza a flexibilização toyotista: mantém subordinação estrita via algoritmos, mas dissolve o contrato salarial formal e transfere custos/riscos para o trabalhador 'just-in-time'.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Fordismo e toyotismo dispensavam a disciplina sobre o ritmo produtivo, que só surgiu …). A uberização radicaliza a flexibilização toyotista: mantém subordinação estrita via algoritmos, mas dissolve o contrato salarial formal e transfere custos/riscos para o trabalhador 'just-in-time'.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (A uberização restaurou a jornada fixa de oito horas com estabilidade vitalícia típica…). A uberização radicaliza a flexibilização toyotista: mantém subordinação estrita via algoritmos, mas dissolve o contrato salarial formal e transfere custos/riscos para o trabalhador 'just-in-time'.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (O toyotismo substituiu os algoritmos digitais pelo relógio de ponto manual, enquanto …). A uberização radicaliza a flexibilização toyotista: mantém subordinação estrita via algoritmos, mas dissolve o contrato salarial formal e transfere custos/riscos para o trabalhador 'just-in-time'.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (A uberização elimina qualquer forma de controle ou avaliação do desempenho do trabalh…). A uberização radicaliza a flexibilização toyotista: mantém subordinação estrita via algoritmos, mas dissolve o contrato salarial formal e transfere custos/riscos para o trabalhador 'just-in-time'.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A uberização radicaliza a flexibilização toyotista: mantém subordinação estrita via algoritmos, mas dissolve o contrato salarial formal e transfere custos/riscos para o trabalhador 'just-in-time'.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A uberização radicaliza a flexibilização toyotista: mantém subordinação estrita via algoritmos, mas dissolve o contrato salarial formal e transfere custos/riscos para o trabalhador 'just-in-time'.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A uberização radicaliza a flexibilização toyotista: mantém subordinação estrita via algoritmos, mas dissolve o contrato salarial formal e transfere custos/riscos para o trabalhador 'just-in-time'.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A uberização radicaliza a flexibilização toyotista: mantém subordinação estrita via algoritmos, mas dissolve o contrato salarial formal e transfere custos/riscos para o trabalhador 'just-in-time'.",
       ""
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos"
+    "lessonId": "esp_48_soc_trabalho_uberizacao"
   },
   {
     "id": "SOC_V23_071",
@@ -63240,8 +63240,8 @@ window.LIBERATO_QUESTIONS = [
     "prompt": "Por que **José Murilo de Carvalho** afirma que o percurso da **cidadania no Brasil** inverteu a sequência descrita por **T. H. Marshall** para a Inglaterra?",
     "options": [
       "Porque no Brasil os direitos sociais foram introduzidos de cima para baixo (sobretudo a partir dos anos 1930) antes da efetivação universal dos direitos civis e políticos, fortalecendo a dependência frente ao Executivo.",
-      "Porque no Brasil os direitos civis aboliram a escravidão já no século XVII, antecipando em dois séculos a experiência britânica estudada por Marshall.",
-      "Porque na Inglaterra os direitos sociais precederam os direitos civis e o direito ao voto, enquanto no Brasil o sufrágio universal existiu desde o Império.",
+      "Porque no Brasil os direitos civis aboliram a escravidão já no século XVII, antecipando em dois séculos a experiência britânica estudada por Marshall, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
+      "Porque na Inglaterra os direitos sociais precederam os direitos civis e o direito ao voto, enquanto no Brasil o sufrágio universal existiu desde o Império, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
       "Porque José Murilo de Carvalho nega que direitos civis, políticos e sociais tenham qualquer relação histórica entre si na formação do Estado moderno.",
       "Porque no Brasil a cidadania plena consolidou-se exclusivamente pela via do mercado livre, sem intervenção do Poder Executivo."
     ],
@@ -63249,10 +63249,10 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na Inglaterra (Marshall): civis → políticos → sociais. No Brasil (Carvalho): direitos sociais vieram primeiro (cidadania regulada na Era Vargas), com direitos civis frágeis e interrupções autoritárias nos direitos políticos.",
     "wrongReasons": [
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Porque no Brasil os direitos civis aboliram a escravidão já no século XVII, antecipan…). Na Inglaterra (Marshall): civis → políticos → sociais.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Porque na Inglaterra os direitos sociais precederam os direitos civis e o direito ao …). Na Inglaterra (Marshall): civis → políticos → sociais.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Porque José Murilo de Carvalho nega que direitos civis, políticos e sociais tenham qu…). Na Inglaterra (Marshall): civis → políticos → sociais.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Porque no Brasil a cidadania plena consolidou-se exclusivamente pela via do mercado l…). Na Inglaterra (Marshall): civis → políticos → sociais."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Na Inglaterra (Marshall): civis → políticos → sociais. No Brasil (Carvalho): direitos sociais vieram primeiro (cidadania regulada na Era Vargas), com direitos civis frágeis e interrupções autoritárias nos direitos políticos.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Na Inglaterra (Marshall): civis → políticos → sociais. No Brasil (Carvalho): direitos sociais vieram primeiro (cidadania regulada na Era Vargas), com direitos civis frágeis e interrupções autoritárias nos direitos políticos.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Na Inglaterra (Marshall): civis → políticos → sociais. No Brasil (Carvalho): direitos sociais vieram primeiro (cidadania regulada na Era Vargas), com direitos civis frágeis e interrupções autoritárias nos direitos políticos.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Na Inglaterra (Marshall): civis → políticos → sociais. No Brasil (Carvalho): direitos sociais vieram primeiro (cidadania regulada na Era Vargas), com direitos civis frágeis e interrupções autoritárias nos direitos políticos."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -63267,20 +63267,20 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "No plano epistemológico, qual contraste opõe a **sociologia explicativa** de **Durkheim** à **sociologia compreensiva** de **Weber**?",
     "options": [
-      "Weber exige tratar os fatos sociais como coisas exteriores sem sentido subjetivo; Durkheim prioriza a empatia individual com as intenções do ator.",
+      "Weber exige tratar os fatos sociais como coisas exteriores sem sentido subjetivo; Durkheim prioriza a empatia individual com as intenções do ator, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
       "Durkheim parte da exterioridade objetiva dos fatos sociais sobre os indivíduos; Weber parte da compreensão interpretativa do sentido subjetivamente visado na ação social.",
-      "Ambos rejeitam qualquer possibilidade de objetividade científica nas Ciências Sociais, reduzindo a sociologia à filosofia moral.",
+      "Ambos rejeitam qualquer possibilidade de objetividade científica nas Ciências Sociais, reduzindo a sociologia à filosofia moral, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
       "Durkheim utiliza exclusivamente tipos ideais históricos irrepetíveis; Weber busca leis universais biológicas para explicar a coesão.",
       "Weber nega a relevância das instituições sociais na orientação da conduta; Durkheim nega a existência de coerção moral coletiva."
     ],
     "answer": 1,
     "explanation": "Durkheim adota o holismo metodológico (fatos sociais exteriores e coercitivos); Weber adota o individualismo metodológico compreensivo (sentido da ação social).",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Weber exige tratar os fatos sociais como coisas exteriores sem sentido subjetivo; Dur…). Durkheim adota o holismo metodológico (fatos sociais exteriores e coercitivos); Weber adota o individualismo metodológico compreensivo (sentido da ação social).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Durkheim adota o holismo metodológico (fatos sociais exteriores e coercitivos); Weber adota o individualismo metodológico compreensivo (sentido da ação social).",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos rejeitam qualquer possibilidade de objetividade científica nas Ciências Sociais…). Durkheim adota o holismo metodológico (fatos sociais exteriores e coercitivos); Weber adota o individualismo metodológico compreensivo (sentido da ação social).",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Durkheim utiliza exclusivamente tipos ideais históricos irrepetíveis; Weber busca lei…). Durkheim adota o holismo metodológico (fatos sociais exteriores e coercitivos); Weber adota o individualismo metodológico compreensivo (sentido da ação social).",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Weber nega a relevância das instituições sociais na orientação da conduta; Durkheim n…). Durkheim adota o holismo metodológico (fatos sociais exteriores e coercitivos); Weber adota o individualismo metodológico compreensivo (sentido da ação social)."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Durkheim adota o holismo metodológico (fatos sociais exteriores e coercitivos); Weber adota o individualismo metodológico compreensivo (sentido da ação social).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Durkheim adota o holismo metodológico (fatos sociais exteriores e coercitivos); Weber adota o individualismo metodológico compreensivo (sentido da ação social).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Durkheim adota o holismo metodológico (fatos sociais exteriores e coercitivos); Weber adota o individualismo metodológico compreensivo (sentido da ação social)."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -63295,8 +63295,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Comparando a análise da **religião** em **Karl Marx** e **Émile Durkheim**, conclui-se que:",
     "options": [
-      "Ambos afirmam que a religião é uma ilusão puramente psicológica individual sem raízes nas condições sociais.",
-      "Marx interpreta a religião como fundamento indispensável da solidariedade orgânica moderna; Durkheim a reduz a instrumento de dominação burguesa.",
+      "Ambos afirmam que a religião é uma ilusão puramente psicológica individual sem raízes nas condições sociais, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
+      "Marx interpreta a religião como fundamento indispensável da solidariedade orgânica moderna; Durkheim a reduz a instrumento de dominação burguesa, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
       "Durkheim vê na religião a transfiguração simbólica da própria sociedade e fonte de coesão moral; Marx a analisa em chave crítica como expressão e consolo ideológico da miséria real numa sociedade cindida em classes.",
       "Durkheim sustenta que o sagrado deriva de propriedades naturais intrínsecas dos objetos; Marx nega qualquer vínculo entre religião e condições materiais.",
       "Ambos preveem que a religião tradicional impedirá para sempre o surgimento da ciência moderna."
@@ -63304,11 +63304,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 2,
     "explanation": "Em *As Formas Elementares da Vida Religiosa*, Durkheim vincula o sagrado à integração coletiva; Marx vê a religião como inversão ideológica ('ópio do povo' e 'suspiro da criatura oprimida').",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos afirmam que a religião é uma ilusão puramente psicológica individual sem raízes…). Em *As Formas Elementares da Vida Religiosa*, Durkheim vincula o sagrado à integração coletiva; Marx vê a religião como inversão ideológica ('ópio do povo' e 'suspiro da criatura oprimida').",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Marx interpreta a religião como fundamento indispensável da solidariedade orgânica mo…). Em *As Formas Elementares da Vida Religiosa*, Durkheim vincula o sagrado à integração coletiva; Marx vê a religião como inversão ideológica ('ópio do povo' e 'suspiro da criatura oprimida').",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Em *As Formas Elementares da Vida Religiosa*, Durkheim vincula o sagrado à integração coletiva; Marx vê a religião como inversão ideológica ('ópio do povo' e 'suspiro da criatura oprimida').",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Em *As Formas Elementares da Vida Religiosa*, Durkheim vincula o sagrado à integração coletiva; Marx vê a religião como inversão ideológica ('ópio do povo' e 'suspiro da criatura oprimida').",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Durkheim sustenta que o sagrado deriva de propriedades naturais intrínsecas dos objet…). Em *As Formas Elementares da Vida Religiosa*, Durkheim vincula o sagrado à integração coletiva; Marx vê a religião como inversão ideológica ('ópio do povo' e 'suspiro da criatura oprimida').",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos preveem que a religião tradicional impedirá para sempre o surgimento da ciência…). Em *As Formas Elementares da Vida Religiosa*, Durkheim vincula o sagrado à integração coletiva; Marx vê a religião como inversão ideológica ('ópio do povo' e 'suspiro da criatura oprimida')."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Em *As Formas Elementares da Vida Religiosa*, Durkheim vincula o sagrado à integração coletiva; Marx vê a religião como inversão ideológica ('ópio do povo' e 'suspiro da criatura oprimida').",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Em *As Formas Elementares da Vida Religiosa*, Durkheim vincula o sagrado à integração coletiva; Marx vê a religião como inversão ideológica ('ópio do povo' e 'suspiro da criatura oprimida')."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -63323,8 +63323,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Qual diferença central distingue o conceito de **classe social** em **Marx** e em **Weber**?",
     "options": [
-      "Marx admite mobilidade estamental independente da economia, enquanto Weber afirma que toda luta política é mero reflexo econômico.",
-      "Em Weber, a classe social deriva exclusivamente da propriedade privada dos meios de produção; em Marx, resulta apenas do prestígio estamental.",
+      "Marx admite mobilidade estamental independente da economia, enquanto Weber afirma que toda luta política é mero reflexo econômico, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
+      "Em Weber, a classe social deriva exclusivamente da propriedade privada dos meios de produção; em Marx, resulta apenas do prestígio estamental, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
       "Ambos reduzem a estratificação social a um único critério de honra simbólica independente de renda ou propriedade.",
       "Em Marx, a classe define-se pela posição relacional nas relações de produção e exploração; em Weber, define-se pela situação de mercado e coexiste com estamentos e partidos como dimensões autônomas de poder.",
       "Weber nega a existência de classes nas sociedades capitalistas modernas, reconhecendo apenas castas hereditárias."
@@ -63332,11 +63332,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 3,
     "explanation": "Marx ancora classe nas relações de produção e extração de excedente; Weber a define pela situação de mercado e a articula a estamento (honra) e partido (poder).",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Marx admite mobilidade estamental independente da economia, enquanto Weber afirma que…). Marx ancora classe nas relações de produção e extração de excedente; Weber a define pela situação de mercado e a articula a estamento (honra) e partido (poder).",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Em Weber, a classe social deriva exclusivamente da propriedade privada dos meios de p…). Marx ancora classe nas relações de produção e extração de excedente; Weber a define pela situação de mercado e a articula a estamento (honra) e partido (poder).",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos reduzem a estratificação social a um único critério de honra simbólica independ…). Marx ancora classe nas relações de produção e extração de excedente; Weber a define pela situação de mercado e a articula a estamento (honra) e partido (poder).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Marx ancora classe nas relações de produção e extração de excedente; Weber a define pela situação de mercado e a articula a estamento (honra) e partido (poder).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Marx ancora classe nas relações de produção e extração de excedente; Weber a define pela situação de mercado e a articula a estamento (honra) e partido (poder).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Marx ancora classe nas relações de produção e extração de excedente; Weber a define pela situação de mercado e a articula a estamento (honra) e partido (poder).",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Weber nega a existência de classes nas sociedades capitalistas modernas, reconhecendo…). Marx ancora classe nas relações de produção e extração de excedente; Weber a define pela situação de mercado e a articula a estamento (honra) e partido (poder)."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Marx ancora classe nas relações de produção e extração de excedente; Weber a define pela situação de mercado e a articula a estamento (honra) e partido (poder)."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -63360,15 +63360,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 4,
     "explanation": "Tanto Tocqueville (associações civis) quanto Durkheim (corporações profissionais) valorizam corpos intermediários para mediar a relação entre indivíduo e Estado.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos analisam a sociedade moderna como retorno inevitável ao feudalismo estamental…). Tanto Tocqueville (associações civis) quanto Durkheim (corporações profissionais) valorizam corpos intermediários para mediar a relação entre indivíduo e Estado.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos defendem o absolutismo monárquico como único meio capaz de conter a desintegraç…). Tanto Tocqueville (associações civis) quanto Durkheim (corporações profissionais) valorizam corpos intermediários para mediar a relação entre indivíduo e Estado.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Tocqueville critica as associações voluntárias nos Estados Unidos por enfraquecerem o…). Tanto Tocqueville (associações civis) quanto Durkheim (corporações profissionais) valorizam corpos intermediários para mediar a relação entre indivíduo e Estado.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Durkheim rejeita qualquer papel dos grupos intermediários na integração social, apost…). Tanto Tocqueville (associações civis) quanto Durkheim (corporações profissionais) valorizam corpos intermediários para mediar a relação entre indivíduo e Estado.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Tanto Tocqueville (associações civis) quanto Durkheim (corporações profissionais) valorizam corpos intermediários para mediar a relação entre indivíduo e Estado.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Tanto Tocqueville (associações civis) quanto Durkheim (corporações profissionais) valorizam corpos intermediários para mediar a relação entre indivíduo e Estado.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Tanto Tocqueville (associações civis) quanto Durkheim (corporações profissionais) valorizam corpos intermediários para mediar a relação entre indivíduo e Estado.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Tanto Tocqueville (associações civis) quanto Durkheim (corporações profissionais) valorizam corpos intermediários para mediar a relação entre indivíduo e Estado.",
       ""
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho"
+    "lessonId": "esp_36_soc_durkheim"
   },
   {
     "id": "SOC_V23_076",
@@ -63380,8 +63380,8 @@ window.LIBERATO_QUESTIONS = [
     "prompt": "Qual aproximação e qual diferença marcam **Karl Marx** e **Karl Polanyi** na crítica ao mercado capitalista?",
     "options": [
       "Ambos criticam a mercantilização da força de trabalho, mas Marx centra a crítica na exploração da mais-valia na produção, enquanto Polanyi focaliza o desenraizamento social causado pelas 'mercadorias fictícias' (trabalho, terra e dinheiro).",
-      "Polanyi defende o mercado autorregulável como solução para as crises descritas por Marx em *O Capital*.",
-      "Marx considera o trabalho uma mercadoria fictícia que nunca gera valor, enquanto Polanyi sustenta a teoria da mais-valia absoluta.",
+      "Polanyi defende o mercado autorregulável como solução para as crises descritas por Marx em *O Capital*, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
+      "Marx considera o trabalho uma mercadoria fictícia que nunca gera valor, enquanto Polanyi sustenta a teoria da mais-valia absoluta, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
       "Ambos afirmam que o mercado autorregulável surgiu naturalmente na Antiguidade clássica sem intervenção estatal.",
       "Polanyi rejeita qualquer legislação trabalhista por considerá-la obstáculo ao livre comércio."
     ],
@@ -63389,14 +63389,14 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Marx analisa a exploração na esfera da produção (mais-valia); Polanyi analisa a destruição do tecido social pelo mercado autorregulável e os contramovimentos de proteção.",
     "wrongReasons": [
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Polanyi defende o mercado autorregulável como solução para as crises descritas por Ma…). Marx analisa a exploração na esfera da produção (mais-valia); Polanyi analisa a destruição do tecido social pelo mercado autorregulável e os contramovimentos de proteção.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Marx considera o trabalho uma mercadoria fictícia que nunca gera valor, enquanto Pola…). Marx analisa a exploração na esfera da produção (mais-valia); Polanyi analisa a destruição do tecido social pelo mercado autorregulável e os contramovimentos de proteção.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos afirmam que o mercado autorregulável surgiu naturalmente na Antiguidade clássic…). Marx analisa a exploração na esfera da produção (mais-valia); Polanyi analisa a destruição do tecido social pelo mercado autorregulável e os contramovimentos de proteção.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Polanyi rejeita qualquer legislação trabalhista por considerá-la obstáculo ao livre c…). Marx analisa a exploração na esfera da produção (mais-valia); Polanyi analisa a destruição do tecido social pelo mercado autorregulável e os contramovimentos de proteção."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Marx analisa a exploração na esfera da produção (mais-valia); Polanyi analisa a destruição do tecido social pelo mercado autorregulável e os contramovimentos de proteção.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Marx analisa a exploração na esfera da produção (mais-valia); Polanyi analisa a destruição do tecido social pelo mercado autorregulável e os contramovimentos de proteção.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Marx analisa a exploração na esfera da produção (mais-valia); Polanyi analisa a destruição do tecido social pelo mercado autorregulável e os contramovimentos de proteção.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Marx analisa a exploração na esfera da produção (mais-valia); Polanyi analisa a destruição do tecido social pelo mercado autorregulável e os contramovimentos de proteção."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho"
+    "lessonId": "esp_38_soc_marx"
   },
   {
     "id": "SOC_V23_077",
@@ -63407,24 +63407,24 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "De que maneira **Bernard Lahire** revisa a teoria do *habitus* de **Pierre Bourdieu** na sociologia da educação?",
     "options": [
-      "Lahire abandona completamente a sociologia da socialização, explicando o desempenho escolar por aptidões biológicas hereditárias.",
+      "Lahire abandona completamente a sociologia da socialização, explicando o desempenho escolar por aptidões biológicas hereditárias, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
       "Lahire argumenta que, em sociedades altamente diferenciadas, os indivíduos passam por socializações plurais (família, escola, pares, mídia), formando patrimônios disposicionais heterogêneos — o 'homem plural' — e não um *habitus* sempre unificado.",
-      "Bourdieu defende que os indivíduos mudam radicalmente de disposições a cada semana, tese criticada por Lahire em favor de um determinismo rígido.",
+      "Bourdieu defende que os indivíduos mudam radicalmente de disposições a cada semana, tese criticada por Lahire em favor de um determinismo rígido, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
       "Lahire afirma que a origem social não tem nenhum impacto estatístico sobre a trajetória escolar em nenhum país.",
       "Ambos reduzem o sucesso escolar exclusivamente à qualidade física dos prédios escolares."
     ],
     "answer": 1,
     "explanation": "Lahire dialoga criticamente com Bourdieu propondo uma sociologia à escala individual que capta disposições plurais e por vezes contraditórias (explicando casos improváveis de êxito popular).",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Lahire abandona completamente a sociologia da socialização, explicando o desempenho e…). Lahire dialoga criticamente com Bourdieu propondo uma sociologia à escala individual que capta disposições plurais e por vezes contraditórias (explicando casos improváveis de êxito popular).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Lahire dialoga criticamente com Bourdieu propondo uma sociologia à escala individual que capta disposições plurais e por vezes contraditórias (explicando casos improváveis de êxito popular).",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Bourdieu defende que os indivíduos mudam radicalmente de disposições a cada semana, t…). Lahire dialoga criticamente com Bourdieu propondo uma sociologia à escala individual que capta disposições plurais e por vezes contraditórias (explicando casos improváveis de êxito popular).",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Lahire afirma que a origem social não tem nenhum impacto estatístico sobre a trajetór…). Lahire dialoga criticamente com Bourdieu propondo uma sociologia à escala individual que capta disposições plurais e por vezes contraditórias (explicando casos improváveis de êxito popular).",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos reduzem o sucesso escolar exclusivamente à qualidade física dos prédios escolar…). Lahire dialoga criticamente com Bourdieu propondo uma sociologia à escala individual que capta disposições plurais e por vezes contraditórias (explicando casos improváveis de êxito popular)."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Lahire dialoga criticamente com Bourdieu propondo uma sociologia à escala individual que capta disposições plurais e por vezes contraditórias (explicando casos improváveis de êxito popular).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Lahire dialoga criticamente com Bourdieu propondo uma sociologia à escala individual que capta disposições plurais e por vezes contraditórias (explicando casos improváveis de êxito popular).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Lahire dialoga criticamente com Bourdieu propondo uma sociologia à escala individual que capta disposições plurais e por vezes contraditórias (explicando casos improváveis de êxito popular)."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_52_soc_comparacao_reproducao_emancipacao"
+    "lessonId": "esp_39_soc_bourdieu"
   },
   {
     "id": "SOC_V23_078",
@@ -63435,8 +63435,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Contrastando a **Escola Nova (John Dewey)** e a **Pedagogia Histórico-Crítica (Dermeval Saviani)**, verifica-se que:",
     "options": [
-      "Dewey defende o autoritarismo tradicional baseado na memorização passiva, sendo criticado por Saviani por excesso de rigidez.",
-      "Saviani propõe eliminar o planejamento docente e o ensino de conteúdos científicos, adotando o espontaneísmo radical.",
+      "Dewey defende o autoritarismo tradicional baseado na memorização passiva, sendo criticado por Saviani por excesso de rigidez, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
+      "Saviani propõe eliminar o planejamento docente e o ensino de conteúdos científicos, adotando o espontaneísmo radical, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
       "Dewey valoriza o aprender fazendo, a experiência e a investigação democrática centrada no aluno; Saviani aponta que o escolanovismo pode secundarizar a apropriação sistemática dos saberes clássicos pelas classes populares.",
       "Ambos consideram a escola pública irrelevante para a consolidação da democracia.",
       "Dewey vincula sua pedagogia ao materialismo histórico-dialético marxista, enquanto Saviani adota o pragmatismo liberal norte-americano."
@@ -63444,15 +63444,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 2,
     "explanation": "Dewey (pragmatismo/Escola Nova) desloca o eixo para a experiência ativa; Saviani reconhece avanços, mas adverte que esvaziar o saber sistematizado prejudica sobretudo os filhos dos trabalhadores.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Dewey defende o autoritarismo tradicional baseado na memorização passiva, sendo criti…). Dewey (pragmatismo/Escola Nova) desloca o eixo para a experiência ativa; Saviani reconhece avanços, mas adverte que esvaziar o saber sistematizado prejudica sobretudo os filhos dos trabalhadores.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Saviani propõe eliminar o planejamento docente e o ensino de conteúdos científicos, a…). Dewey (pragmatismo/Escola Nova) desloca o eixo para a experiência ativa; Saviani reconhece avanços, mas adverte que esvaziar o saber sistematizado prejudica sobretudo os filhos dos trabalhadores.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Dewey (pragmatismo/Escola Nova) desloca o eixo para a experiência ativa; Saviani reconhece avanços, mas adverte que esvaziar o saber sistematizado prejudica sobretudo os filhos dos trabalhadores.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Dewey (pragmatismo/Escola Nova) desloca o eixo para a experiência ativa; Saviani reconhece avanços, mas adverte que esvaziar o saber sistematizado prejudica sobretudo os filhos dos trabalhadores.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos consideram a escola pública irrelevante para a consolidação da democracia…). Dewey (pragmatismo/Escola Nova) desloca o eixo para a experiência ativa; Saviani reconhece avanços, mas adverte que esvaziar o saber sistematizado prejudica sobretudo os filhos dos trabalhadores.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Dewey vincula sua pedagogia ao materialismo histórico-dialético marxista, enquanto Sa…). Dewey (pragmatismo/Escola Nova) desloca o eixo para a experiência ativa; Saviani reconhece avanços, mas adverte que esvaziar o saber sistematizado prejudica sobretudo os filhos dos trabalhadores."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Dewey (pragmatismo/Escola Nova) desloca o eixo para a experiência ativa; Saviani reconhece avanços, mas adverte que esvaziar o saber sistematizado prejudica sobretudo os filhos dos trabalhadores.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Dewey (pragmatismo/Escola Nova) desloca o eixo para a experiência ativa; Saviani reconhece avanços, mas adverte que esvaziar o saber sistematizado prejudica sobretudo os filhos dos trabalhadores."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_52_soc_comparacao_reproducao_emancipacao"
+    "lessonId": "esp_26_didatica_paulo_freire_saviani"
   },
   {
     "id": "SOC_V23_079",
@@ -63463,8 +63463,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Qual diferença fundamental distingue **Paulo Freire** de **Ivan Illich** (*Sociedade sem Escolas*)?",
     "options": [
-      "Illich concentra sua obra na alfabetização de adultos camponeses no Nordeste brasileiro, enquanto Freire foca apenas na medicina moderna.",
-      "Freire propõe o fechamento de todas as escolas públicas estatais, enquanto Illich defende a expansão da escola unitária estatal.",
+      "Illich concentra sua obra na alfabetização de adultos camponeses no Nordeste brasileiro, enquanto Freire foca apenas na medicina moderna, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
+      "Freire propõe o fechamento de todas as escolas públicas estatais, enquanto Illich defende a expansão da escola unitária estatal, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
       "Ambos defendem o ensino domiciliar elitista como alternativa ao direito constitucional à educação básica.",
       "Enquanto Illich propõe a desescolarização radical da sociedade por considerar a escola irremediavelmente burocrática, Freire defende a transformação democrática e popular da escola pública como espaço de emancipação.",
       "Ambos sustentam que o Estado deve transferir integralmente a educação básica para plataformas privadas sem regulação."
@@ -63472,15 +63472,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 3,
     "explanation": "Freire critica a escola bancária para transformá-la em escola pública popular e dialógica (tendo inclusive sido Secretário de Educação de São Paulo); Illich propõe a desescolarização.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Illich concentra sua obra na alfabetização de adultos camponeses no Nordeste brasilei…). Freire critica a escola bancária para transformá-la em escola pública popular e dialógica (tendo inclusive sido Secretário de Educação de São Paulo); Illich propõe a desescolarização.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Freire propõe o fechamento de todas as escolas públicas estatais, enquanto Illich def…). Freire critica a escola bancária para transformá-la em escola pública popular e dialógica (tendo inclusive sido Secretário de Educação de São Paulo); Illich propõe a desescolarização.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos defendem o ensino domiciliar elitista como alternativa ao direito constituciona…). Freire critica a escola bancária para transformá-la em escola pública popular e dialógica (tendo inclusive sido Secretário de Educação de São Paulo); Illich propõe a desescolarização.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Freire critica a escola bancária para transformá-la em escola pública popular e dialógica (tendo inclusive sido Secretário de Educação de São Paulo); Illich propõe a desescolarização.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Freire critica a escola bancária para transformá-la em escola pública popular e dialógica (tendo inclusive sido Secretário de Educação de São Paulo); Illich propõe a desescolarização.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Freire critica a escola bancária para transformá-la em escola pública popular e dialógica (tendo inclusive sido Secretário de Educação de São Paulo); Illich propõe a desescolarização.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos sustentam que o Estado deve transferir integralmente a educação básica para pla…). Freire critica a escola bancária para transformá-la em escola pública popular e dialógica (tendo inclusive sido Secretário de Educação de São Paulo); Illich propõe a desescolarização."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Freire critica a escola bancária para transformá-la em escola pública popular e dialógica (tendo inclusive sido Secretário de Educação de São Paulo); Illich propõe a desescolarização."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_52_soc_comparacao_reproducao_emancipacao"
+    "lessonId": "esp_26_didatica_paulo_freire_saviani"
   },
   {
     "id": "SOC_V23_080",
@@ -63500,10 +63500,10 @@ window.LIBERATO_QUESTIONS = [
     "answer": 4,
     "explanation": "Michael Apple denuncia a 'desqualificação' (*deskilling*) do trabalho docente por pacotes curriculares fechados e evidencia o caráter político do 'conhecimento oficial'.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Apple rejeita qualquer relação entre currículo escolar, mercado editorial e hegemonia…). Michael Apple denuncia a 'desqualificação' (*deskilling*) do trabalho docente por pacotes curriculares fechados e evidencia o caráter político do 'conhecimento oficial'.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Apple defende a padronização absoluta de apostilas prontas para retirar a autonomia p…). Michael Apple denuncia a 'desqualificação' (*deskilling*) do trabalho docente por pacotes curriculares fechados e evidencia o caráter político do 'conhecimento oficial'.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (A pedagogia tecnicista prioriza a crítica sociológica das desigualdades de classe e r…). Michael Apple denuncia a 'desqualificação' (*deskilling*) do trabalho docente por pacotes curriculares fechados e evidencia o caráter político do 'conhecimento oficial'.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos convergem ao reduzir a aprendizagem a estímulos e reforços comportamentais mens…). Michael Apple denuncia a 'desqualificação' (*deskilling*) do trabalho docente por pacotes curriculares fechados e evidencia o caráter político do 'conhecimento oficial'.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Michael Apple denuncia a 'desqualificação' (*deskilling*) do trabalho docente por pacotes curriculares fechados e evidencia o caráter político do 'conhecimento oficial'.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Michael Apple denuncia a 'desqualificação' (*deskilling*) do trabalho docente por pacotes curriculares fechados e evidencia o caráter político do 'conhecimento oficial'.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Michael Apple denuncia a 'desqualificação' (*deskilling*) do trabalho docente por pacotes curriculares fechados e evidencia o caráter político do 'conhecimento oficial'.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Michael Apple denuncia a 'desqualificação' (*deskilling*) do trabalho docente por pacotes curriculares fechados e evidencia o caráter político do 'conhecimento oficial'.",
       ""
     ],
     "difficulty": 3,
@@ -63520,8 +63520,8 @@ window.LIBERATO_QUESTIONS = [
     "prompt": "Comparando a defesa da **escola pública em Florestan Fernandes** com o **tecnicismo autoritário dos anos 1970**, nota-se que:",
     "options": [
       "Florestan defendeu a escola pública gratuita, laica e de qualidade como condição para democratizar a sociedade brasileira, ao passo que o tecnicismo subordinou a escola à formação de mão de obra dócil e acrítica.",
-      "Florestan Fernandes foi o principal formulador da pedagogia tecnicista vinculada aos acordos MEC-USAID.",
-      "O tecnicismo dos anos 1970 ampliou a obrigatoriedade da disciplina de Sociologia em todas as séries do Ensino Médio.",
+      "Florestan Fernandes foi o principal formulador da pedagogia tecnicista vinculada aos acordos MEC-USAID, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
+      "O tecnicismo dos anos 1970 ampliou a obrigatoriedade da disciplina de Sociologia em todas as séries do Ensino Médio, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
       "Ambos propuseram privatizar integralmente o ensino técnico federal e estadual.",
       "Florestan rejeitava a escola pública estatal em favor do ensino confessional privado."
     ],
@@ -63529,14 +63529,14 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Florestan liderou a Campanha em Defesa da Escola Pública (anos 1950–60) e combateu o esvaziamento crítico imposto pela reforma tecnocrática da ditadura.",
     "wrongReasons": [
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Florestan Fernandes foi o principal formulador da pedagogia tecnicista vinculada aos …). Florestan liderou a Campanha em Defesa da Escola Pública (anos 1950–60) e combateu o esvaziamento crítico imposto pela reforma tecnocrática da ditadura.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (O tecnicismo dos anos 1970 ampliou a obrigatoriedade da disciplina de Sociologia em t…). Florestan liderou a Campanha em Defesa da Escola Pública (anos 1950–60) e combateu o esvaziamento crítico imposto pela reforma tecnocrática da ditadura.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos propuseram privatizar integralmente o ensino técnico federal e estadual…). Florestan liderou a Campanha em Defesa da Escola Pública (anos 1950–60) e combateu o esvaziamento crítico imposto pela reforma tecnocrática da ditadura.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Florestan rejeitava a escola pública estatal em favor do ensino confessional privado…). Florestan liderou a Campanha em Defesa da Escola Pública (anos 1950–60) e combateu o esvaziamento crítico imposto pela reforma tecnocrática da ditadura."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Florestan liderou a Campanha em Defesa da Escola Pública (anos 1950–60) e combateu o esvaziamento crítico imposto pela reforma tecnocrática da ditadura.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Florestan liderou a Campanha em Defesa da Escola Pública (anos 1950–60) e combateu o esvaziamento crítico imposto pela reforma tecnocrática da ditadura.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Florestan liderou a Campanha em Defesa da Escola Pública (anos 1950–60) e combateu o esvaziamento crítico imposto pela reforma tecnocrática da ditadura.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Florestan liderou a Campanha em Defesa da Escola Pública (anos 1950–60) e combateu o esvaziamento crítico imposto pela reforma tecnocrática da ditadura."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_52_soc_comparacao_reproducao_emancipacao"
+    "lessonId": "esp_49_soc_pensamento_brasileiro"
   },
   {
     "id": "SOC_V23_082",
@@ -63547,24 +63547,24 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Qual diferença metodológica central opõe a **analítica do poder de Michel Foucault** ao **marxismo clássico**?",
     "options": [
-      "Foucault sustenta que o poder emana exclusivamente da propriedade privada das fábricas, enquanto Marx o vê como rede difusa sem classes sociais.",
+      "Foucault sustenta que o poder emana exclusivamente da propriedade privada das fábricas, enquanto Marx o vê como rede difusa sem classes sociais, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
       "Foucault analisa o poder em sua capilaridade relacional e produtiva (disciplina, saber, biopolítica) sem reduzi-lo a uma posse localizada no Estado ou à determinação econômica direta, foco central do marxismo.",
-      "Ambos negam qualquer relação histórica entre instituições disciplinares (como prisões e escolas) e a formação da sociedade moderna.",
+      "Ambos negam qualquer relação histórica entre instituições disciplinares (como prisões e escolas) e a formação da sociedade moderna, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
       "Marx desenvolveu o conceito de biopolítica e panoptismo, posteriormente refutado por Foucault em *O Capital*.",
       "Foucault afirma que o poder só atua por proibição jurídica repressiva, nunca produzindo saberes ou subjetividades."
     ],
     "answer": 1,
     "explanation": "Foucault propõe uma 'microfísica do poder' descentrada e produtiva (saber-poder), diferenciando-se do foco marxiano na estrutura econômica e no poder de classe centrado no Estado.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Foucault sustenta que o poder emana exclusivamente da propriedade privada das fábrica…). Foucault propõe uma 'microfísica do poder' descentrada e produtiva (saber-poder), diferenciando-se do foco marxiano na estrutura econômica e no poder de classe centrado no Estado.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Foucault propõe uma 'microfísica do poder' descentrada e produtiva (saber-poder), diferenciando-se do foco marxiano na estrutura econômica e no poder de classe centrado no Estado.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos negam qualquer relação histórica entre instituições disciplinares (como prisões…). Foucault propõe uma 'microfísica do poder' descentrada e produtiva (saber-poder), diferenciando-se do foco marxiano na estrutura econômica e no poder de classe centrado no Estado.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Marx desenvolveu o conceito de biopolítica e panoptismo, posteriormente refutado por …). Foucault propõe uma 'microfísica do poder' descentrada e produtiva (saber-poder), diferenciando-se do foco marxiano na estrutura econômica e no poder de classe centrado no Estado.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Foucault afirma que o poder só atua por proibição jurídica repressiva, nunca produzin…). Foucault propõe uma 'microfísica do poder' descentrada e produtiva (saber-poder), diferenciando-se do foco marxiano na estrutura econômica e no poder de classe centrado no Estado."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Foucault propõe uma 'microfísica do poder' descentrada e produtiva (saber-poder), diferenciando-se do foco marxiano na estrutura econômica e no poder de classe centrado no Estado.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Foucault propõe uma 'microfísica do poder' descentrada e produtiva (saber-poder), diferenciando-se do foco marxiano na estrutura econômica e no poder de classe centrado no Estado.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Foucault propõe uma 'microfísica do poder' descentrada e produtiva (saber-poder), diferenciando-se do foco marxiano na estrutura econômica e no poder de classe centrado no Estado."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_41_soc_foucault_elias"
   },
   {
     "id": "SOC_V23_083",
@@ -63575,8 +63575,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Comparando **Zygmunt Bauman** e **Anthony Giddens** sobre a **modernidade contemporânea**, verifica-se que:",
     "options": [
-      "Ambos utilizam o termo 'pós-modernidade' para declarar o fim definitivo da ciência e das instituições modernas.",
-      "Giddens afirma que a modernidade contemporânea eliminou a necessidade de confiança em sistemas peritos, enquanto Bauman defende o retorno à modernidade sólida fabril.",
+      "Ambos utilizam o termo 'pós-modernidade' para declarar o fim definitivo da ciência e das instituições modernas, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
+      "Giddens afirma que a modernidade contemporânea eliminou a necessidade de confiança em sistemas peritos, enquanto Bauman defende o retorno à modernidade sólida fabril, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
       "Bauman acentua a fragilização das instituições, a precarização e o consumismo na 'modernidade líquida', enquanto Giddens enfatiza a 'modernidade reflexiva', marcada por sistemas peritos, desencaixe e revisão contínua das práticas sociais.",
       "Bauman vê a fluidez dos vínculos como garantia de plena segurança ontológica, ao contrário de Giddens.",
       "Giddens nega qualquer impacto da globalização sobre a intimidade e a identidade pessoal."
@@ -63584,15 +63584,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 2,
     "explanation": "Bauman diagnostica a liquidez e a insegurança estrutural; Giddens fala em modernidade reflexiva/tardia (não pós-modernidade), destacando reflexividade institucional e sistemas peritos.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos utilizam o termo 'pós-modernidade' para declarar o fim definitivo da ciência e …). Bauman diagnostica a liquidez e a insegurança estrutural; Giddens fala em modernidade reflexiva/tardia (não pós-modernidade), destacando reflexividade institucional e sistemas peritos.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Giddens afirma que a modernidade contemporânea eliminou a necessidade de confiança em…). Bauman diagnostica a liquidez e a insegurança estrutural; Giddens fala em modernidade reflexiva/tardia (não pós-modernidade), destacando reflexividade institucional e sistemas peritos.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Bauman diagnostica a liquidez e a insegurança estrutural; Giddens fala em modernidade reflexiva/tardia (não pós-modernidade), destacando reflexividade institucional e sistemas peritos.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Bauman diagnostica a liquidez e a insegurança estrutural; Giddens fala em modernidade reflexiva/tardia (não pós-modernidade), destacando reflexividade institucional e sistemas peritos.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Bauman vê a fluidez dos vínculos como garantia de plena segurança ontológica, ao cont…). Bauman diagnostica a liquidez e a insegurança estrutural; Giddens fala em modernidade reflexiva/tardia (não pós-modernidade), destacando reflexividade institucional e sistemas peritos.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Giddens nega qualquer impacto da globalização sobre a intimidade e a identidade pesso…). Bauman diagnostica a liquidez e a insegurança estrutural; Giddens fala em modernidade reflexiva/tardia (não pós-modernidade), destacando reflexividade institucional e sistemas peritos."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Bauman diagnostica a liquidez e a insegurança estrutural; Giddens fala em modernidade reflexiva/tardia (não pós-modernidade), destacando reflexividade institucional e sistemas peritos.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Bauman diagnostica a liquidez e a insegurança estrutural; Giddens fala em modernidade reflexiva/tardia (não pós-modernidade), destacando reflexividade institucional e sistemas peritos."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_42_soc_modernidade_redes"
   },
   {
     "id": "SOC_V23_084",
@@ -63603,8 +63603,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Na Antropologia do século XX, qual contraste teórico separa **Claude Lévi-Strauss** de **Clifford Geertz**?",
     "options": [
-      "Lévi-Strauss recusa o conceito de cultura em favor do determinismo geográfico; Geertz reduz a cultura a instintos biológicos.",
-      "Geertz formula o estruturalismo matemático das relações de parentesco, enquanto Lévi-Strauss propõe a antropologia hermenêutica dos símbolos locais.",
+      "Lévi-Strauss recusa o conceito de cultura em favor do determinismo geográfico; Geertz reduz a cultura a instintos biológicos, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
+      "Geertz formula o estruturalismo matemático das relações de parentesco, enquanto Lévi-Strauss propõe a antropologia hermenêutica dos símbolos locais, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
       "Ambos aderem ao evolucionismo unilinear do século XIX, classificando culturas em selvageria, barbárie e civilização.",
       "Lévi-Strauss (estruturalismo) busca estruturas inconscientes universais do espírito humano subjacentes aos mitos e ao parentesco; Geertz (antropologia interpretativa) busca compreender os significados locais particulares por meio da descrição densa.",
       "Geertz defende que o etnógrafo deve evitar qualquer interpretação de significados nativos, limitando-se a medições estatísticas."
@@ -63612,15 +63612,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 3,
     "explanation": "Lévi-Strauss busca invariantes estruturais universais; Geertz concebe a cultura como texto simbólico a ser interpretado em seu contexto específico.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Lévi-Strauss recusa o conceito de cultura em favor do determinismo geográfico; Geertz…). Lévi-Strauss busca invariantes estruturais universais; Geertz concebe a cultura como texto simbólico a ser interpretado em seu contexto específico.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Geertz formula o estruturalismo matemático das relações de parentesco, enquanto Lévi-…). Lévi-Strauss busca invariantes estruturais universais; Geertz concebe a cultura como texto simbólico a ser interpretado em seu contexto específico.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos aderem ao evolucionismo unilinear do século XIX, classificando culturas em selv…). Lévi-Strauss busca invariantes estruturais universais; Geertz concebe a cultura como texto simbólico a ser interpretado em seu contexto específico.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Lévi-Strauss busca invariantes estruturais universais; Geertz concebe a cultura como texto simbólico a ser interpretado em seu contexto específico.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Lévi-Strauss busca invariantes estruturais universais; Geertz concebe a cultura como texto simbólico a ser interpretado em seu contexto específico.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Lévi-Strauss busca invariantes estruturais universais; Geertz concebe a cultura como texto simbólico a ser interpretado em seu contexto específico.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Geertz defende que o etnógrafo deve evitar qualquer interpretação de significados nat…). Lévi-Strauss busca invariantes estruturais universais; Geertz concebe a cultura como texto simbólico a ser interpretado em seu contexto específico."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Lévi-Strauss busca invariantes estruturais universais; Geertz concebe a cultura como texto simbólico a ser interpretado em seu contexto específico."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_43_soc_antropologia_cultura"
   },
   {
     "id": "SOC_V23_085",
@@ -63640,15 +63640,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 4,
     "explanation": "Marcuse analisa a 'dessublimação repressiva' e o homem unidimensional, mantendo abertura política maior aos novos sujeitos de contestação dos anos 1960 do que Adorno.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Marcuse concentra-se exclusivamente na música erudita dodecafônica, sem analisar trab…). Marcuse analisa a 'dessublimação repressiva' e o homem unidimensional, mantendo abertura política maior aos novos sujeitos de contestação dos anos 1960 do que Adorno.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Marcuse celebra a sociedade de consumo norte-americana como realização plena da liber…). Marcuse analisa a 'dessublimação repressiva' e o homem unidimensional, mantendo abertura política maior aos novos sujeitos de contestação dos anos 1960 do que Adorno.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Adorno liderou os movimentos contraculturais de 1968 nos Estados Unidos, enquanto Mar…). Marcuse analisa a 'dessublimação repressiva' e o homem unidimensional, mantendo abertura política maior aos novos sujeitos de contestação dos anos 1960 do que Adorno.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos defendem que o progresso técnico-científico capitalista é politicamente neutro …). Marcuse analisa a 'dessublimação repressiva' e o homem unidimensional, mantendo abertura política maior aos novos sujeitos de contestação dos anos 1960 do que Adorno.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Marcuse analisa a 'dessublimação repressiva' e o homem unidimensional, mantendo abertura política maior aos novos sujeitos de contestação dos anos 1960 do que Adorno.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Marcuse analisa a 'dessublimação repressiva' e o homem unidimensional, mantendo abertura política maior aos novos sujeitos de contestação dos anos 1960 do que Adorno.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Marcuse analisa a 'dessublimação repressiva' e o homem unidimensional, mantendo abertura política maior aos novos sujeitos de contestação dos anos 1960 do que Adorno.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Marcuse analisa a 'dessublimação repressiva' e o homem unidimensional, mantendo abertura política maior aos novos sujeitos de contestação dos anos 1960 do que Adorno.",
       ""
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_40_soc_frankfurt_habermas"
   },
   {
     "id": "SOC_V23_086",
@@ -63660,8 +63660,8 @@ window.LIBERATO_QUESTIONS = [
     "prompt": "Contrastando a **sociologia do gosto de Pierre Bourdieu** (*A Distinção*) com a **Indústria Cultural de Adorno**, nota-se que:",
     "options": [
       "Adorno foca na homogeneização mercantil da cultura de massas que bloqueia a crítica; Bourdieu investiga como o consumo cultural hierarquizado (erudito, médio, popular) opera como marcador de distinção e poder simbólico entre classes.",
-      "Bourdieu afirma que o gosto estético é dom natural inato sem relação com escolaridade ou origem social, contrariando Adorno.",
-      "Adorno demonstra estatisticamente que todas as classes sociais consomem exatamente os mesmos bens culturais eruditos na França.",
+      "Bourdieu afirma que o gosto estético é dom natural inato sem relação com escolaridade ou origem social, contrariando Adorno, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
+      "Adorno demonstra estatisticamente que todas as classes sociais consomem exatamente os mesmos bens culturais eruditos na França, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
       "Ambos sustentam que a cultura popular é intrinsecamente inferior à cultura de elite por razões biológicas.",
       "Bourdieu nega a existência de disputas simbólicas no campo artístico e literário."
     ],
@@ -63669,14 +63669,14 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Adorno critica a padronização da indústria cultural; Bourdieu mapeia empiricamente como os julgamentos de gosto classificam e legitimam hierarquias de classe.",
     "wrongReasons": [
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Bourdieu afirma que o gosto estético é dom natural inato sem relação com escolaridade…). Adorno critica a padronização da indústria cultural; Bourdieu mapeia empiricamente como os julgamentos de gosto classificam e legitimam hierarquias de classe.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Adorno demonstra estatisticamente que todas as classes sociais consomem exatamente os…). Adorno critica a padronização da indústria cultural; Bourdieu mapeia empiricamente como os julgamentos de gosto classificam e legitimam hierarquias de classe.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos sustentam que a cultura popular é intrinsecamente inferior à cultura de elite p…). Adorno critica a padronização da indústria cultural; Bourdieu mapeia empiricamente como os julgamentos de gosto classificam e legitimam hierarquias de classe.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Bourdieu nega a existência de disputas simbólicas no campo artístico e literário…). Adorno critica a padronização da indústria cultural; Bourdieu mapeia empiricamente como os julgamentos de gosto classificam e legitimam hierarquias de classe."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Adorno critica a padronização da indústria cultural; Bourdieu mapeia empiricamente como os julgamentos de gosto classificam e legitimam hierarquias de classe.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Adorno critica a padronização da indústria cultural; Bourdieu mapeia empiricamente como os julgamentos de gosto classificam e legitimam hierarquias de classe.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Adorno critica a padronização da indústria cultural; Bourdieu mapeia empiricamente como os julgamentos de gosto classificam e legitimam hierarquias de classe.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Adorno critica a padronização da indústria cultural; Bourdieu mapeia empiricamente como os julgamentos de gosto classificam e legitimam hierarquias de classe."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_06_soc_contemporaneas"
   },
   {
     "id": "SOC_V23_087",
@@ -63687,24 +63687,24 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Qual diferença estrutural separa a leitura do Brasil colonial em **Caio Prado Jr.** e **Gilberto Freyre**?",
     "options": [
-      "Freyre interpreta a colonização brasileira sob a ótica estritamente marxista da acumulação capitalista europeia, enquanto Caio Prado Jr. foca na culinária e na intimidade doméstica.",
+      "Freyre interpreta a colonização brasileira sob a ótica estritamente marxista da acumulação capitalista europeia, enquanto Caio Prado Jr. foca na culinária e na intimidade doméstica, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
       "Caio Prado Jr. adota o materialismo histórico para explicar a colônia como empresa mercantil voltada ao mercado externo; Freyre privilegia uma história cultural e sociológica do cotidiano doméstico na família patriarcal.",
-      "Ambos concluem que o Brasil colonial se organizou como colônia de povoamento baseada em pequenas propriedades familiares livres.",
+      "Ambos concluem que o Brasil colonial se organizou como colônia de povoamento baseada em pequenas propriedades familiares livres, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
       "Caio Prado Jr. nega o papel do trabalho escravizado na economia colonial exportadora.",
       "Freyre adota a tese do feudalismo clássico europeu puro para descrever o engenho nordestino."
     ],
     "answer": 1,
     "explanation": "Caio Prado Jr. (*Formação do Brasil Contemporâneo*) destaca o sentido econômico externo; Freyre (*Casa-Grande & Senzala*) centra-se na formação cultural e patriarcal.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Freyre interpreta a colonização brasileira sob a ótica estritamente marxista da acumu…). Caio Prado Jr.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Caio Prado Jr. (*Formação do Brasil Contemporâneo*) destaca o sentido econômico externo; Freyre (*Casa-Grande & Senzala*) centra-se na formação cultural e patriarcal.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos concluem que o Brasil colonial se organizou como colônia de povoamento baseada …). Caio Prado Jr.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Caio Prado Jr. nega o papel do trabalho escravizado na economia colonial exportadora…). Caio Prado Jr.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Freyre adota a tese do feudalismo clássico europeu puro para descrever o engenho nord…). Caio Prado Jr."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Caio Prado Jr. (*Formação do Brasil Contemporâneo*) destaca o sentido econômico externo; Freyre (*Casa-Grande & Senzala*) centra-se na formação cultural e patriarcal.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Caio Prado Jr. (*Formação do Brasil Contemporâneo*) destaca o sentido econômico externo; Freyre (*Casa-Grande & Senzala*) centra-se na formação cultural e patriarcal.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Caio Prado Jr. (*Formação do Brasil Contemporâneo*) destaca o sentido econômico externo; Freyre (*Casa-Grande & Senzala*) centra-se na formação cultural e patriarcal."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes"
+    "lessonId": "esp_49_soc_pensamento_brasileiro"
   },
   {
     "id": "SOC_V23_088",
@@ -63715,8 +63715,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Em que ponto **Florestan Fernandes** diverge das teorias clássicas da **modernização** (como a de Rostow)?",
     "options": [
-      "As teorias da modernização defendem o rompimento revolucionário com o capital estrangeiro, posição rejeitada por Florestan.",
-      "Florestan afirma que o Brasil atingiu automaticamente o consumo de massas igualitário sem conflitos de classe após 1964.",
+      "As teorias da modernização defendem o rompimento revolucionário com o capital estrangeiro, posição rejeitada por Florestan, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
+      "Florestan afirma que o Brasil atingiu automaticamente o consumo de massas igualitário sem conflitos de classe após 1964, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
       "Enquanto a teoria da modernização vê o subdesenvolvimento como atraso temporário superável pela repetição das etapas europeias, Florestan demonstra que o capitalismo dependente brasileiro articula modernização econômica com autocracia burguesa e exclusão social.",
       "Florestan explica o atraso brasileiro exclusivamente por fatores climáticos tropicais.",
       "Ambos convergem ao afirmar que a industrialização periférica elimina espontaneamente o racismo e a concentração de renda."
@@ -63724,15 +63724,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 2,
     "explanation": "Florestan analisa o capitalismo dependente e a 'revolução burguesa autocrática', mostrando que modernização econômica no Brasil conviveu com exclusão política e social.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (As teorias da modernização defendem o rompimento revolucionário com o capital estrang…). Florestan analisa o capitalismo dependente e a 'revolução burguesa autocrática', mostrando que modernização econômica no Brasil conviveu com exclusão política e social.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Florestan afirma que o Brasil atingiu automaticamente o consumo de massas igualitário…). Florestan analisa o capitalismo dependente e a 'revolução burguesa autocrática', mostrando que modernização econômica no Brasil conviveu com exclusão política e social.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Florestan analisa o capitalismo dependente e a 'revolução burguesa autocrática', mostrando que modernização econômica no Brasil conviveu com exclusão política e social.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Florestan analisa o capitalismo dependente e a 'revolução burguesa autocrática', mostrando que modernização econômica no Brasil conviveu com exclusão política e social.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Florestan explica o atraso brasileiro exclusivamente por fatores climáticos tropicais…). Florestan analisa o capitalismo dependente e a 'revolução burguesa autocrática', mostrando que modernização econômica no Brasil conviveu com exclusão política e social.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos convergem ao afirmar que a industrialização periférica elimina espontaneamente …). Florestan analisa o capitalismo dependente e a 'revolução burguesa autocrática', mostrando que modernização econômica no Brasil conviveu com exclusão política e social."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Florestan analisa o capitalismo dependente e a 'revolução burguesa autocrática', mostrando que modernização econômica no Brasil conviveu com exclusão política e social.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Florestan analisa o capitalismo dependente e a 'revolução burguesa autocrática', mostrando que modernização econômica no Brasil conviveu com exclusão política e social."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes"
+    "lessonId": "esp_49_soc_pensamento_brasileiro"
   },
   {
     "id": "SOC_V23_089",
@@ -63743,8 +63743,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Como **Lélia Gonzalez** confronta a visão de **Gilberto Freyre** sobre miscigenação e cultura brasileira?",
     "options": [
-      "Ambos concordam que o racismo desapareceu das instituições brasileiras após a abolição de 1888.",
-      "Lélia Gonzalez confirma a tese da democracia racial de Freyre, aplicando-a ao movimento feminista latino-americano.",
+      "Ambos concordam que o racismo desapareceu das instituições brasileiras após a abolição de 1888, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
+      "Lélia Gonzalez confirma a tese da democracia racial de Freyre, aplicando-a ao movimento feminista latino-americano, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
       "Freyre formulou o conceito de *pretuguês* para valorizar a matriz linguística africana, tese criticada por Lélia Gonzalez.",
       "Lélia denuncia que o elogio freyreano à mestiçagem oculta a violência sexual contra mulheres negras e indígenas e opera como neurose cultural que nega o racismo, propondo a categoria de *amefricanidade*.",
       "Lélia Gonzalez rejeita a influência africana na formação cultural do Brasil em favor da herança estritamente ibérica."
@@ -63752,11 +63752,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 3,
     "explanation": "Lélia Gonzalez articula psicanálise, feminismo negro e marxismo para desmontar o mito da democracia racial e afirmar a *amefricanidade* e o *pretuguês*.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos concordam que o racismo desapareceu das instituições brasileiras após a aboliçã…). Lélia Gonzalez articula psicanálise, feminismo negro e marxismo para desmontar o mito da democracia racial e afirmar a *amefricanidade* e o *pretuguês*.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Lélia Gonzalez confirma a tese da democracia racial de Freyre, aplicando-a ao movimen…). Lélia Gonzalez articula psicanálise, feminismo negro e marxismo para desmontar o mito da democracia racial e afirmar a *amefricanidade* e o *pretuguês*.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Freyre formulou o conceito de *pretuguês* para valorizar a matriz linguística african…). Lélia Gonzalez articula psicanálise, feminismo negro e marxismo para desmontar o mito da democracia racial e afirmar a *amefricanidade* e o *pretuguês*.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Lélia Gonzalez articula psicanálise, feminismo negro e marxismo para desmontar o mito da democracia racial e afirmar a *amefricanidade* e o *pretuguês*.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Lélia Gonzalez articula psicanálise, feminismo negro e marxismo para desmontar o mito da democracia racial e afirmar a *amefricanidade* e o *pretuguês*.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Lélia Gonzalez articula psicanálise, feminismo negro e marxismo para desmontar o mito da democracia racial e afirmar a *amefricanidade* e o *pretuguês*.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Lélia Gonzalez rejeita a influência africana na formação cultural do Brasil em favor …). Lélia Gonzalez articula psicanálise, feminismo negro e marxismo para desmontar o mito da democracia racial e afirmar a *amefricanidade* e o *pretuguês*."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Lélia Gonzalez articula psicanálise, feminismo negro e marxismo para desmontar o mito da democracia racial e afirmar a *amefricanidade* e o *pretuguês*."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -63780,15 +63780,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 4,
     "explanation": "Abdias do Nascimento foi pioneiro em denunciar o caráter ideológico da democracia racial e as políticas estatais de branqueamento, atuando também via TEN e no Congresso Nacional.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (O autor atribui as desigualdades raciais brasileiras apenas à falta de qualificação i…). Abdias do Nascimento foi pioneiro em denunciar o caráter ideológico da democracia racial e as políticas estatais de branqueamento, atuando também via TEN e no Congresso Nacional.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Abdias defende a política de imigração europeia do século XIX como instrumento bem-su…). Abdias do Nascimento foi pioneiro em denunciar o caráter ideológico da democracia racial e as políticas estatais de branqueamento, atuando também via TEN e no Congresso Nacional.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (O autor restringe o conceito de genocídio exclusivamente a guerras civis armadas, exc…). Abdias do Nascimento foi pioneiro em denunciar o caráter ideológico da democracia racial e as políticas estatais de branqueamento, atuando também via TEN e no Congresso Nacional.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Abdias rejeita o Teatro Experimental do Negro por considerar a arte incompatível com …). Abdias do Nascimento foi pioneiro em denunciar o caráter ideológico da democracia racial e as políticas estatais de branqueamento, atuando também via TEN e no Congresso Nacional.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Abdias do Nascimento foi pioneiro em denunciar o caráter ideológico da democracia racial e as políticas estatais de branqueamento, atuando também via TEN e no Congresso Nacional.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Abdias do Nascimento foi pioneiro em denunciar o caráter ideológico da democracia racial e as políticas estatais de branqueamento, atuando também via TEN e no Congresso Nacional.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Abdias do Nascimento foi pioneiro em denunciar o caráter ideológico da democracia racial e as políticas estatais de branqueamento, atuando também via TEN e no Congresso Nacional.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Abdias do Nascimento foi pioneiro em denunciar o caráter ideológico da democracia racial e as políticas estatais de branqueamento, atuando também via TEN e no Congresso Nacional.",
       ""
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes"
+    "lessonId": "esp_50_soc_pensamento_negro_ensino"
   },
   {
     "id": "SOC_V23_091",
@@ -63800,8 +63800,8 @@ window.LIBERATO_QUESTIONS = [
     "prompt": "O que significa a **redução sociológica** proposta por **Alberto Guerreiro Ramos** em contraste com a importação acrítica de teorias estrangeiras?",
     "options": [
       "É um método crítico de assimilação seletiva de conceitos estrangeiros a partir dos problemas concretos e da realidade histórica nacional, evitando a 'sociologia enlatada' desconectada do país.",
-      "É a proibição absoluta de ler autores europeus ou norte-americanos nos cursos brasileiros de Ciências Sociais.",
-      "É a redução de todos os fenômenos sociais brasileiros a explicações psicológicas individuais descontextualizadas.",
+      "É a proibição absoluta de ler autores europeus ou norte-americanos nos cursos brasileiros de Ciências Sociais, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
+      "É a redução de todos os fenômenos sociais brasileiros a explicações psicológicas individuais descontextualizadas, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
       "É a cópia literal de modelos funcionalistas norte-americanos para modernizar rapidamente a administração pública brasileira.",
       "É o abandono da pesquisa empírica no Brasil em favor de ensaios puramente metafísicos."
     ],
@@ -63809,14 +63809,14 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A redução sociológica não é xenofobia intelectual, mas apropriação crítica e contextualizada do conhecimento universal a serviço dos problemas reais do país.",
     "wrongReasons": [
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (É a proibição absoluta de ler autores europeus ou norte-americanos nos cursos brasile…). A redução sociológica não é xenofobia intelectual, mas apropriação crítica e contextualizada do conhecimento universal a serviço dos problemas reais do país.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (É a redução de todos os fenômenos sociais brasileiros a explicações psicológicas indi…). A redução sociológica não é xenofobia intelectual, mas apropriação crítica e contextualizada do conhecimento universal a serviço dos problemas reais do país.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (É a cópia literal de modelos funcionalistas norte-americanos para modernizar rapidame…). A redução sociológica não é xenofobia intelectual, mas apropriação crítica e contextualizada do conhecimento universal a serviço dos problemas reais do país.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (É o abandono da pesquisa empírica no Brasil em favor de ensaios puramente metafísicos…). A redução sociológica não é xenofobia intelectual, mas apropriação crítica e contextualizada do conhecimento universal a serviço dos problemas reais do país."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A redução sociológica não é xenofobia intelectual, mas apropriação crítica e contextualizada do conhecimento universal a serviço dos problemas reais do país.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A redução sociológica não é xenofobia intelectual, mas apropriação crítica e contextualizada do conhecimento universal a serviço dos problemas reais do país.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A redução sociológica não é xenofobia intelectual, mas apropriação crítica e contextualizada do conhecimento universal a serviço dos problemas reais do país.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A redução sociológica não é xenofobia intelectual, mas apropriação crítica e contextualizada do conhecimento universal a serviço dos problemas reais do país."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes"
+    "lessonId": "esp_50_soc_pensamento_negro_ensino"
   },
   {
     "id": "SOC_V23_092",
@@ -63827,24 +63827,24 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Como a análise de **Harry Braverman** (*Trabalho e Capital Monopolista*) ilumina os limites do discurso de autonomia no **toyotismo**?",
     "options": [
-      "Braverman celebra o taylorismo por devolver ao operário o controle artesanal completo sobre o processo produtivo.",
+      "Braverman celebra o taylorismo por devolver ao operário o controle artesanal completo sobre o processo produtivo, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
       "Braverman mostra a tendência capitalista de separar concepção e execução para degradar e controlar o trabalho; embora o toyotismo exija polivalência, o controle estratégico e o ritmo permanecem subordinados às metas do capital.",
-      "O toyotismo transferiu a propriedade dos meios de produção aos trabalhadores das linhas de montagem.",
+      "O toyotismo transferiu a propriedade dos meios de produção aos trabalhadores das linhas de montagem, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
       "Braverman afirma que a automação elimina completamente a necessidade de controle gerencial sobre a força de trabalho.",
       "Ambos concluem que a qualificação técnica no capitalismo sempre aumenta a autonomia política do trabalhador."
     ],
     "answer": 1,
     "explanation": "Braverman analisa a degradação/desqualificação no taylorismo; leituras críticas do toyotismo mostram que a polivalência intensifica o trabalho sob controle gerencial renovado.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Braverman celebra o taylorismo por devolver ao operário o controle artesanal completo…). Braverman analisa a degradação/desqualificação no taylorismo; leituras críticas do toyotismo mostram que a polivalência intensifica o trabalho sob controle gerencial renovado.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Braverman analisa a degradação/desqualificação no taylorismo; leituras críticas do toyotismo mostram que a polivalência intensifica o trabalho sob controle gerencial renovado.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (O toyotismo transferiu a propriedade dos meios de produção aos trabalhadores das linh…). Braverman analisa a degradação/desqualificação no taylorismo; leituras críticas do toyotismo mostram que a polivalência intensifica o trabalho sob controle gerencial renovado.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Braverman afirma que a automação elimina completamente a necessidade de controle gere…). Braverman analisa a degradação/desqualificação no taylorismo; leituras críticas do toyotismo mostram que a polivalência intensifica o trabalho sob controle gerencial renovado.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos concluem que a qualificação técnica no capitalismo sempre aumenta a autonomia p…). Braverman analisa a degradação/desqualificação no taylorismo; leituras críticas do toyotismo mostram que a polivalência intensifica o trabalho sob controle gerencial renovado."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Braverman analisa a degradação/desqualificação no taylorismo; leituras críticas do toyotismo mostram que a polivalência intensifica o trabalho sob controle gerencial renovado.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Braverman analisa a degradação/desqualificação no taylorismo; leituras críticas do toyotismo mostram que a polivalência intensifica o trabalho sob controle gerencial renovado.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Braverman analisa a degradação/desqualificação no taylorismo; leituras críticas do toyotismo mostram que a polivalência intensifica o trabalho sob controle gerencial renovado."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos"
+    "lessonId": "esp_48_soc_trabalho_uberizacao"
   },
   {
     "id": "SOC_V23_093",
@@ -63855,8 +63855,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Qual debate opõe **Ricardo Antunes** (*Adeus ao Trabalho?*) a autores como **André Gorz** e **Claus Offe** sobre a centralidade do trabalho?",
     "options": [
-      "Ambos afirmam que o setor de serviços não produz valor nem integra o mundo do trabalho contemporâneo.",
-      "Antunes concorda com o fim definitivo da classe trabalhadora devido à robótica, enquanto Gorz defende a permanência do operariado fabril clássico.",
+      "Ambos afirmam que o setor de serviços não produz valor nem integra o mundo do trabalho contemporâneo, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
+      "Antunes concorda com o fim definitivo da classe trabalhadora devido à robótica, enquanto Gorz defende a permanência do operariado fabril clássico, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
       "Enquanto Offe e Gorz questionaram a centralidade do trabalho e da classe operária na sociedade pós-industrial, Antunes demonstra que o trabalho não desapareceu, mas se tornou mais heterogêneo, complexo, feminizado e precarizado em escala global.",
       "Offe defende a ampliação da jornada fabril de 12 horas como solução para o desemprego estrutural.",
       "Antunes reduz o trabalho contemporâneo exclusivamente à agricultura familiar tradicional."
@@ -63864,15 +63864,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 2,
     "explanation": "Antunes refuta a tese do 'fim do trabalho' propondo a noção ampliada de *classe-que-vive-do-trabalho*, incorporando precarizados, serviços, terceirizados e plataformizados.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos afirmam que o setor de serviços não produz valor nem integra o mundo do trabalh…). Antunes refuta a tese do 'fim do trabalho' propondo a noção ampliada de *classe-que-vive-do-trabalho*, incorporando precarizados, serviços, terceirizados e plataformizados.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Antunes concorda com o fim definitivo da classe trabalhadora devido à robótica, enqua…). Antunes refuta a tese do 'fim do trabalho' propondo a noção ampliada de *classe-que-vive-do-trabalho*, incorporando precarizados, serviços, terceirizados e plataformizados.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Antunes refuta a tese do 'fim do trabalho' propondo a noção ampliada de *classe-que-vive-do-trabalho*, incorporando precarizados, serviços, terceirizados e plataformizados.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Antunes refuta a tese do 'fim do trabalho' propondo a noção ampliada de *classe-que-vive-do-trabalho*, incorporando precarizados, serviços, terceirizados e plataformizados.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Offe defende a ampliação da jornada fabril de 12 horas como solução para o desemprego…). Antunes refuta a tese do 'fim do trabalho' propondo a noção ampliada de *classe-que-vive-do-trabalho*, incorporando precarizados, serviços, terceirizados e plataformizados.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Antunes reduz o trabalho contemporâneo exclusivamente à agricultura familiar tradicio…). Antunes refuta a tese do 'fim do trabalho' propondo a noção ampliada de *classe-que-vive-do-trabalho*, incorporando precarizados, serviços, terceirizados e plataformizados."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Antunes refuta a tese do 'fim do trabalho' propondo a noção ampliada de *classe-que-vive-do-trabalho*, incorporando precarizados, serviços, terceirizados e plataformizados.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Antunes refuta a tese do 'fim do trabalho' propondo a noção ampliada de *classe-que-vive-do-trabalho*, incorporando precarizados, serviços, terceirizados e plataformizados."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos"
+    "lessonId": "esp_48_soc_trabalho_uberizacao"
   },
   {
     "id": "SOC_V23_094",
@@ -63883,8 +63883,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Qual ponto de convergência e qual crítica marcam o diálogo entre **Guy Standing** (*O Precariado*) e **Ricardo Antunes**?",
     "options": [
-      "Standing propõe abolir qualquer política de proteção social para estimular o empreendedorismo individual.",
-      "Standing afirma que o precariado desfruta de estabilidade previdenciária plena, tese refutada por Antunes.",
+      "Standing propõe abolir qualquer política de proteção social para estimular o empreendedorismo individual, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
+      "Standing afirma que o precariado desfruta de estabilidade previdenciária plena, tese refutada por Antunes, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
       "Antunes sustenta que o precariado não existe na América Latina, restringindo-se aos países nórdicos.",
       "Ambos identificam a expansão global do trabalho inseguro e sem direitos, mas Antunes critica tratar o precariado como uma 'nova classe separada', interpretando-o como fração crescente da própria classe trabalhadora precarizada.",
       "Ambos negam o papel da flexibilização neoliberal na ampliação do trabalho intermitente."
@@ -63892,15 +63892,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 3,
     "explanation": "Standing vê o precariado como 'nova classe perigosa' distinta do proletariado clássico; Antunes o integra como polo cada vez mais amplo da classe-que-vive-do-trabalho.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Standing propõe abolir qualquer política de proteção social para estimular o empreend…). Standing vê o precariado como 'nova classe perigosa' distinta do proletariado clássico; Antunes o integra como polo cada vez mais amplo da classe-que-vive-do-trabalho.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Standing afirma que o precariado desfruta de estabilidade previdenciária plena, tese …). Standing vê o precariado como 'nova classe perigosa' distinta do proletariado clássico; Antunes o integra como polo cada vez mais amplo da classe-que-vive-do-trabalho.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Antunes sustenta que o precariado não existe na América Latina, restringindo-se aos p…). Standing vê o precariado como 'nova classe perigosa' distinta do proletariado clássico; Antunes o integra como polo cada vez mais amplo da classe-que-vive-do-trabalho.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Standing vê o precariado como 'nova classe perigosa' distinta do proletariado clássico; Antunes o integra como polo cada vez mais amplo da classe-que-vive-do-trabalho.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Standing vê o precariado como 'nova classe perigosa' distinta do proletariado clássico; Antunes o integra como polo cada vez mais amplo da classe-que-vive-do-trabalho.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Standing vê o precariado como 'nova classe perigosa' distinta do proletariado clássico; Antunes o integra como polo cada vez mais amplo da classe-que-vive-do-trabalho.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos negam o papel da flexibilização neoliberal na ampliação do trabalho intermitent…). Standing vê o precariado como 'nova classe perigosa' distinta do proletariado clássico; Antunes o integra como polo cada vez mais amplo da classe-que-vive-do-trabalho."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Standing vê o precariado como 'nova classe perigosa' distinta do proletariado clássico; Antunes o integra como polo cada vez mais amplo da classe-que-vive-do-trabalho."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos"
+    "lessonId": "esp_48_soc_trabalho_uberizacao"
   },
   {
     "id": "SOC_V23_095",
@@ -63920,15 +63920,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 4,
     "explanation": "Mayo descobriu a dimensão social/informal no chão de fábrica (Experiência de Hawthorne), mas com finalidade adaptativa e gerencial, sem romper com a subordinação ao capital.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos desconsideraram totalmente a produtividade fabril como objetivo organizacional…). Mayo descobriu a dimensão social/informal no chão de fábrica (Experiência de Hawthorne), mas com finalidade adaptativa e gerencial, sem romper com a subordinação ao capital.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Elton Mayo propôs a autogestão socialista das fábricas pelos trabalhadores, rompendo …). Mayo descobriu a dimensão social/informal no chão de fábrica (Experiência de Hawthorne), mas com finalidade adaptativa e gerencial, sem romper com a subordinação ao capital.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Taylor valorizava a autonomia criativa dos grupos informais no chão de fábrica, criti…). Mayo descobriu a dimensão social/informal no chão de fábrica (Experiência de Hawthorne), mas com finalidade adaptativa e gerencial, sem romper com a subordinação ao capital.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (A Escola de Relações Humanas eliminou a hierarquia empresarial e aboliu a divisão ent…). Mayo descobriu a dimensão social/informal no chão de fábrica (Experiência de Hawthorne), mas com finalidade adaptativa e gerencial, sem romper com a subordinação ao capital.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Mayo descobriu a dimensão social/informal no chão de fábrica (Experiência de Hawthorne), mas com finalidade adaptativa e gerencial, sem romper com a subordinação ao capital.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Mayo descobriu a dimensão social/informal no chão de fábrica (Experiência de Hawthorne), mas com finalidade adaptativa e gerencial, sem romper com a subordinação ao capital.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Mayo descobriu a dimensão social/informal no chão de fábrica (Experiência de Hawthorne), mas com finalidade adaptativa e gerencial, sem romper com a subordinação ao capital.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Mayo descobriu a dimensão social/informal no chão de fábrica (Experiência de Hawthorne), mas com finalidade adaptativa e gerencial, sem romper com a subordinação ao capital.",
       ""
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos"
+    "lessonId": "esp_48_soc_trabalho_uberizacao"
   },
   {
     "id": "SOC_V23_096",
@@ -63940,8 +63940,8 @@ window.LIBERATO_QUESTIONS = [
     "prompt": "Na sociologia econômica do trabalho, como diferenciar **desemprego estrutural** de **desemprego conjuntural**?",
     "options": [
       "O desemprego conjuntural resulta de retrações temporárias da atividade econômica (recessões cíclicas); o estrutural decorre de mutações tecnológicas, automação e reestruturação produtiva que extinguem permanentemente certos postos.",
-      "O desemprego estrutural dura apenas poucos dias durante feriados sazonais, enquanto o conjuntural decorre da robótica industrial.",
-      "Ambos são causados exclusivamente pela recusa voluntária dos trabalhadores em aceitar salários mínimos.",
+      "O desemprego estrutural dura apenas poucos dias durante feriados sazonais, enquanto o conjuntural decorre da robótica industrial, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
+      "Ambos são causados exclusivamente pela recusa voluntária dos trabalhadores em aceitar salários mínimos, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
       "O desemprego conjuntural exige requalificação tecnológica total porque os cargos desaparecem para sempre.",
       "A automação por inteligência artificial gera apenas desemprego friccional de curtíssimo prazo sem impacto estrutural."
     ],
@@ -63949,10 +63949,10 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A distinção é chave para políticas de EPT: desemprego estrutural exige reconversão formativa, políticas industriais e proteção social (transição justa).",
     "wrongReasons": [
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (O desemprego estrutural dura apenas poucos dias durante feriados sazonais, enquanto o…). A distinção é chave para políticas de EPT: desemprego estrutural exige reconversão formativa, políticas industriais e proteção social (transição justa).",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos são causados exclusivamente pela recusa voluntária dos trabalhadores em aceitar…). A distinção é chave para políticas de EPT: desemprego estrutural exige reconversão formativa, políticas industriais e proteção social (transição justa).",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (O desemprego conjuntural exige requalificação tecnológica total porque os cargos desa…). A distinção é chave para políticas de EPT: desemprego estrutural exige reconversão formativa, políticas industriais e proteção social (transição justa).",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (A automação por inteligência artificial gera apenas desemprego friccional de curtíssi…). A distinção é chave para políticas de EPT: desemprego estrutural exige reconversão formativa, políticas industriais e proteção social (transição justa)."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A distinção é chave para políticas de EPT: desemprego estrutural exige reconversão formativa, políticas industriais e proteção social (transição justa).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A distinção é chave para políticas de EPT: desemprego estrutural exige reconversão formativa, políticas industriais e proteção social (transição justa).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A distinção é chave para políticas de EPT: desemprego estrutural exige reconversão formativa, políticas industriais e proteção social (transição justa).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A distinção é chave para políticas de EPT: desemprego estrutural exige reconversão formativa, políticas industriais e proteção social (transição justa)."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -63967,20 +63967,20 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Qual contraste analítico distingue o **movimento operário clássico** dos **Novos Movimentos Sociais (Touraine, Melucci)**?",
     "options": [
-      "Os Novos Movimentos Sociais rejeitam qualquer reivindicação de direitos ou políticas públicas estatais.",
+      "Os Novos Movimentos Sociais rejeitam qualquer reivindicação de direitos ou políticas públicas estatais, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
       "O movimento operário clássico organizava-se centralmente no mundo fabril em torno de capital-trabalho e sindicatos; os NMS ampliam o conflito para identidade, reconhecimento, gênero, raça, ecologia e autonomia em redes mais horizontais.",
-      "O movimento operário clássico nunca se interessou por jornada de trabalho ou salários, focando apenas em pautas estéticas.",
+      "O movimento operário clássico nunca se interessou por jornada de trabalho ou salários, focando apenas em pautas estéticas, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
       "Touraine e Melucci afirmam que os conflitos de classe desapareceram totalmente após 1970, tornando sindicatos obsoletos.",
       "Os NMS surgiram exclusivamente no século XVIII durante a Revolução Industrial inglesa."
     ],
     "answer": 1,
     "explanation": "Os NMS (anos 1960–70 em diante) deslocam o foco exclusivo da fábrica para a produção cultural, identidade e reconhecimento, sem anular as lutas redistributivas.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Os Novos Movimentos Sociais rejeitam qualquer reivindicação de direitos ou políticas …). Os NMS (anos 1960–70 em diante) deslocam o foco exclusivo da fábrica para a produção cultural, identidade e reconhecimento, sem anular as lutas redistributivas.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Os NMS (anos 1960–70 em diante) deslocam o foco exclusivo da fábrica para a produção cultural, identidade e reconhecimento, sem anular as lutas redistributivas.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (O movimento operário clássico nunca se interessou por jornada de trabalho ou salários…). Os NMS (anos 1960–70 em diante) deslocam o foco exclusivo da fábrica para a produção cultural, identidade e reconhecimento, sem anular as lutas redistributivas.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Touraine e Melucci afirmam que os conflitos de classe desapareceram totalmente após 1…). Os NMS (anos 1960–70 em diante) deslocam o foco exclusivo da fábrica para a produção cultural, identidade e reconhecimento, sem anular as lutas redistributivas.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Os NMS surgiram exclusivamente no século XVIII durante a Revolução Industrial inglesa…). Os NMS (anos 1960–70 em diante) deslocam o foco exclusivo da fábrica para a produção cultural, identidade e reconhecimento, sem anular as lutas redistributivas."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Os NMS (anos 1960–70 em diante) deslocam o foco exclusivo da fábrica para a produção cultural, identidade e reconhecimento, sem anular as lutas redistributivas.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Os NMS (anos 1960–70 em diante) deslocam o foco exclusivo da fábrica para a produção cultural, identidade e reconhecimento, sem anular as lutas redistributivas.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Os NMS (anos 1960–70 em diante) deslocam o foco exclusivo da fábrica para a produção cultural, identidade e reconhecimento, sem anular as lutas redistributivas."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -63995,8 +63995,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Segundo a tipologia sistematizada por **Silvio Almeida**, o que distingue o **racismo estrutural** das concepções **individualista** e **institucional**?",
     "options": [
-      "O racismo institucional ocorre apenas em empresas privadas, jamais em órgãos públicos, escolas ou tribunais.",
-      "O racismo estrutural nega que indivíduos possam praticar atos racistas ou ser responsabilizados juridicamente por eles.",
+      "O racismo institucional ocorre apenas em empresas privadas, jamais em órgãos públicos, escolas ou tribunais, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
+      "O racismo estrutural nega que indivíduos possam praticar atos racistas ou ser responsabilizados juridicamente por eles, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
       "A visão individualista reduz o racismo a desvio moral pessoal; a institucional mostra que regras e práticas de organizações reproduzem privilégios raciais; a estrutural demonstra que as próprias instituições são moldadas por uma sociedade historicamente estruturada pelo racismo.",
       "A concepção estrutural atribui o racismo exclusivamente à falta de educação escolar básica de indivíduos isolados.",
       "As três concepções são sinônimos perfeitos que explicam o racismo como patologia psiquiátrica."
@@ -64004,15 +64004,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 2,
     "explanation": "Silvio Almeida não nega a dimensão individual ou institucional, mas mostra que ambas só se tornam inteligíveis dentro da estrutura histórica política e econômica.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (O racismo institucional ocorre apenas em empresas privadas, jamais em órgãos públicos…). Silvio Almeida não nega a dimensão individual ou institucional, mas mostra que ambas só se tornam inteligíveis dentro da estrutura histórica política e econômica.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (O racismo estrutural nega que indivíduos possam praticar atos racistas ou ser respons…). Silvio Almeida não nega a dimensão individual ou institucional, mas mostra que ambas só se tornam inteligíveis dentro da estrutura histórica política e econômica.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Silvio Almeida não nega a dimensão individual ou institucional, mas mostra que ambas só se tornam inteligíveis dentro da estrutura histórica política e econômica.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Silvio Almeida não nega a dimensão individual ou institucional, mas mostra que ambas só se tornam inteligíveis dentro da estrutura histórica política e econômica.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (A concepção estrutural atribui o racismo exclusivamente à falta de educação escolar b…). Silvio Almeida não nega a dimensão individual ou institucional, mas mostra que ambas só se tornam inteligíveis dentro da estrutura histórica política e econômica.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (As três concepções são sinônimos perfeitos que explicam o racismo como patologia psiq…). Silvio Almeida não nega a dimensão individual ou institucional, mas mostra que ambas só se tornam inteligíveis dentro da estrutura histórica política e econômica."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Silvio Almeida não nega a dimensão individual ou institucional, mas mostra que ambas só se tornam inteligíveis dentro da estrutura histórica política e econômica.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Silvio Almeida não nega a dimensão individual ou institucional, mas mostra que ambas só se tornam inteligíveis dentro da estrutura histórica política e econômica."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_56_soc_comparacao_desigualdades_direitos"
+    "lessonId": "esp_50_soc_pensamento_negro_ensino"
   },
   {
     "id": "SOC_V23_099",
@@ -64023,8 +64023,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Qual é o sentido do conceito de **cidadania regulada** (Wanderley Guilherme dos Santos) frente à **cidadania universal** prevista na CF/88?",
     "options": [
-      "Wanderley Guilherme dos Santos elogia a cidadania regulada por ter abolido o corporativismo sindical estatal.",
-      "A cidadania regulada garantiu acesso universal gratuito à saúde e à previdência para trabalhadores rurais e informais já em 1934.",
+      "Wanderley Guilherme dos Santos elogia a cidadania regulada por ter abolido o corporativismo sindical estatal, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
+      "A cidadania regulada garantiu acesso universal gratuito à saúde e à previdência para trabalhadores rurais e informais já em 1934, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
       "A CF/88 restringiu o acesso à escola pública básica apenas aos filhos de trabalhadores com carteira assinada.",
       "Na cidadania regulada (pós-1930), os direitos sociais estavam condicionados à ocupação formal regulamentada em lei e à carteira assinada (excluindo rurais e informais); a CF/88 instituiu direitos sociais universais (como o SUS e a educação pública).",
       "Cidadania regulada significa ausência total de legislação trabalhista pelo Estado."
@@ -64032,11 +64032,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 3,
     "explanation": "A cidadania regulada vinculava direitos à inserção ocupacional formal reconhecida pelo Estado; a CF/88 ampliou a seguridade e a educação para o princípio universalista.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Wanderley Guilherme dos Santos elogia a cidadania regulada por ter abolido o corporat…). A cidadania regulada vinculava direitos à inserção ocupacional formal reconhecida pelo Estado; a CF/88 ampliou a seguridade e a educação para o princípio universalista.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (A cidadania regulada garantiu acesso universal gratuito à saúde e à previdência para …). A cidadania regulada vinculava direitos à inserção ocupacional formal reconhecida pelo Estado; a CF/88 ampliou a seguridade e a educação para o princípio universalista.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (A CF/88 restringiu o acesso à escola pública básica apenas aos filhos de trabalhadore…). A cidadania regulada vinculava direitos à inserção ocupacional formal reconhecida pelo Estado; a CF/88 ampliou a seguridade e a educação para o princípio universalista.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A cidadania regulada vinculava direitos à inserção ocupacional formal reconhecida pelo Estado; a CF/88 ampliou a seguridade e a educação para o princípio universalista.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A cidadania regulada vinculava direitos à inserção ocupacional formal reconhecida pelo Estado; a CF/88 ampliou a seguridade e a educação para o princípio universalista.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A cidadania regulada vinculava direitos à inserção ocupacional formal reconhecida pelo Estado; a CF/88 ampliou a seguridade e a educação para o princípio universalista.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Cidadania regulada significa ausência total de legislação trabalhista pelo Estado…). A cidadania regulada vinculava direitos à inserção ocupacional formal reconhecida pelo Estado; a CF/88 ampliou a seguridade e a educação para o princípio universalista."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A cidadania regulada vinculava direitos à inserção ocupacional formal reconhecida pelo Estado; a CF/88 ampliou a seguridade e a educação para o princípio universalista."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -64060,10 +64060,10 @@ window.LIBERATO_QUESTIONS = [
     "answer": 4,
     "explanation": "Na matriz de dominação, uma mulher negra trabalhadora não sofre 'racismo + machismo' em compartimentos separados, mas uma opressão específica articulada.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Porque o conceito rejeita o uso de indicadores sociais desagregados por cor e sexo…). Na matriz de dominação, uma mulher negra trabalhadora não sofre 'racismo + machismo' em compartimentos separados, mas uma opressão específica articulada.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Porque a interseccionalidade sustenta que apenas a classe social importa, tornando ra…). Na matriz de dominação, uma mulher negra trabalhadora não sofre 'racismo + machismo' em compartimentos separados, mas uma opressão específica articulada.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Porque o conceito aplica-se exclusivamente à análise jurídica de contratos empresaria…). Na matriz de dominação, uma mulher negra trabalhadora não sofre 'racismo + machismo' em compartimentos separados, mas uma opressão específica articulada.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Porque a interseccionalidade afirma que todas as mulheres vivenciam exatamente as mes…). Na matriz de dominação, uma mulher negra trabalhadora não sofre 'racismo + machismo' em compartimentos separados, mas uma opressão específica articulada.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Na matriz de dominação, uma mulher negra trabalhadora não sofre 'racismo + machismo' em compartimentos separados, mas uma opressão específica articulada.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Na matriz de dominação, uma mulher negra trabalhadora não sofre 'racismo + machismo' em compartimentos separados, mas uma opressão específica articulada.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Na matriz de dominação, uma mulher negra trabalhadora não sofre 'racismo + machismo' em compartimentos separados, mas uma opressão específica articulada.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Na matriz de dominação, uma mulher negra trabalhadora não sofre 'racismo + machismo' em compartimentos separados, mas uma opressão específica articulada.",
       ""
     ],
     "difficulty": 3,
@@ -64080,8 +64080,8 @@ window.LIBERATO_QUESTIONS = [
     "prompt": "No desenho de políticas educacionais inclusivas, qual diferença separa **igualdade formal** de **equidade**?",
     "options": [
       "A igualdade formal oferece tratamento idêntico a todos independentemente do ponto de partida; a equidade reconhece desigualdades estruturais e oferece apoios diferenciados (como AEE, tecnologia assistiva e bolsas) para assegurar justiça real de oportunidades.",
-      "A equidade exige aplicar exatamente as mesmas provas sem nenhuma adaptação de acessibilidade a estudantes com deficiência.",
-      "A igualdade formal e a equidade são termos antagônicos: buscar equidade viola o princípio constitucional da isonomia.",
+      "A equidade exige aplicar exatamente as mesmas provas sem nenhuma adaptação de acessibilidade a estudantes com deficiência, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
+      "A igualdade formal e a equidade são termos antagônicos: buscar equidade viola o princípio constitucional da isonomia, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
       "A equidade consiste em reduzir as exigências científicas do currículo para estudantes de baixa renda.",
       "A igualdade formal garante automaticamente a permanência escolar de estudantes trabalhadores sem necessidade de assistência estudantil."
     ],
@@ -64089,10 +64089,10 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Tratar desiguais de forma estritamente idêntica perpetua a desigualdade; a equidade concretiza a isonomia material prevista na Constituição.",
     "wrongReasons": [
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (A equidade exige aplicar exatamente as mesmas provas sem nenhuma adaptação de acessib…). Tratar desiguais de forma estritamente idêntica perpetua a desigualdade; a equidade concretiza a isonomia material prevista na Constituição.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (A igualdade formal e a equidade são termos antagônicos: buscar equidade viola o princ…). Tratar desiguais de forma estritamente idêntica perpetua a desigualdade; a equidade concretiza a isonomia material prevista na Constituição.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (A equidade consiste em reduzir as exigências científicas do currículo para estudantes…). Tratar desiguais de forma estritamente idêntica perpetua a desigualdade; a equidade concretiza a isonomia material prevista na Constituição.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (A igualdade formal garante automaticamente a permanência escolar de estudantes trabal…). Tratar desiguais de forma estritamente idêntica perpetua a desigualdade; a equidade concretiza a isonomia material prevista na Constituição."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Tratar desiguais de forma estritamente idêntica perpetua a desigualdade; a equidade concretiza a isonomia material prevista na Constituição.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Tratar desiguais de forma estritamente idêntica perpetua a desigualdade; a equidade concretiza a isonomia material prevista na Constituição.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Tratar desiguais de forma estritamente idêntica perpetua a desigualdade; a equidade concretiza a isonomia material prevista na Constituição.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Tratar desiguais de forma estritamente idêntica perpetua a desigualdade; a equidade concretiza a isonomia material prevista na Constituição."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -64107,20 +64107,20 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "De que maneira a **Sociologia clássica** (Durkheim, Marx, Weber) rompe com o **contratualismo moderno** (Hobbes, Locke, Rousseau)?",
     "options": [
-      "A Sociologia clássica confirma empiricamente a existência histórica de um contrato assinado no estado de natureza.",
+      "A Sociologia clássica confirma empiricamente a existência histórica de um contrato assinado no estado de natureza, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
       "Enquanto o contratualismo parte de um estado de natureza hipotético e de indivíduos pré-sociais que pactuam a sociedade, a Sociologia parte de relações históricas e sociais concretas que constituem o próprio indivíduo.",
-      "Hobbes e Locke analisaram a sociedade industrial do século XIX com métodos estatísticos, superando Durkheim.",
+      "Hobbes e Locke analisaram a sociedade industrial do século XIX com métodos estatísticos, superando Durkheim, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
       "Marx adota o estado de natureza lockeano para justificar a propriedade privada ilimitada da terra.",
       "Weber explica a origem do Estado moderno exclusivamente pela vontade geral rousseauniana sem referência à coerção."
     ],
     "answer": 1,
     "explanation": "A Sociologia nasce historicizando o indivíduo e a sociedade, superando o pressuposto abstrato do indivíduo pré-social do contratualismo.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (A Sociologia clássica confirma empiricamente a existência histórica de um contrato as…). A Sociologia nasce historicizando o indivíduo e a sociedade, superando o pressuposto abstrato do indivíduo pré-social do contratualismo.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A Sociologia nasce historicizando o indivíduo e a sociedade, superando o pressuposto abstrato do indivíduo pré-social do contratualismo.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Hobbes e Locke analisaram a sociedade industrial do século XIX com métodos estatístic…). A Sociologia nasce historicizando o indivíduo e a sociedade, superando o pressuposto abstrato do indivíduo pré-social do contratualismo.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Marx adota o estado de natureza lockeano para justificar a propriedade privada ilimit…). A Sociologia nasce historicizando o indivíduo e a sociedade, superando o pressuposto abstrato do indivíduo pré-social do contratualismo.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Weber explica a origem do Estado moderno exclusivamente pela vontade geral rousseauni…). A Sociologia nasce historicizando o indivíduo e a sociedade, superando o pressuposto abstrato do indivíduo pré-social do contratualismo."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A Sociologia nasce historicizando o indivíduo e a sociedade, superando o pressuposto abstrato do indivíduo pré-social do contratualismo.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A Sociologia nasce historicizando o indivíduo e a sociedade, superando o pressuposto abstrato do indivíduo pré-social do contratualismo.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A Sociologia nasce historicizando o indivíduo e a sociedade, superando o pressuposto abstrato do indivíduo pré-social do contratualismo."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -64135,8 +64135,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Qual oposição fundamental separa o **estrutural-funcionalismo** (Durkheim, Talcott Parsons) das **teorias do conflito** (Marx, Dahrendorf)?",
     "options": [
-      "As teorias do conflito negam a existência de normas ou instituições estáveis em qualquer sociedade.",
-      "O funcionalismo afirma que todas as instituições existem para promover revoluções políticas constantes.",
+      "As teorias do conflito negam a existência de normas ou instituições estáveis em qualquer sociedade, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
+      "O funcionalismo afirma que todas as instituições existem para promover revoluções políticas constantes, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
       "O funcionalismo enfatiza a integração, o consenso normativo e a função estabilizadora das instituições; as teorias do conflito destacam assimetrias de poder, interesses divergentes e mudança social impulsionada por disputas.",
       "Talcott Parsons baseia sua teoria na luta de classes como motor único da história.",
       "Ralf Dahrendorf rejeita o conceito de autoridade na análise dos conflitos industriais."
@@ -64144,11 +64144,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 2,
     "explanation": "Funcionalismo prioriza ordem e equilíbrio sistêmico; teorias do conflito colocam poder, desigualdade e contradição no centro da dinâmica social.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (As teorias do conflito negam a existência de normas ou instituições estáveis em qualq…). Funcionalismo prioriza ordem e equilíbrio sistêmico; teorias do conflito colocam poder, desigualdade e contradição no centro da dinâmica social.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (O funcionalismo afirma que todas as instituições existem para promover revoluções pol…). Funcionalismo prioriza ordem e equilíbrio sistêmico; teorias do conflito colocam poder, desigualdade e contradição no centro da dinâmica social.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Funcionalismo prioriza ordem e equilíbrio sistêmico; teorias do conflito colocam poder, desigualdade e contradição no centro da dinâmica social.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Funcionalismo prioriza ordem e equilíbrio sistêmico; teorias do conflito colocam poder, desigualdade e contradição no centro da dinâmica social.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Talcott Parsons baseia sua teoria na luta de classes como motor único da história…). Funcionalismo prioriza ordem e equilíbrio sistêmico; teorias do conflito colocam poder, desigualdade e contradição no centro da dinâmica social.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ralf Dahrendorf rejeita o conceito de autoridade na análise dos conflitos industriais…). Funcionalismo prioriza ordem e equilíbrio sistêmico; teorias do conflito colocam poder, desigualdade e contradição no centro da dinâmica social."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Funcionalismo prioriza ordem e equilíbrio sistêmico; teorias do conflito colocam poder, desigualdade e contradição no centro da dinâmica social.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Funcionalismo prioriza ordem e equilíbrio sistêmico; teorias do conflito colocam poder, desigualdade e contradição no centro da dinâmica social."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -64163,8 +64163,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Comparando a **pedagogia tradicional**, a **pedagogia tecnicista** e as **pedagogias críticas**, assinale a distinção exata:",
     "options": [
-      "As pedagogias críticas dispensam o planejamento docente e a mediação intencional do conhecimento.",
-      "A pedagogia tecnicista centra-se no diálogo horizontal e nos temas geradores comunitários.",
+      "As pedagogias críticas dispensam o planejamento docente e a mediação intencional do conhecimento, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
+      "A pedagogia tecnicista centra-se no diálogo horizontal e nos temas geradores comunitários, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
       "A pedagogia tradicional rejeita a figura do professor como detentor do saber em sala de aula.",
       "A tradicional centra-se na autoridade do professor e na exposição verbal; a tecnicista desloca o centro para a organização racional dos meios e eficiência; as críticas articulam o trabalho pedagógico à compreensão e transformação das desigualdades sociais.",
       "A pedagogia tecnicista foi formulada por Paulo Freire e Dermeval Saviani nos anos 1980."
@@ -64172,11 +64172,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 3,
     "explanation": "A tipologia de Saviani (*Escola e Democracia*) distingue claramente o foco de cada tendência (professor, meios técnicos, prática social crítica).",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (As pedagogias críticas dispensam o planejamento docente e a mediação intencional do c…). A tipologia de Saviani (*Escola e Democracia*) distingue claramente o foco de cada tendência (professor, meios técnicos, prática social crítica).",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (A pedagogia tecnicista centra-se no diálogo horizontal e nos temas geradores comunitá…). A tipologia de Saviani (*Escola e Democracia*) distingue claramente o foco de cada tendência (professor, meios técnicos, prática social crítica).",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (A pedagogia tradicional rejeita a figura do professor como detentor do saber em sala …). A tipologia de Saviani (*Escola e Democracia*) distingue claramente o foco de cada tendência (professor, meios técnicos, prática social crítica).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A tipologia de Saviani (*Escola e Democracia*) distingue claramente o foco de cada tendência (professor, meios técnicos, prática social crítica).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A tipologia de Saviani (*Escola e Democracia*) distingue claramente o foco de cada tendência (professor, meios técnicos, prática social crítica).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A tipologia de Saviani (*Escola e Democracia*) distingue claramente o foco de cada tendência (professor, meios técnicos, prática social crítica).",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (A pedagogia tecnicista foi formulada por Paulo Freire e Dermeval Saviani nos anos 198…). A tipologia de Saviani (*Escola e Democracia*) distingue claramente o foco de cada tendência (professor, meios técnicos, prática social crítica)."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A tipologia de Saviani (*Escola e Democracia*) distingue claramente o foco de cada tendência (professor, meios técnicos, prática social crítica)."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -64200,10 +64200,10 @@ window.LIBERATO_QUESTIONS = [
     "answer": 4,
     "explanation": "Hall descreve três concepções (iluminista, sociológico e pós-moderno), mostrando que na contemporaneidade a identidade é processo aberto de identificação, não essência fixa.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Para Stuart Hall, a identidade cultural é determinada biologicamente pelo código gené…). Hall descreve três concepções (iluminista, sociológico e pós-moderno), mostrando que na contemporaneidade a identidade é processo aberto de identificação, não essência fixa.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Stuart Hall defende o retorno a uma identidade nacional homogênea, pura e imutável co…). Hall descreve três concepções (iluminista, sociológico e pós-moderno), mostrando que na contemporaneidade a identidade é processo aberto de identificação, não essência fixa.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (O sujeito iluminista caracterizava-se pela fragmentação múltipla provocada pelas rede…). Hall descreve três concepções (iluminista, sociológico e pós-moderno), mostrando que na contemporaneidade a identidade é processo aberto de identificação, não essência fixa.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Hall afirma que a diáspora e a globalização extinguiram completamente todas as identi…). Hall descreve três concepções (iluminista, sociológico e pós-moderno), mostrando que na contemporaneidade a identidade é processo aberto de identificação, não essência fixa.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Hall descreve três concepções (iluminista, sociológico e pós-moderno), mostrando que na contemporaneidade a identidade é processo aberto de identificação, não essência fixa.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Hall descreve três concepções (iluminista, sociológico e pós-moderno), mostrando que na contemporaneidade a identidade é processo aberto de identificação, não essência fixa.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Hall descreve três concepções (iluminista, sociológico e pós-moderno), mostrando que na contemporaneidade a identidade é processo aberto de identificação, não essência fixa.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Hall descreve três concepções (iluminista, sociológico e pós-moderno), mostrando que na contemporaneidade a identidade é processo aberto de identificação, não essência fixa.",
       ""
     ],
     "difficulty": 3,
@@ -64220,8 +64220,8 @@ window.LIBERATO_QUESTIONS = [
     "prompt": "Contrastando **Bauman** (*Amor Líquido / Modernidade Líquida*) e **Elias** (*A Sociedade dos Indivíduos*), percebe-se que:",
     "options": [
       "Ambos criticam a ilusão do indivíduo isolado autossuficiente, mas Elias destaca a interdependência estrutural longa das configurações, enquanto Bauman alerta para a fragilização e descartabilidade dos laços sob a lógica do consumo.",
-      "Bauman celebra a lógica do consumidor como base ética sólida para a solidariedade comunitária.",
-      "Elias afirma que os indivíduos modernos romperam toda e qualquer interdependência social.",
+      "Bauman celebra a lógica do consumidor como base ética sólida para a solidariedade comunitária, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
+      "Elias afirma que os indivíduos modernos romperam toda e qualquer interdependência social, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
       "Ambos propõem explicar a solidão contemporânea por fatores exclusivamente hormonais.",
       "Bauman restringe sua análise à sociedade de corte francesa do século XVII."
     ],
@@ -64229,14 +64229,14 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Elias mostra a teia estrutural de interdependência; Bauman diagnostica como o mercado transforma vínculos humanos em relações descartáveis.",
     "wrongReasons": [
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Bauman celebra a lógica do consumidor como base ética sólida para a solidariedade com…). Elias mostra a teia estrutural de interdependência; Bauman diagnostica como o mercado transforma vínculos humanos em relações descartáveis.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Elias afirma que os indivíduos modernos romperam toda e qualquer interdependência soc…). Elias mostra a teia estrutural de interdependência; Bauman diagnostica como o mercado transforma vínculos humanos em relações descartáveis.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos propõem explicar a solidão contemporânea por fatores exclusivamente hormonais…). Elias mostra a teia estrutural de interdependência; Bauman diagnostica como o mercado transforma vínculos humanos em relações descartáveis.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Bauman restringe sua análise à sociedade de corte francesa do século XVII…). Elias mostra a teia estrutural de interdependência; Bauman diagnostica como o mercado transforma vínculos humanos em relações descartáveis."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Elias mostra a teia estrutural de interdependência; Bauman diagnostica como o mercado transforma vínculos humanos em relações descartáveis.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Elias mostra a teia estrutural de interdependência; Bauman diagnostica como o mercado transforma vínculos humanos em relações descartáveis.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Elias mostra a teia estrutural de interdependência; Bauman diagnostica como o mercado transforma vínculos humanos em relações descartáveis.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Elias mostra a teia estrutural de interdependência; Bauman diagnostica como o mercado transforma vínculos humanos em relações descartáveis."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_42_soc_modernidade_redes"
   },
   {
     "id": "SOC_V23_107",
@@ -64247,24 +64247,24 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Qual ruptura teórica distingue **Gilberto Freyre** (anos 1930) de autores anteriores marcados pelo **racismo científico** (como Nina Rodrigues e Oliveira Vianna)?",
     "options": [
-      "Freyre radicalizou o darwinismo social, defendendo a inferioridade biológica inata da população mestiça.",
+      "Freyre radicalizou o darwinismo social, defendendo a inferioridade biológica inata da população mestiça, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
       "Freyre deslocou o foco da raça biológica para o conceito antropológico de cultura (influenciado por Franz Boas), valorizando a contribuição africana e indígena — embora tenha minimizado conflitos estruturais sob o patriarcado.",
-      "Oliveira Vianna foi o fundador da crítica ao mito da democracia racial e do movimento negro moderno.",
+      "Oliveira Vianna foi o fundador da crítica ao mito da democracia racial e do movimento negro moderno, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
       "Ambos adotaram o materialismo histórico marxista para explicar a abolição da escravatura.",
       "Nina Rodrigues refutou o determinismo biológico em favor do relativismo cultural de Franz Boas."
     ],
     "answer": 1,
     "explanation": "A ruptura culturalista de Freyre superou o racismo biológico explícito, mas criou novas ambiguidades depois criticadas pela sociologia paulista e pelo pensamento negro.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Freyre radicalizou o darwinismo social, defendendo a inferioridade biológica inata da…). A ruptura culturalista de Freyre superou o racismo biológico explícito, mas criou novas ambiguidades depois criticadas pela sociologia paulista e pelo pensamento negro.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A ruptura culturalista de Freyre superou o racismo biológico explícito, mas criou novas ambiguidades depois criticadas pela sociologia paulista e pelo pensamento negro.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Oliveira Vianna foi o fundador da crítica ao mito da democracia racial e do movimento…). A ruptura culturalista de Freyre superou o racismo biológico explícito, mas criou novas ambiguidades depois criticadas pela sociologia paulista e pelo pensamento negro.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos adotaram o materialismo histórico marxista para explicar a abolição da escravat…). A ruptura culturalista de Freyre superou o racismo biológico explícito, mas criou novas ambiguidades depois criticadas pela sociologia paulista e pelo pensamento negro.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Nina Rodrigues refutou o determinismo biológico em favor do relativismo cultural de F…). A ruptura culturalista de Freyre superou o racismo biológico explícito, mas criou novas ambiguidades depois criticadas pela sociologia paulista e pelo pensamento negro."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A ruptura culturalista de Freyre superou o racismo biológico explícito, mas criou novas ambiguidades depois criticadas pela sociologia paulista e pelo pensamento negro.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A ruptura culturalista de Freyre superou o racismo biológico explícito, mas criou novas ambiguidades depois criticadas pela sociologia paulista e pelo pensamento negro.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A ruptura culturalista de Freyre superou o racismo biológico explícito, mas criou novas ambiguidades depois criticadas pela sociologia paulista e pelo pensamento negro."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes"
+    "lessonId": "esp_49_soc_pensamento_brasileiro"
   },
   {
     "id": "SOC_V23_108",
@@ -64275,8 +64275,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "De que modo **Clóvis Moura** (*Rebeliões da Senzala*) transforma a interpretação sociológica da **escravidão no Brasil**?",
     "options": [
-      "O autor atribui a abolição exclusivamente à pressão diplomática europeia sem participação dos escravizados.",
-      "Clóvis Moura confirma que a escravidão brasileira foi mais branda e harmônica do que em outras regiões das Américas.",
+      "O autor atribui a abolição exclusivamente à pressão diplomática europeia sem participação dos escravizados, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
+      "Clóvis Moura confirma que a escravidão brasileira foi mais branda e harmônica do que em outras regiões das Américas, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
       "Em vez de retratar o escravizado como vítima passiva ou beneficiário de uma abolição concedida pela elite, Moura demonstra que a resistência negra (quilombos, revoltas, fugas) foi agente histórico decisivo na crise do sistema escravista.",
       "Moura restringe a resistência negra ao período posterior à Constituição de 1988.",
       "O autor adota a tese freyreana de harmonia doméstica entre senhores e escravizados."
@@ -64284,15 +64284,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 2,
     "explanation": "Clóvis Moura recoloca a população negra como sujeito histórico ativo da luta de classes e da desagregação do modo de produção escravista.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (O autor atribui a abolição exclusivamente à pressão diplomática europeia sem particip…). Clóvis Moura recoloca a população negra como sujeito histórico ativo da luta de classes e da desagregação do modo de produção escravista.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Clóvis Moura confirma que a escravidão brasileira foi mais branda e harmônica do que …). Clóvis Moura recoloca a população negra como sujeito histórico ativo da luta de classes e da desagregação do modo de produção escravista.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Clóvis Moura recoloca a população negra como sujeito histórico ativo da luta de classes e da desagregação do modo de produção escravista.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Clóvis Moura recoloca a população negra como sujeito histórico ativo da luta de classes e da desagregação do modo de produção escravista.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Moura restringe a resistência negra ao período posterior à Constituição de 1988…). Clóvis Moura recoloca a população negra como sujeito histórico ativo da luta de classes e da desagregação do modo de produção escravista.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (O autor adota a tese freyreana de harmonia doméstica entre senhores e escravizados…). Clóvis Moura recoloca a população negra como sujeito histórico ativo da luta de classes e da desagregação do modo de produção escravista."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Clóvis Moura recoloca a população negra como sujeito histórico ativo da luta de classes e da desagregação do modo de produção escravista.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Clóvis Moura recoloca a população negra como sujeito histórico ativo da luta de classes e da desagregação do modo de produção escravista."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes"
+    "lessonId": "esp_50_soc_pensamento_negro_ensino"
   },
   {
     "id": "SOC_V23_109",
@@ -64303,8 +64303,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Segundo **Paul Singer**, qual princípio diferencia estruturalmente a **economia solidária** da **empresa capitalista tradicional**?",
     "options": [
-      "Na economia solidária, a hierarquia taylorista rígida substitui as assembleias cooperativas.",
-      "A economia solidária exige maximização do lucro para acionistas externos sem participação dos trabalhadores nas decisões.",
+      "Na economia solidária, a hierarquia taylorista rígida substitui as assembleias cooperativas, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
+      "A economia solidária exige maximização do lucro para acionistas externos sem participação dos trabalhadores nas decisões, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
       "Paul Singer identifica a economia solidária com a uberização individual via aplicativos multinacionais.",
       "Na economia solidária, prevalecem a posse coletiva dos meios de produção, a autogestão democrática (um sócio, um voto) e a repartição solidária dos resultados, superando a separação entre patrões e assalariados.",
       "A economia solidária proíbe o uso de tecnologia moderna em cooperativas produtivas."
@@ -64312,11 +64312,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 3,
     "explanation": "Autogestão, propriedade coletiva e cooperação solidária distinguem o empreendimento solidário da firma capitalista heterogerida.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Na economia solidária, a hierarquia taylorista rígida substitui as assembleias cooper…). Autogestão, propriedade coletiva e cooperação solidária distinguem o empreendimento solidário da firma capitalista heterogerida.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (A economia solidária exige maximização do lucro para acionistas externos sem particip…). Autogestão, propriedade coletiva e cooperação solidária distinguem o empreendimento solidário da firma capitalista heterogerida.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Paul Singer identifica a economia solidária com a uberização individual via aplicativ…). Autogestão, propriedade coletiva e cooperação solidária distinguem o empreendimento solidário da firma capitalista heterogerida.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Autogestão, propriedade coletiva e cooperação solidária distinguem o empreendimento solidário da firma capitalista heterogerida.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Autogestão, propriedade coletiva e cooperação solidária distinguem o empreendimento solidário da firma capitalista heterogerida.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Autogestão, propriedade coletiva e cooperação solidária distinguem o empreendimento solidário da firma capitalista heterogerida.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (A economia solidária proíbe o uso de tecnologia moderna em cooperativas produtivas…). Autogestão, propriedade coletiva e cooperação solidária distinguem o empreendimento solidário da firma capitalista heterogerida."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Autogestão, propriedade coletiva e cooperação solidária distinguem o empreendimento solidário da firma capitalista heterogerida."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -64340,10 +64340,10 @@ window.LIBERATO_QUESTIONS = [
     "answer": 4,
     "explanation": "Richard Sennett (*A Corrosão do Caráter*) e Boltanski/Chiapello (*O Novo Espírito do Capitalismo*) mostram como o gerencialismo flexível dissolve carreiras estáveis e intensifica a cobrança subjetiva.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (O gerencialismo flexível restaurou a separação absoluta entre vida pessoal e tempo de…). Richard Sennett (*A Corrosão do Caráter*) e Boltanski/Chiapello (*O Novo Espírito do Capitalismo*) mostram como o gerencialismo flexível dissolve carreiras estáveis e intensifica a cobrança subjetiva.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (O gerencialismo flexível eliminou completamente a pressão por resultados e o monitora…). Richard Sennett (*A Corrosão do Caráter*) e Boltanski/Chiapello (*O Novo Espírito do Capitalismo*) mostram como o gerencialismo flexível dissolve carreiras estáveis e intensifica a cobrança subjetiva.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (A burocracia weberiana caracteriza-se pela ausência de normas escritas e pela contrat…). Richard Sennett (*A Corrosão do Caráter*) e Boltanski/Chiapello (*O Novo Espírito do Capitalismo*) mostram como o gerencialismo flexível dissolve carreiras estáveis e intensifica a cobrança subjetiva.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos garantem estabilidade vitalícia e jornada fixa de trabalho em todos os setores …). Richard Sennett (*A Corrosão do Caráter*) e Boltanski/Chiapello (*O Novo Espírito do Capitalismo*) mostram como o gerencialismo flexível dissolve carreiras estáveis e intensifica a cobrança subjetiva.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Richard Sennett (*A Corrosão do Caráter*) e Boltanski/Chiapello (*O Novo Espírito do Capitalismo*) mostram como o gerencialismo flexível dissolve carreiras estáveis e intensifica a cobrança subjetiva.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Richard Sennett (*A Corrosão do Caráter*) e Boltanski/Chiapello (*O Novo Espírito do Capitalismo*) mostram como o gerencialismo flexível dissolve carreiras estáveis e intensifica a cobrança subjetiva.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Richard Sennett (*A Corrosão do Caráter*) e Boltanski/Chiapello (*O Novo Espírito do Capitalismo*) mostram como o gerencialismo flexível dissolve carreiras estáveis e intensifica a cobrança subjetiva.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Richard Sennett (*A Corrosão do Caráter*) e Boltanski/Chiapello (*O Novo Espírito do Capitalismo*) mostram como o gerencialismo flexível dissolve carreiras estáveis e intensifica a cobrança subjetiva.",
       ""
     ],
     "difficulty": 3,
@@ -64360,8 +64360,8 @@ window.LIBERATO_QUESTIONS = [
     "prompt": "Como o conceito de **necropolítica**, de **Achille Mbembe**, expande e critica a **biopolítica** de **Michel Foucault**?",
     "options": [
       "Enquanto Foucault foca no biopoder que 'faz viver e deixa morrer' populações na Europa, Mbembe mostra que, em contextos coloniais e periféricos, a soberania opera como poder sistemático de decidir quem pode viver e quem deve morrer (exposição letal racializada).",
-      "Mbembe afirma que o poder soberano de matar desapareceu completamente das sociedades contemporâneas após 1945.",
-      "Foucault desenvolveu o conceito de necropolítica ao estudar as favelas brasileiras do século XXI.",
+      "Mbembe afirma que o poder soberano de matar desapareceu completamente das sociedades contemporâneas após 1945, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
+      "Foucault desenvolveu o conceito de necropolítica ao estudar as favelas brasileiras do século XXI, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
       "Mbembe reduz a necropolítica a epidemias naturais sem relação com colonialismo ou racismo.",
       "Ambos sustentam que o Estado moderno protege igualmente a vida de todos os grupos raciais e territoriais."
     ],
@@ -64369,14 +64369,14 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Mbembe articula biopoder, estado de exceção e colonialidade para explicar políticas de exposição à morte que atingem seletivamente populações racializadas.",
     "wrongReasons": [
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Mbembe afirma que o poder soberano de matar desapareceu completamente das sociedades …). Mbembe articula biopoder, estado de exceção e colonialidade para explicar políticas de exposição à morte que atingem seletivamente populações racializadas.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Foucault desenvolveu o conceito de necropolítica ao estudar as favelas brasileiras do…). Mbembe articula biopoder, estado de exceção e colonialidade para explicar políticas de exposição à morte que atingem seletivamente populações racializadas.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Mbembe reduz a necropolítica a epidemias naturais sem relação com colonialismo ou rac…). Mbembe articula biopoder, estado de exceção e colonialidade para explicar políticas de exposição à morte que atingem seletivamente populações racializadas.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos sustentam que o Estado moderno protege igualmente a vida de todos os grupos rac…). Mbembe articula biopoder, estado de exceção e colonialidade para explicar políticas de exposição à morte que atingem seletivamente populações racializadas."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Mbembe articula biopoder, estado de exceção e colonialidade para explicar políticas de exposição à morte que atingem seletivamente populações racializadas.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Mbembe articula biopoder, estado de exceção e colonialidade para explicar políticas de exposição à morte que atingem seletivamente populações racializadas.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Mbembe articula biopoder, estado de exceção e colonialidade para explicar políticas de exposição à morte que atingem seletivamente populações racializadas.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Mbembe articula biopoder, estado de exceção e colonialidade para explicar políticas de exposição à morte que atingem seletivamente populações racializadas."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_56_soc_comparacao_desigualdades_direitos"
+    "lessonId": "esp_41_soc_foucault_elias"
   },
   {
     "id": "SOC_V23_112",
@@ -64387,20 +64387,20 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Qual crítica **Amartya Sen** (*Desenvolvimento como Liberdade*) dirige à medição do desenvolvimento apenas pelo **PIB per capita**?",
     "options": [
-      "Amartya Sen propõe substituir todos os indicadores sociais exclusivamente pela cotação da bolsa de valores.",
+      "Amartya Sen propõe substituir todos os indicadores sociais exclusivamente pela cotação da bolsa de valores, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
       "O crescimento econômico é meio, não fim: o desenvolvimento real exige a expansão das liberdades substantivas e capacidades humanas (saúde, educação, participação política e segurança), ocultadas por médias de renda concentrada.",
-      "Para Sen, o aumento do PIB per capita garante automaticamente a erradicação da fome e do analfabetismo.",
+      "Para Sen, o aumento do PIB per capita garante automaticamente a erradicação da fome e do analfabetismo, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
       "O autor rejeita qualquer papel das políticas públicas de educação e saúde na ampliação das capacidades humanas.",
       "Amartya Sen defende que liberdades políticas são obstáculos ao desenvolvimento econômico sustentável."
     ],
     "answer": 1,
     "explanation": "A abordagem das capacidades de Sen (base do IDH) desloca o foco do mero crescimento monetário para o que as pessoas conseguem efetivamente ser e fazer.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Amartya Sen propõe substituir todos os indicadores sociais exclusivamente pela cotaçã…). A abordagem das capacidades de Sen (base do IDH) desloca o foco do mero crescimento monetário para o que as pessoas conseguem efetivamente ser e fazer.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A abordagem das capacidades de Sen (base do IDH) desloca o foco do mero crescimento monetário para o que as pessoas conseguem efetivamente ser e fazer.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Para Sen, o aumento do PIB per capita garante automaticamente a erradicação da fome e…). A abordagem das capacidades de Sen (base do IDH) desloca o foco do mero crescimento monetário para o que as pessoas conseguem efetivamente ser e fazer.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (O autor rejeita qualquer papel das políticas públicas de educação e saúde na ampliaçã…). A abordagem das capacidades de Sen (base do IDH) desloca o foco do mero crescimento monetário para o que as pessoas conseguem efetivamente ser e fazer.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Amartya Sen defende que liberdades políticas são obstáculos ao desenvolvimento econôm…). A abordagem das capacidades de Sen (base do IDH) desloca o foco do mero crescimento monetário para o que as pessoas conseguem efetivamente ser e fazer."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A abordagem das capacidades de Sen (base do IDH) desloca o foco do mero crescimento monetário para o que as pessoas conseguem efetivamente ser e fazer.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A abordagem das capacidades de Sen (base do IDH) desloca o foco do mero crescimento monetário para o que as pessoas conseguem efetivamente ser e fazer.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A abordagem das capacidades de Sen (base do IDH) desloca o foco do mero crescimento monetário para o que as pessoas conseguem efetivamente ser e fazer."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -64415,8 +64415,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Comparando o papel do **Direito** em **Émile Durkheim** e **Karl Marx**, constata-se que:",
     "options": [
-      "Durkheim define o Direito exclusivamente como aparelho repressivo de exploração da mais-valia.",
-      "Marx considera o Direito um reflexo neutro da consciência coletiva acima dos interesses de classe.",
+      "Durkheim define o Direito exclusivamente como aparelho repressivo de exploração da mais-valia, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
+      "Marx considera o Direito um reflexo neutro da consciência coletiva acima dos interesses de classe, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
       "Durkheim toma o Direito como símbolo visível da solidariedade social (repressivo na mecânica; restitutivo na orgânica); Marx analisa o Direito moderno como forma jurídica historicamente ligada à circulação de mercadorias e à proteção da propriedade burguesa.",
       "Ambos defendem que o Direito moderno é imutável e deriva diretamente da lei natural divina.",
       "Durkheim afirma que o direito repressivo cresce até substituir integralmente o direito contratual nas sociedades industriais."
@@ -64424,11 +64424,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 2,
     "explanation": "Para Durkheim o Direito mede a forma de solidariedade; para Marx (e Pachukanis), a forma jurídica vincula-se às relações mercantis e de propriedade.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Durkheim define o Direito exclusivamente como aparelho repressivo de exploração da ma…). Para Durkheim o Direito mede a forma de solidariedade; para Marx (e Pachukanis), a forma jurídica vincula-se às relações mercantis e de propriedade.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Marx considera o Direito um reflexo neutro da consciência coletiva acima dos interess…). Para Durkheim o Direito mede a forma de solidariedade; para Marx (e Pachukanis), a forma jurídica vincula-se às relações mercantis e de propriedade.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Para Durkheim o Direito mede a forma de solidariedade; para Marx (e Pachukanis), a forma jurídica vincula-se às relações mercantis e de propriedade.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Para Durkheim o Direito mede a forma de solidariedade; para Marx (e Pachukanis), a forma jurídica vincula-se às relações mercantis e de propriedade.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Ambos defendem que o Direito moderno é imutável e deriva diretamente da lei natural d…). Para Durkheim o Direito mede a forma de solidariedade; para Marx (e Pachukanis), a forma jurídica vincula-se às relações mercantis e de propriedade.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Durkheim afirma que o direito repressivo cresce até substituir integralmente o direit…). Para Durkheim o Direito mede a forma de solidariedade; para Marx (e Pachukanis), a forma jurídica vincula-se às relações mercantis e de propriedade."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Para Durkheim o Direito mede a forma de solidariedade; para Marx (e Pachukanis), a forma jurídica vincula-se às relações mercantis e de propriedade.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Para Durkheim o Direito mede a forma de solidariedade; para Marx (e Pachukanis), a forma jurídica vincula-se às relações mercantis e de propriedade."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -64443,8 +64443,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Na sociologia e na política educacional brasileira, qual distinção conceitual é essencial entre **Educação Integral** e **Educação em Tempo Integral**?",
     "options": [
-      "Os dois termos são sinônimos estritos na LDB e na BNCC, referindo-se apenas à carga horária em minutos.",
-      "Basta ampliar a permanência do aluno na escola para sete horas diárias de reforço mecânico para configurar automaticamente educação integral emancipatória.",
+      "Os dois termos são sinônimos estritos na LDB e na BNCC, referindo-se apenas à carga horária em minutos, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
+      "Basta ampliar a permanência do aluno na escola para sete horas diárias de reforço mecânico para configurar automaticamente educação integral emancipatória, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
       "Educação Integral significa oferecer apenas disciplinas técnicas profissionalizantes sem artes, filosofia ou sociologia.",
       "Educação Integral refere-se à concepção formativa multidimensional (intelectual, crítica, física, cultural, ética e cidadã); Tempo Integral refere-se à ampliação da jornada diária (≥ 7h), que só realiza educação integral quando acompanhada de projeto pedagógico articulado.",
       "A Educação Integral dispensa infraestrutura escolar, alimentação e valorização docente."
@@ -64452,11 +64452,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 3,
     "explanation": "Tempo ampliado sem projeto emancipatório pode ser mero depósito; Educação Integral é concepção de formação humana omnilateral.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Os dois termos são sinônimos estritos na LDB e na BNCC, referindo-se apenas à carga h…). Tempo ampliado sem projeto emancipatório pode ser mero depósito; Educação Integral é concepção de formação humana omnilateral.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Basta ampliar a permanência do aluno na escola para sete horas diárias de reforço mec…). Tempo ampliado sem projeto emancipatório pode ser mero depósito; Educação Integral é concepção de formação humana omnilateral.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Educação Integral significa oferecer apenas disciplinas técnicas profissionalizantes …). Tempo ampliado sem projeto emancipatório pode ser mero depósito; Educação Integral é concepção de formação humana omnilateral.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Tempo ampliado sem projeto emancipatório pode ser mero depósito; Educação Integral é concepção de formação humana omnilateral.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Tempo ampliado sem projeto emancipatório pode ser mero depósito; Educação Integral é concepção de formação humana omnilateral.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Tempo ampliado sem projeto emancipatório pode ser mero depósito; Educação Integral é concepção de formação humana omnilateral.",
       "",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (A Educação Integral dispensa infraestrutura escolar, alimentação e valorização docent…). Tempo ampliado sem projeto emancipatório pode ser mero depósito; Educação Integral é concepção de formação humana omnilateral."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Tempo ampliado sem projeto emancipatório pode ser mero depósito; Educação Integral é concepção de formação humana omnilateral."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -64480,10 +64480,10 @@ window.LIBERATO_QUESTIONS = [
     "answer": 4,
     "explanation": "Canclini analisa as hibridações e defende que 'o consumo serve para pensar', superando oposições binárias simplistas.",
     "wrongReasons": [
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Para Canclini, apenas a alta cultura europeia do século XIX possui valor estético leg…). Canclini analisa as hibridações e defende que 'o consumo serve para pensar', superando oposições binárias simplistas.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Canclini defende o isolamento total das culturas tradicionais para impedir qualquer c…). Canclini analisa as hibridações e defende que 'o consumo serve para pensar', superando oposições binárias simplistas.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (O autor confirma que a indústria cultural destruiu integralmente todas as expressões …). Canclini analisa as hibridações e defende que 'o consumo serve para pensar', superando oposições binárias simplistas.",
-      "Esta alternativa inverte ou distorce o posicionamento teórico dos autores comparados (Canclini reduz o consumo contemporâneo a ato puramente irracional sem dimensão simból…). Canclini analisa as hibridações e defende que 'o consumo serve para pensar', superando oposições binárias simplistas.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Canclini analisa as hibridações e defende que 'o consumo serve para pensar', superando oposições binárias simplistas.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Canclini analisa as hibridações e defende que 'o consumo serve para pensar', superando oposições binárias simplistas.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Canclini analisa as hibridações e defende que 'o consumo serve para pensar', superando oposições binárias simplistas.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Canclini analisa as hibridações e defende que 'o consumo serve para pensar', superando oposições binárias simplistas.",
       ""
     ],
     "difficulty": 3,
@@ -64499,8 +64499,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Em uma escola técnica pública, dois estudantes obtêm a mesma nota em uma prova de laboratório, mas em apresentações orais o estudante oriundo de família com alto acesso a livros e museus recebe sistematicamente avaliações superiores por 'postura e fluência', sem critérios explícitos na rubrica. À luz de **Pierre Bourdieu**, esse fenômeno ilustra:",
     "options": [
-      "A eficácia neutra da Teoria do Capital Humano na mensuração objetiva de competências técnicas.",
-      "A consolidação da solidariedade mecânica baseada na semelhança absoluta de funções entre docentes e discentes.",
+      "A eficácia neutra da Teoria do Capital Humano na mensuração objetiva de competências técnicas, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
+      "A consolidação da solidariedade mecânica baseada na semelhança absoluta de funções entre docentes e discentes, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
       "A conversão de capital cultural herdado em aparência de mérito escolar legítimo por meio de violência simbólica.",
       "A aplicação rigorosa da pedagogia histórico-crítica voltada à democratização do saber sistematizado.",
       "A superação definitiva do *habitus* de classe pela simples igualdade formal de acesso ao laboratório."
@@ -64508,15 +64508,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 2,
     "explanation": "Bourdieu demonstra que critérios implícitos ('postura', 'fluência', 'brilho') premiam disposições familiares prévias como se fossem mérito estritamente escolar.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (A eficácia neutra da Teoria do Capital Humano na mensuração objetiva de competências …). Bourdieu demonstra que critérios implícitos ('postura', 'fluência', 'brilho') premiam disposições familiares prévias como se fossem mérito estritamente escolar.",
-      "Esta interpretação não corresponde ao caso analisado (A consolidação da solidariedade mecânica baseada na semelhança absoluta de funções en…). Bourdieu demonstra que critérios implícitos ('postura', 'fluência', 'brilho') premiam disposições familiares prévias como se fossem mérito estritamente escolar.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Bourdieu demonstra que critérios implícitos ('postura', 'fluência', 'brilho') premiam disposições familiares prévias como se fossem mérito estritamente escolar.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Bourdieu demonstra que critérios implícitos ('postura', 'fluência', 'brilho') premiam disposições familiares prévias como se fossem mérito estritamente escolar.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (A aplicação rigorosa da pedagogia histórico-crítica voltada à democratização do saber…). Bourdieu demonstra que critérios implícitos ('postura', 'fluência', 'brilho') premiam disposições familiares prévias como se fossem mérito estritamente escolar.",
-      "Esta interpretação não corresponde ao caso analisado (A superação definitiva do *habitus* de classe pela simples igualdade formal de acesso…). Bourdieu demonstra que critérios implícitos ('postura', 'fluência', 'brilho') premiam disposições familiares prévias como se fossem mérito estritamente escolar."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Bourdieu demonstra que critérios implícitos ('postura', 'fluência', 'brilho') premiam disposições familiares prévias como se fossem mérito estritamente escolar.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Bourdieu demonstra que critérios implícitos ('postura', 'fluência', 'brilho') premiam disposições familiares prévias como se fossem mérito estritamente escolar."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_52_soc_comparacao_reproducao_emancipacao"
+    "lessonId": "esp_39_soc_bourdieu"
   },
   {
     "id": "SOC_V23_117",
@@ -64527,8 +64527,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Um jovem egresso do ensino médio trabalha 11 horas diárias fazendo entregas por aplicativo. Ele arca com motocicleta, combustível e manutenção, não define o preço das corridas e sofre bloqueio automático caso recuse três pedidos seguidos. Sociologicamente (Ricardo Antunes e Ludmila Abílio), esse caso exemplifica:",
     "options": [
-      "Desaparecimento das relações de exploração econômica pela mediação neutra das plataformas digitais.",
-      "Retorno pleno ao modelo fordista clássico com linha de montagem fixa e estabilidade contratual de longo prazo.",
+      "Desaparecimento das relações de exploração econômica pela mediação neutra das plataformas digitais, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
+      "Retorno pleno ao modelo fordista clássico com linha de montagem fixa e estabilidade contratual de longo prazo, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
       "Realização concreta da economia solidária autogestionária descrita por Paul Singer.",
       "Subordinação algorítmica e transferência de riscos ao trabalhador sob a aparência ideológica de autonomia empreendedora.",
       "Ampliação da proteção típica da cidadania regulada com garantia de remuneração fixa independente de demanda."
@@ -64536,15 +64536,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 3,
     "explanation": "Na uberização, a empresa-plataforma detém o controle algorítmico do processo de trabalho enquanto transfere custos e riscos ao trabalhador subordinado.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Desaparecimento das relações de exploração econômica pela mediação neutra das platafo…). Na uberização, a empresa-plataforma detém o controle algorítmico do processo de trabalho enquanto transfere custos e riscos ao trabalhador subordinado.",
-      "Esta interpretação não corresponde ao caso analisado (Retorno pleno ao modelo fordista clássico com linha de montagem fixa e estabilidade c…). Na uberização, a empresa-plataforma detém o controle algorítmico do processo de trabalho enquanto transfere custos e riscos ao trabalhador subordinado.",
-      "Esta interpretação não corresponde ao caso analisado (Realização concreta da economia solidária autogestionária descrita por Paul Singer…). Na uberização, a empresa-plataforma detém o controle algorítmico do processo de trabalho enquanto transfere custos e riscos ao trabalhador subordinado.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Na uberização, a empresa-plataforma detém o controle algorítmico do processo de trabalho enquanto transfere custos e riscos ao trabalhador subordinado.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Na uberização, a empresa-plataforma detém o controle algorítmico do processo de trabalho enquanto transfere custos e riscos ao trabalhador subordinado.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Na uberização, a empresa-plataforma detém o controle algorítmico do processo de trabalho enquanto transfere custos e riscos ao trabalhador subordinado.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (Ampliação da proteção típica da cidadania regulada com garantia de remuneração fixa i…). Na uberização, a empresa-plataforma detém o controle algorítmico do processo de trabalho enquanto transfere custos e riscos ao trabalhador subordinado."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Na uberização, a empresa-plataforma detém o controle algorítmico do processo de trabalho enquanto transfere custos e riscos ao trabalhador subordinado."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos"
+    "lessonId": "esp_48_soc_trabalho_uberizacao"
   },
   {
     "id": "SOC_V23_118",
@@ -64555,8 +64555,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Durante o planejamento anual de uma escola técnica de Química e Eletrônica, um colegiado propõe restringir o cumprimento da Lei nº 10.639/2003 a uma palestra isolada em 20 de novembro, alegando que disciplinas técnicas não tratam de relações raciais. À luz das DCNERER e de Sueli Carneiro, essa proposta:",
     "options": [
-      "Elimina o racismo institucional ao evitar que o tema racial seja debatido no cotidiano das oficinas técnicas.",
-      "Atende integralmente à legislação vigente, pois a obrigatoriedade restringe-se às aulas de Literatura e História.",
+      "Elimina o racismo institucional ao evitar que o tema racial seja debatido no cotidiano das oficinas técnicas, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
+      "Atende integralmente à legislação vigente, pois a obrigatoriedade restringe-se às aulas de Literatura e História, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
       "Garante a neutralidade científica da educação profissional ao isolar a técnica de qualquer contexto histórico.",
       "Aplica corretamente o conceito de redução sociológica formulado por Alberto Guerreiro Ramos.",
       "Reproduz o epistemicídio e contraria a diretriz de transversalidade curricular, que inclui reconhecer contribuições científicas e tecnológicas negras e indígenas."
@@ -64564,15 +64564,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 4,
     "explanation": "As DCNERER exigem trabalho contínuo e transversal em todo o currículo; ocultar cientistas e saberes negros/indígenas nas áreas técnicas reforça o epistemicídio.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Elimina o racismo institucional ao evitar que o tema racial seja debatido no cotidian…). As DCNERER exigem trabalho contínuo e transversal em todo o currículo; ocultar cientistas e saberes negros/indígenas nas áreas técnicas reforça o epistemicídio.",
-      "Esta interpretação não corresponde ao caso analisado (Atende integralmente à legislação vigente, pois a obrigatoriedade restringe-se às aul…). As DCNERER exigem trabalho contínuo e transversal em todo o currículo; ocultar cientistas e saberes negros/indígenas nas áreas técnicas reforça o epistemicídio.",
-      "Esta interpretação não corresponde ao caso analisado (Garante a neutralidade científica da educação profissional ao isolar a técnica de qua…). As DCNERER exigem trabalho contínuo e transversal em todo o currículo; ocultar cientistas e saberes negros/indígenas nas áreas técnicas reforça o epistemicídio.",
-      "Esta interpretação não corresponde ao caso analisado (Aplica corretamente o conceito de redução sociológica formulado por Alberto Guerreiro…). As DCNERER exigem trabalho contínuo e transversal em todo o currículo; ocultar cientistas e saberes negros/indígenas nas áreas técnicas reforça o epistemicídio.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. As DCNERER exigem trabalho contínuo e transversal em todo o currículo; ocultar cientistas e saberes negros/indígenas nas áreas técnicas reforça o epistemicídio.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. As DCNERER exigem trabalho contínuo e transversal em todo o currículo; ocultar cientistas e saberes negros/indígenas nas áreas técnicas reforça o epistemicídio.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. As DCNERER exigem trabalho contínuo e transversal em todo o currículo; ocultar cientistas e saberes negros/indígenas nas áreas técnicas reforça o epistemicídio.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. As DCNERER exigem trabalho contínuo e transversal em todo o currículo; ocultar cientistas e saberes negros/indígenas nas áreas técnicas reforça o epistemicídio.",
       ""
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_56_soc_comparacao_desigualdades_direitos"
+    "lessonId": "esp_50_soc_pensamento_negro_ensino"
   },
   {
     "id": "SOC_V23_119",
@@ -64584,8 +64584,8 @@ window.LIBERATO_QUESTIONS = [
     "prompt": "Uma pesquisa escolar observa que estudantes que assistem a dois vídeos curtos sobre um tema polêmico passam a receber um fluxo quase exclusivo de conteúdos extremos semelhantes, levando-os a crer que 'todo mundo pensa igual'. Conectando **Adorno/Horkheimer** e **Shoshana Zuboff**, o caso revela:",
     "options": [
       "A atualização da lógica mercantil da indústria cultural sob o capitalismo de vigilância, que cria ilusão de escolha personalizada enquanto captura atenção e aprofunda bolhas.",
-      "A concretização plena da esfera pública deliberativa livre de coerções proposta por Jürgen Habermas.",
-      "A neutralidade técnica dos algoritmos de recomendação, que apenas espelham preferências inatas sem induzir comportamentos.",
+      "A concretização plena da esfera pública deliberativa livre de coerções proposta por Jürgen Habermas, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
+      "A neutralidade técnica dos algoritmos de recomendação, que apenas espelham preferências inatas sem induzir comportamentos, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
       "O fortalecimento da autonomia crítica pela exposição contínua a pontos de vista divergentes e verificados.",
       "A superação definitiva do consumo midiático passivo graças à interatividade das plataformas comerciais."
     ],
@@ -64593,14 +64593,14 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O modelo de negócios baseado em engajamento e extração de dados combina pseudo-individualização com confinamento informacional.",
     "wrongReasons": [
       "",
-      "Esta interpretação não corresponde ao caso analisado (A concretização plena da esfera pública deliberativa livre de coerções proposta por J…). O modelo de negócios baseado em engajamento e extração de dados combina pseudo-individualização com confinamento informacional.",
-      "Esta interpretação não corresponde ao caso analisado (A neutralidade técnica dos algoritmos de recomendação, que apenas espelham preferênci…). O modelo de negócios baseado em engajamento e extração de dados combina pseudo-individualização com confinamento informacional.",
-      "Esta interpretação não corresponde ao caso analisado (O fortalecimento da autonomia crítica pela exposição contínua a pontos de vista diver…). O modelo de negócios baseado em engajamento e extração de dados combina pseudo-individualização com confinamento informacional.",
-      "Esta interpretação não corresponde ao caso analisado (A superação definitiva do consumo midiático passivo graças à interatividade das plata…). O modelo de negócios baseado em engajamento e extração de dados combina pseudo-individualização com confinamento informacional."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O modelo de negócios baseado em engajamento e extração de dados combina pseudo-individualização com confinamento informacional.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O modelo de negócios baseado em engajamento e extração de dados combina pseudo-individualização com confinamento informacional.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O modelo de negócios baseado em engajamento e extração de dados combina pseudo-individualização com confinamento informacional.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O modelo de negócios baseado em engajamento e extração de dados combina pseudo-individualização com confinamento informacional."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_40_soc_frankfurt_habermas"
   },
   {
     "id": "SOC_V23_120",
@@ -64620,15 +64620,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 1,
     "explanation": "Em Durkheim, rupturas econômicas abruptas desorganizam os referenciais normativos coletivos, produzindo estado de anomia.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Solidariedade mecânica fortalecida pelo excesso de semelhança funcional entre os mora…). Em Durkheim, rupturas econômicas abruptas desorganizam os referenciais normativos coletivos, produzindo estado de anomia.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Em Durkheim, rupturas econômicas abruptas desorganizam os referenciais normativos coletivos, produzindo estado de anomia.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (Dominação carismática rotinizada em burocracia racional-legal estável…). Em Durkheim, rupturas econômicas abruptas desorganizam os referenciais normativos coletivos, produzindo estado de anomia.",
-      "Esta interpretação não corresponde ao caso analisado (Mais-valia relativa decorrente do aumento contínuo da produtividade fabril local…). Em Durkheim, rupturas econômicas abruptas desorganizam os referenciais normativos coletivos, produzindo estado de anomia.",
-      "Esta interpretação não corresponde ao caso analisado (Ação racional referente a valores voltada à preservação das tradições comunitárias…). Em Durkheim, rupturas econômicas abruptas desorganizam os referenciais normativos coletivos, produzindo estado de anomia."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Em Durkheim, rupturas econômicas abruptas desorganizam os referenciais normativos coletivos, produzindo estado de anomia.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Em Durkheim, rupturas econômicas abruptas desorganizam os referenciais normativos coletivos, produzindo estado de anomia.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Em Durkheim, rupturas econômicas abruptas desorganizam os referenciais normativos coletivos, produzindo estado de anomia."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho"
+    "lessonId": "esp_36_soc_durkheim"
   },
   {
     "id": "SOC_V23_121",
@@ -64639,8 +64639,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Ao solicitar um documento em uma repartição pública, um cidadão tenta furar a fila invocando amizade pessoal com o diretor do órgão e, diante da recusa do servidor em seguir o protocolo impessoal, reage dizendo: 'Você sabe com quem está falando?'. Combinando **Sérgio Buarque** e **Roberto DaMatta**, a cena evidencia:",
     "options": [
-      "Um exemplo típico de solidariedade orgânica fundamentada exclusivamente no contrato impessoal.",
-      "A consolidação plena da burocracia racional-legal weberiana por parte do cidadão requerente.",
+      "Um exemplo típico de solidariedade orgânica fundamentada exclusivamente no contrato impessoal, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
+      "A consolidação plena da burocracia racional-legal weberiana por parte do cidadão requerente, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
       "A tensão entre o ethos do 'homem cordial' / hierarquia pessoal da casa e a impessoalidade das normas públicas universais.",
       "A aplicação prática da cidadania universal igualitária garantida pela Constituição Federal de 1988.",
       "Uma manifestação de racionalidade comunicativa habermasiana voltada ao consenso argumentativo."
@@ -64648,15 +64648,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 2,
     "explanation": "A tentativa de sobrepor relações pessoais à regra impessoal sintetiza tanto o 'homem cordial' (Sérgio Buarque) quanto o rito autoritário analisado por DaMatta.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Um exemplo típico de solidariedade orgânica fundamentada exclusivamente no contrato i…). A tentativa de sobrepor relações pessoais à regra impessoal sintetiza tanto o 'homem cordial' (Sérgio Buarque) quanto o rito autoritário analisado por DaMatta.",
-      "Esta interpretação não corresponde ao caso analisado (A consolidação plena da burocracia racional-legal weberiana por parte do cidadão requ…). A tentativa de sobrepor relações pessoais à regra impessoal sintetiza tanto o 'homem cordial' (Sérgio Buarque) quanto o rito autoritário analisado por DaMatta.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A tentativa de sobrepor relações pessoais à regra impessoal sintetiza tanto o 'homem cordial' (Sérgio Buarque) quanto o rito autoritário analisado por DaMatta.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A tentativa de sobrepor relações pessoais à regra impessoal sintetiza tanto o 'homem cordial' (Sérgio Buarque) quanto o rito autoritário analisado por DaMatta.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (A aplicação prática da cidadania universal igualitária garantida pela Constituição Fe…). A tentativa de sobrepor relações pessoais à regra impessoal sintetiza tanto o 'homem cordial' (Sérgio Buarque) quanto o rito autoritário analisado por DaMatta.",
-      "Esta interpretação não corresponde ao caso analisado (Uma manifestação de racionalidade comunicativa habermasiana voltada ao consenso argum…). A tentativa de sobrepor relações pessoais à regra impessoal sintetiza tanto o 'homem cordial' (Sérgio Buarque) quanto o rito autoritário analisado por DaMatta."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A tentativa de sobrepor relações pessoais à regra impessoal sintetiza tanto o 'homem cordial' (Sérgio Buarque) quanto o rito autoritário analisado por DaMatta.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A tentativa de sobrepor relações pessoais à regra impessoal sintetiza tanto o 'homem cordial' (Sérgio Buarque) quanto o rito autoritário analisado por DaMatta."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes"
+    "lessonId": "esp_49_soc_pensamento_brasileiro"
   },
   {
     "id": "SOC_V23_122",
@@ -64667,8 +64667,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Um levantamento estatístico nacional mostra que mulheres negras com ensino superior completo recebem, em média, remuneração significativamente inferior à de homens brancos e também inferior à de mulheres brancas e homens negros com a mesma escolaridade. Qual categoria sociológica explica melhor esse padrão simultâneo?",
     "options": [
-      "Determinismo geográfico baseado apenas nas diferenças climáticas entre as regiões brasileiras.",
-      "Mobilidade estamental pura desvinculada de marcadores raciais e de gênero na sociedade de classes.",
+      "Determinismo geográfico baseado apenas nas diferenças climáticas entre as regiões brasileiras, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
+      "Mobilidade estamental pura desvinculada de marcadores raciais e de gênero na sociedade de classes, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
       "Teoria do Capital Humano em sua versão estrita, segundo a qual diplomas idênticos geram rendas idênticas.",
       "Interseccionalidade, pois demonstra a articulação estrutural entre gênero, raça e classe produzindo vulnerabilidades específicas.",
       "Darwinismo social aplicado à competição meritocrática perfeita no mercado de trabalho."
@@ -64676,11 +64676,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 3,
     "explanation": "Os dados ilustram exatamente o cruzamento simultâneo de raça e gênero analisado pela abordagem interseccional (Crenshaw, Lélia Gonzalez, Collins).",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Determinismo geográfico baseado apenas nas diferenças climáticas entre as regiões bra…). Os dados ilustram exatamente o cruzamento simultâneo de raça e gênero analisado pela abordagem interseccional (Crenshaw, Lélia Gonzalez, Collins).",
-      "Esta interpretação não corresponde ao caso analisado (Mobilidade estamental pura desvinculada de marcadores raciais e de gênero na sociedad…). Os dados ilustram exatamente o cruzamento simultâneo de raça e gênero analisado pela abordagem interseccional (Crenshaw, Lélia Gonzalez, Collins).",
-      "Esta interpretação não corresponde ao caso analisado (Teoria do Capital Humano em sua versão estrita, segundo a qual diplomas idênticos ger…). Os dados ilustram exatamente o cruzamento simultâneo de raça e gênero analisado pela abordagem interseccional (Crenshaw, Lélia Gonzalez, Collins).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Os dados ilustram exatamente o cruzamento simultâneo de raça e gênero analisado pela abordagem interseccional (Crenshaw, Lélia Gonzalez, Collins).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Os dados ilustram exatamente o cruzamento simultâneo de raça e gênero analisado pela abordagem interseccional (Crenshaw, Lélia Gonzalez, Collins).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Os dados ilustram exatamente o cruzamento simultâneo de raça e gênero analisado pela abordagem interseccional (Crenshaw, Lélia Gonzalez, Collins).",
       "",
-      "Esta interpretação não corresponde ao caso analisado (Darwinismo social aplicado à competição meritocrática perfeita no mercado de trabalho…). Os dados ilustram exatamente o cruzamento simultâneo de raça e gênero analisado pela abordagem interseccional (Crenshaw, Lélia Gonzalez, Collins)."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Os dados ilustram exatamente o cruzamento simultâneo de raça e gênero analisado pela abordagem interseccional (Crenshaw, Lélia Gonzalez, Collins)."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -64695,8 +64695,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Professores de Sociologia, Biologia e Química de uma escola técnica propõem investigar com os alunos os impactos socioambientais do descarte de resíduos eletrônicos no bairro, articulando análise química, legislação ambiental e entrevistas com catadores locais. Essa prática materializa:",
     "options": [
-      "A substituição dos conteúdos científicos sistematizados por opiniões espontâneas sem método.",
-      "O modelo de educação bancária baseado na memorização descontextualizada de fórmulas.",
+      "A substituição dos conteúdos científicos sistematizados por opiniões espontâneas sem método, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
+      "O modelo de educação bancária baseado na memorização descontextualizada de fórmulas, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
       "A fragmentação disciplinar tecnicista voltada apenas ao adestramento operacional imediato.",
       "A neutralidade axiológica absoluta que impede a escola de dialogar com problemas territoriais.",
       "O trabalho como princípio educativo, a pesquisa escolar e a perspectiva CTS na formação técnica integrada."
@@ -64704,10 +64704,10 @@ window.LIBERATO_QUESTIONS = [
     "answer": 4,
     "explanation": "A atividade integra ciência, tecnologia, sociedade e pesquisa empírica crítica — núcleo da formação politécnica/integrada na EPT.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (A substituição dos conteúdos científicos sistematizados por opiniões espontâneas sem …). A atividade integra ciência, tecnologia, sociedade e pesquisa empírica crítica — núcleo da formação politécnica/integrada na EPT.",
-      "Esta interpretação não corresponde ao caso analisado (O modelo de educação bancária baseado na memorização descontextualizada de fórmulas…). A atividade integra ciência, tecnologia, sociedade e pesquisa empírica crítica — núcleo da formação politécnica/integrada na EPT.",
-      "Esta interpretação não corresponde ao caso analisado (A fragmentação disciplinar tecnicista voltada apenas ao adestramento operacional imed…). A atividade integra ciência, tecnologia, sociedade e pesquisa empírica crítica — núcleo da formação politécnica/integrada na EPT.",
-      "Esta interpretação não corresponde ao caso analisado (A neutralidade axiológica absoluta que impede a escola de dialogar com problemas terr…). A atividade integra ciência, tecnologia, sociedade e pesquisa empírica crítica — núcleo da formação politécnica/integrada na EPT.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A atividade integra ciência, tecnologia, sociedade e pesquisa empírica crítica — núcleo da formação politécnica/integrada na EPT.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A atividade integra ciência, tecnologia, sociedade e pesquisa empírica crítica — núcleo da formação politécnica/integrada na EPT.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A atividade integra ciência, tecnologia, sociedade e pesquisa empírica crítica — núcleo da formação politécnica/integrada na EPT.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A atividade integra ciência, tecnologia, sociedade e pesquisa empírica crítica — núcleo da formação politécnica/integrada na EPT.",
       ""
     ],
     "difficulty": 3,
@@ -64724,8 +64724,8 @@ window.LIBERATO_QUESTIONS = [
     "prompt": "Uma escola técnica recebe um estudante com deficiência auditiva e, em vez de providenciar intérprete de Libras e recursos visuais nas aulas de laboratório, sugere que a família o transfira para uma 'escola especial' alegando que o curso é muito exigente. À luz da **Sociologia da Deficiência** e da **LBI**, essa conduta:",
     "options": [
       "Expressa capacitismo e reproduz o modelo médico excludente, ignorando o dever institucional de remover barreiras comunicacionais e atitudinais.",
-      "Aplica corretamente o modelo social da deficiência ao adaptar o estudante à limitação estrutural do prédio.",
-      "Cumpre a avaliação biopsicossocial prevista na LBI ao priorizar o diagnóstico clínico isolado.",
+      "Aplica corretamente o modelo social da deficiência ao adaptar o estudante à limitação estrutural do prédio, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
+      "Cumpre a avaliação biopsicossocial prevista na LBI ao priorizar o diagnóstico clínico isolado, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
       "Promove a equidade educacional ao proteger o estudante da convivência no ensino técnico regular.",
       "Respeita a autonomia pedagógica da escola, que prevalece sobre o direito à educação inclusiva."
     ],
@@ -64733,10 +64733,10 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Transferir o estudante por falta de acessibilidade viola a LBI e atribui ao indivíduo barreiras que são produzidas pela própria instituição.",
     "wrongReasons": [
       "",
-      "Esta interpretação não corresponde ao caso analisado (Aplica corretamente o modelo social da deficiência ao adaptar o estudante à limitação…). Transferir o estudante por falta de acessibilidade viola a LBI e atribui ao indivíduo barreiras que são produzidas pela própria instituição.",
-      "Esta interpretação não corresponde ao caso analisado (Cumpre a avaliação biopsicossocial prevista na LBI ao priorizar o diagnóstico clínico…). Transferir o estudante por falta de acessibilidade viola a LBI e atribui ao indivíduo barreiras que são produzidas pela própria instituição.",
-      "Esta interpretação não corresponde ao caso analisado (Promove a equidade educacional ao proteger o estudante da convivência no ensino técni…). Transferir o estudante por falta de acessibilidade viola a LBI e atribui ao indivíduo barreiras que são produzidas pela própria instituição.",
-      "Esta interpretação não corresponde ao caso analisado (Respeita a autonomia pedagógica da escola, que prevalece sobre o direito à educação i…). Transferir o estudante por falta de acessibilidade viola a LBI e atribui ao indivíduo barreiras que são produzidas pela própria instituição."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Transferir o estudante por falta de acessibilidade viola a LBI e atribui ao indivíduo barreiras que são produzidas pela própria instituição.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Transferir o estudante por falta de acessibilidade viola a LBI e atribui ao indivíduo barreiras que são produzidas pela própria instituição.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Transferir o estudante por falta de acessibilidade viola a LBI e atribui ao indivíduo barreiras que são produzidas pela própria instituição.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Transferir o estudante por falta de acessibilidade viola a LBI e atribui ao indivíduo barreiras que são produzidas pela própria instituição."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -64760,15 +64760,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 1,
     "explanation": "O monitoramento contínuo com pontuação normalizadora atualiza digitalmente os mecanismos do poder disciplinar e do panóptico analisados em *Vigiar e Punir*.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Prática dialógica freireana centrada na autonomia emancipatória e na confiança mútua…). O monitoramento contínuo com pontuação normalizadora atualiza digitalmente os mecanismos do poder disciplinar e do panóptico analisados em *Vigiar e Punir*.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O monitoramento contínuo com pontuação normalizadora atualiza digitalmente os mecanismos do poder disciplinar e do panóptico analisados em *Vigiar e Punir*.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (Solidariedade orgânica durkheimiana baseada na livre cooperação sem dispositivos disc…). O monitoramento contínuo com pontuação normalizadora atualiza digitalmente os mecanismos do poder disciplinar e do panóptico analisados em *Vigiar e Punir*.",
-      "Esta interpretação não corresponde ao caso analisado (Esfera pública comunicativa habermasiana fundada no debate simétrico entre educadores…). O monitoramento contínuo com pontuação normalizadora atualiza digitalmente os mecanismos do poder disciplinar e do panóptico analisados em *Vigiar e Punir*.",
-      "Esta interpretação não corresponde ao caso analisado (Desencantamento mágico-religioso típico das sociedades pré-modernas estudadas por Web…). O monitoramento contínuo com pontuação normalizadora atualiza digitalmente os mecanismos do poder disciplinar e do panóptico analisados em *Vigiar e Punir*."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O monitoramento contínuo com pontuação normalizadora atualiza digitalmente os mecanismos do poder disciplinar e do panóptico analisados em *Vigiar e Punir*.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O monitoramento contínuo com pontuação normalizadora atualiza digitalmente os mecanismos do poder disciplinar e do panóptico analisados em *Vigiar e Punir*.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O monitoramento contínuo com pontuação normalizadora atualiza digitalmente os mecanismos do poder disciplinar e do panóptico analisados em *Vigiar e Punir*."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_41_soc_foucault_elias"
   },
   {
     "id": "SOC_V23_126",
@@ -64779,8 +64779,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Ao iniciar uma pesquisa sobre evasão no ensino médio noturno, um jovem pesquisador parte da convicção pessoal de que 'os alunos abandonam por falta de vontade' e seleciona apenas respostas que confirmam essa crença. Segundo **Émile Durkheim**, ele violou diretamente a regra metodológica de:",
     "options": [
-      "Substituir dados estatísticos por julgamentos morais prévios sobre o caráter individual.",
-      "Priorizar a empatia subjetiva com as intenções íntimas de cada entrevistado.",
+      "Substituir dados estatísticos por julgamentos morais prévios sobre o caráter individual, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
+      "Priorizar a empatia subjetiva com as intenções íntimas de cada entrevistado, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
       "Afastar sistematicamente as prenoções (senso comum) para investigar o fato social de forma objetiva.",
       "Construir um tipo ideal puramente literário sem referência à frequência empírica.",
       "Adotar o determinismo biológico como explicação primária do abandono escolar."
@@ -64788,15 +64788,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 2,
     "explanation": "Em *As Regras do Método Sociológico*, o primeiro passo científico é romper com as prenoções do senso comum.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Substituir dados estatísticos por julgamentos morais prévios sobre o caráter individu…). Em *As Regras do Método Sociológico*, o primeiro passo científico é romper com as prenoções do senso comum.",
-      "Esta interpretação não corresponde ao caso analisado (Priorizar a empatia subjetiva com as intenções íntimas de cada entrevistado…). Em *As Regras do Método Sociológico*, o primeiro passo científico é romper com as prenoções do senso comum.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Em *As Regras do Método Sociológico*, o primeiro passo científico é romper com as prenoções do senso comum.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Em *As Regras do Método Sociológico*, o primeiro passo científico é romper com as prenoções do senso comum.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (Construir um tipo ideal puramente literário sem referência à frequência empírica…). Em *As Regras do Método Sociológico*, o primeiro passo científico é romper com as prenoções do senso comum.",
-      "Esta interpretação não corresponde ao caso analisado (Adotar o determinismo biológico como explicação primária do abandono escolar…). Em *As Regras do Método Sociológico*, o primeiro passo científico é romper com as prenoções do senso comum."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Em *As Regras do Método Sociológico*, o primeiro passo científico é romper com as prenoções do senso comum.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Em *As Regras do Método Sociológico*, o primeiro passo científico é romper com as prenoções do senso comum."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho"
+    "lessonId": "esp_36_soc_durkheim"
   },
   {
     "id": "SOC_V23_127",
@@ -64807,7 +64807,7 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Uma comissão de concurso público elabora edital com critérios objetivos de pontuação, correção cega das provas discursivas e direito a recurso fundamentado em norma escrita. Na tipologia de **Max Weber**, esse procedimento expressa:",
     "options": [
-      "Patrimonialismo estamental que confunde o cargo público com propriedade familiar.",
+      "Patrimonialismo estamental que confunde o cargo público com propriedade familiar, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
       "Dominação tradicional baseada na fidelidade pessoal hereditária aos dirigentes do órgão.",
       "Dominação carismática dependente de qualidades extraordinárias e imprevisíveis do examinador.",
       "Dominação racional-legal operada por critérios impessoais e competência técnica verificável.",
@@ -64816,15 +64816,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 3,
     "explanation": "Regras escritas, impessoalidade, competência técnica e previsibilidade definem o tipo ideal da burocracia racional-legal.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Patrimonialismo estamental que confunde o cargo público com propriedade familiar…). Regras escritas, impessoalidade, competência técnica e previsibilidade definem o tipo ideal da burocracia racional-legal.",
-      "Esta interpretação não corresponde ao caso analisado (Dominação tradicional baseada na fidelidade pessoal hereditária aos dirigentes do órg…). Regras escritas, impessoalidade, competência técnica e previsibilidade definem o tipo ideal da burocracia racional-legal.",
-      "Esta interpretação não corresponde ao caso analisado (Dominação carismática dependente de qualidades extraordinárias e imprevisíveis do exa…). Regras escritas, impessoalidade, competência técnica e previsibilidade definem o tipo ideal da burocracia racional-legal.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Regras escritas, impessoalidade, competência técnica e previsibilidade definem o tipo ideal da burocracia racional-legal.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Regras escritas, impessoalidade, competência técnica e previsibilidade definem o tipo ideal da burocracia racional-legal.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Regras escritas, impessoalidade, competência técnica e previsibilidade definem o tipo ideal da burocracia racional-legal.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (Solidariedade mecânica própria de comunidades sem divisão funcional de papéis…). Regras escritas, impessoalidade, competência técnica e previsibilidade definem o tipo ideal da burocracia racional-legal."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Regras escritas, impessoalidade, competência técnica e previsibilidade definem o tipo ideal da burocracia racional-legal."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho"
+    "lessonId": "esp_37_soc_weber"
   },
   {
     "id": "SOC_V23_128",
@@ -64835,8 +64835,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Em uma campanha publicitária, um smartphone é apresentado como fonte mágica de sucesso afetivo e prestígio social, enquanto permanecem invisíveis a extração precária de minerais na África e a montagem intensiva em fábricas asiáticas. Na análise de **Karl Marx**, essa ocultação exemplifica:",
     "options": [
-      "A eliminação da divisão internacional do trabalho pela publicidade digital.",
-      "A solidariedade orgânica global fundada na transparência moral dos mercados.",
+      "A eliminação da divisão internacional do trabalho pela publicidade digital, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
+      "A solidariedade orgânica global fundada na transparência moral dos mercados, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
       "A ação racional referente a valores voltada à ética comunitária.",
       "A desmercadorização plena dos bens tecnológicos no capitalismo tardio.",
       "O fetichismo da mercadoria, que encobre as relações sociais de trabalho sob a aparência autônoma da coisa."
@@ -64844,15 +64844,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 4,
     "explanation": "O fetichismo faz o produto aparecer dotado de qualidades próprias, ocultando o trabalho humano e as relações de exploração que o produziram.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (A eliminação da divisão internacional do trabalho pela publicidade digital…). O fetichismo faz o produto aparecer dotado de qualidades próprias, ocultando o trabalho humano e as relações de exploração que o produziram.",
-      "Esta interpretação não corresponde ao caso analisado (A solidariedade orgânica global fundada na transparência moral dos mercados…). O fetichismo faz o produto aparecer dotado de qualidades próprias, ocultando o trabalho humano e as relações de exploração que o produziram.",
-      "Esta interpretação não corresponde ao caso analisado (A ação racional referente a valores voltada à ética comunitária…). O fetichismo faz o produto aparecer dotado de qualidades próprias, ocultando o trabalho humano e as relações de exploração que o produziram.",
-      "Esta interpretação não corresponde ao caso analisado (A desmercadorização plena dos bens tecnológicos no capitalismo tardio…). O fetichismo faz o produto aparecer dotado de qualidades próprias, ocultando o trabalho humano e as relações de exploração que o produziram.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O fetichismo faz o produto aparecer dotado de qualidades próprias, ocultando o trabalho humano e as relações de exploração que o produziram.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O fetichismo faz o produto aparecer dotado de qualidades próprias, ocultando o trabalho humano e as relações de exploração que o produziram.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O fetichismo faz o produto aparecer dotado de qualidades próprias, ocultando o trabalho humano e as relações de exploração que o produziram.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O fetichismo faz o produto aparecer dotado de qualidades próprias, ocultando o trabalho humano e as relações de exploração que o produziram.",
       ""
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho"
+    "lessonId": "esp_38_soc_marx"
   },
   {
     "id": "SOC_V23_129",
@@ -64864,8 +64864,8 @@ window.LIBERATO_QUESTIONS = [
     "prompt": "Embora o projeto pedagógico de uma escola declare promover igualdade de gênero, observa-se no cotidiano que professores atribuem tarefas de liderança em oficinas mecânicas quase sempre aos meninos e tarefas de organização de atas às meninas. Esse descompasso ilustra o conceito de:",
     "options": [
       "Currículo oculto, transmitindo hierarquias de gênero de modo implícito nas práticas escolares diárias.",
-      "Currículo formal explícito aprovado pelo Conselho Estadual de Educação.",
-      "Politecnia omnilateral voltada à superação da divisão sexual do trabalho.",
+      "Currículo formal explícito aprovado pelo Conselho Estadual de Educação, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
+      "Politecnia omnilateral voltada à superação da divisão sexual do trabalho, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
       "Avaliação diagnóstica formativa livre de estereótipos culturais.",
       "Neutralidade pedagógica plena assegurada pelo regimento escolar."
     ],
@@ -64873,10 +64873,10 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O currículo oculto opera nas atitudes, expectativas e rotinas não escritas que reproduzem desigualdades no ambiente escolar.",
     "wrongReasons": [
       "",
-      "Esta interpretação não corresponde ao caso analisado (Currículo formal explícito aprovado pelo Conselho Estadual de Educação…). O currículo oculto opera nas atitudes, expectativas e rotinas não escritas que reproduzem desigualdades no ambiente escolar.",
-      "Esta interpretação não corresponde ao caso analisado (Politecnia omnilateral voltada à superação da divisão sexual do trabalho…). O currículo oculto opera nas atitudes, expectativas e rotinas não escritas que reproduzem desigualdades no ambiente escolar.",
-      "Esta interpretação não corresponde ao caso analisado (Avaliação diagnóstica formativa livre de estereótipos culturais…). O currículo oculto opera nas atitudes, expectativas e rotinas não escritas que reproduzem desigualdades no ambiente escolar.",
-      "Esta interpretação não corresponde ao caso analisado (Neutralidade pedagógica plena assegurada pelo regimento escolar…). O currículo oculto opera nas atitudes, expectativas e rotinas não escritas que reproduzem desigualdades no ambiente escolar."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O currículo oculto opera nas atitudes, expectativas e rotinas não escritas que reproduzem desigualdades no ambiente escolar.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O currículo oculto opera nas atitudes, expectativas e rotinas não escritas que reproduzem desigualdades no ambiente escolar.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O currículo oculto opera nas atitudes, expectativas e rotinas não escritas que reproduzem desigualdades no ambiente escolar.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O currículo oculto opera nas atitudes, expectativas e rotinas não escritas que reproduzem desigualdades no ambiente escolar."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -64900,15 +64900,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 1,
     "explanation": "Partir da realidade concreta dos trabalhadores para alcançar sistematização teórica crítica articula problematização freireana e rigor conceitual.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Educação bancária baseada na transmissão unilateral sem escuta dos saberes prévios…). Partir da realidade concreta dos trabalhadores para alcançar sistematização teórica crítica articula problematização freireana e rigor conceitual.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Partir da realidade concreta dos trabalhadores para alcançar sistematização teórica crítica articula problematização freireana e rigor conceitual.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (Pedagogia tecnicista focada exclusivamente em treinamento mecânico sem reflexão críti…). Partir da realidade concreta dos trabalhadores para alcançar sistematização teórica crítica articula problematização freireana e rigor conceitual.",
-      "Esta interpretação não corresponde ao caso analisado (Espontaneísmo que renuncia a qualquer conceito científico ou legislação trabalhista…). Partir da realidade concreta dos trabalhadores para alcançar sistematização teórica crítica articula problematização freireana e rigor conceitual.",
-      "Esta interpretação não corresponde ao caso analisado (Reprodutivismo fatalista que considera impossível qualquer aprendizado crítico na esc…). Partir da realidade concreta dos trabalhadores para alcançar sistematização teórica crítica articula problematização freireana e rigor conceitual."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Partir da realidade concreta dos trabalhadores para alcançar sistematização teórica crítica articula problematização freireana e rigor conceitual.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Partir da realidade concreta dos trabalhadores para alcançar sistematização teórica crítica articula problematização freireana e rigor conceitual.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Partir da realidade concreta dos trabalhadores para alcançar sistematização teórica crítica articula problematização freireana e rigor conceitual."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_52_soc_comparacao_reproducao_emancipacao"
+    "lessonId": "esp_38_soc_marx"
   },
   {
     "id": "SOC_V23_131",
@@ -64919,8 +64919,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Um relatório técnico aponta que os três aterros sanitários e as indústrias mais poluentes de uma região metropolitana foram instalados em bairros periféricos com população majoritariamente negra e baixa cobertura de saneamento. Na sociologia ambiental (Henri Acselrad), esse padrão configura:",
     "options": [
-      "Gentrificação inclusiva voltada à valorização imobiliária das populações de baixa renda.",
-      "Desenvolvimento sustentável equitativo baseado na neutralidade espacial do zoneamento urbano.",
+      "Gentrificação inclusiva voltada à valorização imobiliária das populações de baixa renda, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
+      "Desenvolvimento sustentável equitativo baseado na neutralidade espacial do zoneamento urbano, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
       "Injustiça ambiental e racismo ambiental, marcados pela distribuição desigual de riscos ecológicos.",
       "Acaso geográfico desvinculado de decisões políticas e hierarquias socioespaciais.",
       "Transição justa orientada à proteção prioritária das comunidades vulneráveis."
@@ -64928,11 +64928,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 2,
     "explanation": "A exposição desproporcional de grupos racializados e empobrecidos a passivos ambientais define o racismo ambiental.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Gentrificação inclusiva voltada à valorização imobiliária das populações de baixa ren…). A exposição desproporcional de grupos racializados e empobrecidos a passivos ambientais define o racismo ambiental.",
-      "Esta interpretação não corresponde ao caso analisado (Desenvolvimento sustentável equitativo baseado na neutralidade espacial do zoneamento…). A exposição desproporcional de grupos racializados e empobrecidos a passivos ambientais define o racismo ambiental.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A exposição desproporcional de grupos racializados e empobrecidos a passivos ambientais define o racismo ambiental.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A exposição desproporcional de grupos racializados e empobrecidos a passivos ambientais define o racismo ambiental.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (Acaso geográfico desvinculado de decisões políticas e hierarquias socioespaciais…). A exposição desproporcional de grupos racializados e empobrecidos a passivos ambientais define o racismo ambiental.",
-      "Esta interpretação não corresponde ao caso analisado (Transição justa orientada à proteção prioritária das comunidades vulneráveis…). A exposição desproporcional de grupos racializados e empobrecidos a passivos ambientais define o racismo ambiental."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A exposição desproporcional de grupos racializados e empobrecidos a passivos ambientais define o racismo ambiental.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A exposição desproporcional de grupos racializados e empobrecidos a passivos ambientais define o racismo ambiental."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -64947,8 +64947,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Uma profissional de tecnologia em regime remoto recebe mensagens fora do expediente e, mesmo sem ordens diretas, sente culpa sempre que descansa, trabalhando até a exaustão em busca de 'alta performance'. Sob a ótica de **Byung-Chul Han**, esse quadro expressa:",
     "options": [
-      "A solidariedade mecânica que suprime metas individuais de produtividade.",
-      "O poder soberano pré-moderno baseado na punição física pública.",
+      "A solidariedade mecânica que suprime metas individuais de produtividade, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
+      "O poder soberano pré-moderno baseado na punição física pública, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
       "A conquista da emancipação plena pela abolição do controle de jornada.",
       "A autoexploração típica da sociedade do desempenho, em que o sujeito torna-se simultaneamente algoz e vítima de si mesmo.",
       "O ócio criativo livre de pressões econômicas ou psicológicas."
@@ -64956,15 +64956,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 3,
     "explanation": "Byung-Chul Han analisa como o imperativo positivo do 'sim, nós podemos' internaliza a coerção e produz burnout e depressão.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (A solidariedade mecânica que suprime metas individuais de produtividade…). Byung-Chul Han analisa como o imperativo positivo do 'sim, nós podemos' internaliza a coerção e produz burnout e depressão.",
-      "Esta interpretação não corresponde ao caso analisado (O poder soberano pré-moderno baseado na punição física pública…). Byung-Chul Han analisa como o imperativo positivo do 'sim, nós podemos' internaliza a coerção e produz burnout e depressão.",
-      "Esta interpretação não corresponde ao caso analisado (A conquista da emancipação plena pela abolição do controle de jornada…). Byung-Chul Han analisa como o imperativo positivo do 'sim, nós podemos' internaliza a coerção e produz burnout e depressão.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Byung-Chul Han analisa como o imperativo positivo do 'sim, nós podemos' internaliza a coerção e produz burnout e depressão.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Byung-Chul Han analisa como o imperativo positivo do 'sim, nós podemos' internaliza a coerção e produz burnout e depressão.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Byung-Chul Han analisa como o imperativo positivo do 'sim, nós podemos' internaliza a coerção e produz burnout e depressão.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (O ócio criativo livre de pressões econômicas ou psicológicas…). Byung-Chul Han analisa como o imperativo positivo do 'sim, nós podemos' internaliza a coerção e produz burnout e depressão."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Byung-Chul Han analisa como o imperativo positivo do 'sim, nós podemos' internaliza a coerção e produz burnout e depressão."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_42_soc_modernidade_redes"
   },
   {
     "id": "SOC_V23_133",
@@ -64975,8 +64975,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Durante uma aula sobre religiões de matriz africana, um estudante classifica rituais do candomblé como 'primitivos' por diferirem da tradição cristã majoritária. Como resposta pedagógica fundamentada na Antropologia (Boas, Lévi-Strauss) e na CF/88, cabe ao docente:",
     "options": [
-      "Tratar o episódio como opinião puramente individual sem dimensão histórica ou jurídica.",
-      "Evitar o tema das religiões afro-brasileiras em sala para prevenir qualquer desconforto ou debate.",
+      "Tratar o episódio como opinião puramente individual sem dimensão histórica ou jurídica, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
+      "Evitar o tema das religiões afro-brasileiras em sala para prevenir qualquer desconforto ou debate, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
       "Confirmar a escala evolucionista unilinear do século XIX diferenciando religiões 'simples' e 'superiores'.",
       "Impor a conversão dos estudantes a uma única matriz religiosa reconhecida pela maioria local.",
       "Problematizar o etnocentrismo, apresentar a diversidade cultural sem hierarquia evolutiva e reafirmar a laicidade e a liberdade de crença."
@@ -64984,15 +64984,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 4,
     "explanation": "O papel da Sociologia escolar é desnaturalizar o etnocentrismo e educar para o respeito à diversidade garantido pela Constituição e pela Lei 10.639/2003.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Tratar o episódio como opinião puramente individual sem dimensão histórica ou jurídic…). O papel da Sociologia escolar é desnaturalizar o etnocentrismo e educar para o respeito à diversidade garantido pela Constituição e pela Lei 10.",
-      "Esta interpretação não corresponde ao caso analisado (Evitar o tema das religiões afro-brasileiras em sala para prevenir qualquer desconfor…). O papel da Sociologia escolar é desnaturalizar o etnocentrismo e educar para o respeito à diversidade garantido pela Constituição e pela Lei 10.",
-      "Esta interpretação não corresponde ao caso analisado (Confirmar a escala evolucionista unilinear do século XIX diferenciando religiões 'sim…). O papel da Sociologia escolar é desnaturalizar o etnocentrismo e educar para o respeito à diversidade garantido pela Constituição e pela Lei 10.",
-      "Esta interpretação não corresponde ao caso analisado (Impor a conversão dos estudantes a uma única matriz religiosa reconhecida pela maiori…). O papel da Sociologia escolar é desnaturalizar o etnocentrismo e educar para o respeito à diversidade garantido pela Constituição e pela Lei 10.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O papel da Sociologia escolar é desnaturalizar o etnocentrismo e educar para o respeito à diversidade garantido pela Constituição e pela Lei 10.639/2003.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O papel da Sociologia escolar é desnaturalizar o etnocentrismo e educar para o respeito à diversidade garantido pela Constituição e pela Lei 10.639/2003.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O papel da Sociologia escolar é desnaturalizar o etnocentrismo e educar para o respeito à diversidade garantido pela Constituição e pela Lei 10.639/2003.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O papel da Sociologia escolar é desnaturalizar o etnocentrismo e educar para o respeito à diversidade garantido pela Constituição e pela Lei 10.639/2003.",
       ""
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_43_soc_antropologia_cultura"
   },
   {
     "id": "SOC_V23_134",
@@ -65004,8 +65004,8 @@ window.LIBERATO_QUESTIONS = [
     "prompt": "Após a revitalização de um antigo bairro operário central com investimento público e privado, o valor dos aluguéis triplica em três anos, forçando famílias trabalhadoras tradicionais a se mudarem para periferias distantes sem transporte adequado. Esse processo urbano denomina-se:",
     "options": [
       "Gentrificação, marcada pela valorização imobiliária que promove a substituição socioespacial dos moradores originais.",
-      "Reforma urbana participativa voltada à garantia do direito à cidade para todos.",
-      "Desmercadorização do solo urbano orientada pela função social da propriedade.",
+      "Reforma urbana participativa voltada à garantia do direito à cidade para todos, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
+      "Desmercadorização do solo urbano orientada pela função social da propriedade, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
       "Êxodo rural clássico provocado pela mecanização agrícola no século XIX.",
       "Integração policêntrica que reduz o tempo de deslocamento da classe trabalhadora."
     ],
@@ -65013,10 +65013,10 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A gentrificação (enobrecimento urbano) expulsa populações de menor renda pelo encarecimento do custo de vida e da moradia.",
     "wrongReasons": [
       "",
-      "Esta interpretação não corresponde ao caso analisado (Reforma urbana participativa voltada à garantia do direito à cidade para todos…). A gentrificação (enobrecimento urbano) expulsa populações de menor renda pelo encarecimento do custo de vida e da moradia.",
-      "Esta interpretação não corresponde ao caso analisado (Desmercadorização do solo urbano orientada pela função social da propriedade…). A gentrificação (enobrecimento urbano) expulsa populações de menor renda pelo encarecimento do custo de vida e da moradia.",
-      "Esta interpretação não corresponde ao caso analisado (Êxodo rural clássico provocado pela mecanização agrícola no século XIX…). A gentrificação (enobrecimento urbano) expulsa populações de menor renda pelo encarecimento do custo de vida e da moradia.",
-      "Esta interpretação não corresponde ao caso analisado (Integração policêntrica que reduz o tempo de deslocamento da classe trabalhadora…). A gentrificação (enobrecimento urbano) expulsa populações de menor renda pelo encarecimento do custo de vida e da moradia."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A gentrificação (enobrecimento urbano) expulsa populações de menor renda pelo encarecimento do custo de vida e da moradia.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A gentrificação (enobrecimento urbano) expulsa populações de menor renda pelo encarecimento do custo de vida e da moradia.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A gentrificação (enobrecimento urbano) expulsa populações de menor renda pelo encarecimento do custo de vida e da moradia.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A gentrificação (enobrecimento urbano) expulsa populações de menor renda pelo encarecimento do custo de vida e da moradia."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -65040,11 +65040,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 1,
     "explanation": "Loïc Wacquant (dialogando com Goffman) analisa a 'estigmatização territorial' como barreira concreta ao emprego e à cidadania.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Igualdade plena de oportunidades assegurada pela transparência do mercado de trabalho…). Loïc Wacquant (dialogando com Goffman) analisa a 'estigmatização territorial' como barreira concreta ao emprego e à cidadania.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Loïc Wacquant (dialogando com Goffman) analisa a 'estigmatização territorial' como barreira concreta ao emprego e à cidadania.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (Escolha racional individual sem qualquer relação com segregação urbana…). Loïc Wacquant (dialogando com Goffman) analisa a 'estigmatização territorial' como barreira concreta ao emprego e à cidadania.",
-      "Esta interpretação não corresponde ao caso analisado (Mobilidade social ascendente garantida pelo mérito acadêmico isolado…). Loïc Wacquant (dialogando com Goffman) analisa a 'estigmatização territorial' como barreira concreta ao emprego e à cidadania.",
-      "Esta interpretação não corresponde ao caso analisado (Neutralidade institucional dos processos seletivos privados…). Loïc Wacquant (dialogando com Goffman) analisa a 'estigmatização territorial' como barreira concreta ao emprego e à cidadania."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Loïc Wacquant (dialogando com Goffman) analisa a 'estigmatização territorial' como barreira concreta ao emprego e à cidadania.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Loïc Wacquant (dialogando com Goffman) analisa a 'estigmatização territorial' como barreira concreta ao emprego e à cidadania.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Loïc Wacquant (dialogando com Goffman) analisa a 'estigmatização territorial' como barreira concreta ao emprego e à cidadania."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -65059,8 +65059,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Dados de pesquisa domiciliar indicam que, mesmo quando ambos os cônjuges trabalham em jornada integral remunerada, as mulheres dedicam quase o dobro de horas semanais aos afazeres domésticos e cuidados com filhos e idosos. Esse dado comprova:",
     "options": [
-      "Uma diferença biológica natural que determina a distribuição das tarefas domésticas.",
-      "A superação completa das assimetrias de gênero no âmbito doméstico após a entrada feminina no mercado.",
+      "Uma diferença biológica natural que determina a distribuição das tarefas domésticas, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
+      "A superação completa das assimetrias de gênero no âmbito doméstico após a entrada feminina no mercado, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
       "A persistência da divisão sexual do trabalho e da dupla jornada sustentada pela sobrecarga do trabalho reprodutivo não remunerado.",
       "A irrelevância econômica do trabalho de cuidados para a reprodução da força de trabalho.",
       "Um fenômeno restrito a famílias sem acesso à escolaridade formal."
@@ -65068,11 +65068,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 2,
     "explanation": "Os indicadores do IBGE confirmam continuamente a sobrecarga feminina no trabalho reprodutivo (Hirata, Kergoat, Federici).",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Uma diferença biológica natural que determina a distribuição das tarefas domésticas…). Os indicadores do IBGE confirmam continuamente a sobrecarga feminina no trabalho reprodutivo (Hirata, Kergoat, Federici).",
-      "Esta interpretação não corresponde ao caso analisado (A superação completa das assimetrias de gênero no âmbito doméstico após a entrada fem…). Os indicadores do IBGE confirmam continuamente a sobrecarga feminina no trabalho reprodutivo (Hirata, Kergoat, Federici).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Os indicadores do IBGE confirmam continuamente a sobrecarga feminina no trabalho reprodutivo (Hirata, Kergoat, Federici).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Os indicadores do IBGE confirmam continuamente a sobrecarga feminina no trabalho reprodutivo (Hirata, Kergoat, Federici).",
       "",
-      "Esta interpretação não corresponde ao caso analisado (A irrelevância econômica do trabalho de cuidados para a reprodução da força de trabal…). Os indicadores do IBGE confirmam continuamente a sobrecarga feminina no trabalho reprodutivo (Hirata, Kergoat, Federici).",
-      "Esta interpretação não corresponde ao caso analisado (Um fenômeno restrito a famílias sem acesso à escolaridade formal…). Os indicadores do IBGE confirmam continuamente a sobrecarga feminina no trabalho reprodutivo (Hirata, Kergoat, Federici)."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Os indicadores do IBGE confirmam continuamente a sobrecarga feminina no trabalho reprodutivo (Hirata, Kergoat, Federici).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Os indicadores do IBGE confirmam continuamente a sobrecarga feminina no trabalho reprodutivo (Hirata, Kergoat, Federici)."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -65087,8 +65087,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Uma fábrica automotiva substitui 40% das vagas de soldagem manual por braços robóticos e sensores automatizados. Do ponto de vista da sociologia do trabalho e das políticas de EPT, enfrentar esse impacto exige:",
     "options": [
-      "Reduzir a formação técnica escolar a tarefas manuais repetitivas já substituídas por máquinas.",
-      "Tratar o fenômeno como desemprego sazonal passageiro que se corrige sozinho em poucas semanas.",
+      "Reduzir a formação técnica escolar a tarefas manuais repetitivas já substituídas por máquinas, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
+      "Tratar o fenômeno como desemprego sazonal passageiro que se corrige sozinho em poucas semanas, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
       "Culpar exclusivamente a falta de esforço dos operários demitidos, dispensando políticas públicas.",
       "Reconhecer o desemprego estrutural gerado e articular requalificação profissional politécnica, proteção social e transição justa.",
       "Desvincular a educação profissional da análise crítica sobre impactos sociais da tecnologia."
@@ -65096,11 +65096,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 3,
     "explanation": "A automação gera desemprego estrutural, demandando formação tecnológica crítica, reconversão e proteção social.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Reduzir a formação técnica escolar a tarefas manuais repetitivas já substituídas por …). A automação gera desemprego estrutural, demandando formação tecnológica crítica, reconversão e proteção social.",
-      "Esta interpretação não corresponde ao caso analisado (Tratar o fenômeno como desemprego sazonal passageiro que se corrige sozinho em poucas…). A automação gera desemprego estrutural, demandando formação tecnológica crítica, reconversão e proteção social.",
-      "Esta interpretação não corresponde ao caso analisado (Culpar exclusivamente a falta de esforço dos operários demitidos, dispensando polític…). A automação gera desemprego estrutural, demandando formação tecnológica crítica, reconversão e proteção social.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A automação gera desemprego estrutural, demandando formação tecnológica crítica, reconversão e proteção social.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A automação gera desemprego estrutural, demandando formação tecnológica crítica, reconversão e proteção social.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A automação gera desemprego estrutural, demandando formação tecnológica crítica, reconversão e proteção social.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (Desvincular a educação profissional da análise crítica sobre impactos sociais da tecn…). A automação gera desemprego estrutural, demandando formação tecnológica crítica, reconversão e proteção social."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A automação gera desemprego estrutural, demandando formação tecnológica crítica, reconversão e proteção social."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -65115,8 +65115,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Para estudar o uso de celulares e o *cyberbullying* na escola, uma turma de Sociologia aplica um questionário estatístico a 400 alunos e realiza 4 grupos focais com diferentes séries. Essa combinação metodológica caracteriza:",
     "options": [
-      "Etnografia clássica isolada sem uso de instrumentos estruturados.",
-      "Incoerência epistemológica, pois métodos quantitativos e qualitativos jamais podem ser combinados.",
+      "Etnografia clássica isolada sem uso de instrumentos estruturados, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
+      "Incoerência epistemológica, pois métodos quantitativos e qualitativos jamais podem ser combinados, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
       "Pesquisa puramente experimental de laboratório controlada por variáveis biológicas.",
       "Amostragem censitária exaustiva que dispensa qualquer interpretação teórica.",
       "Triangulação metodológica, articulando extensão quantitativa e profundidade qualitativa para enriquecer a análise."
@@ -65124,10 +65124,10 @@ window.LIBERATO_QUESTIONS = [
     "answer": 4,
     "explanation": "A triangulação combina abordagens quantitativas e qualitativas de forma complementar para captar padrões numéricos e sentidos subjetivos.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Etnografia clássica isolada sem uso de instrumentos estruturados…). A triangulação combina abordagens quantitativas e qualitativas de forma complementar para captar padrões numéricos e sentidos subjetivos.",
-      "Esta interpretação não corresponde ao caso analisado (Incoerência epistemológica, pois métodos quantitativos e qualitativos jamais podem se…). A triangulação combina abordagens quantitativas e qualitativas de forma complementar para captar padrões numéricos e sentidos subjetivos.",
-      "Esta interpretação não corresponde ao caso analisado (Pesquisa puramente experimental de laboratório controlada por variáveis biológicas…). A triangulação combina abordagens quantitativas e qualitativas de forma complementar para captar padrões numéricos e sentidos subjetivos.",
-      "Esta interpretação não corresponde ao caso analisado (Amostragem censitária exaustiva que dispensa qualquer interpretação teórica…). A triangulação combina abordagens quantitativas e qualitativas de forma complementar para captar padrões numéricos e sentidos subjetivos.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A triangulação combina abordagens quantitativas e qualitativas de forma complementar para captar padrões numéricos e sentidos subjetivos.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A triangulação combina abordagens quantitativas e qualitativas de forma complementar para captar padrões numéricos e sentidos subjetivos.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A triangulação combina abordagens quantitativas e qualitativas de forma complementar para captar padrões numéricos e sentidos subjetivos.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A triangulação combina abordagens quantitativas e qualitativas de forma complementar para captar padrões numéricos e sentidos subjetivos.",
       ""
     ],
     "difficulty": 3,
@@ -65144,8 +65144,8 @@ window.LIBERATO_QUESTIONS = [
     "prompt": "Um município cria um Conselho Municipal de Educação paritário com representação de professores, estudantes, famílias e governo, dotado de caráter deliberativo e fiscalizador sobre o plano municipal. Na teoria política contemporânea, esse arranjo expressa:",
     "options": [
       "Institucionalidade participativa que complementa a democracia representativa com controle social e deliberação pública.",
-      "Substituição autoritária do Poder Legislativo por um estamento burocrático fechado.",
-      "Modelo schumpeteriano restrito que limita a cidadania ao voto periódico a cada quatro anos.",
+      "Substituição autoritária do Poder Legislativo por um estamento burocrático fechado, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
+      "Modelo schumpeteriano restrito que limita a cidadania ao voto periódico a cada quatro anos, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
       "Privatização da gestão educacional mediante transferência de poder ao mercado.",
       "Ausência de legitimidade democrática por incluir atores fora da burocracia estatal."
     ],
@@ -65153,10 +65153,10 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Conselhos paritários deliberativos materializam a democracia participativa e deliberativa consagrada pela CF/88.",
     "wrongReasons": [
       "",
-      "Esta interpretação não corresponde ao caso analisado (Substituição autoritária do Poder Legislativo por um estamento burocrático fechado…). Conselhos paritários deliberativos materializam a democracia participativa e deliberativa consagrada pela CF/88.",
-      "Esta interpretação não corresponde ao caso analisado (Modelo schumpeteriano restrito que limita a cidadania ao voto periódico a cada quatro…). Conselhos paritários deliberativos materializam a democracia participativa e deliberativa consagrada pela CF/88.",
-      "Esta interpretação não corresponde ao caso analisado (Privatização da gestão educacional mediante transferência de poder ao mercado…). Conselhos paritários deliberativos materializam a democracia participativa e deliberativa consagrada pela CF/88.",
-      "Esta interpretação não corresponde ao caso analisado (Ausência de legitimidade democrática por incluir atores fora da burocracia estatal…). Conselhos paritários deliberativos materializam a democracia participativa e deliberativa consagrada pela CF/88."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Conselhos paritários deliberativos materializam a democracia participativa e deliberativa consagrada pela CF/88.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Conselhos paritários deliberativos materializam a democracia participativa e deliberativa consagrada pela CF/88.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Conselhos paritários deliberativos materializam a democracia participativa e deliberativa consagrada pela CF/88.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Conselhos paritários deliberativos materializam a democracia participativa e deliberativa consagrada pela CF/88."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -65180,15 +65180,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 1,
     "explanation": "Quando o agente age por fidelidade a um valor ético ou convicção consciente acima do cálculo instrumental, configura-se ação racional referente a valores.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Ação racional referente a fins voltada exclusivamente à maximização financeira imedia…). Quando o agente age por fidelidade a um valor ético ou convicção consciente acima do cálculo instrumental, configura-se ação racional referente a valores.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Quando o agente age por fidelidade a um valor ético ou convicção consciente acima do cálculo instrumental, configura-se ação racional referente a valores.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (Ação puramente tradicional executada por hábito irrefletido sem consciência do propós…). Quando o agente age por fidelidade a um valor ético ou convicção consciente acima do cálculo instrumental, configura-se ação racional referente a valores.",
-      "Esta interpretação não corresponde ao caso analisado (Ação estritamente afetiva desprovida de qualquer reflexão sobre princípios…). Quando o agente age por fidelidade a um valor ético ou convicção consciente acima do cálculo instrumental, configura-se ação racional referente a valores.",
-      "Esta interpretação não corresponde ao caso analisado (Coerção anômica resultante do desaparecimento de normas morais…). Quando o agente age por fidelidade a um valor ético ou convicção consciente acima do cálculo instrumental, configura-se ação racional referente a valores."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Quando o agente age por fidelidade a um valor ético ou convicção consciente acima do cálculo instrumental, configura-se ação racional referente a valores.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Quando o agente age por fidelidade a um valor ético ou convicção consciente acima do cálculo instrumental, configura-se ação racional referente a valores.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Quando o agente age por fidelidade a um valor ético ou convicção consciente acima do cálculo instrumental, configura-se ação racional referente a valores."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho"
+    "lessonId": "esp_37_soc_weber"
   },
   {
     "id": "SOC_V23_141",
@@ -65199,8 +65199,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Um professor de Sociologia parte de uma notícia sobre desemprego juvenil no município (prática social inicial), levanta questões críticas com a turma (problematização), trabalha dados do IBGE e conceitos de Marx/Antunes (instrumentalização), leva os alunos a sintetizarem novas interpretações (catarse) e propõe intervenção na comunidade escolar. Esse percurso segue:",
     "options": [
-      "A instrução programada tecnicista baseada em módulos autoinstrucionais fechados.",
-      "O método expositivo tradicional centrado em cópia e memorização de definições.",
+      "A instrução programada tecnicista baseada em módulos autoinstrucionais fechados, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
+      "O método expositivo tradicional centrado em cópia e memorização de definições, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
       "Os cinco momentos metodológicos da Pedagogia Histórico-Crítica de Dermeval Saviani.",
       "A desescolarização radical defendida por Ivan Illich.",
       "O espontaneísmo não diretivo que dispensa mediação conceitual docente."
@@ -65208,15 +65208,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 2,
     "explanation": "Prática social inicial → problematização → instrumentalização → catarse → prática social final são os cinco momentos da PHC de Saviani.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (A instrução programada tecnicista baseada em módulos autoinstrucionais fechados…). Prática social inicial → problematização → instrumentalização → catarse → prática social final são os cinco momentos da PHC de Saviani.",
-      "Esta interpretação não corresponde ao caso analisado (O método expositivo tradicional centrado em cópia e memorização de definições…). Prática social inicial → problematização → instrumentalização → catarse → prática social final são os cinco momentos da PHC de Saviani.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Prática social inicial → problematização → instrumentalização → catarse → prática social final são os cinco momentos da PHC de Saviani.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Prática social inicial → problematização → instrumentalização → catarse → prática social final são os cinco momentos da PHC de Saviani.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (A desescolarização radical defendida por Ivan Illich…). Prática social inicial → problematização → instrumentalização → catarse → prática social final são os cinco momentos da PHC de Saviani.",
-      "Esta interpretação não corresponde ao caso analisado (O espontaneísmo não diretivo que dispensa mediação conceitual docente…). Prática social inicial → problematização → instrumentalização → catarse → prática social final são os cinco momentos da PHC de Saviani."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Prática social inicial → problematização → instrumentalização → catarse → prática social final são os cinco momentos da PHC de Saviani.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Prática social inicial → problematização → instrumentalização → catarse → prática social final são os cinco momentos da PHC de Saviani."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_52_soc_comparacao_reproducao_emancipacao"
+    "lessonId": "esp_38_soc_marx"
   },
   {
     "id": "SOC_V23_142",
@@ -65227,8 +65227,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Dois adolescentes praticam pichação em muros distintos: o de bairro nobre tem o ato tratado pela escola como 'irreverência artística passageira', enquanto o de periferia é imediatamente rotulado como 'delinquente' e encaminhado à delegacia. À luz da **teoria da rotulação (Howard Becker)**, o caso ilustra:",
     "options": [
-      "A eficácia pedagógica da punição desigual na redução da reincidência.",
-      "A neutralidade absoluta das instituições de controle diante de condutas idênticas.",
+      "A eficácia pedagógica da punição desigual na redução da reincidência, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
+      "A neutralidade absoluta das instituições de controle diante de condutas idênticas, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
       "A origem genética da criminalidade juvenil segundo a antropologia criminal do século XIX.",
       "Como o desvio resulta da aplicação seletiva de rótulos e sanções por grupos com poder institucional, e não apenas do ato isolado.",
       "A ausência de marcadores de classe e território nos processos de criminalização."
@@ -65236,11 +65236,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 3,
     "explanation": "Becker (*Outsiders*) mostra que 'desviante' é alguém a quem esse rótulo foi aplicado com sucesso — processo fortemente marcado por seletividade social.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (A eficácia pedagógica da punição desigual na redução da reincidência…). Becker (*Outsiders*) mostra que 'desviante' é alguém a quem esse rótulo foi aplicado com sucesso — processo fortemente marcado por seletividade social.",
-      "Esta interpretação não corresponde ao caso analisado (A neutralidade absoluta das instituições de controle diante de condutas idênticas…). Becker (*Outsiders*) mostra que 'desviante' é alguém a quem esse rótulo foi aplicado com sucesso — processo fortemente marcado por seletividade social.",
-      "Esta interpretação não corresponde ao caso analisado (A origem genética da criminalidade juvenil segundo a antropologia criminal do século …). Becker (*Outsiders*) mostra que 'desviante' é alguém a quem esse rótulo foi aplicado com sucesso — processo fortemente marcado por seletividade social.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Becker (*Outsiders*) mostra que 'desviante' é alguém a quem esse rótulo foi aplicado com sucesso — processo fortemente marcado por seletividade social.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Becker (*Outsiders*) mostra que 'desviante' é alguém a quem esse rótulo foi aplicado com sucesso — processo fortemente marcado por seletividade social.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Becker (*Outsiders*) mostra que 'desviante' é alguém a quem esse rótulo foi aplicado com sucesso — processo fortemente marcado por seletividade social.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (A ausência de marcadores de classe e território nos processos de criminalização…). Becker (*Outsiders*) mostra que 'desviante' é alguém a quem esse rótulo foi aplicado com sucesso — processo fortemente marcado por seletividade social."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Becker (*Outsiders*) mostra que 'desviante' é alguém a quem esse rótulo foi aplicado com sucesso — processo fortemente marcado por seletividade social."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -65255,8 +65255,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Em uma pesquisa sobre acesso à Justiça no Brasil, moradores de bairros periféricos relatam que possuem título de eleitor e carteira de trabalho, mas enfrentam violações frequentes de integridade física e dificuldade de acesso a defensores públicos. Esse quadro confirma o diagnóstico de **José Murilo de Carvalho** sobre:",
     "options": [
-      "A irrelevância do sistema de Justiça para a efetividade da cidadania democrática.",
-      "A plena realização da sequência britânica de T. H. Marshall no território brasileiro.",
+      "A irrelevância do sistema de Justiça para a efetividade da cidadania democrática, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
+      "A plena realização da sequência britânica de T. H. Marshall no território brasileiro, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
       "A ausência completa de direitos políticos eleitorais no Brasil contemporâneo.",
       "O sucesso da cidadania regulada na universalização da proteção policial.",
       "A fragilidade histórica dos direitos civis (liberdade, segurança e justiça igualitária) mesmo quando direitos políticos e sociais já existem formalmente."
@@ -65264,10 +65264,10 @@ window.LIBERATO_QUESTIONS = [
     "answer": 4,
     "explanation": "Carvalho aponta que a garantia efetiva dos direitos civis para todos continua sendo o elo mais frágil da cidadania brasileira.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (A irrelevância do sistema de Justiça para a efetividade da cidadania democrática…). Carvalho aponta que a garantia efetiva dos direitos civis para todos continua sendo o elo mais frágil da cidadania brasileira.",
-      "Esta interpretação não corresponde ao caso analisado (A plena realização da sequência britânica de T. H. Marshall no território brasileiro…). Carvalho aponta que a garantia efetiva dos direitos civis para todos continua sendo o elo mais frágil da cidadania brasileira.",
-      "Esta interpretação não corresponde ao caso analisado (A ausência completa de direitos políticos eleitorais no Brasil contemporâneo…). Carvalho aponta que a garantia efetiva dos direitos civis para todos continua sendo o elo mais frágil da cidadania brasileira.",
-      "Esta interpretação não corresponde ao caso analisado (O sucesso da cidadania regulada na universalização da proteção policial…). Carvalho aponta que a garantia efetiva dos direitos civis para todos continua sendo o elo mais frágil da cidadania brasileira.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Carvalho aponta que a garantia efetiva dos direitos civis para todos continua sendo o elo mais frágil da cidadania brasileira.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Carvalho aponta que a garantia efetiva dos direitos civis para todos continua sendo o elo mais frágil da cidadania brasileira.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Carvalho aponta que a garantia efetiva dos direitos civis para todos continua sendo o elo mais frágil da cidadania brasileira.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Carvalho aponta que a garantia efetiva dos direitos civis para todos continua sendo o elo mais frágil da cidadania brasileira.",
       ""
     ],
     "difficulty": 3,
@@ -65284,8 +65284,8 @@ window.LIBERATO_QUESTIONS = [
     "prompt": "Em uma grande instituição, trabalhadores de limpeza e segurança terceirizados atuam lado a lado com servidores efetivos, mas recebem salários menores, não participam do mesmo sindicato e apresentam alta rotatividade anual. Sociologicamente (Graça Druck), esse arranjo evidencia:",
     "options": [
       "A precarização social do trabalho via terceirização, que fragmenta coletivos laborais e cria cidadanias de segunda classe no mesmo local de trabalho.",
-      "A democratização das relações de trabalho pela ampliação da representatividade sindical unificada.",
-      "A elevação uniforme da segurança laboral e dos salários em toda a cadeia produtiva.",
+      "A democratização das relações de trabalho pela ampliação da representatividade sindical unificada, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
+      "A elevação uniforme da segurança laboral e dos salários em toda a cadeia produtiva, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
       "O fortalecimento da solidariedade orgânica igualitária entre todos os trabalhadores da unidade.",
       "A superação definitiva da desigualdade salarial entre atividade-meio e atividade-fim."
     ],
@@ -65293,10 +65293,10 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Graça Druck documenta como a terceirização aprofunda a precarização, a rotatividade e a fragmentação política dos trabalhadores.",
     "wrongReasons": [
       "",
-      "Esta interpretação não corresponde ao caso analisado (A democratização das relações de trabalho pela ampliação da representatividade sindic…). Graça Druck documenta como a terceirização aprofunda a precarização, a rotatividade e a fragmentação política dos trabalhadores.",
-      "Esta interpretação não corresponde ao caso analisado (A elevação uniforme da segurança laboral e dos salários em toda a cadeia produtiva…). Graça Druck documenta como a terceirização aprofunda a precarização, a rotatividade e a fragmentação política dos trabalhadores.",
-      "Esta interpretação não corresponde ao caso analisado (O fortalecimento da solidariedade orgânica igualitária entre todos os trabalhadores d…). Graça Druck documenta como a terceirização aprofunda a precarização, a rotatividade e a fragmentação política dos trabalhadores.",
-      "Esta interpretação não corresponde ao caso analisado (A superação definitiva da desigualdade salarial entre atividade-meio e atividade-fim…). Graça Druck documenta como a terceirização aprofunda a precarização, a rotatividade e a fragmentação política dos trabalhadores."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Graça Druck documenta como a terceirização aprofunda a precarização, a rotatividade e a fragmentação política dos trabalhadores.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Graça Druck documenta como a terceirização aprofunda a precarização, a rotatividade e a fragmentação política dos trabalhadores.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Graça Druck documenta como a terceirização aprofunda a precarização, a rotatividade e a fragmentação política dos trabalhadores.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Graça Druck documenta como a terceirização aprofunda a precarização, a rotatividade e a fragmentação política dos trabalhadores."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -65320,11 +65320,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 1,
     "explanation": "Oracy Nogueira formulou a distinção clássica entre preconceito racial de marca (fenótipo, predominante no Brasil) e de origem (ascendência, nos EUA).",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (A genética comprova a existência de raças biológicas puras identificáveis por exames …). Oracy Nogueira formulou a distinção clássica entre preconceito racial de marca (fenótipo, predominante no Brasil) e de origem (ascendência, nos EUA).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Oracy Nogueira formulou a distinção clássica entre preconceito racial de marca (fenótipo, predominante no Brasil) e de origem (ascendência, nos EUA).",
       "",
-      "Esta interpretação não corresponde ao caso analisado (A autodeclaração sozinha tem valor biológico superior à leitura social do racismo…). Oracy Nogueira formulou a distinção clássica entre preconceito racial de marca (fenótipo, predominante no Brasil) e de origem (ascendência, nos EUA).",
-      "Esta interpretação não corresponde ao caso analisado (A heteroidentificação substitui a autodeclaração e dispensa critérios legais objetivo…). Oracy Nogueira formulou a distinção clássica entre preconceito racial de marca (fenótipo, predominante no Brasil) e de origem (ascendência, nos EUA).",
-      "Esta interpretação não corresponde ao caso analisado (O preconceito racial no Brasil baseia-se exclusivamente na origem geográfica de nasci…). Oracy Nogueira formulou a distinção clássica entre preconceito racial de marca (fenótipo, predominante no Brasil) e de origem (ascendência, nos EUA)."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Oracy Nogueira formulou a distinção clássica entre preconceito racial de marca (fenótipo, predominante no Brasil) e de origem (ascendência, nos EUA).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Oracy Nogueira formulou a distinção clássica entre preconceito racial de marca (fenótipo, predominante no Brasil) e de origem (ascendência, nos EUA).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Oracy Nogueira formulou a distinção clássica entre preconceito racial de marca (fenótipo, predominante no Brasil) e de origem (ascendência, nos EUA)."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -65339,8 +65339,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Uma montadora mantém a jornada diária de 8 horas, mas introduz um sistema automatizado que dobra a quantidade de peças produzidas por hora sem alterar o salário real dos operários. Na teoria de **Karl Marx**, essa estratégia amplia sobretudo a:",
     "options": [
-      "Renda fundiária feudal resultante da servidão camponesa medieval.",
-      "Mais-valia absoluta, obtida exclusivamente pela extensão da jornada para 14 horas diárias.",
+      "Renda fundiária feudal resultante da servidão camponesa medieval, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
+      "Mais-valia absoluta, obtida exclusivamente pela extensão da jornada para 14 horas diárias, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
       "Mais-valia relativa, ao reduzir o tempo de trabalho necessário à reprodução do valor da força de trabalho via ganho de produtividade.",
       "Solidariedade mecânica baseada na eliminação da divisão técnica do trabalho.",
       "Autonomia artesanal do operário sobre o ritmo e a concepção do produto."
@@ -65348,15 +65348,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 2,
     "explanation": "Aumento de produtividade mantendo a jornada fixa caracteriza a extração de mais-valia relativa.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Renda fundiária feudal resultante da servidão camponesa medieval…). Aumento de produtividade mantendo a jornada fixa caracteriza a extração de mais-valia relativa.",
-      "Esta interpretação não corresponde ao caso analisado (Mais-valia absoluta, obtida exclusivamente pela extensão da jornada para 14 horas diá…). Aumento de produtividade mantendo a jornada fixa caracteriza a extração de mais-valia relativa.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Aumento de produtividade mantendo a jornada fixa caracteriza a extração de mais-valia relativa.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Aumento de produtividade mantendo a jornada fixa caracteriza a extração de mais-valia relativa.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (Solidariedade mecânica baseada na eliminação da divisão técnica do trabalho…). Aumento de produtividade mantendo a jornada fixa caracteriza a extração de mais-valia relativa.",
-      "Esta interpretação não corresponde ao caso analisado (Autonomia artesanal do operário sobre o ritmo e a concepção do produto…). Aumento de produtividade mantendo a jornada fixa caracteriza a extração de mais-valia relativa."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Aumento de produtividade mantendo a jornada fixa caracteriza a extração de mais-valia relativa.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Aumento de produtividade mantendo a jornada fixa caracteriza a extração de mais-valia relativa."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho"
+    "lessonId": "esp_38_soc_marx"
   },
   {
     "id": "SOC_V23_147",
@@ -65367,8 +65367,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Uma secretaria estadual decide vincular bônus salariais de diretores exclusivamente à taxa de aprovação automática e ao ranking em provas padronizadas, gerando pressão para excluir alunos com dificuldade antes do dia do exame. À luz da sociologia da educação crítica, esse efeito demonstra:",
     "options": [
-      "A neutralidade técnica dos bônus por desempenho na melhoria universal da aprendizagem.",
-      "O êxito da avaliação formativa diagnóstica na inclusão de estudantes vulneráveis.",
+      "A neutralidade técnica dos bônus por desempenho na melhoria universal da aprendizagem, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
+      "O êxito da avaliação formativa diagnóstica na inclusão de estudantes vulneráveis, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
       "A concretização plena da gestão democrática participativa prevista na LDB.",
       "A distorção produzida pelo gerencialismo meritocrático de resultados, que incentiva seleção excludente e estreitamento curricular.",
       "A superação das desigualdades socioeconômicas pelo ranqueamento competitivo entre escolas."
@@ -65376,11 +65376,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 3,
     "explanation": "A literatura sobre *accountability* de alto impacto mostra efeitos perversos como seleção velada e treinamento mecânico para testes.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (A neutralidade técnica dos bônus por desempenho na melhoria universal da aprendizagem…). A literatura sobre *accountability* de alto impacto mostra efeitos perversos como seleção velada e treinamento mecânico para testes.",
-      "Esta interpretação não corresponde ao caso analisado (O êxito da avaliação formativa diagnóstica na inclusão de estudantes vulneráveis…). A literatura sobre *accountability* de alto impacto mostra efeitos perversos como seleção velada e treinamento mecânico para testes.",
-      "Esta interpretação não corresponde ao caso analisado (A concretização plena da gestão democrática participativa prevista na LDB…). A literatura sobre *accountability* de alto impacto mostra efeitos perversos como seleção velada e treinamento mecânico para testes.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A literatura sobre *accountability* de alto impacto mostra efeitos perversos como seleção velada e treinamento mecânico para testes.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A literatura sobre *accountability* de alto impacto mostra efeitos perversos como seleção velada e treinamento mecânico para testes.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A literatura sobre *accountability* de alto impacto mostra efeitos perversos como seleção velada e treinamento mecânico para testes.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (A superação das desigualdades socioeconômicas pelo ranqueamento competitivo entre esc…). A literatura sobre *accountability* de alto impacto mostra efeitos perversos como seleção velada e treinamento mecânico para testes."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A literatura sobre *accountability* de alto impacto mostra efeitos perversos como seleção velada e treinamento mecânico para testes."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -65395,8 +65395,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Durante uma campanha eleitoral, redes automatizadas de perfis falsos disseminam notícias fabricadas segmentadas por perfil psicológico de eleitores, dificultando a verificação factual coletiva. Em diálogo com **Jürgen Habermas**, esse fenômeno representa:",
     "options": [
-      "Um processo espontâneo de consenso discursivo livre de coerções econômicas.",
-      "O fortalecimento da racionalidade comunicativa orientada ao entendimento mútuo transparente.",
+      "Um processo espontâneo de consenso discursivo livre de coerções econômicas, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
+      "O fortalecimento da racionalidade comunicativa orientada ao entendimento mútuo transparente, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
       "O exercício legítimo da neutralidade axiológica na circulação democrática de ideias.",
       "A extinção da assimetria informacional graças à democratização comercial dos dados.",
       "A degradação da esfera pública deliberativa pela manipulação estratégica que bloqueia a formação racional da opinião pública."
@@ -65404,15 +65404,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 4,
     "explanation": "A manipulação algorítmica e a desinformação substituem o agir comunicativo pelo agir estratégico oculto.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Um processo espontâneo de consenso discursivo livre de coerções econômicas…). A manipulação algorítmica e a desinformação substituem o agir comunicativo pelo agir estratégico oculto.",
-      "Esta interpretação não corresponde ao caso analisado (O fortalecimento da racionalidade comunicativa orientada ao entendimento mútuo transp…). A manipulação algorítmica e a desinformação substituem o agir comunicativo pelo agir estratégico oculto.",
-      "Esta interpretação não corresponde ao caso analisado (O exercício legítimo da neutralidade axiológica na circulação democrática de ideias…). A manipulação algorítmica e a desinformação substituem o agir comunicativo pelo agir estratégico oculto.",
-      "Esta interpretação não corresponde ao caso analisado (A extinção da assimetria informacional graças à democratização comercial dos dados…). A manipulação algorítmica e a desinformação substituem o agir comunicativo pelo agir estratégico oculto.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A manipulação algorítmica e a desinformação substituem o agir comunicativo pelo agir estratégico oculto.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A manipulação algorítmica e a desinformação substituem o agir comunicativo pelo agir estratégico oculto.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A manipulação algorítmica e a desinformação substituem o agir comunicativo pelo agir estratégico oculto.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A manipulação algorítmica e a desinformação substituem o agir comunicativo pelo agir estratégico oculto.",
       ""
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_40_soc_frankfurt_habermas"
   },
   {
     "id": "SOC_V23_149",
@@ -65424,8 +65424,8 @@ window.LIBERATO_QUESTIONS = [
     "prompt": "Um museu municipal dedica 95% de seu acervo permanente a famílias europeias imigrantes, omitindo a presença histórica de povos indígenas originários e trabalhadores negros que construíram a cidade. Na perspectiva sociológica contemporânea, essa escolha curatorial evidencia:",
     "options": [
       "Disputa simbólica pela memória social e apagamento histórico (epistemicídio) das matrizes negras e indígenas.",
-      "Registro neutro e objetivo da história local sem qualquer seletividade política.",
-      "Aplicação integral da perspectiva multicultural emancipatória nas políticas culturais.",
+      "Registro neutro e objetivo da história local sem qualquer seletividade política, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
+      "Aplicação integral da perspectiva multicultural emancipatória nas políticas culturais, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
       "Ausência empírica de contribuições indígenas e africanas na formação urbana brasileira.",
       "Superação do eurocentrismo pela valorização exclusiva da herança europeia."
     ],
@@ -65433,10 +65433,10 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A memória coletiva (Maurice Halbwachs, Michael Pollak) é campo de disputa: o que um museu escolhe lembrar ou silenciar expressa relações de poder.",
     "wrongReasons": [
       "",
-      "Esta interpretação não corresponde ao caso analisado (Registro neutro e objetivo da história local sem qualquer seletividade política…). A memória coletiva (Maurice Halbwachs, Michael Pollak) é campo de disputa: o que um museu escolhe lembrar ou silenciar expressa relações de poder.",
-      "Esta interpretação não corresponde ao caso analisado (Aplicação integral da perspectiva multicultural emancipatória nas políticas culturais…). A memória coletiva (Maurice Halbwachs, Michael Pollak) é campo de disputa: o que um museu escolhe lembrar ou silenciar expressa relações de poder.",
-      "Esta interpretação não corresponde ao caso analisado (Ausência empírica de contribuições indígenas e africanas na formação urbana brasileir…). A memória coletiva (Maurice Halbwachs, Michael Pollak) é campo de disputa: o que um museu escolhe lembrar ou silenciar expressa relações de poder.",
-      "Esta interpretação não corresponde ao caso analisado (Superação do eurocentrismo pela valorização exclusiva da herança europeia…). A memória coletiva (Maurice Halbwachs, Michael Pollak) é campo de disputa: o que um museu escolhe lembrar ou silenciar expressa relações de poder."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A memória coletiva (Maurice Halbwachs, Michael Pollak) é campo de disputa: o que um museu escolhe lembrar ou silenciar expressa relações de poder.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A memória coletiva (Maurice Halbwachs, Michael Pollak) é campo de disputa: o que um museu escolhe lembrar ou silenciar expressa relações de poder.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A memória coletiva (Maurice Halbwachs, Michael Pollak) é campo de disputa: o que um museu escolhe lembrar ou silenciar expressa relações de poder.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A memória coletiva (Maurice Halbwachs, Michael Pollak) é campo de disputa: o que um museu escolhe lembrar ou silenciar expressa relações de poder."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -65460,11 +65460,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 1,
     "explanation": "Transferências de renda garantidas como direito social reduzem a vulnerabilidade extrema às crises do mercado (desmercadorização).",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Intensificar a mercantilização completa da força de trabalho sem redes de proteção…). Transferências de renda garantidas como direito social reduzem a vulnerabilidade extrema às crises do mercado (desmercadorização).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Transferências de renda garantidas como direito social reduzem a vulnerabilidade extrema às crises do mercado (desmercadorização).",
       "",
-      "Esta interpretação não corresponde ao caso analisado (Restaurar o modelo liberal puro do século XIX baseado na autorregulação irrestrita…). Transferências de renda garantidas como direito social reduzem a vulnerabilidade extrema às crises do mercado (desmercadorização).",
-      "Esta interpretação não corresponde ao caso analisado (Eliminar a necessidade de políticas públicas de educação e saúde gratuitas…). Transferências de renda garantidas como direito social reduzem a vulnerabilidade extrema às crises do mercado (desmercadorização).",
-      "Esta interpretação não corresponde ao caso analisado (Substituir a cidadania universal pelo clientelismo privado assistencialista…). Transferências de renda garantidas como direito social reduzem a vulnerabilidade extrema às crises do mercado (desmercadorização)."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Transferências de renda garantidas como direito social reduzem a vulnerabilidade extrema às crises do mercado (desmercadorização).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Transferências de renda garantidas como direito social reduzem a vulnerabilidade extrema às crises do mercado (desmercadorização).",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Transferências de renda garantidas como direito social reduzem a vulnerabilidade extrema às crises do mercado (desmercadorização)."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -65479,8 +65479,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Uma equipe docente pretende publicar em revista científica relatos sensíveis coletados com adolescentes da escola sobre violência doméstica, incluindo nomes reais e turmas dos estudantes sem autorização dos responsáveis. Sob a ótica da **ética em pesquisa em Ciências Sociais**, o procedimento:",
     "options": [
-      "Dispensa aprovação ética e consentimento por ter sido realizado no interior de uma escola pública.",
-      "É plenamente adequado porque a transparência científica exige identificar nominalmente todos os entrevistados.",
+      "Dispensa aprovação ética e consentimento por ter sido realizado no interior de uma escola pública, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
+      "É plenamente adequado porque a transparência científica exige identificar nominalmente todos os entrevistados, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
       "Viola princípios éticos fundamentais (anonimato, sigilo, proteção a vulneráveis e consentimento livre e esclarecido/assentimento).",
       "Garante maior validade estatística ao expor publicamente a identidade dos participantes.",
       "Cumpre integralmente o Estatuto da Criança e do Adolescente ao divulgar casos individuais."
@@ -65488,11 +65488,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 2,
     "explanation": "A ética em pesquisa com seres humanos (Resolução CNS nº 510/2016) e o ECA exigem sigilo, proteção de dados e consentimento/assentimento.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Dispensa aprovação ética e consentimento por ter sido realizado no interior de uma es…). A ética em pesquisa com seres humanos (Resolução CNS nº 510/2016) e o ECA exigem sigilo, proteção de dados e consentimento/assentimento.",
-      "Esta interpretação não corresponde ao caso analisado (É plenamente adequado porque a transparência científica exige identificar nominalment…). A ética em pesquisa com seres humanos (Resolução CNS nº 510/2016) e o ECA exigem sigilo, proteção de dados e consentimento/assentimento.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A ética em pesquisa com seres humanos (Resolução CNS nº 510/2016) e o ECA exigem sigilo, proteção de dados e consentimento/assentimento.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A ética em pesquisa com seres humanos (Resolução CNS nº 510/2016) e o ECA exigem sigilo, proteção de dados e consentimento/assentimento.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (Garante maior validade estatística ao expor publicamente a identidade dos participant…). A ética em pesquisa com seres humanos (Resolução CNS nº 510/2016) e o ECA exigem sigilo, proteção de dados e consentimento/assentimento.",
-      "Esta interpretação não corresponde ao caso analisado (Cumpre integralmente o Estatuto da Criança e do Adolescente ao divulgar casos individ…). A ética em pesquisa com seres humanos (Resolução CNS nº 510/2016) e o ECA exigem sigilo, proteção de dados e consentimento/assentimento."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A ética em pesquisa com seres humanos (Resolução CNS nº 510/2016) e o ECA exigem sigilo, proteção de dados e consentimento/assentimento.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A ética em pesquisa com seres humanos (Resolução CNS nº 510/2016) e o ECA exigem sigilo, proteção de dados e consentimento/assentimento."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -65507,8 +65507,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Uma instituição hospitalar substitui antigos ritos tradicionais de cuidado por protocolos clínicos baseados em evidências estatísticas, prontuários eletrônicos e metas mensuráveis de eficiência. Na sociologia de **Max Weber**, essa transformação ilustra:",
     "options": [
-      "A dissolução da divisão técnica do trabalho em favor da solidariedade mecânica.",
-      "O retorno ao estado teológico descrito por Auguste Comte.",
+      "A dissolução da divisão técnica do trabalho em favor da solidariedade mecânica, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
+      "O retorno ao estado teológico descrito por Auguste Comte, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
       "A prevalência da dominação carismática sobre regras impessoais.",
       "O processo de racionalização moderna e burocratização orientada à calculabilidade técnica.",
       "O fim da especialização profissional nas organizações contemporâneas."
@@ -65516,15 +65516,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 3,
     "explanation": "Calculabilidade, protocolos impessoais e especialização técnica são traços centrais da racionalização weberiana.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (A dissolução da divisão técnica do trabalho em favor da solidariedade mecânica…). Calculabilidade, protocolos impessoais e especialização técnica são traços centrais da racionalização weberiana.",
-      "Esta interpretação não corresponde ao caso analisado (O retorno ao estado teológico descrito por Auguste Comte…). Calculabilidade, protocolos impessoais e especialização técnica são traços centrais da racionalização weberiana.",
-      "Esta interpretação não corresponde ao caso analisado (A prevalência da dominação carismática sobre regras impessoais…). Calculabilidade, protocolos impessoais e especialização técnica são traços centrais da racionalização weberiana.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Calculabilidade, protocolos impessoais e especialização técnica são traços centrais da racionalização weberiana.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Calculabilidade, protocolos impessoais e especialização técnica são traços centrais da racionalização weberiana.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Calculabilidade, protocolos impessoais e especialização técnica são traços centrais da racionalização weberiana.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (O fim da especialização profissional nas organizações contemporâneas…). Calculabilidade, protocolos impessoais e especialização técnica são traços centrais da racionalização weberiana."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Calculabilidade, protocolos impessoais e especialização técnica são traços centrais da racionalização weberiana."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho"
+    "lessonId": "esp_37_soc_weber"
   },
   {
     "id": "SOC_V23_153",
@@ -65535,8 +65535,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Um diagnóstico institucional revela que 68% dos estudantes que abandonam o curso técnico noturno trabalham mais de 40 horas semanais e enfrentam transporte precário. Uma interpretação sociológica rigorosa conclui que:",
     "options": [
-      "Fatores externos à sala de aula são irrelevantes para explicar o fracasso escolar.",
-      "O abandono escolar comprova falta de aptidão cognitiva natural dos estudantes trabalhadores.",
+      "Fatores externos à sala de aula são irrelevantes para explicar o fracasso escolar, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
+      "O abandono escolar comprova falta de aptidão cognitiva natural dos estudantes trabalhadores, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
       "A única solução eficaz é endurecer o regime disciplinar punitivo contra atrasos e faltas.",
       "A escola técnica deve restringir o ingresso apenas a jovens que não precisem trabalhar.",
       "A evasão decorre de determinantes socioeconômicos estruturais que exigem políticas de permanência (assistência estudantil, flexibilização pedagógica e acolhimento), e não de mero desinteresse individual."
@@ -65544,10 +65544,10 @@ window.LIBERATO_QUESTIONS = [
     "answer": 4,
     "explanation": "A sociologia da educação vincula a permanência escolar às condições materiais de existência e às políticas de assistência estudantil.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Fatores externos à sala de aula são irrelevantes para explicar o fracasso escolar…). A sociologia da educação vincula a permanência escolar às condições materiais de existência e às políticas de assistência estudantil.",
-      "Esta interpretação não corresponde ao caso analisado (O abandono escolar comprova falta de aptidão cognitiva natural dos estudantes trabalh…). A sociologia da educação vincula a permanência escolar às condições materiais de existência e às políticas de assistência estudantil.",
-      "Esta interpretação não corresponde ao caso analisado (A única solução eficaz é endurecer o regime disciplinar punitivo contra atrasos e fal…). A sociologia da educação vincula a permanência escolar às condições materiais de existência e às políticas de assistência estudantil.",
-      "Esta interpretação não corresponde ao caso analisado (A escola técnica deve restringir o ingresso apenas a jovens que não precisem trabalha…). A sociologia da educação vincula a permanência escolar às condições materiais de existência e às políticas de assistência estudantil.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A sociologia da educação vincula a permanência escolar às condições materiais de existência e às políticas de assistência estudantil.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A sociologia da educação vincula a permanência escolar às condições materiais de existência e às políticas de assistência estudantil.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A sociologia da educação vincula a permanência escolar às condições materiais de existência e às políticas de assistência estudantil.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A sociologia da educação vincula a permanência escolar às condições materiais de existência e às políticas de assistência estudantil.",
       ""
     ],
     "difficulty": 3,
@@ -65564,8 +65564,8 @@ window.LIBERATO_QUESTIONS = [
     "prompt": "Ao analisar hábitos culturais de diferentes frações de classe em uma capital brasileira, um estudo constata que famílias com alto capital econômico e baixo capital escolar consomem bens de luxo ostensivo, enquanto professores universitários com renda intermediária priorizam cinema independente e literatura clássica. Esse padrão ilustra:",
     "options": [
       "A estrutura quiástica do espaço social em Bourdieu, diferenciando volume total e composição relativa entre capital econômico e capital cultural.",
-      "A homogeneização absoluta dos gostos individuais provocada pela igualdade de acesso à internet.",
-      "A inexistência de relação entre profissão, escolaridade e escolhas estéticas cotidianas.",
+      "A homogeneização absoluta dos gostos individuais provocada pela igualdade de acesso à internet, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
+      "A inexistência de relação entre profissão, escolaridade e escolhas estéticas cotidianas, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
       "O determinismo puramente monetário, no qual quem ganha mais consome sempre a arte mais legítima.",
       "A superação definitiva das barreiras simbólicas entre classes sociais no Brasil."
     ],
@@ -65573,10 +65573,10 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em *A Distinção*, Bourdieu demonstra que não importa apenas o volume total de capital, mas a proporção entre capital econômico e capital cultural.",
     "wrongReasons": [
       "",
-      "Esta interpretação não corresponde ao caso analisado (A homogeneização absoluta dos gostos individuais provocada pela igualdade de acesso à…). Em *A Distinção*, Bourdieu demonstra que não importa apenas o volume total de capital, mas a proporção entre capital econômico e capital cultural.",
-      "Esta interpretação não corresponde ao caso analisado (A inexistência de relação entre profissão, escolaridade e escolhas estéticas cotidian…). Em *A Distinção*, Bourdieu demonstra que não importa apenas o volume total de capital, mas a proporção entre capital econômico e capital cultural.",
-      "Esta interpretação não corresponde ao caso analisado (O determinismo puramente monetário, no qual quem ganha mais consome sempre a arte mai…). Em *A Distinção*, Bourdieu demonstra que não importa apenas o volume total de capital, mas a proporção entre capital econômico e capital cultural.",
-      "Esta interpretação não corresponde ao caso analisado (A superação definitiva das barreiras simbólicas entre classes sociais no Brasil…). Em *A Distinção*, Bourdieu demonstra que não importa apenas o volume total de capital, mas a proporção entre capital econômico e capital cultural."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Em *A Distinção*, Bourdieu demonstra que não importa apenas o volume total de capital, mas a proporção entre capital econômico e capital cultural.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Em *A Distinção*, Bourdieu demonstra que não importa apenas o volume total de capital, mas a proporção entre capital econômico e capital cultural.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Em *A Distinção*, Bourdieu demonstra que não importa apenas o volume total de capital, mas a proporção entre capital econômico e capital cultural.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Em *A Distinção*, Bourdieu demonstra que não importa apenas o volume total de capital, mas a proporção entre capital econômico e capital cultural."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -65600,11 +65600,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 1,
     "explanation": "Furtado e a CEPAL demonstram que o subdesenvolvimento brasileiro reproduz heterogeneidade estrutural e concentração regional.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Uma diferença cultural imutável decorrente do determinismo climático tropical…). Furtado e a CEPAL demonstram que o subdesenvolvimento brasileiro reproduz heterogeneidade estrutural e concentração regional.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Furtado e a CEPAL demonstram que o subdesenvolvimento brasileiro reproduz heterogeneidade estrutural e concentração regional.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (Um desequilíbrio momentâneo que o mercado desregulado corrige automaticamente sem pla…). Furtado e a CEPAL demonstram que o subdesenvolvimento brasileiro reproduz heterogeneidade estrutural e concentração regional.",
-      "Esta interpretação não corresponde ao caso analisado (A prova de que a industrialização brasileira distribuiu homogeneamente a riqueza pelo…). Furtado e a CEPAL demonstram que o subdesenvolvimento brasileiro reproduz heterogeneidade estrutural e concentração regional.",
-      "Esta interpretação não corresponde ao caso analisado (Um fenômeno exclusivamente demográfico sem relação com a estrutura agrária e fiscal…). Furtado e a CEPAL demonstram que o subdesenvolvimento brasileiro reproduz heterogeneidade estrutural e concentração regional."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Furtado e a CEPAL demonstram que o subdesenvolvimento brasileiro reproduz heterogeneidade estrutural e concentração regional.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Furtado e a CEPAL demonstram que o subdesenvolvimento brasileiro reproduz heterogeneidade estrutural e concentração regional.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Furtado e a CEPAL demonstram que o subdesenvolvimento brasileiro reproduz heterogeneidade estrutural e concentração regional."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -65619,8 +65619,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Estudantes de um curso técnico de Mecânica e Sociologia desenvolvem, junto a agricultores familiares da região, um sistema de irrigação de baixo custo com materiais acessíveis, código aberto e manutenção autônoma pela comunidade. Segundo **Renato Dagnino**, essa iniciativa exemplifica:",
     "options": [
-      "Determinismo tecnológico neutro que dispensa o diálogo com os usuários locais.",
-      "Tecnologia convencional proprietária orientada exclusivamente à maximização de patentes privadas.",
+      "Determinismo tecnológico neutro que dispensa o diálogo com os usuários locais, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
+      "Tecnologia convencional proprietária orientada exclusivamente à maximização de patentes privadas, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
       "Tecnologia social, construída participativamente para inclusão social e autonomia comunitária, superando o viés excludente da tecnologia convencional.",
       "Precarização do ensino técnico por afastar os estudantes do rigor científico.",
       "Substituição do conhecimento científico por improviso sem fundamentação técnica."
@@ -65628,11 +65628,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 2,
     "explanation": "A tecnologia social alia rigor técnico, participação coletiva, reaplicabilidade e foco na resolução de problemas sociais reais.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Determinismo tecnológico neutro que dispensa o diálogo com os usuários locais…). A tecnologia social alia rigor técnico, participação coletiva, reaplicabilidade e foco na resolução de problemas sociais reais.",
-      "Esta interpretação não corresponde ao caso analisado (Tecnologia convencional proprietária orientada exclusivamente à maximização de patent…). A tecnologia social alia rigor técnico, participação coletiva, reaplicabilidade e foco na resolução de problemas sociais reais.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A tecnologia social alia rigor técnico, participação coletiva, reaplicabilidade e foco na resolução de problemas sociais reais.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A tecnologia social alia rigor técnico, participação coletiva, reaplicabilidade e foco na resolução de problemas sociais reais.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (Precarização do ensino técnico por afastar os estudantes do rigor científico…). A tecnologia social alia rigor técnico, participação coletiva, reaplicabilidade e foco na resolução de problemas sociais reais.",
-      "Esta interpretação não corresponde ao caso analisado (Substituição do conhecimento científico por improviso sem fundamentação técnica…). A tecnologia social alia rigor técnico, participação coletiva, reaplicabilidade e foco na resolução de problemas sociais reais."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A tecnologia social alia rigor técnico, participação coletiva, reaplicabilidade e foco na resolução de problemas sociais reais.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A tecnologia social alia rigor técnico, participação coletiva, reaplicabilidade e foco na resolução de problemas sociais reais."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -65647,8 +65647,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Estudantes secundaristas organizam assembleias abertas, comissões de comunicação e reuniões com gestores públicos para reivindicar melhorias na merenda e na infraestrutura dos laboratórios. Sociologicamente, essa mobilização evidencia:",
     "options": [
-      "Violação do princípio constitucional da gestão democrática do ensino público.",
-      "Anomia juvenil destrutiva desprovida de pauta coletiva ou organização institucional.",
+      "Violação do princípio constitucional da gestão democrática do ensino público, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
+      "Anomia juvenil destrutiva desprovida de pauta coletiva ou organização institucional, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
       "Apatia política generalizada típica de gerações hiperconectadas.",
       "Protagonismo juvenil e ação coletiva democrática que articula reivindicação material e formação política cidadã.",
       "Movimento corporativo tradicional restrito a sindicatos industriais."
@@ -65656,11 +65656,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 3,
     "explanation": "A organização estudantil (como grêmios e assembleias) é forma legítima de participação política juvenil e exercício da cidadania.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Violação do princípio constitucional da gestão democrática do ensino público…). A organização estudantil (como grêmios e assembleias) é forma legítima de participação política juvenil e exercício da cidadania.",
-      "Esta interpretação não corresponde ao caso analisado (Anomia juvenil destrutiva desprovida de pauta coletiva ou organização institucional…). A organização estudantil (como grêmios e assembleias) é forma legítima de participação política juvenil e exercício da cidadania.",
-      "Esta interpretação não corresponde ao caso analisado (Apatia política generalizada típica de gerações hiperconectadas…). A organização estudantil (como grêmios e assembleias) é forma legítima de participação política juvenil e exercício da cidadania.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A organização estudantil (como grêmios e assembleias) é forma legítima de participação política juvenil e exercício da cidadania.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A organização estudantil (como grêmios e assembleias) é forma legítima de participação política juvenil e exercício da cidadania.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A organização estudantil (como grêmios e assembleias) é forma legítima de participação política juvenil e exercício da cidadania.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (Movimento corporativo tradicional restrito a sindicatos industriais…). A organização estudantil (como grêmios e assembleias) é forma legítima de participação política juvenil e exercício da cidadania."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A organização estudantil (como grêmios e assembleias) é forma legítima de participação política juvenil e exercício da cidadania."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -65675,8 +65675,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Uma paralisação no setor de transporte rodoviário afeta em poucos dias hospitais, escolas, supermercados e indústrias de todo o país. Na terminologia de **Émile Durkheim**, essa vulnerabilidade mútua demonstra:",
     "options": [
-      "A independência completa entre as esferas econômica, educacional e sanitária.",
-      "A predominância da solidariedade mecânica baseada na autossuficiência de cada segmento local.",
+      "A independência completa entre as esferas econômica, educacional e sanitária, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
+      "A predominância da solidariedade mecânica baseada na autossuficiência de cada segmento local, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
       "A ausência de divisão social do trabalho nas economias urbanas contemporâneas.",
       "O retorno imediato às comunidades pré-industriais regidas pelo direito repressivo.",
       "A elevada interdependência funcional típica da solidariedade orgânica nas sociedades com complexa divisão do trabalho."
@@ -65684,15 +65684,15 @@ window.LIBERATO_QUESTIONS = [
     "answer": 4,
     "explanation": "Na solidariedade orgânica, cada setor desempenha função especializada indispensável ao funcionamento do conjunto social.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (A independência completa entre as esferas econômica, educacional e sanitária…). Na solidariedade orgânica, cada setor desempenha função especializada indispensável ao funcionamento do conjunto social.",
-      "Esta interpretação não corresponde ao caso analisado (A predominância da solidariedade mecânica baseada na autossuficiência de cada segment…). Na solidariedade orgânica, cada setor desempenha função especializada indispensável ao funcionamento do conjunto social.",
-      "Esta interpretação não corresponde ao caso analisado (A ausência de divisão social do trabalho nas economias urbanas contemporâneas…). Na solidariedade orgânica, cada setor desempenha função especializada indispensável ao funcionamento do conjunto social.",
-      "Esta interpretação não corresponde ao caso analisado (O retorno imediato às comunidades pré-industriais regidas pelo direito repressivo…). Na solidariedade orgânica, cada setor desempenha função especializada indispensável ao funcionamento do conjunto social.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Na solidariedade orgânica, cada setor desempenha função especializada indispensável ao funcionamento do conjunto social.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Na solidariedade orgânica, cada setor desempenha função especializada indispensável ao funcionamento do conjunto social.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Na solidariedade orgânica, cada setor desempenha função especializada indispensável ao funcionamento do conjunto social.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Na solidariedade orgânica, cada setor desempenha função especializada indispensável ao funcionamento do conjunto social.",
       ""
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho"
+    "lessonId": "esp_36_soc_durkheim"
   },
   {
     "id": "SOC_V23_159",
@@ -65704,8 +65704,8 @@ window.LIBERATO_QUESTIONS = [
     "prompt": "Uma instituição pública de Ensino Médio Integrado oferece formação científica sólida em Ciências Humanas, da Natureza e Linguagens articulada à pesquisa tecnológica em oficinas, preparando os jovens tanto para o mundo do trabalho quanto para a universidade e a cidadania crítica. Esse desenho aproxima-se do ideal gramsciano de:",
     "options": [
       "Escola unitária, voltada a superar a dualidade histórica entre formação intelectual para elites e adestramento manual para trabalhadores.",
-      "Dualismo educacional estrutural que separa precocemente futuros dirigentes e executores.",
-      "Pedagogia tecnicista restrita ao treinamento operacional de tarefas fragmentadas.",
+      "Dualismo educacional estrutural que separa precocemente futuros dirigentes e executores, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
+      "Pedagogia tecnicista restrita ao treinamento operacional de tarefas fragmentadas, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
       "Ensino propedêutico elitista desconectado do mundo do trabalho e da técnica.",
       "Desescolarização informal centrada apenas em tutoriais digitais privados."
     ],
@@ -65713,10 +65713,10 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A escola unitária de Gramsci (e o Ensino Médio Integrado no Brasil) busca superar a cisão entre trabalho intelectual e manual.",
     "wrongReasons": [
       "",
-      "Esta interpretação não corresponde ao caso analisado (Dualismo educacional estrutural que separa precocemente futuros dirigentes e executor…). A escola unitária de Gramsci (e o Ensino Médio Integrado no Brasil) busca superar a cisão entre trabalho intelectual e manual.",
-      "Esta interpretação não corresponde ao caso analisado (Pedagogia tecnicista restrita ao treinamento operacional de tarefas fragmentadas…). A escola unitária de Gramsci (e o Ensino Médio Integrado no Brasil) busca superar a cisão entre trabalho intelectual e manual.",
-      "Esta interpretação não corresponde ao caso analisado (Ensino propedêutico elitista desconectado do mundo do trabalho e da técnica…). A escola unitária de Gramsci (e o Ensino Médio Integrado no Brasil) busca superar a cisão entre trabalho intelectual e manual.",
-      "Esta interpretação não corresponde ao caso analisado (Desescolarização informal centrada apenas em tutoriais digitais privados…). A escola unitária de Gramsci (e o Ensino Médio Integrado no Brasil) busca superar a cisão entre trabalho intelectual e manual."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A escola unitária de Gramsci (e o Ensino Médio Integrado no Brasil) busca superar a cisão entre trabalho intelectual e manual.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A escola unitária de Gramsci (e o Ensino Médio Integrado no Brasil) busca superar a cisão entre trabalho intelectual e manual.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A escola unitária de Gramsci (e o Ensino Médio Integrado no Brasil) busca superar a cisão entre trabalho intelectual e manual.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A escola unitária de Gramsci (e o Ensino Médio Integrado no Brasil) busca superar a cisão entre trabalho intelectual e manual."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -65740,11 +65740,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 1,
     "explanation": "A crítica sociológica distingue intercâmbio intercultural equitativo de apropriação mercantil assimétrica.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Interculturalidade crítica baseada em diálogo horizontal e justiça distributiva…). A crítica sociológica distingue intercâmbio intercultural equitativo de apropriação mercantil assimétrica.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A crítica sociológica distingue intercâmbio intercultural equitativo de apropriação mercantil assimétrica.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (Troca cultural simétrica benéfica que elimina automaticamente conflitos fundiários…). A crítica sociológica distingue intercâmbio intercultural equitativo de apropriação mercantil assimétrica.",
-      "Esta interpretação não corresponde ao caso analisado (Respeito integral à propriedade intelectual coletiva dos povos originários…). A crítica sociológica distingue intercâmbio intercultural equitativo de apropriação mercantil assimétrica.",
-      "Esta interpretação não corresponde ao caso analisado (Superação do etnocentrismo pelo livre mercado da moda internacional…). A crítica sociológica distingue intercâmbio intercultural equitativo de apropriação mercantil assimétrica."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A crítica sociológica distingue intercâmbio intercultural equitativo de apropriação mercantil assimétrica.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A crítica sociológica distingue intercâmbio intercultural equitativo de apropriação mercantil assimétrica.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A crítica sociológica distingue intercâmbio intercultural equitativo de apropriação mercantil assimétrica."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -65759,8 +65759,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Auditorias fiscais resgatam trabalhadores em vinícolas e fazendas contemporâneas submetidos a servidão por dívida, jornadas exaustivas e alojamentos degradantes. À luz da sociologia histórica brasileira (Florestan, Marini, José de Souza Martins), esse fenômeno demonstra que:",
     "options": [
-      "Trata-se de fenômeno restrito a regiões sem qualquer vínculo com mercados exportadores modernos.",
-      "O trabalho forçado desapareceu por completo do território brasileiro após a Lei Áurea de 1888.",
+      "Trata-se de fenômeno restrito a regiões sem qualquer vínculo com mercados exportadores modernos, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
+      "O trabalho forçado desapareceu por completo do território brasileiro após a Lei Áurea de 1888, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
       "Formas contemporâneas de trabalho análogo à escravidão não são meros resquícios isolados do passado, mas articulam-se a cadeias produtivas capitalistas modernas para comprimir custos.",
       "A superexploração ocorre apenas em setores digitais, inexistindo no agronegócio tecnificado.",
       "A fiscalização trabalhista é ineficaz e desnecessária diante da autorregulação empresarial."
@@ -65768,11 +65768,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 2,
     "explanation": "José de Souza Martins analisa como relações aparentemente arcaicas são recriadas funcionalmente na fronteira do capitalismo moderno.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Trata-se de fenômeno restrito a regiões sem qualquer vínculo com mercados exportadore…). José de Souza Martins analisa como relações aparentemente arcaicas são recriadas funcionalmente na fronteira do capitalismo moderno.",
-      "Esta interpretação não corresponde ao caso analisado (O trabalho forçado desapareceu por completo do território brasileiro após a Lei Áurea…). José de Souza Martins analisa como relações aparentemente arcaicas são recriadas funcionalmente na fronteira do capitalismo moderno.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. José de Souza Martins analisa como relações aparentemente arcaicas são recriadas funcionalmente na fronteira do capitalismo moderno.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. José de Souza Martins analisa como relações aparentemente arcaicas são recriadas funcionalmente na fronteira do capitalismo moderno.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (A superexploração ocorre apenas em setores digitais, inexistindo no agronegócio tecni…). José de Souza Martins analisa como relações aparentemente arcaicas são recriadas funcionalmente na fronteira do capitalismo moderno.",
-      "Esta interpretação não corresponde ao caso analisado (A fiscalização trabalhista é ineficaz e desnecessária diante da autorregulação empres…). José de Souza Martins analisa como relações aparentemente arcaicas são recriadas funcionalmente na fronteira do capitalismo moderno."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. José de Souza Martins analisa como relações aparentemente arcaicas são recriadas funcionalmente na fronteira do capitalismo moderno.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. José de Souza Martins analisa como relações aparentemente arcaicas são recriadas funcionalmente na fronteira do capitalismo moderno."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -65787,8 +65787,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Uma pesquisa sindical revela que, após a adoção do teletrabalho sem controle de desconexão, 74% dos trabalhadores passaram a responder e-mails corporativos à noite e nos fins de semana, relatando ansiedade e perda de fronteiras entre casa e trabalho. Esse fenômeno expressa:",
     "options": [
-      "A eliminação definitiva dos riscos psicossociais no trabalho contemporâneo.",
-      "A redução espontânea da jornada de trabalho garantida pelas tecnologias digitais.",
+      "A eliminação definitiva dos riscos psicossociais no trabalho contemporâneo, reduzindo o fenômeno analisado a fatores meramente individuais e desvinculados das relações de poder.",
+      "A redução espontânea da jornada de trabalho garantida pelas tecnologias digitais, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
       "A separação rígida entre espaço doméstico e tempo produtivo típica do fordismo fabril.",
       "A extensão difusa da jornada e a captura da subjetividade sob o trabalho digital flexível, demandando o direito à desconexão.",
       "A conquista de autonomia plena dos trabalhadores sobre o ritmo de produção."
@@ -65796,11 +65796,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 3,
     "explanation": "A digitalização borra fronteiras espaço-temporais e intensifica a disponibilidade permanente, tornando central a pauta do direito à desconexão.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (A eliminação definitiva dos riscos psicossociais no trabalho contemporâneo…). A digitalização borra fronteiras espaço-temporais e intensifica a disponibilidade permanente, tornando central a pauta do direito à desconexão.",
-      "Esta interpretação não corresponde ao caso analisado (A redução espontânea da jornada de trabalho garantida pelas tecnologias digitais…). A digitalização borra fronteiras espaço-temporais e intensifica a disponibilidade permanente, tornando central a pauta do direito à desconexão.",
-      "Esta interpretação não corresponde ao caso analisado (A separação rígida entre espaço doméstico e tempo produtivo típica do fordismo fabril…). A digitalização borra fronteiras espaço-temporais e intensifica a disponibilidade permanente, tornando central a pauta do direito à desconexão.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A digitalização borra fronteiras espaço-temporais e intensifica a disponibilidade permanente, tornando central a pauta do direito à desconexão.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A digitalização borra fronteiras espaço-temporais e intensifica a disponibilidade permanente, tornando central a pauta do direito à desconexão.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A digitalização borra fronteiras espaço-temporais e intensifica a disponibilidade permanente, tornando central a pauta do direito à desconexão.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (A conquista de autonomia plena dos trabalhadores sobre o ritmo de produção…). A digitalização borra fronteiras espaço-temporais e intensifica a disponibilidade permanente, tornando central a pauta do direito à desconexão."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A digitalização borra fronteiras espaço-temporais e intensifica a disponibilidade permanente, tornando central a pauta do direito à desconexão."
     ],
     "difficulty": 3,
     "baseRating": 1380,
@@ -65815,8 +65815,8 @@ window.LIBERATO_QUESTIONS = [
     "passage": "",
     "prompt": "Uma pesquisa municipal constata que o aumento no número de boletins de ocorrência registrados após a inauguração de uma Delegacia da Mulher e de campanhas educativas não indica necessariamente aumento real da violência, mas pode refletir:",
     "options": [
-      "Desaparecimento da violência psicológica e patrimonial no ambiente doméstico.",
-      "Fracasso absoluto das políticas públicas de enfrentamento à violência doméstica.",
+      "Desaparecimento da violência psicológica e patrimonial no ambiente doméstico, ignorando os conflitos estruturais e os condicionantes materiais destacados pelos autores de referência.",
+      "Fracasso absoluto das políticas públicas de enfrentamento à violência doméstica, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
       "Comprovação de que campanhas educativas estimulam a prática de agressões.",
       "Erro metodológico que torna inúteis todos os registros administrativos oficiais.",
       "Redução da subnotificação graças ao fortalecimento institucional da rede de proteção e maior confiança das vítimas na denúncia."
@@ -65824,10 +65824,10 @@ window.LIBERATO_QUESTIONS = [
     "answer": 4,
     "explanation": "Na leitura crítica de indicadores criminais, o aumento de registros frequentemente traduz queda da cifra oculta (subnotificação) quando há maior acesso a serviços.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Desaparecimento da violência psicológica e patrimonial no ambiente doméstico…). Na leitura crítica de indicadores criminais, o aumento de registros frequentemente traduz queda da cifra oculta (subnotificação) quando há maior acesso a serviços.",
-      "Esta interpretação não corresponde ao caso analisado (Fracasso absoluto das políticas públicas de enfrentamento à violência doméstica…). Na leitura crítica de indicadores criminais, o aumento de registros frequentemente traduz queda da cifra oculta (subnotificação) quando há maior acesso a serviços.",
-      "Esta interpretação não corresponde ao caso analisado (Comprovação de que campanhas educativas estimulam a prática de agressões…). Na leitura crítica de indicadores criminais, o aumento de registros frequentemente traduz queda da cifra oculta (subnotificação) quando há maior acesso a serviços.",
-      "Esta interpretação não corresponde ao caso analisado (Erro metodológico que torna inúteis todos os registros administrativos oficiais…). Na leitura crítica de indicadores criminais, o aumento de registros frequentemente traduz queda da cifra oculta (subnotificação) quando há maior acesso a serviços.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Na leitura crítica de indicadores criminais, o aumento de registros frequentemente traduz queda da cifra oculta (subnotificação) quando há maior acesso a serviços.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Na leitura crítica de indicadores criminais, o aumento de registros frequentemente traduz queda da cifra oculta (subnotificação) quando há maior acesso a serviços.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Na leitura crítica de indicadores criminais, o aumento de registros frequentemente traduz queda da cifra oculta (subnotificação) quando há maior acesso a serviços.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Na leitura crítica de indicadores criminais, o aumento de registros frequentemente traduz queda da cifra oculta (subnotificação) quando há maior acesso a serviços.",
       ""
     ],
     "difficulty": 3,
@@ -65844,8 +65844,8 @@ window.LIBERATO_QUESTIONS = [
     "prompt": "Em debates sobre desigualdade, afirma-se com frequência que 'só não enriquece quem não trabalha duro', ignorando herança patrimonial, carga tributária regressiva e acesso desigual à educação. Sob a perspectiva sociológica crítica (Marx, Bourdieu, Jessé Souza), essa frase opera como:",
     "options": [
       "Discurso ideológico meritocrático que naturaliza privilégios estruturais e responsabiliza individualmente os grupos vulneráveis.",
-      "Lei empírica comprovada por pesquisas longitudinais de mobilidade social no Brasil.",
-      "Síntese rigorosa da teoria do capital cultural de Pierre Bourdieu.",
+      "Lei empírica comprovada por pesquisas longitudinais de mobilidade social no Brasil, conforme uma leitura estritamente funcionalista da estrutura social contemporânea.",
+      "Síntese rigorosa da teoria do capital cultural de Pierre Bourdieu, desconsiderando as mediações históricas, institucionais e econômicas apontadas pela literatura sociológica.",
       "Expressão da imaginação sociológica proposta por C. Wright Mills.",
       "Diagnóstico estrutural que articula biografia individual e história coletiva."
     ],
@@ -65853,14 +65853,14 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Transformar desigualdades estruturais em mérito ou falha individual é mecanismo clássico da ideologia meritocrática.",
     "wrongReasons": [
       "",
-      "Esta interpretação não corresponde ao caso analisado (Lei empírica comprovada por pesquisas longitudinais de mobilidade social no Brasil…). Transformar desigualdades estruturais em mérito ou falha individual é mecanismo clássico da ideologia meritocrática.",
-      "Esta interpretação não corresponde ao caso analisado (Síntese rigorosa da teoria do capital cultural de Pierre Bourdieu…). Transformar desigualdades estruturais em mérito ou falha individual é mecanismo clássico da ideologia meritocrática.",
-      "Esta interpretação não corresponde ao caso analisado (Expressão da imaginação sociológica proposta por C. Wright Mills…). Transformar desigualdades estruturais em mérito ou falha individual é mecanismo clássico da ideologia meritocrática.",
-      "Esta interpretação não corresponde ao caso analisado (Diagnóstico estrutural que articula biografia individual e história coletiva…). Transformar desigualdades estruturais em mérito ou falha individual é mecanismo clássico da ideologia meritocrática."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Transformar desigualdades estruturais em mérito ou falha individual é mecanismo clássico da ideologia meritocrática.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Transformar desigualdades estruturais em mérito ou falha individual é mecanismo clássico da ideologia meritocrática.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Transformar desigualdades estruturais em mérito ou falha individual é mecanismo clássico da ideologia meritocrática.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Transformar desigualdades estruturais em mérito ou falha individual é mecanismo clássico da ideologia meritocrática."
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho"
+    "lessonId": "esp_38_soc_marx"
   },
   {
     "id": "SOC_V23_165",
@@ -65880,11 +65880,11 @@ window.LIBERATO_QUESTIONS = [
     "answer": 1,
     "explanation": "O Censo (IBGE) é infraestrutura estatística indispensável para políticas públicas baseadas em evidências e justiça distributiva.",
     "wrongReasons": [
-      "Esta interpretação não corresponde ao caso analisado (Substitui com vantagem o levantamento censitário por enquetes informais em redes soci…). O Censo (IBGE) é infraestrutura estatística indispensável para políticas públicas baseadas em evidências e justiça distributiva.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O Censo (IBGE) é infraestrutura estatística indispensável para políticas públicas baseadas em evidências e justiça distributiva.",
       "",
-      "Esta interpretação não corresponde ao caso analisado (Afeta apenas pesquisas acadêmicas universitárias sem impacto sobre repasses municipai…). O Censo (IBGE) é infraestrutura estatística indispensável para políticas públicas baseadas em evidências e justiça distributiva.",
-      "Esta interpretação não corresponde ao caso analisado (Torna desnecessária a produção de indicadores sociais na administração pública…). O Censo (IBGE) é infraestrutura estatística indispensável para políticas públicas baseadas em evidências e justiça distributiva.",
-      "Esta interpretação não corresponde ao caso analisado (Aumenta a precisão estatística das projeções de matrícula escolar na rede pública…). O Censo (IBGE) é infraestrutura estatística indispensável para políticas públicas baseadas em evidências e justiça distributiva."
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O Censo (IBGE) é infraestrutura estatística indispensável para políticas públicas baseadas em evidências e justiça distributiva.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O Censo (IBGE) é infraestrutura estatística indispensável para políticas públicas baseadas em evidências e justiça distributiva.",
+      "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O Censo (IBGE) é infraestrutura estatística indispensável para políticas públicas baseadas em evidências e justiça distributiva."
     ],
     "difficulty": 3,
     "baseRating": 1380,

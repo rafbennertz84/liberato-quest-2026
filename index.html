@@ -19,7 +19,7 @@
     } catch (_) {}
   </script>
   <title>Liberato Quest 2026 — Treino Adaptativo</title>
-  <link rel="stylesheet" href="styles.css?v=23">
+  <link rel="stylesheet" href="styles.css?v=26">
 </head>
 <body>
   <div id="sw-update-bar" class="sw-update-bar" role="status" aria-live="polite" hidden>
@@ -33,7 +33,7 @@
         <span class="brand-badge" aria-hidden="true">LQ</span>
         <div>
           <h1 class="brand-title">Liberato Quest 2026</h1>
-          <p class="brand-sub">Professor de Sociologia • Legalle Concursos • v23</p>
+          <p class="brand-sub">Professor de Sociologia • Legalle Concursos • v26</p>
         </div>
       </div>
 
@@ -121,13 +121,16 @@
 
       <section class="academy-cta-card" aria-label="Aulas por tema">
         <div>
-          <span class="tag-pill">Estudo Guiado • 70 Aulas Completas (Parte 1 + Parte 2)</span>
-          <h3>Aulas Curtas + Bateria Dinâmica de 10 Questões</h3>
+          <span class="tag-pill">Estudo Guiado • 122 Micro-aulas em 3 Fases Progressivas</span>
+          <h3>Aulas Curtas + Desafios de 5 ou 10 Questões</h3>
           <p class="muted">Leia em blocos curtos e teste na hora. Os temas em que você tem mais dificuldade sobem automaticamente para o topo como prioridade.</p>
         </div>
         <div style="display:flex;flex-wrap:wrap;gap:0.6rem;">
-          <button id="btn-open-arena" class="btn-primary btn-lg" type="button">
-            ⚡ Arena de Desafios
+          <button id="btn-start-quick5" class="btn-primary btn-lg" type="button">
+            ⚡ Desafio Rápido (5q)
+          </button>
+          <button id="btn-open-arena" class="btn-secondary btn-lg" type="button">
+            🔥 Arena de Desafios
           </button>
           <button id="btn-open-academy" class="btn-secondary btn-lg" type="button">
             📚 Abrir Aulas (122)
@@ -141,6 +144,53 @@
           <span id="challenges-progress-text" class="muted">0 de 4 concluídos</span>
         </div>
         <div id="challenges-list" class="challenges-grid"></div>
+      </section>
+
+      <section class="sequence-panel" aria-labelledby="sequence-heading">
+        <div class="panel-header">
+          <h2 id="sequence-heading">🧭 Sequência Recomendada para Você</h2>
+          <span id="sequence-subtitle" class="muted">Calculada pelo seu desempenho real</span>
+        </div>
+        <div id="study-sequence-list" class="sequence-grid"></div>
+      </section>
+
+      <section class="packages-panel" aria-labelledby="packages-heading">
+        <div class="panel-header">
+          <h2 id="packages-heading">⏱️ Pacotes por Tempo de Estudo</h2>
+          <span class="muted">Escolha quanto tempo você tem agora (10 a 60 min)</span>
+        </div>
+        <div id="time-packages-grid" class="packages-grid" role="group" aria-label="Pacotes planejados por tempo">
+          <button class="pkg-card" type="button" data-pkg-min="10">
+            <span class="pkg-time">10 min</span>
+            <strong>Aquecimento Express</strong>
+            <span class="pkg-desc">Desafio de 5 questões adaptativas + revisão rápida</span>
+          </button>
+          <button class="pkg-card" type="button" data-pkg-min="15">
+            <span class="pkg-time">15 min</span>
+            <strong>Bloco Foco</strong>
+            <span class="pkg-desc">1 micro-aula prioritária + Desafio 5 questões</span>
+          </button>
+          <button class="pkg-card" type="button" data-pkg-min="20">
+            <span class="pkg-time">20 min</span>
+            <strong>Treino Tático</strong>
+            <span class="pkg-desc">10 questões no peso real do edital</span>
+          </button>
+          <button class="pkg-card" type="button" data-pkg-min="30">
+            <span class="pkg-time">30 min</span>
+            <strong>Ciclo Completo</strong>
+            <span class="pkg-desc">1 micro-aula recomendada + 12 questões</span>
+          </button>
+          <button class="pkg-card" type="button" data-pkg-min="45">
+            <span class="pkg-time">45 min</span>
+            <strong>Imersão Profunda</strong>
+            <span class="pkg-desc">20 questões (foco em Sociologia Nível 3 e lacunas)</span>
+          </button>
+          <button class="pkg-card" type="button" data-pkg-min="60">
+            <span class="pkg-time">60 min</span>
+            <strong>Simulado Estratégico</strong>
+            <span class="pkg-desc">30 questões cronometradas com peso do edital</span>
+          </button>
+        </div>
       </section>
 
       <div class="modes-grid">
@@ -218,7 +268,7 @@
       <section class="mastery-panel" aria-labelledby="mastery-heading">
         <div class="panel-header">
           <h2 id="mastery-heading">Domínio por Conteúdo / Habilidade (Rumo ao Gabarito)</h2>
-          <span id="mastery-overall-text" class="muted">0 de 2155 dominadas</span>
+          <span id="mastery-overall-text" class="muted">0 de 2.320 dominadas</span>
         </div>
         <div id="mastery-list" class="mastery-list"></div>
       </section>
@@ -367,8 +417,11 @@
       <div class="reader-nav">
         <button id="btn-reader-prev" class="btn-secondary" type="button">← Anterior</button>
         <button id="btn-reader-next" class="btn-primary" type="button">Próximo bloco →</button>
+        <button id="btn-reader-start-quiz5" class="btn-secondary btn-lg" type="button" hidden>
+          ⚡ Desafio Rápido (5q)
+        </button>
         <button id="btn-reader-start-quiz" class="btn-primary btn-lg" type="button" hidden>
-          🚀 Fazer Bateria de 10 Questões Dinâmicas
+          🚀 Bateria Completa (10q)
         </button>
       </div>
     </section>
@@ -487,7 +540,7 @@
   </dialog>
   <dialog id="changelog-dialog" class="modal-dialog" aria-labelledby="changelog-title">
     <div class="modal-head">
-      <h3 id="changelog-title" style="margin:0;"><span class="changelog-badge" id="changelog-version-badge">v23</span>Atualização do Liberato Quest</h3>
+      <h3 id="changelog-title" style="margin:0;"><span class="changelog-badge" id="changelog-version-badge">v26</span>Atualização do Liberato Quest</h3>
       <button id="btn-close-changelog-x" class="btn-ghost btn-sm" type="button" aria-label="Fechar novidades">✕</button>
     </div>
     <div style="padding:1rem 1.25rem;">
@@ -499,11 +552,11 @@
     </div>
   </dialog>
 
-  <script src="questions_data.js?v=23"></script>
-  <script src="lessons_data.js?v=23"></script>
-  <script src="lessons_data_part2.js?v=23"></script>
-  <script src="lessons_extras.js?v=23"></script>
-  <script src="lessons_extras_part2.js?v=23"></script>
-  <script src="app.js?v=23"></script>
+  <script src="questions_data.js?v=26"></script>
+  <script src="lessons_data.js?v=26"></script>
+  <script src="lessons_data_part2.js?v=26"></script>
+  <script src="lessons_extras.js?v=26"></script>
+  <script src="lessons_extras_part2.js?v=26"></script>
+  <script src="app.js?v=26"></script>
 </body>
 </html>

@@ -1,14 +1,15 @@
 (() => {
   "use strict";
 
-  const APP_VERSION = "v23";
+  const APP_VERSION = "v26";
+  const RECENT_HISTORY_LIMIT = 200;
   const LAST_SEEN_VERSION_KEY = "liberato_last_seen_version";
   const APP_CHANGELOG = [
-    "Sociologia +25% mais exigente: +165 questões inéditas Nível 3 (60 de Assertivas I–IV, 55 de Comparação Cruzada entre autores e 50 Estudos de Caso), elevando o banco para 2.320 questões (825 de Sociologia).",
-    "Trilha de Estudos Progressiva (122 micro-aulas): +6 aulas de Português (40) e +6 de Comparação Cruzada em Sociologia (56), organizadas em Fases 1 (Base), 2 (Consolidação) e 3 (Alta Exigência) por tema e área.",
-    "Progressão didática e glossário clicável nas 40 micro-aulas de Português: novo bloco inicial '0. Aquecimento — Na Prática (Sem Jargão)', selo de degrau didático e termos técnicos clicáveis na leitura.",
-    "Motor adaptativo com salto de dificuldade: ao atingir ≥ 80% de acerto (10+ questões) em um módulo, o app prioriza automaticamente questões Nível 3 e Nível 2.",
-    "Consolidado desde a v20: inclui também diagnóstico específico por alternativa em 100% das questões (v22), correção de 20 explicações e remapeamento dinâmico de letras (v21), além do quadro 'Em português simples' sem repetição."
+    "Progressão didática e glossário clicável em TODAS as áreas (122 micro-aulas e 2.320 questões): todas as aulas de Legislação, Didática e Sociologia agora começam com '0. Aquecimento — Na Prática (Sem Jargão)' e contam com +55 novos termos clicáveis de Sociologia, Didática e Legislação.",
+    "Memória total de progresso e repetição ZERO das últimas 200 questões: histórico recente ampliado de 80 para 200 questões + salvamento automático do bloco exato em leitura de cada micro-aula.",
+    "Desafios rápidos de 5 questões: novo botão '⚡ Desafio Rápido (5q)' na tela inicial e ao final de cada micro-aula (além da bateria de 10 questões).",
+    "Pacotes planejados por tempo de estudo (10, 15, 20, 30, 45 e 60 minutos): sessões cronometradas que combinam micro-aulas e baterias adaptativas conforme o tempo disponível.",
+    "Sequência recomendada personalizada: plano dinâmico de 3 passos na tela inicial gerado automaticamente a partir do seu Elo, taxa de erro e progresso nas Fases 1–3."
   ];
   const STORAGE_KEY = "liberato_quest_state_v1";
   const SESSION_KEY = "liberato_active_session_v1";
@@ -174,6 +175,7 @@
         lessonsDoneToday: 0
       },
       recentHistory: [],
+      readerBookmarks: {},
       recentAreaResults: { portugues: [], legislacao: [], especificas: [] },
       qStats: {} // id -> { seen, correct, wrong, needsReview, streak, qRating, calibrated, lastSeenAt }
     };
@@ -194,7 +196,8 @@
         arenaRecords: { ...base.arenaRecords, ...(parsed.arenaRecords || {}) },
         medals: Array.isArray(parsed.medals) ? parsed.medals : [],
         dailyChallenges: { ...base.dailyChallenges, ...(parsed.dailyChallenges || {}) },
-        recentHistory: Array.isArray(parsed.recentHistory) ? parsed.recentHistory.slice(-80) : [],
+        recentHistory: Array.isArray(parsed.recentHistory) ? parsed.recentHistory.slice(-RECENT_HISTORY_LIMIT) : [],
+        readerBookmarks: parsed.readerBookmarks && typeof parsed.readerBookmarks === "object" ? parsed.readerBookmarks : {},
         recentAreaResults: {
           portugues: Array.isArray(parsed.recentAreaResults?.portugues) ? parsed.recentAreaResults.portugues.slice(-40) : [],
           legislacao: Array.isArray(parsed.recentAreaResults?.legislacao) ? parsed.recentAreaResults.legislacao.slice(-40) : [],
@@ -275,6 +278,7 @@
   const btnReaderPrev = document.getElementById("btn-reader-prev");
   const btnReaderNext = document.getElementById("btn-reader-next");
   const btnReaderStartQuiz = document.getElementById("btn-reader-start-quiz");
+  const btnReaderStartQuiz5 = document.getElementById("btn-reader-start-quiz5");
   const btnToolMore = document.getElementById("btn-tool-more");
   const btnToolAlt = document.getElementById("btn-tool-alt");
   const btnToolAnalogy = document.getElementById("btn-tool-analogy");
@@ -591,6 +595,142 @@
     return { priorityScore, isPriority, reviewCount, errorRate };
   }
 
+  function pickRecommendedLesson() {
+    const scored = ALL_LESSONS.map((l) => ({
+      lesson: l,
+      ...computeLessonPriority(l),
+      done: Boolean(state.completedLessons[l.id])
+    }));
+    // Prefer high-error priority lesson first; otherwise first incomplete lesson in Phase 1 -> 2 -> 3
+    const prios = scored.filter((x) => x.isPriority).sort((a, b) => b.priorityScore - a.priorityScore);
+    if (prios.length) return prios[0];
+    const pending = scored.filter((x) => !x.done).sort((a, b) => (a.lesson.studyPhase || 2) - (b.lesson.studyPhase || 2) || a.lesson.id.localeCompare(b.lesson.id));
+    return pending[0] || scored[0];
+  }
+
+  function renderStudySequenceRecommendations() {
+    const container = document.getElementById("study-sequence-list");
+    if (!container) return;
+
+    // Compute per-module accuracy & lowest Elo
+    const modStats = MODULES.map((mod) => {
+      const qs = ALL_QUESTIONS.filter((q) => q.module === mod);
+      let seen = 0, correct = 0, review = 0;
+      qs.forEach((q) => {
+        const s = state.qStats[q.id];
+        if (s?.seen) { seen += s.seen; correct += (s.correct || 0); }
+        if (s?.needsReview) review++;
+      });
+      const acc = seen > 0 ? Math.round((correct / seen) * 100) : null;
+      const elo = Math.round(state.moduleRating[mod] || 1150);
+      return { mod, seen, correct, acc, review, elo };
+    });
+
+    const weakestMod = [...modStats].sort((a, b) => a.elo - b.elo || (a.acc ?? 50) - (b.acc ?? 50))[0];
+    const socStat = modStats.find((m) => m.mod === "Sociologia");
+    const recLessonObj = pickRecommendedLesson();
+    const recLesson = recLessonObj.lesson;
+    const pendingReviewCount = ALL_QUESTIONS.filter((q) => state.qStats[q.id]?.needsReview).length;
+
+    const steps = [];
+    // Step 1: Micro-aula prioritária ou próximo passo da Fase 1->3
+    steps.push({
+      badge: recLessonObj.isPriority ? "Passo 1 • Corrigir Lacuna" : `Passo 1 • Fase ${recLesson.studyPhase || 1}`,
+      title: recLesson.title,
+      desc: recLessonObj.isPriority
+        ? `Você acumulou ${recLessonObj.reviewCount} erro(s) neste tema. Releia o aquecimento e os blocos antes de praticar.`
+        : `Próxima aula da sua trilha progressiva (${recLesson.area}). Comece pelo aquecimento sem jargão.`,
+      btnText: "📖 Abrir Micro-aula",
+      action: () => openReader(recLesson, recLessonObj.isPriority, "home")
+    });
+
+    // Step 2: Desafio Rápido 5q no módulo de menor Elo (ou revisão de erros)
+    if (pendingReviewCount >= 5) {
+      steps.push({
+        badge: "Passo 2 • Revisão Cirúrgica",
+        title: `Desafio 5q sobre seus erros (${pendingReviewCount} pendentes)`,
+        desc: "Treine 5 questões similares inéditas dos temas que você errou recentemente, sem repetir as últimas 200.",
+        btnText: "⚡ Fazer Desafio 5q",
+        action: () => startLesson("caca_erros", null, null, 5)
+      });
+    } else {
+      steps.push({
+        badge: `Passo 2 • Elo ${weakestMod.elo}`,
+        title: `Desafio 5q — ${weakestMod.mod}`,
+        desc: weakestMod.acc !== null
+          ? `Seu acerto atual em ${weakestMod.mod} é ${weakestMod.acc}%. Uma bateria curta de 5 questões eleva seu piso rápido.`
+          : `Módulo prioritário para calibrar seu Elo inicial em ${weakestMod.mod} com 5 questões rápidas.`,
+        btnText: "⚡ Fazer Desafio 5q",
+        action: () => {
+          const pool = ALL_QUESTIONS.filter((q) => q.module === weakestMod.mod);
+          startLesson("quick_5", pool, null, 5);
+        }
+      });
+    }
+
+    // Step 3: Desafio de alta exigência (Sociologia Nível 3 se domínio alto, ou Treino Tático 10q)
+    if (socStat && socStat.seen >= 10 && socStat.acc >= 80) {
+      steps.push({
+        badge: "Passo 3 • Nível 3 Ativo",
+        title: "Sociologia Alta Exigência (5q Nível 3)",
+        desc: `Seu acerto em Sociologia está em ${socStat.acc}%. Avance direto para assertivas I–IV, comparações e estudos de caso.`,
+        btnText: "🔥 Desafiar Nível 3",
+        action: () => {
+          const pool = ALL_QUESTIONS.filter((q) => q.module === "Sociologia" && q.difficulty === 3);
+          startLesson("quick_5", pool, null, 5);
+        }
+      });
+    } else {
+      steps.push({
+        badge: "Passo 3 • Peso do Edital",
+        title: "Bloco Tático (10q • 20 min)",
+        desc: "Consolide o ritmo real da Legalle (77,8% Específicas, 11,1% Português e 11,1% Legislação) com cronômetro.",
+        btnText: "⏱️ Iniciar 20 min",
+        action: () => launchTimePackage(20)
+      });
+    }
+
+    container.innerHTML = "";
+    steps.forEach((st) => {
+      const card = document.createElement("article");
+      card.className = "seq-step-card";
+      card.innerHTML = `
+        <span class="seq-step-badge">${escapeHtml(st.badge)}</span>
+        <h3>${escapeHtml(st.title)}</h3>
+        <p>${escapeHtml(st.desc)}</p>
+        <button class="btn-secondary btn-sm" type="button">${escapeHtml(st.btnText)}</button>
+      `;
+      card.querySelector("button").addEventListener("click", st.action);
+      container.appendChild(card);
+    });
+  }
+
+  function launchTimePackage(minutes) {
+    const sec = minutes * 60;
+    if (minutes === 10) {
+      // 10 min: Desafio 5q adaptativo cronometrado
+      startLesson("study_pkg", null, null, 5, sec);
+    } else if (minutes === 15) {
+      // 15 min: 1 micro-aula prioritária + 5q cronometradas
+      const rec = pickRecommendedLesson();
+      openReader(rec.lesson, rec.isPriority, "home", { count: 5, minutes: 10, sec: 600 });
+    } else if (minutes === 20) {
+      // 20 min: 10q no peso do edital
+      startLesson("study_pkg", null, null, 10, sec);
+    } else if (minutes === 30) {
+      // 30 min: 1 micro-aula recomendada + 12q cronometradas
+      const rec = pickRecommendedLesson();
+      openReader(rec.lesson, rec.isPriority, "home", { count: 12, minutes: 22, sec: 1320 });
+    } else if (minutes === 45) {
+      // 45 min: 20q com foco em Sociologia Nível 3 + pontos fracos
+      const hardPool = ALL_QUESTIONS.filter((q) => (q.module === "Sociologia" && (q.difficulty || 2) >= 2) || state.qStats[q.id]?.needsReview);
+      startLesson("study_pkg", hardPool.length >= 20 ? hardPool : null, null, 20, sec);
+    } else {
+      // 60 min: 30q Simulado Estratégico cronometrado
+      startLesson("study_pkg", null, null, 30, sec);
+    }
+  }
+
   let currentAcademySort = "progressive";
 
   const STUDY_PHASES = [
@@ -712,11 +852,13 @@
     });
   }
 
-  function openReader(lesson, isPriority = false, returnView = "academy") {
-    readerState = { lesson, cardIdx: 0, isPriority, returnView };
+  function openReader(lesson, isPriority = false, returnView = "academy", pendingPkg = null) {
+    const savedIdx = state.readerBookmarks?.[lesson.id] || 0;
+    const startIdx = (pendingPkg || savedIdx >= lesson.cards.length) ? 0 : savedIdx;
+    readerState = { lesson, cardIdx: startIdx, isPriority, returnView, pendingPkg };
     const backBtn = document.getElementById("btn-reader-back");
     if (backBtn) {
-      backBtn.textContent = returnView === "lesson" ? "← Voltar à questão" : "← Voltar às Aulas";
+      backBtn.textContent = returnView === "lesson" ? "← Voltar à questão" : returnView === "home" ? "← Voltar ao Início" : "← Voltar às Aulas";
     }
     readerAreaBadge.textContent = lesson.themeGroup ? `${lesson.area} • ${lesson.themeGroup}` : lesson.area;
     readerPriorityBadge.hidden = !isPriority;
@@ -758,10 +900,12 @@
       stagePill.hidden = false;
     }
 
+    if (!state.readerBookmarks) state.readerBookmarks = {};
+    state.readerBookmarks[lesson.id] = cardIdx;
+    saveState();
+
     const formattedBody = formatInlineMarkdown(card.body);
-    readerCardBody.innerHTML = lesson.area === "Português"
-      ? highlightGlossaryTerms(formattedBody)
-      : formattedBody;
+    readerCardBody.innerHTML = highlightGlossaryTerms(formattedBody);
 
     const readerPop = document.getElementById("reader-glossary-popover");
     if (readerPop) {
@@ -772,7 +916,15 @@
     btnReaderPrev.disabled = cardIdx === 0;
     const isLast = cardIdx === total - 1;
     btnReaderNext.hidden = isLast;
+    if (btnReaderStartQuiz5) {
+      btnReaderStartQuiz5.hidden = !isLast || Boolean(readerState.pendingPkg);
+    }
     btnReaderStartQuiz.hidden = !isLast;
+    if (isLast && readerState.pendingPkg) {
+      btnReaderStartQuiz.textContent = `⏱️ Iniciar Bateria do Pacote (${readerState.pendingPkg.count}q • ${readerState.pendingPkg.minutes} min)`;
+    } else {
+      btnReaderStartQuiz.textContent = "🚀 Bateria Completa (10q)";
+    }
     clearReaderExtra();
   }
 
@@ -791,7 +943,8 @@
     const extras = LESSON_EXTRAS[readerState.lesson.id] || {};
     const text = extras[kind] || "Conteúdo complementar disponível na bateria de questões desta aula.";
     btnEl.classList.add("active");
-    readerExtraPanel.innerHTML = `<strong>${escapeHtml(label)}</strong><p style="margin:0.35rem 0 0;">${escapeHtml(text)}</p>`;
+    const extraHtml = highlightGlossaryTerms(formatInlineMarkdown(text));
+    readerExtraPanel.innerHTML = `<strong>${escapeHtml(label)}</strong><p style="margin:0.35rem 0 0;">${extraHtml}</p>`;
     readerExtraPanel.hidden = false;
   }
 
@@ -889,6 +1042,7 @@
       masteryList.appendChild(item);
     }
     renderChallenges();
+    renderStudySequenceRecommendations();
     renderExamStatus();
     renderResumeBanner();
     masteryOverallText.textContent = `${totalMastered} de ${ALL_QUESTIONS.length} dominadas`;
@@ -1125,7 +1279,7 @@
     }
 
     // Distribuicao proporcional ao edital (11,1% PT, 11,1% LEG, 77,8% ESP) para modos gerais
-    const weightedModes = ["adaptive", "flow_rush", "sudden_death", "sprint_15"];
+    const weightedModes = ["adaptive", "quick_5", "study_pkg", "flow_rush", "sudden_death", "sprint_15"];
     if (sessionRef && weightedModes.includes(sessionRef.mode)) {
       const weights = { portugues: 10 / 90, legislacao: 10 / 90, especificas: 70 / 90 };
       const served = sessionRef.subjectServed || { portugues: 0, legislacao: 0, especificas: 0 };
@@ -1347,7 +1501,7 @@
     return []; // adaptive modes pick dynamically
   }
 
-  function startLesson(mode, customPool = null, sourceLesson = null, customCount = null) {
+  function startLesson(mode, customPool = null, sourceLesson = null, customCount = null, customTimeSec = 0) {
     let pool = customPool || ALL_QUESTIONS.filter((q) => !q.isFormativeBase);
     if (!customPool) {
       if (mode === "gramatica_base") pool = ALL_QUESTIONS.filter((q) => q.isFormativeBase);
@@ -1357,9 +1511,10 @@
       if (mode === "especificas") pool = ALL_QUESTIONS.filter((q) => q.subject === "especificas");
     }
 
-    const isTimedCountdown = mode === "flow_rush" || mode === "sprint_15";
+    const isTimedCountdown = mode === "flow_rush" || mode === "sprint_15" || customTimeSec > 0;
     const isUnlimited = mode === "flow_rush" || mode === "sudden_death";
     const targetCount = customCount || (
+      mode === "quick_5" ? 5 :
       mode === "simulado_oficial" ? 60 :
       mode === "simulado" ? 30 :
       mode === "maratona_leis" ? 26 :
@@ -1391,7 +1546,8 @@
       combo: 0,
       xpEarned: 0,
       hearts: mode === "sudden_death" ? 1 : (mode === "simulado" || mode === "simulado_oficial" || mode === "flow_rush" || mode === "sprint_15" || mode === "maratona_leis") ? Infinity : 5,
-      timeLeftSec: mode === "flow_rush" ? 45 : mode === "sprint_15" ? 180 : 0,
+      timeLeftSec: customTimeSec > 0 ? customTimeSec : (mode === "flow_rush" ? 45 : mode === "sprint_15" ? 180 : 0),
+      isCountdownPkg: customTimeSec > 0,
       flowStreakSec: 0,
       maxFlowStreakSec: 0,
       flowPoints: 0,
@@ -1437,7 +1593,7 @@
 
   function updateTimerDisplay() {
     if (!session) return;
-    const isCountdown = session.mode === "flow_rush" || session.mode === "sprint_15";
+    const isCountdown = session.mode === "flow_rush" || session.mode === "sprint_15" || Boolean(session.isCountdownPkg);
     const sec = isCountdown
       ? Math.max(0, session.timeLeftSec)
       : Math.floor((Date.now() - session.startedAt) / 1000);
@@ -1502,7 +1658,7 @@
 
     const shuffledOptions = indices.map((i) => q.options[i]);
     const shuffledWrongReasons = Array.isArray(q.wrongReasons)
-      ? indices.map((i) => q.wrongReasons[i] || "")
+      ? indices.map((i) => remapJustification(q.wrongReasons[i] || "", oldToNew))
       : null;
     const newAnswer = indices.indexOf(q.answer);
     const mappedExplanation = remapJustification(q.explanation, oldToNew);
@@ -1674,7 +1830,82 @@
     ["zeugma", "pular palavra já dita para não repetir", "Eu gosto de café; ela, de chá"],
     ["hiato", "duas vogais juntas em sílabas separadas", "sa-ú-de, pa-ís"],
     ["ditongo", "duas vogais juntas na mesma sílaba", "pai, caixa"],
-    ["dígrafo", "duas letras com um único som", "ch, lh, nh, rr, ss"]
+    ["dígrafo", "duas letras com um único som", "ch, lh, nh, rr, ss"],
+    // Sociologia
+    ["fato social", "maneira de agir, pensar ou sentir externa ao indivíduo que exerce coerção coletiva (Durkheim)", "idioma, leis, casamento, moeda"],
+    ["anomia", "enfraquecimento ou ausência de normas sociais reguladoras em momentos de crise (Durkheim)", "aumento de desregulação moral em crises econômicas"],
+    ["solidariedade mecânica", "coesão baseada na semelhança e na consciência coletiva forte em sociedades tradicionais (Durkheim)", "comunidades rurais com baixa divisão do trabalho"],
+    ["solidariedade orgânica", "coesão baseada na interdependência funcional gerada pela divisão do trabalho (Durkheim)", "grandes cidades com profissões especializadas"],
+    ["ação social", "conduta humana dotada de sentido subjetivo orientado para outros indivíduos (Weber)", "votar, negociar ou seguir um costume pensando no outro"],
+    ["tipo ideal", "construção conceitual analítica que acentua traços essenciais de um fenômeno para comparação (Weber)", "modelo teórico de burocracia ou capitalismo"],
+    ["dominação racional-legal", "autoridade legitimada por leis impessoais, normas escritas e competência técnica (Weber)", "Estado moderno e concurso público"],
+    ["mais-valia", "valor excedente produzido pelo trabalhador e apropriado pelo capitalista além do salário pago (Marx)", "horas extras de valor não remuneradas ao operário"],
+    ["alienação", "estranhamento do trabalhador em relação ao produto, ao processo e ao sentido do próprio trabalho (Marx)", "operário que repete um gesto sem controlar o resultado"],
+    ["materialismo histórico", "método que explica a história a partir das condições materiais e das relações de produção (Marx)", "analisar leis e ideias a partir da estrutura econômica"],
+    ["fetichismo da mercadoria", "ocultamento das relações sociais de trabalho sob a aparência de relação entre coisas (Marx)", "ver um celular só pelo preço, ignorando quem o produziu"],
+    ["habitus", "sistema de disposições duráveis internalizadas pelo indivíduo segundo sua posição social (Bourdieu)", "gostos, postura e linguagem herdados da classe social"],
+    ["capital cultural", "conjunto de saberes, diplomas, hábitos linguísticos e bens culturais valorizados pela escola (Bourdieu)", "domínio da norma culta e repertório de leitura familiar"],
+    ["violência simbólica", "imposição sutil de valores da classe dominante aceitos como naturais pelos dominados (Bourdieu)", "tratar o fracasso escolar desigual como 'falta de mérito'"],
+    ["indústria cultural", "produção padronizada de bens culturais como mercadoria para consumo massivo e conformismo (Adorno/Horkheimer)", "entretenimento em série que reduz o senso crítico"],
+    ["ação comunicativa", "interação orientada ao entendimento racional mútuo sem coerção na esfera pública (Habermas)", "debate democrático baseado em argumentos validáveis"],
+    ["hegemonia", "direção moral, intelectual e cultural que obtém consenso sem depender só da força (Gramsci)", "ideias dominantes difundidas por mídia e escolas como senso comum"],
+    ["biopolítica", "gestão estatal sobre a vida das populações — natalidade, saúde, longevidade e controle corporal (Foucault)", "políticas demográficas e controle sanitário estatístico"],
+    ["panóptico", "dispositivo arquitetônico e simbólico de vigilância constante que induz autodisciplina (Foucault)", "câmeras ou métricas digitais que fazem o sujeito se autovigiar"],
+    ["modernidade líquida", "condição contemporânea marcada por vínculos frágeis, instabilidade e fluidez constante (Bauman)", "empregos temporários e relações descartáveis"],
+    ["sociedade de risco", "fase da modernidade em que perigos globais (climáticos, tecnológicos) são produzidos pela própria indústria (Ulrich Beck)", "crise climática e riscos nucleares sem fronteiras"],
+    ["psicopolítica", "forma neoliberal de poder que atua sobre a psique, convertendo o sujeito em autoexplorador (Byung-Chul Han)", "trabalhador exausto que se cobra produtividade 24h por dia"],
+    ["etnocentrismo", "julgar outras culturas usando a própria cultura como régua superior", "chamar costumes indígenas de 'atrasados'"],
+    ["relativismo cultural", "compreender práticas e valores de cada cultura a partir de sua própria lógica interna", "analisar rituais de um povo sem hierarquizá-los"],
+    ["homem cordial", "traço histórico brasileiro de confundir esfera pública e privada pela pessoalidade e afeto (Sérgio Buarque)", "usar amizades pessoais para obter favores no Estado"],
+    ["racismo estrutural", "racismo enraizado nas instituições econômicas, políticas e jurídicas, além de atos individuais (Silvio Almeida)", "desigualdade histórica de renda e acesso por cor/raça"],
+    ["amefricanidade", "categoria político-cultural que valoriza a experiência negra e indígena nas Américas (Lélia Gonzalez)", "reconhecer a matriz africana na língua e cultura brasileira"],
+    ["epistemicídio", "apagamento ou desqualificação sistemática dos saberes de povos negros e indígenas (Sueli Carneiro)", "currículo escolar que só cita pensadores europeus"],
+    ["uberização", "gestão do trabalho por plataformas e algoritmos, sem vínculo formal e transferindo riscos ao trabalhador", "entregadores avaliados por aplicativo sem direitos da CLT"],
+    ["toyotismo", "modelo produtivo flexível, enxuto (just-in-time) e multifuncional, substituindo a rigidez fordista", "produção sob demanda com equipes polivalentes"],
+    ["fordismo", "produção em massa com linha de montagem rígida, tarefas repetitivas e consumo padronizado", "fábrica de automóveis com esteira fixa"],
+    ["taylorismo", "organização científica do trabalho que separa planejamento (gerência) de execução (operário)", "cronometragem rígida de cada movimento na fábrica"],
+    ["desnaturalização", "princípio do ensino de Sociologia de mostrar que fenômenos sociais são históricos, não 'naturais'", "questionar a ideia de que a pobreza sempre existirá"],
+    ["estranhamento", "olhar crítico que transforma o cotidiano familiar em objeto de investigação científica", "analisar a fila do ônibus ou o vestibular como fenômeno social"],
+    ["interseccionalidade", "cruzamento de marcadores como raça, gênero e classe na produção de desigualdades específicas", "condições distintas enfrentadas por mulheres negras trabalhadoras"],
+    // Didática
+    ["educação bancária", "modelo tradicional em que o professor 'deposita' conteúdos prontos no aluno passivo (Paulo Freire)", "aula apenas de cópia e memorização sem diálogo"],
+    ["pedagogia histórico-crítica", "concepção que articula socialização do saber sistematizado à transformação social (Saviani)", "ensino que parte da prática social e retorna a ela transformado"],
+    ["zona de desenvolvimento proximal", "distância entre o que o aluno faz sozinho e o que consegue fazer com mediação (Vygotsky)", "resolver um problema difícil com ajuda do professor ou colega"],
+    ["avaliação formativa", "avaliação contínua durante o processo para ajustar o ensino e apoiar a aprendizagem", "devolutivas intermediárias antes da prova final"],
+    ["currículo oculto", "valores, normas e hierarquias transmitidos implicitamente na rotina escolar fora do plano oficial", "expectativas diferentes de comportamento para meninos e meninas"],
+    ["interdisciplinaridade", "integração articulada entre disciplinas distintas para compreender um problema complexo", "Sociologia e Biologia analisando juntas a crise climática"],
+    ["politecnia", "formação integral que une ciência, cultura e trabalho, superando o treino meramente mecânico", "Ensino Médio Integrado na Fundação Liberato"],
+    ["omnilateral", "desenvolvimento pleno de todas as dimensões humanas (intelectual, técnica, ética e estética)", "educação que forma cidadão crítico e profissional completo"],
+    // Legislação
+    ["desenho universal", "concepção de produtos, ambientes e serviços utilizáveis por todas as pessoas sem adaptação especial (LBI)", "rampa integrada à entrada principal de uma escola"],
+    ["tecnologia assistiva", "recursos, equipamentos e metodologias que ampliam autonomia de pessoas com deficiência (LBI)", "leitor de tela, linha braille, software de legenda"],
+    ["dado pessoal sensível", "dado sobre origem racial, saúde, convicção religiosa, política, biometria ou vida sexual (LGPD)", "laudo médico de estudante armazenado pela escola"],
+    ["encarregado", "pessoa indicada pelo controlador para atuar como canal entre titular, instituição e ANPD (LGPD)", "responsável (DPO) por responder pedidos de exclusão de dados"],
+    ["gestão democrática", "princípio constitucional e da LDB de participação da comunidade escolar nas decisões da escola", "Conselho Escolar com docentes, estudantes e famílias"],
+    ["ensino médio integrado", "articulação da formação geral do Ensino Médio com a habilitação técnica em matrícula única", "cursos técnicos integrados da Fundação Liberato"],
+    ["medida protetiva", "ordem judicial urgente para afastar agressor e resguardar a mulher em risco (Lei Maria da Penha)", "proibição de aproximação concedida em até 48 horas"],
+    ["conselho tutelar", "órgão permanente e autônomo encarregado de zelar pelo cumprimento dos direitos da criança e adolescente (ECA)", "colegiado acionado pela escola em caso de maus-tratos"],
+    ["teletrabalho", "prestação de serviços fora das dependências do empregador com uso de tecnologias (CLT Art. 75-B)", "trabalho remoto previsto em contrato individual"],
+    ["impessoalidade", "princípio do Art. 37 da CF/88 que proíbe favoritismo ou promoção pessoal na administração pública", "ingresso por concurso público sem indicação política"],
+    ["probidade", "dever de honestidade, integridade e respeito ao patrimônio público no exercício da função", "uso transparente e correto de recursos da fundação"],
+    ["fatos sociais", "maneiras de agir, pensar e sentir externas ao indivíduo que exercem coerção coletiva (Durkheim)", "idioma, leis, costumes e sistema monetário"],
+    ["medidas protetivas", "ordens judiciais urgentes para afastar o agressor e proteger a mulher em situação de risco (Lei Maria da Penha)", "proibição de aproximação ou contato em até 48 horas"],
+    ["dados pessoais sensíveis", "informações sobre raça, saúde, religião, opinião política, biometria ou vida sexual com proteção reforçada (LGPD)", "laudo de saúde ou autodeclaração racial do estudante"],
+    ["acessibilidade", "condição de alcance e utilização com segurança e autonomia de espaços, materiais e sistemas por todos (LBI)", "rampas, piso tátil, provas ampliadas e legendas"],
+    ["proteção integral", "doutrina do ECA que reconhece crianças e adolescentes como sujeitos de direitos com prioridade absoluta", "dever conjunto de família, sociedade e Estado"],
+    ["igualdade racial", "conjunto de políticas públicas para eliminar discriminação étnico-racial e promover equidade de oportunidades", "cotas, SINAPIR e ensino de história afro-brasileira"],
+    ["violência doméstica", "qualquer ação ou omissão baseada no gênero que cause morte, lesão ou sofrimento físico, sexual, psicológico, patrimonial ou moral", "agressão ou ameaça no âmbito familiar ou afetivo"],
+    ["controlador", "pessoa natural ou jurídica responsável pelas decisões sobre o tratamento de dados pessoais (LGPD)", "a instituição de ensino que coleta matrículas"],
+    ["itinerários formativos", "conjuntos de unidades curriculares que aprofundam áreas do conhecimento ou formação técnica no Ensino Médio", "itinerário de Formação Técnica e Profissional"],
+    ["legalidade", "princípio do Art. 37 da CF/88 segundo o qual o agente público só pode fazer o que a lei autoriza", "exigir edital e previsão legal para nomeação"],
+    ["publicidade", "dever de transparência oficial dos atos administrativos, salvo hipóteses legais de sigilo", "publicação de editais e contratos no Diário Oficial"],
+    ["eficiência", "princípio constitucional que exige qualidade, presteza e bom uso dos recursos públicos", "gestão escolar focada em aprendizagem e transparência"],
+    ["aviso prévio", "comunicação antecipada obrigatória antes da rescisão do contrato de trabalho sem justa causa (CLT)", "prazo mínimo de 30 dias acrescido de 3 dias por ano"],
+    ["férias", "período anual de descanso remunerado após 12 meses de trabalho, fracionável em até 3 períodos (CLT)", "um período mínimo de 14 dias e os demais de ao menos 5 dias"],
+    ["conselho técnico deliberativo", "órgão colegiado superior de deliberação da Fundação Liberato (Estatuto)", "colegiado que aprova o regimento e normas internas"],
+    ["sinapir", "Sistema Nacional de Promoção da Igualdade Racial criado pela Lei nº 12.288/2010", "articulação entre União, Estados e Municípios"],
+    ["sinaept", "Sistema Nacional de Educação Profissional e Tecnológica instituído pelo Decreto nº 12.603/2025", "rede articulada de governança e avaliação da EPT"],
+    ["dualidade estrutural", "separação histórica no Brasil entre escola acadêmica para a elite e treino manual para trabalhadores", "superada pela proposta do Ensino Médio Integrado"]
   ];
 
   const GLOSSARY_MAP = new Map(GRAMMAR_PLAIN_GLOSSARY.map(([t, p, ex]) => [t.toLowerCase(), { term: t, plain: p, example: ex }]));
@@ -1933,7 +2164,7 @@
     if (!Array.isArray(state.recentHistory)) state.recentHistory = [];
     state.recentHistory = state.recentHistory.filter((id) => id !== raw.id);
     state.recentHistory.push(raw.id);
-    if (state.recentHistory.length > 80) state.recentHistory.shift();
+    if (state.recentHistory.length > RECENT_HISTORY_LIMIT) state.recentHistory.shift();
     if (!state.recentAreaResults) state.recentAreaResults = { portugues: [], legislacao: [], especificas: [] };
     if (Array.isArray(state.recentAreaResults[raw.subject])) {
       state.recentAreaResults[raw.subject].push(isCorrect ? 1 : 0);
@@ -2068,14 +2299,16 @@
     renderHearts();
     const chosenWrongReason = !isCorrect ? (session.currentRendered.wrongReasons?.[chosenIdx] || "") : "";
     const wrongReasonHtml = chosenWrongReason
-      ? `<div class="wrong-reason-box"><strong>❌ Por que a alternativa ${LETTERS[chosenIdx]} está incorreta:</strong><p style="margin:0.35rem 0 0;">${raw.subject === "portugues" ? highlightGlossaryTerms(formatInlineMarkdown(chosenWrongReason)) : formatInlineMarkdown(chosenWrongReason)}</p></div>`
+      ? `<div class="wrong-reason-box"><strong>❌ Por que a alternativa ${LETTERS[chosenIdx]} está incorreta:</strong><p style="margin:0.35rem 0 0;">${highlightGlossaryTerms(formatInlineMarkdown(chosenWrongReason))}</p></div>`
       : "";
+    const techHtml = highlightGlossaryTerms(formatInlineMarkdown(explanation));
+    const hasGlossaryBtn = techHtml.includes('class="glossary-term"') || wrongReasonHtml.includes('class="glossary-term"');
+    const hintHtml = hasGlossaryBtn ? `<span class="glossary-hint">💡 Toque em qualquer termo sublinhado para ver o significado na hora.</span>` : "";
     if (raw.subject === "portugues") {
       const plainHtml = buildPlainPortugueseBox(raw, explanation);
-      const techHtml = highlightGlossaryTerms(formatInlineMarkdown(explanation));
-      feedbackExplanation.innerHTML = `${wrongReasonHtml}${plainHtml}<div class="tech-exp-wrap">${techHtml}<span class="glossary-hint">💡 Toque em qualquer termo sublinhado para ver o significado na hora.</span></div><div id="glossary-popover" class="glossary-popover" hidden></div>`;
+      feedbackExplanation.innerHTML = `${wrongReasonHtml}${plainHtml}<div class="tech-exp-wrap">${techHtml}${hintHtml}</div><div id="glossary-popover" class="glossary-popover" hidden></div>`;
     } else {
-      feedbackExplanation.innerHTML = `${wrongReasonHtml}${formatInlineMarkdown(explanation)}`;
+      feedbackExplanation.innerHTML = `${wrongReasonHtml}<div class="tech-exp-wrap">${techHtml}${hintHtml}</div><div id="glossary-popover" class="glossary-popover" hidden></div>`;
     }
     if (btnOpenRelatedLesson) {
       const relatedLesson = resolveLessonForQuestion(raw);
@@ -2231,7 +2464,39 @@
     }
   });
   btnReaderStartQuiz.addEventListener("click", () => {
-    if (readerState.lesson) startLessonQuiz(readerState.lesson, 10);
+    if (!readerState.lesson) return;
+    state.completedLessons[readerState.lesson.id] = true;
+    if (state.readerBookmarks) state.readerBookmarks[readerState.lesson.id] = 0;
+    saveState();
+    if (readerState.pendingPkg) {
+      const pkg = readerState.pendingPkg;
+      const pool = getLessonQuestions(readerState.lesson);
+      startLesson("study_pkg", pool.length >= pkg.count ? pool : null, readerState.lesson, pkg.count, pkg.sec);
+    } else {
+      startLessonQuiz(readerState.lesson, 10);
+    }
+  });
+
+  if (btnReaderStartQuiz5) {
+    btnReaderStartQuiz5.addEventListener("click", () => {
+      if (!readerState.lesson) return;
+      state.completedLessons[readerState.lesson.id] = true;
+      if (state.readerBookmarks) state.readerBookmarks[readerState.lesson.id] = 0;
+      saveState();
+      startLessonQuiz(readerState.lesson, 5);
+    });
+  }
+
+  const btnStartQuick5 = document.getElementById("btn-start-quick5");
+  if (btnStartQuick5) {
+    btnStartQuick5.addEventListener("click", () => startLesson("quick_5", null, null, 5));
+  }
+
+  document.querySelectorAll("[data-pkg-min]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const mins = Number(btn.dataset.pkgMin) || 15;
+      launchTimePackage(mins);
+    });
   });
   btnToolMore.addEventListener("click", () => toggleReaderExtra("more", btnToolMore, "🔎 Saiba mais"));
   btnToolAlt.addEventListener("click", () => toggleReaderExtra("altStrategy", btnToolAlt, "🔄 Outra estratégia"));
@@ -2293,6 +2558,7 @@
       }
 
       if (linkedLesson) {
+        const DEEP_STOP = new Set(["para","como","pela","pelo","sobre","entre","mais","menos","pode","seja","sido","esse","essa","este","esta","isso","isto","qual","quais","seus","suas","tambem","ainda","apenas","forma","modo","assim","porque","quando","onde","tudo","todos","todas","outro","outra","muito","sempre","nunca","segundo","conforme","acerca","quanto","correta","incorreta","alternativa","assinale","afirmativa","enunciado","questao","texto","acima","abaixo","indique","marque","correto","incorreto","aponta","afirma","define","analise","respeito","relacao"]);
         const qTokens = new Set(
           `${raw.prompt} ${mappedExp}`
             .toLowerCase()
@@ -2300,7 +2566,7 @@
             .replace(/[\u0300-\u036f]/g, "")
             .replace(/[^a-z0-9\s]/g, " ")
             .split(/\s+/)
-            .filter((w) => w.length >= 4)
+            .filter((w) => w.length >= 4 && !DEEP_STOP.has(w))
         );
         const cards = linkedLesson.cards || [];
         let firstCard = cards[0];
@@ -2313,9 +2579,7 @@
         }
         parts.push(`<p><strong>📖 ${escapeHtml(linkedLesson.title)}</strong></p>`);
         if (firstCard) {
-          const bodyHtml = isPt
-            ? highlightGlossaryTerms(formatInlineMarkdown(firstCard.body))
-            : formatInlineMarkdown(firstCard.body);
+          const bodyHtml = highlightGlossaryTerms(formatInlineMarkdown(firstCard.body));
           parts.push(`<p><strong>${escapeHtml(firstCard.heading)}:</strong> ${bodyHtml}</p>`);
         }
         if (!isPt && extras?.analogies) {
@@ -2379,6 +2643,21 @@
       });
       renderAcademy(currentAcademyFilter);
     });
+  });
+
+  readerExtraPanel.addEventListener("click", (e) => {
+    const btn = e.target.closest(".glossary-term");
+    if (!btn) return;
+    const pop = document.getElementById("reader-glossary-popover");
+    if (!pop) return;
+    const key = btn.dataset.term;
+    const entry = GLOSSARY_MAP.get(key);
+    if (!entry) return;
+    const wasSame = !pop.hidden && pop.dataset.activeTerm === key;
+    if (wasSame) { pop.hidden = true; pop.dataset.activeTerm = ""; return; }
+    pop.dataset.activeTerm = key;
+    pop.innerHTML = `<strong>📖 ${escapeHtml(entry.term)}:</strong> ${escapeHtml(entry.plain)}<br><em>Exemplo: ${escapeHtml(entry.example)}</em>`;
+    pop.hidden = false;
   });
 
   readerCardBody.addEventListener("click", (e) => {
