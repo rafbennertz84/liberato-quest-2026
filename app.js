@@ -1,15 +1,16 @@
 (() => {
   "use strict";
 
-  const APP_VERSION = "v26";
+  const APP_VERSION = "v30";
   const RECENT_HISTORY_LIMIT = 200;
   const LAST_SEEN_VERSION_KEY = "liberato_last_seen_version";
+  const SIMPLE_GRAMMAR_KEY = "liberato_simple_grammar_mode";
   const APP_CHANGELOG = [
-    "Progressão didática e glossário clicável em TODAS as áreas (122 micro-aulas e 2.320 questões): todas as aulas de Legislação, Didática e Sociologia agora começam com '0. Aquecimento — Na Prática (Sem Jargão)' e contam com +55 novos termos clicáveis de Sociologia, Didática e Legislação.",
-    "Memória total de progresso e repetição ZERO das últimas 200 questões: histórico recente ampliado de 80 para 200 questões + salvamento automático do bloco exato em leitura de cada micro-aula.",
-    "Desafios rápidos de 5 questões: novo botão '⚡ Desafio Rápido (5q)' na tela inicial e ao final de cada micro-aula (além da bateria de 10 questões).",
-    "Pacotes planejados por tempo de estudo (10, 15, 20, 30, 45 e 60 minutos): sessões cronometradas que combinam micro-aulas e baterias adaptativas conforme o tempo disponível.",
-    "Sequência recomendada personalizada: plano dinâmico de 3 passos na tela inicial gerado automaticamente a partir do seu Elo, taxa de erro e progresso nas Fases 1–3."
+    "Novo Painel Visual '📊 Gargalos' na barra inferior: cobertura e precisão por área + Top 5 temas com mais erros, botão '⚡ Treinar só este tema (5q)' e atalho direto para 'Exportar Progresso (JSON)'.",
+    "Novo modo '⚡ Relâmpago de Intuição (2 opções)': 32 frases curtas binárias (8 por rodada) para automatizar Concordância, Crase, 'se', Próclise, Porquês e Vírgula em 10 segundos.",
+    "Botão '🎯 Ataque aos Gargalos (10q)': monta baterias cirúrgicas 60% nos seus temas abaixo de 70%, 25% nas áreas de menor cobertura (como Legislação) e 15% de manutenção.",
+    "Teste da Troca Interativo (1 toque) + Mini-Fluxograma Sim/Não (3 passos) no feedback de todas as 760 questões de Português.",
+    "Reforço Anti-Erro Recorrente (🛡️): exibe lembrete rápido da regra (sem spoiler) antes de responder temas em que você já errou 2 ou mais vezes."
   ];
   const STORAGE_KEY = "liberato_quest_state_v1";
   const SESSION_KEY = "liberato_active_session_v1";
@@ -255,7 +256,9 @@
     academy: document.getElementById("view-academy"),
     reader: document.getElementById("view-reader"),
     lesson: document.getElementById("view-lesson"),
-    summary: document.getElementById("view-summary")
+    summary: document.getElementById("view-summary"),
+    stats: document.getElementById("view-stats"),
+    intuition: document.getElementById("view-intuition")
   };
 
   const medalsList = document.getElementById("medals-list");
@@ -323,6 +326,13 @@
   const summaryMistakesList = document.getElementById("summary-mistakes-list");
 
   const settingsDialog = document.getElementById("settings-dialog");
+  const selectSimpleGrammar = document.getElementById("select-simple-grammar");
+  if (selectSimpleGrammar) {
+    selectSimpleGrammar.value = isSimpleGrammarMode() ? "simple" : "tech";
+    selectSimpleGrammar.addEventListener("change", () => {
+      setSimpleGrammarMode(selectSimpleGrammar.value === "simple");
+    });
+  }
   const selectTheme = document.getElementById("select-theme");
 
   const resumeBanner = document.getElementById("resume-banner");
@@ -339,6 +349,8 @@
         queueIds: session.queue.map((q) => q.id),
         usedIds: Array.from(session.usedIds),
         recentIds: session.recentIds,
+        recentAnswerSlots: session.recentAnswerSlots || [],
+        answerSlotCounts: session.answerSlotCounts || [0, 0, 0, 0, 0],
         followUpTarget: session.followUpTarget,
         totalTarget: session.totalTarget,
         answeredCount: session.answeredCount,
@@ -431,6 +443,8 @@
       queue,
       usedIds: new Set(saved.usedIds || []),
       recentIds: saved.recentIds || [],
+      recentAnswerSlots: Array.isArray(saved.recentAnswerSlots) ? saved.recentAnswerSlots : (Array.isArray(state.lastAnswerSlots) ? state.lastAnswerSlots.slice(-2) : []),
+      answerSlotCounts: Array.isArray(saved.answerSlotCounts) && saved.answerSlotCounts.length === 5 ? saved.answerSlotCounts : [0, 0, 0, 0, 0],
       followUpTarget: saved.followUpTarget || null,
       totalTarget: saved.totalTarget || 10,
       answeredCount: saved.answeredCount || 0,
@@ -971,12 +985,284 @@
     for (const [k, el] of Object.entries(views)) {
       el.hidden = k !== name;
     }
-    const navHome = document.getElementById("nav-home");
+    // === V30: PAINEL DE GARGALOS, ATAQUE AOS GARGALOS (60/25/15) E RELÂMPAGO DE INTUIÇÃO ===
+  function computeLessonBottlenecks() {
+    const lessonMap = new Map(LESSONS.map((l) => [l.id, l]));
+    const statsByLesson = {};
+    for (const q of ALL_QUESTIONS) {
+      const st = state.qStats[q.id];
+      if (!st || !st.seen) continue;
+      const lid = q.lessonId;
+      if (!lid) continue;
+      if (!statsByLesson[lid]) {
+        const lObj = lessonMap.get(lid);
+        statsByLesson[lid] = {
+          lessonId: lid,
+          lesson: lObj || null,
+          title: lObj ? lObj.title : (q.topic || lid),
+          area: lObj ? lObj.area : q.module,
+          subject: q.subject,
+          seen: 0,
+          correct: 0,
+          wrong: 0
+        };
+      }
+      statsByLesson[lid].seen += st.seen;
+      statsByLesson[lid].correct += st.correct;
+      statsByLesson[lid].wrong += st.wrong;
+    }
+    return Object.values(statsByLesson)
+      .filter((x) => x.wrong > 0)
+      .sort((a, b) => {
+        const accA = a.correct / Math.max(1, a.seen);
+        const accB = b.correct / Math.max(1, b.seen);
+        if (b.wrong !== a.wrong) return b.wrong - a.wrong;
+        return accA - accB;
+      });
+  }
+
+  function renderStatsView() {
+    const overallEl = document.getElementById("stats-overall-pill");
+    const areasGrid = document.getElementById("stats-areas-grid");
+    const bottlenecksList = document.getElementById("stats-bottlenecks-list");
+    if (!areasGrid || !bottlenecksList) return;
+
+    const overallAcc = state.totalAnswered ? Math.round((state.totalCorrect / state.totalAnswered) * 100) : 0;
+    if (overallEl) overallEl.textContent = `${overallAcc}% geral (${state.totalAnswered}q)`;
+
+    const areaDefs = [
+      { key: "portugues", label: "Português", match: (q) => q.subject === "portugues", elo: Math.round((state.moduleRating["Português A"] + state.moduleRating["Português C1"] + state.moduleRating["Português Integrado"]) / 3) },
+      { key: "legislacao", label: "Legislação", match: (q) => q.subject === "legislacao", elo: state.moduleRating["Legislação"] || 1200 },
+      { key: "didatica", label: "Didática", match: (q) => q.module === "Didática", elo: state.moduleRating["Didática"] || 1200 },
+      { key: "sociologia", label: "Sociologia", match: (q) => q.module === "Sociologia", elo: state.moduleRating["Sociologia"] || 1200 }
+    ];
+
+    areasGrid.innerHTML = areaDefs.map((ad) => {
+      const qs = ALL_QUESTIONS.filter(ad.match);
+      let uniqueSeen = 0, seen = 0, correct = 0;
+      for (const q of qs) {
+        const st = state.qStats[q.id];
+        if (st && st.seen > 0) {
+          uniqueSeen++;
+          seen += st.seen;
+          correct += st.correct;
+        }
+      }
+      const acc = seen ? Math.round((correct / seen) * 100) : 0;
+      const cov = qs.length ? Math.round((uniqueSeen / qs.length) * 100) : 0;
+      return `
+        <div class="stats-area-card">
+          <div class="stats-area-top">
+            <strong>${escapeHtml(ad.label)}</strong>
+            <span class="chance-pill">${seen ? acc + "%" : "Sem dados"} · Elo ${ad.elo}</span>
+          </div>
+          <div class="progress-wrap" style="height:8px;">
+            <div class="progress-fill" style="width:${seen ? acc : 0}%"></div>
+          </div>
+          <div class="stats-area-meta">
+            <span>Cobertura: ${uniqueSeen}/${qs.length} (${cov}%)</span>
+            <span>${correct}/${seen} acertos</span>
+          </div>
+        </div>
+      `;
+    }).join("");
+
+    const top5 = computeLessonBottlenecks().slice(0, 5);
+    if (!top5.length) {
+      bottlenecksList.innerHTML = `<p class="muted" style="margin:0.5rem 0;">Nenhum gargalo detectado ainda! Responda algumas questões para mapear seus pontos prioritários.</p>`;
+      return;
+    }
+
+    bottlenecksList.innerHTML = top5.map((b) => {
+      const acc = Math.round((b.correct / Math.max(1, b.seen)) * 100);
+      const isCrit = acc < 60;
+      return `
+        <div class="bottleneck-card ${isCrit ? "critical" : ""}">
+          <div class="bottleneck-info">
+            <div class="bottleneck-title">${escapeHtml(b.title)}</div>
+            <div class="bottleneck-meta">${escapeHtml(b.area)} · <strong>${acc}%</strong> (${b.correct}/${b.seen}) · <strong>${b.wrong} erro(s)</strong></div>
+          </div>
+          <div class="bottleneck-actions">
+            <button type="button" class="btn-primary btn-sm btn-train-bn" data-lid="${escapeHtml(b.lessonId)}">⚡ Treinar (5q)</button>
+            ${b.lesson ? `<button type="button" class="btn-secondary btn-sm btn-open-bn" data-lid="${escapeHtml(b.lessonId)}">📖 Aula</button>` : ""}
+          </div>
+        </div>
+      `;
+    }).join("");
+
+    const lessonMap = new Map(LESSONS.map((l) => [l.id, l]));
+    bottlenecksList.querySelectorAll(".btn-train-bn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const lid = btn.dataset.lid;
+        const lObj = lessonMap.get(lid);
+        if (lObj) {
+          startLessonQuiz(lObj, 5);
+        } else {
+          const pool = ALL_QUESTIONS.filter((q) => q.lessonId === lid);
+          if (pool.length) startLesson("adaptive", pool, null, Math.min(5, pool.length));
+        }
+      });
+    });
+    bottlenecksList.querySelectorAll(".btn-open-bn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const lObj = lessonMap.get(btn.dataset.lid);
+        if (lObj) openReader(lObj, false, "lesson");
+      });
+    });
+  }
+
+  function startAttackBottlenecks(count = 10) {
+    const bottlenecks = computeLessonBottlenecks();
+    const weakLessonIds = new Set(bottlenecks.slice(0, 6).map((b) => b.lessonId));
+    const nWeak = Math.round(count * 0.6);
+    const nLowCov = Math.round(count * 0.25);
+    const nMaint = Math.max(1, count - nWeak - nLowCov);
+
+    // 60% from weak lessons (fallback to Portugues C1/Integrado if no history yet)
+    let weakPool = ALL_QUESTIONS.filter((q) => weakLessonIds.has(q.lessonId));
+    if (weakPool.length < nWeak) {
+      weakPool = ALL_QUESTIONS.filter((q) => q.subject === "portugues" && !q.isFormativeBase);
+    }
+    const pickWeak = pickUnseenFirstSample(weakPool, nWeak);
+    const pickedIds = new Set(pickWeak.map((q) => q.id));
+
+    // 25% from lowest-coverage subject (usually Legislacao)
+    const subjCov = ["legislacao", "portugues", "especificas"].map((s) => {
+      const qs = ALL_QUESTIONS.filter((q) => q.subject === s);
+      const seen = qs.filter((q) => state.qStats[q.id]?.seen > 0).length;
+      return { s, ratio: seen / Math.max(1, qs.length) };
+    }).sort((a, b) => a.ratio - b.ratio);
+    const lowCovPool = ALL_QUESTIONS.filter((q) => q.subject === subjCov[0].s && !pickedIds.has(q.id));
+    const pickLowCov = pickUnseenFirstSample(lowCovPool, nLowCov);
+    pickLowCov.forEach((q) => pickedIds.add(q.id));
+
+    // 15% maintenance
+    const maintPool = ALL_QUESTIONS.filter((q) => !pickedIds.has(q.id) && !q.isFormativeBase);
+    const pickMaint = pickUnseenFirstSample(maintPool, nMaint);
+
+    const combined = shuffleArray([...pickWeak, ...pickLowCov, ...pickMaint]);
+    if (combined.length) {
+      startLesson("adaptive", combined, null, Math.min(count, combined.length));
+    }
+  }
+
+  const INTUITION_DRILLS = [
+    { cat: "Concordância Nominal", prompt: "Ela ficou ___ cansada após o simulado.", opts: ["meio", "meia"], ans: 0, tip: "'Meio' (= um pouco) antes de adjetivo nunca muda: 'meio cansada'." },
+    { cat: "Concordância Nominal", prompt: "Seguem ___ as cópias do edital.", opts: ["anexas", "anexo"], ans: 0, tip: "'Anexo' sozinho varia com o substantivo ('cópias anexas'). Já 'em anexo' não muda." },
+    { cat: "Concordância Nominal", prompt: "Hoje há ___ vagas disponíveis.", opts: ["menos", "menas"], ans: 0, tip: "'Menos' é sempre invariável — a palavra 'menas' não existe." },
+    { cat: "Concordância Nominal", prompt: "Os documentos seguem ___ ao ofício.", opts: ["em anexo", "em anexos"], ans: 0, tip: "A expressão 'em anexo' é invariável." },
+    { cat: "Concordância Nominal", prompt: "As turmas estão ___ integradas ao projeto.", opts: ["bastante", "bastantes"], ans: 0, tip: "'Bastante' (= muito) antes de adjetivo não vai ao plural." },
+    { cat: "Concordância Nominal", prompt: "Os candidatos estão ___ com a documentação.", opts: ["quites", "quite"], ans: 0, tip: "'Quite' varia no plural para combinar com 'candidatos' → 'quites'." },
+    { cat: "Concordância Nominal", prompt: "É ___ entrada de pessoas não autorizadas.", opts: ["proibida a", "proibido a"], ans: 0, tip: "Quando aparece o artigo 'a' ('a entrada'), 'proibida' varia: 'É proibida a entrada'." },
+    { cat: "Concordância Nominal", prompt: "É ___ paciência nesta reta final.", opts: ["necessário", "necessária"], ans: 0, tip: "Sem artigo ('paciência', sem 'a'), fica no masculino invariável: 'É necessário paciência'." },
+    { cat: "Verbos Impessoais", prompt: "___ muitas vagas neste concurso.", opts: ["Há", "Hão"], ans: 0, tip: "'Haver' (= existir) nunca tem sujeito e fica travado no singular." },
+    { cat: "Verbos Impessoais", prompt: "___ mudanças importantes no edital.", opts: ["Deve haver", "Devem haver"], ans: 0, tip: "'Haver' impessoal trava também o verbo auxiliar no singular ('Deve haver')." },
+    { cat: "Verbos Impessoais", prompt: "___ dois anos que estudo para esta prova.", opts: ["Faz", "Fazem"], ans: 0, tip: "'Fazer' indicando tempo passado fica sempre no singular ('Faz dois anos')." },
+    { cat: "Verbos Impessoais", prompt: "___ diversas oportunidades na Fundação Liberato.", opts: ["Existem", "Existe"], ans: 0, tip: "Diferente de 'haver', o verbo 'existir' vai ao plural normalmente ('Existem oportunidades')." },
+    { cat: "Partícula 'se'", prompt: "___ salas para cursos técnicos.", opts: ["Alugam-se", "Aluga-se"], ans: 0, tip: "Teste: 'Salas são alugadas' (plural) → 'Alugam-se salas'." },
+    { cat: "Partícula 'se'", prompt: "___ de professores de Sociologia.", opts: ["Precisa-se", "Precisam-se"], ans: 0, tip: "Com preposição 'de' logo depois do verbo, fica travado no singular ('Precisa-se de')." },
+    { cat: "Partícula 'se'", prompt: "___ de normas previstas na LDB.", opts: ["Trata-se", "Tratam-se"], ans: 0, tip: "'Tratar-se de' tem preposição 'de': verbo sempre no singular." },
+    { cat: "Partícula 'se'", prompt: "___ novos critérios de avaliação.", opts: ["Adotaram-se", "Adotou-se"], ans: 0, tip: "Teste: 'Novos critérios foram adotados' (plural) → 'Adotaram-se'." },
+    { cat: "Crase Especial", prompt: "___ que revisava, ganhava confiança.", opts: ["À medida", "A medida"], ans: 0, tip: "'À medida que' (proporção) leva crase obrigatória." },
+    { cat: "Crase Especial", prompt: "O atendimento ocorre de segunda ___ sexta.", opts: ["a", "à"], ans: 0, tip: "Paralelismo: sem artigo no começo ('de'), sem crase no fim ('a')." },
+    { cat: "Crase Especial", prompt: "A prova será das 14h ___ 18h.", opts: ["às", "as"], ans: 0, tip: "Paralelismo: com artigo no começo ('das'), com crase no fim ('às')." },
+    { cat: "Crase Especial", prompt: "As inscrições começam ___ partir de maio.", opts: ["a", "à"], ans: 0, tip: "Nunca existe crase antes de verbo ('partir')." },
+    { cat: "Crase Especial", prompt: "O pagamento pode ser feito ___ prazo.", opts: ["a", "à"], ans: 0, tip: "Nunca existe crase antes de palavra masculina ('prazo')." },
+    { cat: "Crase Especial", prompt: "O texto faz alusão ___ obras clássicas.", opts: ["a", "à"], ans: 0, tip: "'a' no singular antes de palavra no plural ('obras') = crase proibida." },
+    { cat: "Colocação Pronominal", prompt: "___ de um direito constitucional.", opts: ["Trata-se", "Se trata"], ans: 0, tip: "Na norma-padrão, nunca comece frase com pronome átono ('se/me/lhe')." },
+    { cat: "Colocação Pronominal", prompt: "Não ___ essa regra ao caso.", opts: ["se aplica", "aplica-se"], ans: 0, tip: "Palavra negativa ('Não') é um ímã que puxa o pronome para ANTES do verbo." },
+    { cat: "Colocação Pronominal", prompt: "A norma que ___ ontem entrou em vigor.", opts: ["se aprovou", "aprovou-se"], ans: 0, tip: "O pronome relativo 'que' puxa o 'se' para ANTES do verbo." },
+    { cat: "4 Porquês", prompt: "Não entendi o ___ da mudança no edital.", opts: ["porquê", "por que"], ans: 0, tip: "Com artigo antes ('o'), vira substantivo (= o motivo) → junto com acento ('porquê')." },
+    { cat: "4 Porquês", prompt: "A reunião foi adiada ___ faltou quórum.", opts: ["porque", "por que"], ans: 0, tip: "Em explicação/resposta (= pois), usa-se junto e sem acento ('porque')." },
+    { cat: "4 Porquês", prompt: "O decreto foi revogado, mas ninguém sabe ___.", opts: ["por quê", "porque"], ans: 0, tip: "Em fim de frase (antes de ponto), usa-se separado e com acento ('por quê')." },
+    { cat: "Vírgula", prompt: "Qual frase está CORRETA?", opts: ["Os alunos entregaram a prova.", "Os alunos, entregaram a prova."], ans: 0, tip: "Regra nº 1 da vírgula: nunca separe quem faz a ação do verbo." },
+    { cat: "Regência", prompt: "Ontem assisti ___ debate sobre educação.", opts: ["ao", "o"], ans: 0, tip: "'Assistir' no sentido de ver/presenciar exige a preposição 'a' ('assisti ao')." },
+    { cat: "Regência", prompt: "Prefiro estudar de manhã ___ à noite.", opts: ["a", "do que"], ans: 0, tip: "Na norma-padrão, quem prefere, prefere uma coisa A outra (nunca 'do que')." },
+    { cat: "Pronomes", prompt: "Trouxe o resumo para ___ revisar hoje.", opts: ["eu", "mim"], ans: 0, tip: "Antes de verbo no infinitivo ('revisar'), quem faz a ação é 'eu' ('para eu revisar')." }
+  ];
+
+  let intuitionState = null;
+
+  function startIntuitionBlitz() {
+    const items = shuffleArray(INTUITION_DRILLS).slice(0, 8).map((item) => {
+      const flip = Math.random() < 0.5;
+      return {
+        cat: item.cat,
+        prompt: item.prompt,
+        opts: flip ? [item.opts[1], item.opts[0]] : [item.opts[0], item.opts[1]],
+        ans: flip ? 1 - item.ans : item.ans,
+        tip: item.tip
+      };
+    });
+    intuitionState = { items, idx: 0, correct: 0, answered: false };
+    document.getElementById("intuition-card").hidden = false;
+    document.getElementById("intuition-summary").hidden = true;
+    showView("intuition");
+    renderIntuitionItem();
+  }
+
+  function renderIntuitionItem() {
+    if (!intuitionState) return;
+    const { items, idx, correct } = intuitionState;
+    if (idx >= items.length) {
+      document.getElementById("intuition-card").hidden = true;
+      document.getElementById("intuition-summary").hidden = false;
+      const pct = Math.round((correct / items.length) * 100);
+      const xpGain = correct * 5;
+      document.getElementById("intuition-summary-title").textContent = `⚡ ${correct}/${items.length} acertos (${pct}%)!`;
+      document.getElementById("intuition-summary-desc").textContent = `Você ganhou +${xpGain} XP treinando reflexo gramatical sem jargão.`;
+      state.xp += xpGain;
+      updateStreakOnActivity();
+      saveState();
+      renderHudAndHome();
+      return;
+    }
+    const cur = items[idx];
+    intuitionState.answered = false;
+    document.getElementById("intuition-progress-bar").style.width = `${Math.round((idx / items.length) * 100)}%`;
+    document.getElementById("intuition-counter").textContent = `${idx + 1} / ${items.length}`;
+    document.getElementById("intuition-cat-badge").textContent = cur.cat;
+    document.getElementById("intuition-score-badge").textContent = `${correct} acerto(s)`;
+    document.getElementById("intuition-heading").textContent = cur.prompt;
+    const fb = document.getElementById("intuition-feedback");
+    fb.hidden = true;
+    fb.className = "intuition-feedback";
+    document.getElementById("intuition-next-wrap").hidden = true;
+
+    const optsEl = document.getElementById("intuition-options");
+    optsEl.innerHTML = "";
+    cur.opts.forEach((txt, i) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "intuition-btn";
+      b.textContent = txt;
+      b.addEventListener("click", () => {
+        if (intuitionState.answered) return;
+        intuitionState.answered = true;
+        const ok = i === cur.ans;
+        if (ok) intuitionState.correct++;
+        optsEl.querySelectorAll(".intuition-btn").forEach((btn, j) => {
+          btn.disabled = true;
+          if (j === cur.ans) btn.classList.add("correct");
+          else if (j === i && !ok) btn.classList.add("wrong");
+        });
+        fb.classList.add(ok ? "ok" : "err");
+        fb.innerHTML = `<strong>${ok ? "✅ Certo!" : "❌ Atenção:"}</strong> ${escapeHtml(cur.tip)}`;
+        fb.hidden = false;
+        document.getElementById("intuition-next-wrap").hidden = false;
+      });
+      optsEl.appendChild(b);
+    });
+  }
+
+  const navHome = document.getElementById("nav-home");
     const navAcademy = document.getElementById("nav-academy");
     const navArena = document.getElementById("nav-arena");
     if (navHome) navHome.classList.toggle("active", name === "home");
     if (navAcademy) navAcademy.classList.toggle("active", name === "academy" || name === "reader");
     if (navArena) navArena.classList.toggle("active", name === "arena");
+    const navStats = document.getElementById("nav-stats");
+    if (navStats) navStats.classList.toggle("active", name === "stats");
   }
 
   function renderHudAndHome() {
@@ -1163,6 +1449,35 @@
       [copy[i], copy[j]] = [copy[j], copy[i]];
     }
     return copy;
+  }
+
+  function pickBalancedAnswerSlot() {
+    const recent = Array.isArray(session?.recentAnswerSlots) ? session.recentAnswerSlots : [];
+    const last1 = recent.length >= 1 ? recent[recent.length - 1] : -1;
+    const last2 = recent.length >= 2 ? recent[recent.length - 2] : -1;
+    const counts = Array.isArray(session?.answerSlotCounts) && session.answerSlotCounts.length === 5
+      ? session.answerSlotCounts
+      : [0, 0, 0, 0, 0];
+
+    // Exclude the last 2 answer letters to guarantee zero consecutive repeats and zero A-B-A ping-pong
+    const eligible = shuffleArray([0, 1, 2, 3, 4].filter((s) => s !== last1 && s !== last2));
+    eligible.sort((a, b) => counts[a] - counts[b]);
+    const minCount = counts[eligible[0]];
+    let pool = eligible.filter((s) => counts[s] === minCount);
+    if (pool.length < 2) {
+      pool = eligible.slice(0, 2);
+    }
+    return pool[Math.floor(Math.random() * pool.length)];
+  }
+
+  function buildBalancedOptionIndices(correctOrigIdx, targetSlot) {
+    const distractors = shuffleArray([0, 1, 2, 3, 4].filter((i) => i !== correctOrigIdx));
+    const indices = new Array(5);
+    let d = 0;
+    for (let slot = 0; slot < 5; slot++) {
+      indices[slot] = slot === targetSlot ? correctOrigIdx : distractors[d++];
+    }
+    return indices;
   }
 
   function remapJustification(text, oldToNew) {
@@ -1537,6 +1852,8 @@
       reviewOriginMap: reviewData ? reviewData.originMap : {},
       usedIds: new Set(),
       recentIds: [],
+      recentAnswerSlots: Array.isArray(state.lastAnswerSlots) ? state.lastAnswerSlots.slice(-2) : [],
+      answerSlotCounts: [0, 0, 0, 0, 0],
       followUpTarget: null,
       totalTarget: targetCount,
       answeredCount: 0,
@@ -1649,8 +1966,17 @@
     session.lastWasWrong = false;
     session.questionShownAt = Date.now();
 
-    // Dynamic option shuffling to prevent letter memorization
-    const indices = shuffleArray([0, 1, 2, 3, 4]);
+    // Balanced anti-streak option shuffling: guarantees alternation across A-E without consecutive repeats
+    const targetSlot = pickBalancedAnswerSlot();
+    const indices = buildBalancedOptionIndices(q.answer, targetSlot);
+    if (!Array.isArray(session.recentAnswerSlots)) session.recentAnswerSlots = [];
+    session.recentAnswerSlots.push(targetSlot);
+    if (session.recentAnswerSlots.length > 10) session.recentAnswerSlots.shift();
+    if (!Array.isArray(session.answerSlotCounts) || session.answerSlotCounts.length !== 5) {
+      session.answerSlotCounts = [0, 0, 0, 0, 0];
+    }
+    session.answerSlotCounts[targetSlot] += 1;
+    state.lastAnswerSlots = session.recentAnswerSlots.slice(-2);
     const oldToNew = {};
     indices.forEach((oldIdx, newIdx) => {
       oldToNew[LETTERS[oldIdx]] = LETTERS[newIdx];
@@ -1702,6 +2028,34 @@
       qPassage.textContent = "";
     }
 
+    const recBanner = document.getElementById("recurrent-guard-banner");
+    const recTip = document.getElementById("recurrent-guard-tip");
+    const recBtn = document.getElementById("btn-toggle-recurrent-hint");
+    if (recBanner && recTip && recBtn) {
+      const originId = session.reviewOriginMap?.[q.id];
+      const originWrong = originId ? (state.qStats[originId]?.wrong || 0) : 0;
+      const ownWrong = state.qStats[q.id]?.wrong || 0;
+      const lessonWrongCount = ALL_QUESTIONS.reduce((acc, item) => (
+        item.lessonId === q.lessonId ? acc + (state.qStats[item.id]?.wrong || 0) : acc
+      ), 0);
+      const isRecurrent = originWrong >= 2 || ownWrong >= 2 || lessonWrongCount >= 3;
+      if (isRecurrent) {
+        const preHint = q.subject === "portugues"
+          ? (LESSON_PLAIN_GUIDES[q.lessonId] || "Leia com atenção e verifique a regra central antes de marcar.")
+          : `Foco neste tema (${q.topic || q.module}): revise os conceitos-chave antes de escolher a alternativa.`;
+        recTip.textContent = preHint;
+        recTip.hidden = true;
+        recBtn.textContent = "Ver lembrete da regra";
+        recBtn.onclick = () => {
+          recTip.hidden = !recTip.hidden;
+          recBtn.textContent = recTip.hidden ? "Ver lembrete da regra" : "Ocultar lembrete";
+        };
+        recBanner.hidden = false;
+      } else {
+        recBanner.hidden = true;
+        recTip.hidden = true;
+      }
+    }
     qPrompt.innerHTML = formatQuestionMarkdown(q.prompt);
     if (q.lawFootnote && !q.footnoteSpoilerGuard) {
       qLawFootnote.innerHTML = `📌 <strong>Referência Legal:</strong> ${escapeHtml(q.lawFootnote)}`;
@@ -1922,152 +2276,237 @@
     });
   }
 
+  const PT_LESSON_DOMAINS = {
+    pt_01_interpretacao: ["interpretacao", "implicitos"],
+    pt_02_coesao_implicitos: ["coesao", "implicitos", "figuras", "conjuncao"],
+    pt_03_lexico: ["lexico", "formacao", "registro"],
+    pt_04_ortografia: ["ortografia", "formacao"],
+    pt_05_classes_pronomes: ["pronomes", "colocacao", "relativo", "concordancia_nominal", "registro"],
+    pt_06_vozes: ["vozes", "particula_se"],
+    pt_07_concordancia: ["concordancia", "concordancia_nominal", "particula_se"],
+    pt_08_regencia_crase: ["regencia", "crase"],
+    pt_09_pontuacao: ["pontuacao"],
+    pt_10_conjuncoes_relativos: ["conjuncao", "relativo"],
+    pt_11_interpretacao_p2: ["interpretacao", "implicitos"],
+    pt_12_coesao_p2: ["coesao", "conjuncao"],
+    pt_13_lexico_p2: ["lexico", "formacao", "registro"],
+    pt_14_ortografia_p2: ["ortografia", "formacao"],
+    pt_15_pronomes_p2: ["pronomes", "colocacao", "relativo", "coesao", "registro"],
+    pt_16_vozes_p2: ["vozes", "particula_se"],
+    pt_17_concordancia_p2: ["concordancia", "concordancia_nominal", "particula_se"],
+    pt_18_crase_p2: ["crase", "regencia"],
+    pt_19_pontuacao_p2: ["pontuacao"],
+    pt_20_conjuncoes_p2: ["conjuncao"],
+    pt_21_verbos_modos: ["verbos", "vozes"],
+    pt_22_concordancia_verbal_geral: ["concordancia"],
+    pt_23_concordancia_impessoais_se: ["concordancia", "particula_se"],
+    pt_24_concordancia_nominal: ["concordancia_nominal"],
+    pt_25_regencia_verbal: ["regencia", "relativo"],
+    pt_26_crase_obrigatoria_proibida: ["crase"],
+    pt_27_crase_especiais: ["crase"],
+    pt_28_coesao_referencial: ["coesao", "relativo", "pronomes"],
+    pt_29_pronomes_relativos: ["relativo", "regencia"],
+    pt_30_pontuacao_virgula_sintaxe: ["pontuacao"],
+    pt_31_pontuacao_oracoes: ["pontuacao"],
+    pt_32_implicitos_figuras: ["implicitos", "figuras"],
+    pt_33_particula_se_vozes: ["particula_se", "vozes"],
+    pt_34_colocacao_pronominal: ["colocacao"],
+    pt_35_coesao_conectores_paragrafo: ["coesao", "conjuncao"],
+    pt_36_relativos_cujo_onde_avancado: ["relativo", "regencia"],
+    pt_37_conjuncoes_concessao_causa_proporcao: ["conjuncao"],
+    pt_38_figuras_ironia_paradoxo: ["figuras", "implicitos"],
+    pt_39_hifen_acentuacao_hiatos: ["ortografia"],
+    pt_40_crase_regencia_casos_corte: ["crase", "regencia"]
+  };
+
   const PLAIN_RULE_DETECTORS = [
     {
-      test: (t) => /vírgula antes de .*\be\b|conjunção aditiva .*\be\b.*sujeitos diferentes|sujeitos diferentes.*\be\b/i.test(t),
+      domain: "pontuacao",
+      test: (t) => /vírgula antes de .*e|conjunção aditiva .*e.*sujeitos diferentes|sujeitos diferentes.*e/i.test(t),
       tip: "Antes do 'e', normalmente não vai vírgula quando quem faz as duas ações é a mesma pessoa ('Maria estudou e passou'). Mas quando muda o sujeito na segunda parte ('O Estado cria a lei, e a escola aplica'), a vírgula antes do 'e' é recomendada para evitar confusão."
     },
     {
-      test: (t) => /\bhaver\b.*(?:impessoal|existir)|\bfazer\b.*tempo decorrido|deve haver|pode haver|houveram|fazem.*anos/i.test(t),
+      domain: "concordancia",
+      test: (t) => /haver.*(?:impessoal|existir)|fazer.*tempo decorrido|deve haver|pode haver|houveram|fazem.*anos/i.test(t),
       tip: "Quando 'haver' significa 'existir' (ou 'fazer' marca tempo passado), ele não tem sujeito e fica travado no singular — e puxa o verbo auxiliar junto ('Deve haver', 'Faz dez anos'). Já 'existir' é normal e vai ao plural ('Existem barreiras')."
     },
     {
+      domain: "particula_se",
       test: (t) => /partícula apassivadora|índice de indeterminação|vendem-se|precisa-se|trata-se|alugam-se/i.test(t),
       tip: "Com o 'se', faça o teste rápido: se a frase puder virar 'é/são feito(s)' ('Vendem-se casas' = casas são vendidas), o verbo vai ao plural. Se houver preposição logo depois ('Precisa-se de técnicos', 'Trata-se de leis'), o verbo fica preso no singular."
     },
     {
-      test: (t) => /\banexo\b|em anexo|\bmeio\b.*(?:advérbio|invariável|cansad|preocupad|encostad)|\bbastante\b|\bquite\b|\bincluso\b|\bhaja vista\b|é proibid|é necessári|é bom|\bmenos\b|\balerta\b|\btal qual\b|mais .* possíve/i.test(t),
+      domain: "concordancia_nominal",
+      test: (t) => /anexo|em anexo|meio.*(?:advérbio|invariável|cansad|preocupad|encostad)|bastantes?.*(?:advérbio|adjetivo|invariável|variável|concord)|quite|incluso|haja vista|é proibid|é necessári|é bom|menos.*(?:invariável|concord|menas)|alerta.*(?:invariável|advérbio|concord)|tal qual|mais .* possíve/i.test(t),
       tip: "Palavras-camaleão na concordância: 'meio' (= um pouco) e 'bastante' (= muito) antes de adjetivo não mudam ('meio cansada', 'bastante integradas'). Já 'anexo', 'incluso' e 'quite' combinam com o substantivo ('cópias anexas', 'estão quites'); 'em anexo' e 'menos' nunca mudam."
     },
     {
+      domain: "concordancia",
       test: (t) => /verbo\s+(?:\*|")?ser(?:\*|")?.*predicativo|hoje é dia|são horas/i.test(t),
       tip: "Com o verbo 'ser' entre um sujeito-coisa no singular e um complemento no plural ('O problema são os custos'), o verbo normalmente acompanha o plural. Em datas, a palavra 'dia' puxa o singular ('Hoje é dia 15'); sem 'dia', vai ao plural ('Hoje são 15')."
     },
     {
+      domain: "concordancia",
       test: (t) => /expressões? partitivas?|a maioria d|grande parte d|porcentagem|percentual|mais de um|um e outro|nem um nem outro/i.test(t),
       tip: "Com 'a maioria dos alunos' ou 'grande parte das escolas', o verbo aceita singular (combinando com 'maioria') ou plural (combinando com 'alunos'). Com 'mais de um', fica no singular — salvo quando há ação mútua ('Mais de um aluno se abraçaram')."
     },
     {
+      domain: "concordancia",
       test: (t) => /sujeito composto.*posposto|adjetivo.*posposto|sujeito composto/i.test(t),
       tip: "Quando há dois núcleos no sujeito (ou um adjetivo depois de dois substantivos), a concordância pode ir para o plural geral ou, quando vem depois/posposto, combinar apenas com o termo mais próximo."
     },
     {
-      test: (t) => /\bcujo\b|\bcuja\b|\bcujos\b|\bcujas\b/i.test(t),
+      domain: "relativo",
+      test: (t) => /cujo|cuja|cujos|cujas/i.test(t),
       tip: "'Cujo/cuja' indica posse e combina com a palavra que vem DEPOIS dele ('cujos princípios'). Regra de ouro: NUNCA coloque 'o/a/os/as' depois de 'cujo' (errado: 'cuja a obra'), e se o verbo da frase pedir preposição, ela vai ANTES ('a cujas conclusões aderiu')."
     },
     {
-      test: (t) => /\bonde\b|\baonde\b/i.test(t) && /lugar físico|espaço físico|estático|movimento|em que|no qual/i.test(t),
+      domain: "relativo",
+      test: (t) => /onde|aonde/i.test(t) && /lugar físico|espaço físico|estático|movimento|em que|no qual/i.test(t),
       tip: "'Onde' só vale para lugar físico real (um prédio, cidade, laboratório). Para época, lei, reunião ou situação, troque por 'em que' ou 'no qual'. Use 'aonde' apenas com verbos de movimento que pedem 'a' (ir, chegar, dirigir-se)."
     },
     {
+      domain: "crase",
       test: (t) => /à qual|às quais|ao qual|crase antes de .*qual|àquele|àquela|àquilo/i.test(t),
       tip: "Para saber se 'a qual' ou 'aquele(a)' leva crase, olhe o verbo ou nome que manda neles: se pede a preposição 'a' ('obedecer a', 'submeter-se a', 'referir-se a'), há crase ('à qual', 'àquele'). Se for sujeito ou objeto direto ('analisar', 'consultar'), não há crase."
     },
     {
-      test: (t) => /crase.*(?:proibid|vedad|não ocorre|antes de verbo|palavra masculina|plural|pronome)|\bperante\b.*crase|entre .* e/i.test(t),
+      domain: "crase",
+      test: (t) => /crase.*(?:proibid|vedad|não ocorre|antes de verbo|palavra masculina|plural|pronome)|perante.*crase|acento grave.*(?:proibid|vedad|não ocorre)/i.test(t),
       tip: "Crase proibida na hora: nunca use acento grave antes de verbo ('a partir'), palavra masculina ('a prazo'), palavra no plural depois de 'a' no singular ('a pessoas'), após preposições ('perante as', 'contra as') ou entre palavras repetidas ('face a face')."
     },
     {
+      domain: "crase",
       test: (t) => /crase.*facultativ|possessivo feminino|nome próprio feminino|até a|até à/i.test(t),
       tip: "A crase é opcional (facultativa) em apenas 3 casos clássicos: antes de nome próprio feminino ('a/à Maria'), antes de possessivo feminino no singular ('a/à minha escola') e depois da preposição 'até' ('até a/à porta')."
     },
     {
+      domain: "crase",
       test: (t) => /topônimo|volto de|volta de|brasília|curitiba|porto alegre|casa.*determinante|terra.*chão firme|horas exatas|à distância/i.test(t),
       tip: "Cidades: faça o teste 'vou a, volto da = crase há; vou a, volto de = crase pra quê?' ('volto de Brasília' → sem crase). Já 'casa' (próprio lar) e 'terra' (chão firme) só levam crase quando vêm especificadas ('à casa dos pais')."
     },
     {
+      domain: "crase",
       test: (t) => /crase|acento grave/i.test(t),
       tip: "Truque prático da crase: troque a palavra feminina por uma masculina parecida ('escola' → 'colégio'). Se aparecer 'AO' ('vou ao colégio'), tem crase ('vou à escola'). Se ficar só 'A' ou 'O', não tem crase."
     },
     {
+      domain: "colocacao",
       test: (t) => /próclise|ênclise|mesóclise|fator de atração|pronome.*átono|inicia.*período com pronome|particípio.*ênclise/i.test(t),
       tip: "Onde colocar 'se/me/lhe': 1) Nunca comece frase com pronome átono ('Trata-se', não 'Se trata'); 2) Palavras negativas ('não', 'nunca', 'ninguém'), 'que' e conjunções ('embora', 'quando') puxam o pronome para ANTES do verbo; 3) Nunca grude pronome no particípio ('tinha comprometido-se' é erro)."
     },
     {
-      test: (t) => /separando.*sujeito.*verbo|separa.*sujeito|entre o sujeito|entre o verbo.*objeto|verbo.*complemento/i.test(t),
+      domain: "pontuacao",
+      test: (t) => /separando.*sujeito.*verbo|separa.*sujeito|entre o sujeito|entre o verbo.*(?:objeto|complemento)|vírgula.*(?:sujeito.*verbo|verbo.*(?:objeto|complemento))/i.test(t),
       tip: "Regra nº 1 da vírgula: NUNCA separe quem faz a ação (sujeito) do verbo, nem o verbo do seu complemento direto — mesmo que o sujeito seja bem comprido."
     },
     {
+      domain: "pontuacao",
       test: (t) => /adjetiva explicativa|adjetiva restritiva|restritiva.*explicativa/i.test(t),
       tip: "Oração com 'que': SEM vírgulas, ela restringe só uma parte do grupo ('Os alunos que estudaram passaram'). COM vírgulas, ela comenta sobre o todo ou sobre alguém único ('Karl Marx, que investigou..., analisou...'). Nunca coloque só uma das duas vírgulas."
     },
     {
+      domain: "pontuacao",
       test: (t) => /adjunto adverbial.*deslocado|adjuntos? adverbiais? longos?|intercalado/i.test(t),
       tip: "Quando um bloco longo de tempo, lugar ou modo sai do fim da frase e vai para o início (ou entra no meio), ele precisa ficar separado por vírgula — e se estiver no meio, exige vírgula abrindo e vírgula fechando."
     },
     {
-      test: (t) => /\bpois\b.*(?:conclusiv|pospost|antepost|explicativ)/i.test(t),
-      tip: "'Pois' muda de sentido pela posição: ANTES do verbo, explica o motivo (= porque). DEPOIS do verbo e entre vírgulas ('cumpre ao Estado, pois, agir'), conclui a ideia (= portanto)."
-    },
-    {
-      test: (t) => /\bconquanto\b|\bmalgrado\b|\bposto que\b|\bembora\b|concessiv/i.test(t),
-      tip: "Palavras como 'embora', 'conquanto', 'malgrado' e 'posto que' significam 'mesmo que' (concessão): reconhecem um obstáculo que não impede o fato principal e sempre pedem o verbo no subjuntivo ('embora avance')."
-    },
-    {
-      test: (t) => /\bporquanto\b|\bvisto que\b|\bjá que\b|na medida em que|causal|causa/i.test(t) && /conjunç|locuç|relação/i.test(t),
-      tip: "'Porquanto', 'visto que', 'já que' e 'na medida em que' introduzem a CAUSA (motivo). Cuidado com a pegadinha clássica: 'na medida em que' = causa; 'à medida que' = proporção."
-    },
-    {
-      test: (t) => /à medida que|quanto mais.*tanto mais|proporç|proporcional/i.test(t),
-      tip: "'À medida que' (com crase) e 'quanto mais... tanto mais...' indicam PROPORÇÃO — duas coisas crescendo ou diminuindo juntas no mesmo ritmo."
-    },
-    {
-      test: (t) => /a fim de que|para que|de modo que.*subjuntivo|finalidade|consecutiv/i.test(t),
-      tip: "'A fim de que' e 'para que' indicam FINALIDADE (objetivo). Já 'de modo/forma/maneira que' indica FINALIDADE com subjuntivo ('para que realizem') e CONSEQUÊNCIA com indicativo ('por isso realizaram')."
-    },
-    {
-      test: (t) => /adversativ|\bcontudo\b|\bentretanto\b|\btodavia\b|\bporém\b|conclusiv|\blogo\b|\bportanto\b/i.test(t) && /conjunç|oração|relação|substitu/i.test(t),
-      tip: "Não confunda os dois times: 'mas, porém, contudo, todavia, entretanto' viram a direção da frase (OPOSIÇÃO); 'portanto, logo, assim, por conseguinte' fecham o raciocínio (CONCLUSÃO)."
-    },
-    {
-      test: (t) => /lembrar-se|esquecer-se|assistir|visar|aspirar|obedecer|preferir|recorrer|aderir|implicar|regência/i.test(t),
-      tip: "Regência é saber qual preposição o verbo ou nome exige: 'assistir' (ver), 'obedecer', 'aspirar' (almejar), 'recorrer' e 'aderir' pedem 'a'. Em 'lembrar/esquecer', se tiver 'se/me' usa 'de' ('lembrou-se de'); sem 'se/me', vai direto ('lembrou a obra')."
-    },
-    {
-      test: (t) => /voz passiva|voz ativa|voz reflexiva|recíproca|transposição|agente da passiva/i.test(t),
-      tip: "Na troca entre voz ativa e passiva, o tempo do verbo NUNCA muda (passado continua passado: 'aplicou' → 'foi aplicada'). Se a ação for mútua ('cumprimentaram-se' = um ao outro), é voz reflexiva recíproca."
-    },
-    {
-      test: (t) => /futuro do subjuntivo|\bintervier\b|\bvir\b.*ver|\bpuser\b|\bmantiver\b|\bpropuser\b|\brevir\b|correlação verbal/i.test(t),
-      tip: "No futuro do subjuntivo ('quando/se...'), os verbos derivados seguem o verbo-mãe: de 'ver' vem 'vir' ('se você vir'); de 'vir' vem 'vier' ('quando intervier'); de 'pôr' vem 'puser' ('quando propuser'); de 'ter' vem 'tiver' ('se mantiver')."
-    },
-    {
-      test: (t) => /porquê|por que|por quê|porque/i.test(t) && /substantivo|motivo|pergunta|explicaç/i.test(t),
-      tip: "Resumo rápido dos 4 porquês: 'porque' (junto, sem acento) = resposta/explicação; 'por que' (separado) = pergunta ou 'pelo qual'; 'por quê' (com acento) = fim de frase; 'o porquê' (junto com acento) = substantivo ('o motivo')."
-    },
-    {
-      test: (t) => /parônim|homônim|cessão|sessão|seção|censo|senso|acento|assento|tráfico|tráfego|despercebido|desapercebido|infringir|infligir|acerca de|a fim de|afins/i.test(t),
-      tip: "Palavras parecidas com sentidos bem diferentes: 'cessão' (ceder) ≠ 'sessão' (reunião); 'censo' (pesquisa) ≠ 'senso' (juízo); 'tráfico' (ilícito) ≠ 'tráfego' (trânsito); 'infringir' (quebrar regra) ≠ 'infligir' (aplicar pena); 'despercebido' (não notado) ≠ 'desapercebido' (desprevenido)."
-    },
-    {
-      test: (t) => /regra do hiato|proparoxíton|paroxíton|oxíton|acento diferencial|acentuad/i.test(t),
-      tip: "Acentuação sem decorar tudo: 1) Toda proparoxítona leva acento ('público'); 2) No hiato, 'i' e 'u' tônicos sozinhos (ou com 's') levam acento ('saúde', 'país'), exceto antes de 'nh' ('rainha'); 3) Paroxítonas em ditongo levam acento ('história', 'município')."
-    },
-    {
-      test: (t) => /hífen|novo acordo|vogais iguais|consoante diferente|eletromecânica|auto-organização/i.test(t),
-      tip: "Regra prática do hífen: os iguais se separam ('auto-organização', 'anti-inflamatório') e os diferentes se juntam ('eletromecânica', 'infraestrutura'). Se a segunda palavra começa com 'r' ou 's' após vogal, dobra a letra ('antirracismo')."
-    },
-    {
-      test: (t) => /aglutinação|justaposição|parassintétic|prefixal|sufixal|formação de palavras|derivação/i.test(t),
-      tip: "Na composição, 'justaposição' junta peças sem perder letras ('bem-estar'); 'aglutinação' funde e altera som/letras ('plano + alto = planalto'). Na derivação 'parassintética', prefixo e sufixo entram juntos — se tirar um deles, a palavra não existe."
-    },
-    {
-      test: (t) => /ditongo|tritongo|hiato|encontros? vocálicos?/i.test(t),
-      tip: "Encontros de vogais na separação de sílabas: ficam juntas na mesma sílaba = ditongo (2 sons: 'di-rei-to') ou tritongo (3 sons: 'i-guais'); separam-se em sílabas diferentes = hiato ('sa-ú-de')."
-    },
-    {
-      test: (t) => /pressuposto|subentendido|infer[êe]ncia|paradoxo|ironia|metáfora|antítese|eufemismo/i.test(t),
-      tip: "Pressuposto é uma informação que já está embutida na frase pela própria palavra usada (dizer 'ultrapassar a transmissão vertical' pressupõe que ela ainda existe). Subentendido é uma insinuação que depende do contexto."
-    },
-    {
-      test: (t) => /anáfora|catáfora|anafóric|catafóric|retoma|elipse|\bisto\b.*\bisso\b/i.test(t),
-      tip: "Referência no texto: 'esse/essa/isso' olha para TRÁS (retoma o que já foi dito — anáfora); 'este/esta/isto' aponta para a FRENTE (anuncia o que ainda vai ser dito — catáfora)."
-    },
-    {
+      domain: "pontuacao",
       test: (t) => /travessões|travessão|intercala[çc][ãa]o|enumeração exemplificativa/i.test(t),
       tip: "Travessões duplos funcionam como um par de parênteses elegantes: isolam uma explicação ou lista de exemplos no meio da frase sem quebrar a ligação entre o começo e o fim do período."
     },
     {
+      domain: "conjuncao",
+      test: (t) => /pois.*(?:conclusiv|pospost|antepost|explicativ)/i.test(t),
+      tip: "'Pois' muda de sentido pela posição: ANTES do verbo, explica o motivo (= porque). DEPOIS do verbo e entre vírgulas ('cumpre ao Estado, pois, agir'), conclui a ideia (= portanto)."
+    },
+    {
+      domain: "conjuncao",
+      test: (t) => /conquanto|malgrado|posto que|embora|concessiv/i.test(t),
+      tip: "Palavras como 'embora', 'conquanto', 'malgrado' e 'posto que' significam 'mesmo que' (concessão): reconhecem um obstáculo que não impede o fato principal e sempre pedem o verbo no subjuntivo ('embora avance')."
+    },
+    {
+      domain: "conjuncao",
+      test: (t) => /porquanto|visto que|já que|na medida em que|causal|causa/i.test(t) && /conjunç|locuç|relação/i.test(t),
+      tip: "'Porquanto', 'visto que', 'já que' e 'na medida em que' introduzem a CAUSA (motivo). Cuidado com a pegadinha clássica: 'na medida em que' = causa; 'à medida que' = proporção."
+    },
+    {
+      domain: "conjuncao",
+      test: (t) => /à medida que|quanto mais.*tanto mais|proporç|proporcional/i.test(t),
+      tip: "'À medida que' (com crase) e 'quanto mais... tanto mais...' indicam PROPORÇÃO — duas coisas crescendo ou diminuindo juntas no mesmo ritmo."
+    },
+    {
+      domain: "conjuncao",
+      test: (t) => /a fim de que|para que|de modo que.*subjuntivo|finalidade|consecutiv/i.test(t),
+      tip: "'A fim de que' e 'para que' indicam FINALIDADE (objetivo). Já 'de modo/forma/maneira que' indica FINALIDADE com subjuntivo ('para que realizem') e CONSEQUÊNCIA com indicativo ('por isso realizaram')."
+    },
+    {
+      domain: "conjuncao",
+      test: (t) => /adversativ|contudo|entretanto|todavia|porém|conclusiv|logo|portanto/i.test(t) && /conjunç|oração|relação|substitu/i.test(t),
+      tip: "Não confunda os dois times: 'mas, porém, contudo, todavia, entretanto' viram a direção da frase (OPOSIÇÃO); 'portanto, logo, assim, por conseguinte' fecham o raciocínio (CONCLUSÃO)."
+    },
+    {
+      domain: "regencia",
+      test: (t) => /lembrar-se|esquecer-se|assistir|visar|aspirar|obedecer|preferir|recorrer|aderir|implicar|regência/i.test(t),
+      tip: "Regência é saber qual preposição o verbo ou nome exige: 'assistir' (ver), 'obedecer', 'aspirar' (almejar), 'recorrer' e 'aderir' pedem 'a'. Em 'lembrar/esquecer', se tiver 'se/me' usa 'de' ('lembrou-se de'); sem 'se/me', vai direto ('lembrou a obra')."
+    },
+    {
+      domain: "vozes",
+      test: (t) => /voz passiva|voz ativa|voz reflexiva|recíproca|transposição|agente da passiva/i.test(t),
+      tip: "Na troca entre voz ativa e passiva, o tempo do verbo NUNCA muda (passado continua passado: 'aplicou' → 'foi aplicada'). Se a ação for mútua ('cumprimentaram-se' = um ao outro), é voz reflexiva recíproca."
+    },
+    {
+      domain: "verbos",
+      test: (t) => /futuro do subjuntivo|intervier|vir.*ver|puser|mantiver|propuser|revir|correlação verbal/i.test(t),
+      tip: "No futuro do subjuntivo ('quando/se...'), os verbos derivados seguem o verbo-mãe: de 'ver' vem 'vir' ('se você vir'); de 'vir' vem 'vier' ('quando intervier'); de 'pôr' vem 'puser' ('quando propuser'); de 'ter' vem 'tiver' ('se mantiver')."
+    },
+    {
+      domain: "ortografia",
+      test: (t) => /porquê|por que|por quê|porque/i.test(t) && /substantivo|motivo|pergunta|explicaç|grafia|emprego/i.test(t),
+      tip: "Resumo rápido dos 4 porquês: 'porque' (junto, sem acento) = resposta/explicação; 'por que' (separado) = pergunta ou 'pelo qual'; 'por quê' (com acento) = fim de frase; 'o porquê' (junto com acento) = substantivo ('o motivo')."
+    },
+    {
+      domain: "lexico",
+      test: (t) => /parônim|homônim|cessão|sessão|seção|censo|senso|acento.*assento|assento.*acento|tráfico|tráfego|despercebido|desapercebido|infringir|infligir|iminente|eminente|ratificar|retificar|discriminar|descriminar|acerca de|a fim de|afins/i.test(t),
+      tip: "Palavras parecidas com sentidos bem diferentes: 'iminente' (próximo) ≠ 'eminente' (ilustre); 'cessão' (ceder) ≠ 'sessão' (reunião); 'censo' (pesquisa) ≠ 'senso' (juízo); 'infringir' (quebrar regra) ≠ 'infligir' (aplicar pena); 'despercebido' (não notado) ≠ 'desapercebido' (desprevenido)."
+    },
+    {
+      domain: "ortografia",
+      test: (t) => /regra do hiato|proparoxíton|paroxíton|oxíton|acento diferencial|acentuad/i.test(t),
+      tip: "Acentuação sem decorar tudo: 1) Toda proparoxítona leva acento ('público'); 2) No hiato, 'i' e 'u' tônicos sozinhos (ou com 's') levam acento ('saúde', 'país'), exceto antes de 'nh' ('rainha'); 3) Paroxítonas em ditongo levam acento ('história', 'município')."
+    },
+    {
+      domain: "ortografia",
+      test: (t) => /hífen|novo acordo|vogais iguais|consoante diferente|eletromecânica|auto-organização/i.test(t),
+      tip: "Regra prática do hífen: os iguais se separam ('auto-organização', 'anti-inflamatório') e os diferentes se juntam ('eletromecânica', 'infraestrutura'). Se a segunda palavra começa com 'r' ou 's' após vogal, dobra a letra ('antirracismo')."
+    },
+    {
+      domain: "formacao",
+      test: (t) => /aglutinação|justaposição|parassintétic|prefixal|sufixal|formação de palavras|derivação/i.test(t),
+      tip: "Na composição, 'justaposição' junta peças sem perder letras ('bem-estar'); 'aglutinação' funde e altera som/letras ('plano + alto = planalto'). Na derivação 'parassintética', prefixo e sufixo entram juntos — se tirar um deles, a palavra não existe."
+    },
+    {
+      domain: "ortografia",
+      test: (t) => /ditongo|tritongo|hiato|encontros? vocálicos?/i.test(t),
+      tip: "Encontros de vogais na separação de sílabas: ficam juntas na mesma sílaba = ditongo (2 sons: 'di-rei-to') ou tritongo (3 sons: 'i-guais'); separam-se em sílabas diferentes = hiato ('sa-ú-de')."
+    },
+    {
+      domain: "figuras",
+      test: (t) => /paradoxo|ironia|metáfora|antítese|eufemismo|metonímia|hipérbole|prosopopeia|personificação|pleonasmo|figuras? de linguagem/i.test(t),
+      tip: "Na linguagem figurada, olhe o efeito por trás do sentido literal: 'ironia' diz o oposto do que pensa; 'antítese' aproxima opostos ('luz e sombra'); 'paradoxo' junta ideias contraditórias; 'metáfora' compara de forma implícita; 'eufemismo' suaviza uma ideia dura."
+    },
+    {
+      domain: "implicitos",
+      test: (t) => /pressuposto|subentendido|impl[íi]cit/i.test(t),
+      tip: "Pressuposto é uma informação que já está embutida na frase pela própria palavra usada (dizer 'ultrapassar a transmissão vertical' pressupõe que ela ainda existe). Subentendido é uma insinuação que depende do contexto."
+    },
+    {
+      domain: "coesao",
+      test: (t) => /anáfora|catáfora|anafóric|catafóric|retoma|elipse|isto.*isso/i.test(t),
+      tip: "Referência no texto: 'esse/essa/isso' olha para TRÁS (retoma o que já foi dito — anáfora); 'este/esta/isto' aponta para a FRENTE (anuncia o que ainda vai ser dito — catáfora)."
+    },
+    {
+      domain: "registro",
       test: (t) => /coloquialidade|gerundismo|norma-padrão formal|para mim .*verbo|para eu/i.test(t),
       tip: "Na norma-padrão de prova, evite marcas da fala informal ('a gente', 'baita', 'onde que'), gerundismo ('vai estar fazendo') e 'para mim' antes de verbo no infinitivo — quem faz a ação do verbo é 'eu' ('para eu analisar')."
     }
@@ -2107,13 +2546,21 @@
     pt_31_pontuacao_oracoes: "Diferencie orações adjetivas restritivas (sem vírgula) de explicativas (com duas vírgulas) e verifique o ponto e vírgula ou vírgula antes de conjunções.",
     pt_32_implicitos_figuras: "Pressuposto vem garantido pelas próprias palavras da frase; subentendido é sugerido pelo contexto; figuras de linguagem jogam com contraste, ironia ou sentido figurado.",
     pt_33_particula_se_vozes: "Teste a troca pela passiva analítica ('é/são feito'): se fizer sentido, o 'se' é apassivador; se houver preposição ou verbo intransitivo, é índice de indeterminação.",
-    pt_34_colocacao_pronominal: "Palavras negativas, advérbios, relativos e conjunções subordinativas atraem o pronome para antes do verbo (próclise); nunca inicie frase com pronome átono."
+    pt_34_colocacao_pronominal: "Palavras negativas, advérbios, relativos e conjunções subordinativas atraem o pronome para antes do verbo (próclise); nunca inicie frase com pronome átono.",
+    pt_35_coesao_conectores_paragrafo: "Observe o conectivo que abre a frase ou o parágrafo: ele funciona como placa de trânsito, indicando se o texto está continuando, contrastando, explicando ou concluindo o parágrafo anterior.",
+    pt_36_relativos_cujo_onde_avancado: "Lembre os 3 filtros dos pronomes relativos: 'cujo' indica posse e nunca aceita artigo depois ('cujo projeto'); 'onde' só vale para lugar físico; e se o verbo pedir preposição, ela migra para antes do relativo ('a que', 'de que').",
+    pt_37_conjuncoes_concessao_causa_proporcao: "Diferencie os três grupos clássicos de prova: concessão ('embora, conquanto, malgrado' = mesmo que + subjuntivo), causa ('visto que, porquanto, na medida em que' = porque) e proporção ('à medida que, quanto mais... tanto mais' = ritmo conjunto).",
+    pt_38_figuras_ironia_paradoxo: "Na leitura figurada, olhe além do sentido literal: 'ironia' diz o oposto do que pensa; 'antítese' aproxima opostos compatíveis; 'paradoxo' une ideias logicamente contraditórias; 'metáfora' compara sem usar 'como'.",
+    pt_39_hifen_acentuacao_hiatos: "No Novo Acordo: no hífen, letras iguais se separam ('micro-ondas') e diferentes se juntam ('infraestrutura', dobrando r/s: 'antirracismo'); na acentuação, 'i' e 'u' tônicos sozinhos em hiato levam acento ('saúde'), salvo antes de 'nh' ('rainha').",
+    pt_40_crase_regencia_casos_corte: "Nos casos difíceis de regência e crase, cheque dois passos: 1) qual preposição o verbo/nome realmente pede; 2) se a palavra seguinte aceita artigo feminino 'a(s)' (teste trocando por masculino → 'ao')."
   };
 
   function getPlainRuleForQuestion(raw, explanation) {
     if (!raw) return "";
     const combined = `${raw.prompt || ""} ${explanation || ""}`;
+    const allowedDomains = PT_LESSON_DOMAINS[raw.lessonId] || null;
     for (const detector of PLAIN_RULE_DETECTORS) {
+      if (allowedDomains && !allowedDomains.includes(detector.domain)) continue;
       if (detector.test(combined)) return detector.tip;
     }
     return LESSON_PLAIN_GUIDES[raw.lessonId] || SKILL_DEEP_GUIDES[raw.skillTag]?.rule || "";
@@ -2129,6 +2576,775 @@
         <p style="margin:0.35rem 0 0;">${escapeHtml(plainRule)}</p>
       </div>
     `;
+  }
+
+  function isSimpleGrammarMode() {
+    try {
+      const saved = localStorage.getItem(SIMPLE_GRAMMAR_KEY);
+      return saved === null ? true : saved !== "tech";
+    } catch (_) {
+      return true;
+    }
+  }
+
+  function setSimpleGrammarMode(simple) {
+    try {
+      localStorage.setItem(SIMPLE_GRAMMAR_KEY, simple ? "simple" : "tech");
+    } catch (_) {}
+    const sel = document.getElementById("select-simple-grammar");
+    if (sel) sel.value = simple ? "simple" : "tech";
+  }
+
+  const JARGON_PLAIN_MAP = [
+    [/oraç(?:ão|ões) subordinadas? adjetivas? restritivas?/gi, "trecho com 'que' sem vírgula (restringe só uma parte do grupo)"],
+    [/oraç(?:ão|ões) subordinadas? adjetivas? explicativas?/gi, "trecho com 'que' entre vírgulas (comenta sobre o todo)"],
+    [/adjuntos? adverbiais? deslocados?/gi, "bloco de tempo, lugar ou modo puxado para o início ou meio da frase"],
+    [/adjuntos? adverbiais? longos?/gi, "bloco longo de tempo, lugar ou modo"],
+    [/adjuntos? adverbiais?/gi, "expressão de tempo, lugar ou modo"],
+    [/partícula apassivadora/gi, "'se' que equivale a 'é/são feito(s)' (verbo acompanha o plural)"],
+    [/índice de indeterminação do sujeito/gi, "'se' sem sujeito definido (verbo travado no singular)"],
+    [/índice de indeterminação/gi, "'se' que trava o verbo no singular"],
+    [/fator(?:es)? de atração/gi, "palavra-ímã que puxa o pronome para antes do verbo"],
+    [/próclise/gi, "pronome antes do verbo (próclise)"],
+    [/ênclise/gi, "pronome depois do verbo (ênclise)"],
+    [/mesóclise/gi, "pronome no meio do verbo no futuro (mesóclise)"],
+    [/pronomes? oblíquos? átonos?/gi, "pronomes curtos (me, te, se, lhe, o, a, nos)"],
+    [/regência verbal/gi, "preposição que o verbo exige"],
+    [/regência nominal/gi, "preposição que o nome exige"],
+    [/verbos? transitivos? diretos?/gi, "verbo que liga direto ao complemento, sem preposição"],
+    [/verbos? transitivos? indiretos?/gi, "verbo que exige preposição (a, de, em, com)"],
+    [/verbos? intransitivos?/gi, "verbo de sentido completo sozinho"],
+    [/verbos? impessoais?/gi, "verbo sem sujeito (sempre no singular)"],
+    [/objetos? diretos?/gi, "complemento direto (sem preposição)"],
+    [/objetos? indiretos?/gi, "complemento com preposição"],
+    [/predicativos? do sujeito/gi, "característica ligada a quem faz a ação"],
+    [/sujeitos? compostos? pospostos?/gi, "dois donos da ação colocados depois do verbo"],
+    [/sujeitos? compostos?/gi, "sujeito com mais de um núcleo (mais de um dono da ação)"],
+    [/expressões? partitivas?/gi, "expressão de parte ('a maioria de', 'grande parte de')"],
+    [/conjunç(?:ão|ões) concessivas?/gi, "palavra de 'mesmo que' (concessão)"],
+    [/conjunç(?:ão|ões) adversativas?/gi, "palavra de 'mas/porém' (oposição)"],
+    [/conjunç(?:ão|ões) conclusivas?/gi, "palavra de 'portanto/então' (conclusão)"],
+    [/conjunç(?:ão|ões) causais?/gi, "palavra de 'porque/já que' (motivo)"],
+    [/acento grave/gi, "sinal da crase (`)"],
+    [/anáfora/gi, "retomada do que já foi dito antes"],
+    [/catáfora/gi, "anúncio do que ainda vai ser dito"]
+  ];
+
+  function simplifyGrammarJargon(text) {
+    if (!text) return "";
+    let out = String(text);
+    for (const [rx, rep] of JARGON_PLAIN_MAP) {
+      out = out.replace(rx, rep);
+    }
+    return out;
+  }
+
+  const VISUAL_GRAMMAR_DETECTORS = [
+    {
+      domain: "pontuacao",
+      test: (t) => /adjetiva explicativa|adjetiva restritiva|restritiva.*explicativa/i.test(t),
+      xray: [
+        { role: "Grupo", text: "Os alunos", cls: "xray-subj" },
+        { role: "Sem vírgula = só parte", text: "que estudaram", cls: "xray-mod" },
+        { role: "Ação", text: "passaram.", cls: "xray-verb" }
+      ],
+      xrayNote: "Sem vírgula, limita só a uma parte do grupo. Com duas vírgulas (', que...,'), vale para o grupo inteiro.",
+      contrast: {
+        wrong: "Os candidatos, <del>que estudaram</del> passaram (só 1 vírgula).",
+        right: "Os candidatos <mark>que estudaram</mark> passaram (ou <mark>, que estudaram,</mark>).",
+        note: "Ou usa zero vírgulas (restringe) ou usa o par completo (explica)."
+      }
+    },
+    {
+      domain: "pontuacao",
+      test: (t) => /adjunto adverbial.*deslocado|adjuntos? adverbiais? longos?|intercalado/i.test(t),
+      xray: [
+        { role: "Tempo puxado p/ início", text: "Em março de 2027,", cls: "xray-mod" },
+        { role: "Quem faz", text: "os candidatos", cls: "xray-subj" },
+        { role: "Ação", text: "farão a prova.", cls: "xray-verb" }
+      ],
+      xrayNote: "Bloco longo de tempo/lugar saiu do fim e foi para o início (ou meio): precisa de vírgula para marcar a pausa.",
+      contrast: {
+        wrong: "Durante toda a reunião do conselho <del>os</del> docentes debateram.",
+        right: "Durante toda a reunião do conselho<mark>,</mark> os docentes debateram.",
+        note: "Quando o bloco vem no meio da frase, precisa de vírgula abrindo e vírgula fechando."
+      }
+    },
+    {
+      domain: "crase",
+      test: (t) => /crase.*(?:proibid|vedad|não ocorre|antes de verbo|palavra masculina|plural|pronome)|perante.*crase|acento grave.*(?:proibid|vedad|não ocorre)/i.test(t),
+      xray: [
+        { role: "Ação", text: "O curso começa", cls: "xray-verb" },
+        { role: "Sem crase!", text: "a", cls: "xray-obj" },
+        { role: "Verbo / Masculino", text: "partir de março.", cls: "xray-err" }
+      ],
+      xrayNote: "Antes de verbo ('partir'), palavra masculina ('prazo') ou plural com 'a' singular ('a pessoas'), a crase é proibida.",
+      contrast: {
+        wrong: "Aulas <del>à partir</del> de segunda / pagamento <del>à prazo</del>.",
+        right: "Aulas <mark>a partir</mark> de segunda / pagamento <mark>a prazo</mark>.",
+        note: "Se não existe artigo 'a' antes da palavra seguinte, nunca existe crase."
+      }
+    },
+    {
+      domain: "crase",
+      test: (t) => /topônimo|volto de|volta de|brasília|curitiba|porto alegre|casa.*determinante|terra.*chão firme/i.test(t),
+      xray: [
+        { role: "Teste da volta", text: "Volto DA Bahia", cls: "xray-mod" },
+        { role: "Resultado", text: "Vou à Bahia.", cls: "xray-verb" },
+        { role: "Sem artigo", text: "Volto DE Brasília → Vou a Brasília.", cls: "xray-subj" }
+      ],
+      xrayNote: "Regra do 'Volto da = crase há; volto de = crase pra quê?'. 'Casa' só ganha crase se especificada ('à casa dos pais').",
+      contrast: {
+        wrong: "Viajou <del>à Brasília</del> / Voltou <del>à casa</del> cedo.",
+        right: "Viajou <mark>a Brasília</mark> / Voltou <mark>a casa</mark> (mas: <mark>à casa dos pais</mark>).",
+        note: "Cidades sem artigo e 'casa' (próprio lar) sem complemento ficam sem crase."
+      }
+    },
+    {
+      domain: "concordancia",
+      test: (t) => /haver.*(?:impessoal|existir)|fazer.*tempo decorrido|deve haver|pode haver|houveram|fazem.*anos/i.test(t),
+      xray: [
+        { role: "Auxiliar travado", text: "Deve", cls: "xray-mod" },
+        { role: "Haver = existir", text: "haver", cls: "xray-verb" },
+        { role: "Mesmo no plural!", text: "muitas vagas.", cls: "xray-obj" }
+      ],
+      xrayNote: "'Haver' (= existir) e 'fazer' (tempo) não têm sujeito: ficam sempre no singular e travam o verbo auxiliar junto.",
+      contrast: {
+        wrong: "<del>Houveram</del> mudanças / <del>Devem haver</del> vagas / <del>Fazem</del> dois anos.",
+        right: "<mark>Houve</mark> mudanças / <mark>Deve haver</mark> vagas / <mark>Faz</mark> dois anos.",
+        note: "Já o verbo 'existir' vai para o plural normalmente: 'Existem vagas'."
+      }
+    },
+    {
+      domain: "relativo",
+      test: (t) => /cujo|cuja|cujos|cujas/i.test(t),
+      xray: [
+        { role: "Dono", text: "A autora", cls: "xray-subj" },
+        { role: "Posse (sem 'a'!)", text: "cuja", cls: "xray-mod" },
+        { role: "Coisa possuída", text: "obra", cls: "xray-obj" },
+        { role: "Ação", text: "li ontem.", cls: "xray-verb" }
+      ],
+      xrayNote: "'Cujo/cuja' combina com a palavra que vem DEPOIS dele e NUNCA aceita 'o/a/os/as' logo em seguida.",
+      contrast: {
+        wrong: "A escola <del>cuja a</del> diretora falou conosco.",
+        right: "A escola <mark>cuja</mark> diretora falou conosco.",
+        note: "Se o verbo da frase pedir preposição, ela vai ANTES: 'o autor a cuja obra me referi'."
+      }
+    },
+    {
+      domain: "relativo",
+      test: (t) => /onde|aonde/i.test(t) && /lugar físico|espaço físico|estático|movimento|em que|no qual/i.test(t),
+      xray: [
+        { role: "Não é lugar físico", text: "O decreto", cls: "xray-subj" },
+        { role: "Troque 'onde' por", text: "em que / no qual", cls: "xray-mod" },
+        { role: "Ação", text: "consta a regra.", cls: "xray-verb" }
+      ],
+      xrayNote: "'Onde' só vale para lugar físico real (cidade, sala, prédio). Para lei, época ou situação, use 'em que' / 'no qual'.",
+      contrast: {
+        wrong: "A lei <del>onde</del> estão os direitos / O lugar <del>onde</del> vamos ir.",
+        right: "A lei <mark>em que</mark> estão os direitos / O lugar <mark>aonde</mark> vamos.",
+        note: "'Aonde' = movimento com verbos que pedem 'a' (ir, chegar)."
+      }
+    },
+    {
+      domain: "conjuncao",
+      test: (t) => /conquanto|malgrado|posto que|embora|concessiv/i.test(t),
+      xray: [
+        { role: "Obstáculo ('mesmo que')", text: "Embora / Conquanto", cls: "xray-mod" },
+        { role: "Verbo no subjuntivo", text: "haja obstáculos,", cls: "xray-verb" },
+        { role: "Fato principal acontece", text: "o projeto avança.", cls: "xray-subj" }
+      ],
+      xrayNote: "Palavras como 'embora', 'conquanto', 'malgrado' e 'posto que' significam 'mesmo que' e pedem verbo no subjuntivo.",
+      contrast: {
+        wrong: "Conquanto o prazo <del>é</del> curto, entregaremos (ou confundir com 'porque').",
+        right: "<mark>Conquanto</mark> o prazo <mark>seja</mark> curto (= mesmo que seja), entregaremos.",
+        note: "Não confunda 'conquanto' (= embora) com 'porquanto' (= porque)."
+      }
+    },
+    {
+      domain: "ortografia",
+      test: (t) => /hífen|novo acordo|vogais iguais|consoante diferente|eletromecânica|auto-organização/i.test(t),
+      xray: [
+        { role: "Letras iguais → separa", text: "anti-inflamatório", cls: "xray-mod" },
+        { role: "Diferentes → junta", text: "infraestrutura", cls: "xray-verb" },
+        { role: "Vogal + r/s → dobra", text: "antirracismo", cls: "xray-subj" }
+      ],
+      xrayNote: "Atalho do hífen: letras iguais se separam; letras diferentes se juntam (e se a segunda começa com R ou S, dobra).",
+      contrast: {
+        wrong: "<del>Auto-escola</del> / <del>anti-social</del> / <del>microondas</del>.",
+        right: "<mark>Autoescola</mark> / <mark>antissocial</mark> / <mark>micro-ondas</mark>.",
+        note: "Antes de H, o hífen sempre fica: 'anti-higiênico', 'super-homem'."
+      }
+    }
+  ];
+
+  const DOMAIN_VISUAL_DEFAULTS = {
+    pontuacao: {
+      xray: [
+        { role: "Quem faz", text: "Os candidatos da Liberato", cls: "xray-subj" },
+        { role: "Vírgula proibida!", text: ",", cls: "xray-err" },
+        { role: "Ação", text: "entregaram", cls: "xray-verb" },
+        { role: "Complemento", text: "a prova cedo.", cls: "xray-obj" }
+      ],
+      xrayNote: "Regra nº 1 da vírgula: NUNCA separe quem faz a ação do verbo, nem o verbo do seu complemento direto.",
+      contrast: {
+        wrong: "Os alunos do ensino técnico<del>,</del> fizeram a prova.",
+        right: "Os alunos do ensino técnico <mark>fizeram</mark> a prova.",
+        note: "Só entram vírgulas no meio se forem DUAS isolando uma explicação ('Os alunos, após o curso, fizeram...')."
+      }
+    },
+    crase: {
+      xray: [
+        { role: "Pede 'a'", text: "Obedeço", cls: "xray-verb" },
+        { role: "a + a = à", text: "à", cls: "xray-mod" },
+        { role: "Palavra feminina", text: "norma (→ ao regimento).", cls: "xray-obj" }
+      ],
+      xrayNote: "Troque a palavra feminina por uma masculina: se aparecer 'AO' ('obedeço AO regimento'), tem crase ('à').",
+      contrast: {
+        wrong: "Refiro-me <del>a</del> aula de hoje / Vou <del>a</del> escola.",
+        right: "Refiro-me <mark>à</mark> aula (= ao curso) / Vou <mark>à</mark> escola (= ao colégio).",
+        note: "Se na troca pelo masculino ficar só 'A' ou 'O', não use crase."
+      }
+    },
+    concordancia: {
+      xray: [
+        { role: "Quem faz (plural)", text: "Os projetos", cls: "xray-subj" },
+        { role: "Pule o meio", text: "— aprovados ontem —", cls: "xray-mod" },
+        { role: "Ação combina", text: "começam hoje.", cls: "xray-verb" }
+      ],
+      xrayNote: "Para achar o verbo certo, pule explicações intercaladas e ligue direto o dono da ação ao verbo.",
+      contrast: {
+        wrong: "O conjunto de regras técnicas <del>foram</del> aplicadas.",
+        right: "<mark>O conjunto</mark> de regras técnicas <mark>foi</mark> aplicado.",
+        note: "Quem manda no verbo é o núcleo principal sem preposição ('conjunto'), não a palavra depois de 'de'."
+      }
+    },
+    concordancia_nominal: {
+      xray: [
+        { role: "Advérbio (invariável)", text: "meio", cls: "xray-mod" },
+        { role: "Qualidade", text: "cansada", cls: "xray-obj" },
+        { role: "Adjetivo (varia!)", text: "cópias anexas", cls: "xray-subj" }
+      ],
+      xrayNote: "'Meio' (= um pouco) e 'bastante' (= muito) antes de qualidade não mudam; 'anexo', 'incluso' e 'quite' variam.",
+      contrast: {
+        wrong: "Ela está <del>meia</del> cansada / Segue <del>anexo</del> as notas / <del>Menas</del> vagas.",
+        right: "Ela está <mark>meio</mark> cansada / Seguem <mark>anexas</mark> as notas / <mark>Menos</mark> vagas.",
+        note: "'Em anexo' e 'menos' são sempre invariáveis."
+      }
+    },
+    particula_se: {
+      xray: [
+        { role: "Ação + se", text: "Vendem-se", cls: "xray-verb" },
+        { role: "Teste: 'são vendidas'", text: "casas", cls: "xray-subj" },
+        { role: "Com 'de' → singular!", text: "Precisa-se de técnicos.", cls: "xray-mod" }
+      ],
+      xrayNote: "Se puder reescrever como 'é/são feito(s)', o verbo vai ao plural. Se houver preposição ('de', 'em', 'a'), fica no singular.",
+      contrast: {
+        wrong: "<del>Aluga-se</del> salas / <del>Precisam-se</del> de professores.",
+        right: "<mark>Alugam-se</mark> salas (salas são alugadas) / <mark>Precisa-se</mark> de professores.",
+        note: "A preposição 'de' depois do verbo trava o verbo no singular."
+      }
+    },
+    regencia: {
+      xray: [
+        { role: "Verbo exige 'a'", text: "Assisti", cls: "xray-verb" },
+        { role: "Preposição obrigatória", text: "ao", cls: "xray-mod" },
+        { role: "Complemento", text: "debate técnico.", cls: "xray-obj" }
+      ],
+      xrayNote: "Campeões de prova: assistir (ver), obedecer, visar (almejar), preferir e chegar pedem a preposição 'a'.",
+      contrast: {
+        wrong: "Assisti <del>o</del> filme / Prefiro café <del>do que</del> chá / Cheguei <del>na</del> escola.",
+        right: "Assisti <mark>ao</mark> filme / Prefiro café <mark>a</mark> chá / Cheguei <mark>à</mark> escola.",
+        note: "Com 'esquecer/lembrar': sem 'me/se', sem 'de' ('Esqueci o livro'); com 'me/se', com 'de' ('Esqueci-me do livro')."
+      }
+    },
+    relativo: {
+      xray: [
+        { role: "Termo retomado", text: "O edital", cls: "xray-subj" },
+        { role: "Preposição migra p/ antes!", text: "a que", cls: "xray-mod" },
+        { role: "Verbo que pede 'a'", text: "me referi.", cls: "xray-verb" }
+      ],
+      xrayNote: "Se o verbo lá na frente pede preposição ('referir-se A', 'gostar DE'), essa preposição migra para ANTES do 'que/qual'.",
+      contrast: {
+        wrong: "O edital <del>que</del> me referi / A norma <del>que</del> obedecemos.",
+        right: "O edital <mark>a que</mark> me referi / A norma <mark>à qual</mark> obedecemos.",
+        note: "Pergunte sempre ao verbo final: 'referi-me A quê?' → 'a que'."
+      }
+    },
+    colocacao: {
+      xray: [
+        { role: "Palavra-ímã", text: "Não / Nunca / Que", cls: "xray-mod" },
+        { role: "Pronome puxado p/ antes", text: "se", cls: "xray-subj" },
+        { role: "Ação", text: "aplica à regra.", cls: "xray-verb" }
+      ],
+      xrayNote: "Palavras negativas ('não', 'nunca'), 'que' e conjunções puxam 'se/me/lhe' para ANTES do verbo. E nunca comece frase com pronome átono.",
+      contrast: {
+        wrong: "<del>Se trata</del> de lei / Não <del>aplica-se</del> aqui.",
+        right: "<mark>Trata-se</mark> de lei / Não <mark>se aplica</mark> aqui.",
+        note: "Também é erro grudar pronome no particípio: 'tinha comprometido-se' → 'tinha se comprometido'."
+      }
+    },
+    conjuncao: {
+      xray: [
+        { role: "Ideia 1", text: "O tempo era curto,", cls: "xray-subj" },
+        { role: "Virada de direção", text: "porém / contudo", cls: "xray-mod" },
+        { role: "Ideia 2", text: "todos concluíram.", cls: "xray-verb" }
+      ],
+      xrayNote: "Traduza a conjunção para o dia a dia: 'contudo/todavia' = mas; 'portanto/logo' = então; 'porquanto' = porque; 'conquanto' = mesmo que.",
+      contrast: {
+        wrong: "Usar <del>portanto</del> para oposição ou <del>à medida que</del> para causa.",
+        right: "<mark>Contudo/Todavia</mark> = oposição · <mark>Na medida em que</mark> = causa · <mark>À medida que</mark> = proporção.",
+        note: "Teste substituindo pela palavra simples do dia a dia e veja se o sentido da frase continua igual."
+      }
+    },
+    vozes: {
+      xray: [
+        { role: "Alvo vira sujeito", text: "A prova", cls: "xray-subj" },
+        { role: "Mesmo tempo verbal!", text: "foi aplicada", cls: "xray-verb" },
+        { role: "Quem executou", text: "pela banca.", cls: "xray-mod" }
+      ],
+      xrayNote: "Na troca entre voz ativa ('aplicou') e passiva ('foi aplicada'), o tempo verbal NUNCA muda (passado continua passado).",
+      contrast: {
+        wrong: "'A banca aplicou a prova' → 'A prova <del>era aplicada</del> pela banca'.",
+        right: "'A banca aplicou a prova' → 'A prova <mark>foi aplicada</mark> pela banca'.",
+        note: "Presente → é feita; passado perfeito → foi feita; futuro → será feita."
+      }
+    },
+    verbos: {
+      xray: [
+        { role: "Gatilho 'se / quando'", text: "Quando", cls: "xray-mod" },
+        { role: "Segue o verbo-mãe!", text: "intervier / propuser / mantiver", cls: "xray-verb" },
+        { role: "Consequência", text: "haverá acordo.", cls: "xray-obj" }
+      ],
+      xrayNote: "Os verbos derivados copiam o verbo-mãe: 'intervir' copia 'vir' (intervier); 'propor' copia 'pôr' (propuser); 'manter' copia 'ter' (mantiver).",
+      contrast: {
+        wrong: "Se ele <del>ver</del> o edital / Quando o Estado <del>intervir</del> / Se ele <del>propor</del>.",
+        right: "Se ele <mark>vir</mark> o edital / Quando o Estado <mark>intervier</mark> / Se ele <mark>propuser</mark>.",
+        note: "Ver → vir; Vir → vier; Pôr → puser; Ter → tiver."
+      }
+    },
+    ortografia: {
+      xray: [
+        { role: "Proparoxítona (sempre!)", text: "pú-bli-co", cls: "xray-subj" },
+        { role: "Hiato (i/u sozinho)", text: "sa-ú-de / pa-ís", cls: "xray-verb" },
+        { role: "Exceção antes de 'nh'", text: "ra-i-nha (sem acento)", cls: "xray-mod" }
+      ],
+      xrayNote: "Cheque primeiro a sílaba forte: toda proparoxítona leva acento; 'i' e 'u' tônicos sozinhos em hiato levam acento (salvo antes de 'nh').",
+      contrast: {
+        wrong: "<del>Idéia</del> / <del>vôo</del> / <del>pára</del> (verbo) / <del>raínha</del>.",
+        right: "<mark>Ideia</mark> / <mark>voo</mark> / <mark>para</mark> / <mark>rainha</mark> (Novo Acordo).",
+        note: "Ditongos abertos 'ei/oi' em paroxítonas perderam o acento ('ideia', 'heroico')."
+      }
+    },
+    lexico: {
+      xray: [
+        { role: "Palavra A", text: "Iminente = próximo", cls: "xray-subj" },
+        { role: "≠", text: "vs.", cls: "xray-mod" },
+        { role: "Palavra B", text: "Eminente = ilustre", cls: "xray-verb" }
+      ],
+      xrayNote: "Palavras quase iguais na escrita têm sentidos totalmente diferentes — cheque o significado exato no contexto.",
+      contrast: {
+        wrong: "<del>Retificar</del> para confirmar / <del>Cessão</del> de cinema / <del>Infringir</del> uma pena.",
+        right: "<mark>Ratificar</mark> = confirmar · <mark>Sessão</mark> = reunião/cinema · <mark>Infligir</mark> = aplicar pena.",
+        note: "Truque: rAtificar = Afirmar; rEtificar = Emendar/corrigir."
+      }
+    },
+    formacao: {
+      xray: [
+        { role: "Prefixo + Raiz + Sufixo", text: "en + tard + ecer", cls: "xray-mod" },
+        { role: "Tira um e quebra?", text: "entarde ❌ / tardecer ❌", cls: "xray-err" },
+        { role: "Resultado", text: "Parassintética!", cls: "xray-verb" }
+      ],
+      xrayNote: "Se tirar o começo ou o fim e a palavra deixar de existir, os dois entraram juntos (parassintética).",
+      contrast: {
+        wrong: "Confundir <del>justaposição</del> (guarda-chuva) com <del>aglutinação</del> (planalto).",
+        right: "<mark>Justaposição</mark>: nenhuma letra some ('bem-estar') · <mark>Aglutinação</mark>: funde e muda letras ('plano + alto').",
+        note: "Olhe se alguma letra desapareceu na união das palavras."
+      }
+    },
+    figuras: {
+      xray: [
+        { role: "Sentido literal", text: "Fala o oposto / compara", cls: "xray-mod" },
+        { role: "Efeito real", text: "Ironia · Metáfora · Antítese · Paradoxo", cls: "xray-verb" }
+      ],
+      xrayNote: "Antítese aproxima opostos possíveis ('dia e noite'); paradoxo une ideias que se anulam logicamente ('silêncio ensurdecedor').",
+      contrast: {
+        wrong: "Confundir <del>antítese</del> (opostos compatíveis) com <del>paradoxo</del> (contradição lógica).",
+        right: "<mark>Antítese</mark>: 'tristeza e alegria' · <mark>Paradoxo</mark>: 'fogo que arde sem se ver'.",
+        note: "Na ironia, o contexto mostra que o autor critica dizendo exatamente o contrário."
+      }
+    },
+    implicitos: {
+      xray: [
+        { role: "Marcador na frase", text: "'Ainda' / 'Deixou de'", cls: "xray-mod" },
+        { role: "Pressuposto garantido", text: "Acontecia antes!", cls: "xray-verb" }
+      ],
+      xrayNote: "Pressuposto é provado por uma palavra explícita da frase ('parou de fumar' → antes fumava). Subentendido é só sugestão.",
+      contrast: {
+        wrong: "Achar que <del>extrapolação</del> (inventar além do texto) é inferência válida.",
+        right: "<mark>Pressuposto</mark> está preso às palavras do texto; <mark>extrapolação</mark> inventa o que o autor não disse.",
+        note: "Descarte alternativas com absolutos ('sempre', 'nunca', 'exclusivamente') fora do texto."
+      }
+    },
+    coesao: {
+      xray: [
+        { role: "Olha p/ TRÁS", text: "Esse / Essa / Isso", cls: "xray-subj" },
+        { role: "Olha p/ FRENTE", text: "Este / Esta / Isto", cls: "xray-verb" }
+      ],
+      xrayNote: "Coesão é a 'costura' do texto: 'isso/esse' retoma o que já passou; 'isto/este' anuncia o que vai vir; conectivos ligam parágrafos.",
+      contrast: {
+        wrong: "Usar <del>este</del> para retomar uma frase inteira que já terminou.",
+        right: "Retomar o que já foi dito → <mark>esse / isso</mark> · Anunciar o que vem depois → <mark>este / isto</mark>.",
+        note: "Sempre localize exatamente qual palavra ou ideia anterior o pronome está substituindo."
+      }
+    },
+    pronomes: {
+      xray: [
+        { role: "Quem faz a ação", text: "eu / tu / ele", cls: "xray-subj" },
+        { role: "Quem recebe a ação", text: "me / o / a / lhe", cls: "xray-obj" }
+      ],
+      xrayNote: "Antes de verbo no infinitivo, quem pratica a ação é 'eu' ('para eu fazer'), nunca 'mim'. E 'o/a' substitui objeto direto; 'lhe', objeto indireto.",
+      contrast: {
+        wrong: "Trouxe o livro para <del>mim</del> ler / Eu <del>lhe</del> vi ontem.",
+        right: "Trouxe o livro para <mark>eu</mark> ler / Eu <mark>o</mark> vi ontem.",
+        note: "'Mim' não conjuga verbo: se houver ação depois, use 'eu'."
+      }
+    },
+    registro: {
+      xray: [
+        { role: "Fala informal", text: "vai estar fazendo / a gente", cls: "xray-err" },
+        { role: "Norma-padrão", text: "fará / nós", cls: "xray-verb" }
+      ],
+      xrayNote: "Em textos formais e provas, troque gerundismo e marcas orais por verbos diretos e pronomes da norma culta.",
+      contrast: {
+        wrong: "Vamos <del>estar enviando</del> o documento para <del>mim</del> assinar.",
+        right: "<mark>Enviaremos</mark> o documento para <mark>eu</mark> assinar.",
+        note: "Quanto mais direto e sem rodeios o verbo, mais próximo da norma-padrão."
+      }
+    },
+    interpretacao: {
+      xray: [
+        { role: "Tese do autor", text: "Ideia central do texto", cls: "xray-subj" },
+        { role: "Pegadinhas da banca", text: "Exagero ('sempre/nunca') · Invenção", cls: "xray-err" }
+      ],
+      xrayNote: "A alternativa certa parafraseia (diz com outras palavras) o que o texto realmente prova — sem aumentar nem distorcer.",
+      contrast: {
+        wrong: "Escolher alternativa que usa palavras bonitas do texto, mas <del>muda a conclusão</del>.",
+        right: "Confirmar se <mark>cada trecho</mark> da alternativa tem prova direta no texto.",
+        note: "Uma única palavra exagerada ('unicamente', 'jamais') já invalida a alternativa inteira."
+      }
+    }
+  };
+
+  const DOMAIN_SWAP_FLOW = {
+    crase: {
+      btnLabel: "🔄 Trocar por masculino",
+      before: "Antes: 'Obedeço à norma da escola.'",
+      after: "Depois (masculino): 'Obedeço AO regimento do colégio.' → Apareceu AO = TEM CRASE!",
+      steps: [
+        "1. O verbo/nome pede a preposição 'a'? (Sim → siga; Não → sem crase).",
+        "2. A palavra seguinte é feminina e aceita 'a(s)'? (Sim → siga; Não → sem crase).",
+        "3. Trocando por masculina aparece 'ao'? (Sim → use 'à'!)"
+      ]
+    },
+    pontuacao: {
+      btnLabel: "🔄 Testar corte da vírgula",
+      before: "Antes: 'Os alunos da turma, entregaram a prova.'",
+      after: "Depois (sem separação): 'Os alunos da turma entregaram a prova.' → Quem faz nunca se separa da ação!",
+      steps: [
+        "1. A vírgula está sozinha entre quem faz a ação e o verbo? (Sim → ERRADO!).",
+        "2. Há uma explicação ou tempo/lugar deslocado no meio? (Sim → use o PAR de vírgulas).",
+        "3. Na oração com 'que', vale só para uma parte do grupo? (Sim → SEM vírgulas)."
+      ]
+    },
+    concordancia: {
+      btnLabel: "🔄 Trocar 'haver' por 'existir'",
+      before: "Antes: 'Deve haver muitas vagas.'",
+      after: "Depois: 'Devem existir muitas vagas.' → 'Haver' (= existir) trava no singular; 'existir' vai ao plural!",
+      steps: [
+        "1. É 'haver' (= existir) ou 'fazer' (tempo)? (Sim → sempre singular + trava auxiliar).",
+        "2. Pule o que está entre vírgulas: quem faz a ação está no plural? (Sim → verbo no plural).",
+        "3. Há 'a maioria de + plural'? (Sim → aceita singular ou plural)."
+      ]
+    },
+    concordancia_nominal: {
+      btnLabel: "🔄 Testar troca por 'um pouco'",
+      before: "Antes: 'Ela ficou meio cansada com as cópias anexas.'",
+      after: "Depois: 'Ela ficou UM POUCO cansada (invariável) com as cópias JUNTAS (varia!).'",
+      steps: [
+        "1. 'Meio' = um pouco ou 'bastante' = muito antes de qualidade? (Sim → NÃO muda!).",
+        "2. É 'em anexo' ou 'menos'? (Sim → NUNCA muda!).",
+        "3. É 'anexo', 'incluso' ou 'quite' solto? (Sim → combina com o substantivo!)."
+      ]
+    },
+    particula_se: {
+      btnLabel: "🔄 Passar para 'é/são feito'",
+      before: "Antes: 'Vendem-se casas' vs. 'Precisa-se de técnicos.'",
+      after: "Depois: 'Casas SÃO VENDIDAS' (plural!) vs. 'De técnicos são precisados' (não faz sentido → singular!).",
+      steps: [
+        "1. Tem preposição ('de, em, a, com') logo depois do verbo? (Sim → fica no SINGULAR!).",
+        "2. Dá para reescrever como 'é/são feito(s)'? (Sim → verbo combina no PLURAL!).",
+        "3. Na dúvida, leia de trás para frente: 'Casas são vendidas' → 'Vendem-se'."
+      ]
+    },
+    regencia: {
+      btnLabel: "🔄 Perguntar ao verbo",
+      before: "Antes: 'Assisti o filme / Esqueci do livro.'",
+      after: "Depois: 'Quem assiste (vê), assiste A algo → Assisti AO filme. Sem me/se → Esqueci o livro.'",
+      steps: [
+        "1. É assistir (ver), obedecer, preferir, visar (almejar) ou chegar? (Sim → exige 'a'!).",
+        "2. É 'esquecer/lembrar' com 'me/se/nos'? (Sim → use 'de'; Não → sem 'de').",
+        "3. Há 'preferir'? (Sim → nunca use 'do que', use só 'a')."
+      ]
+    },
+    relativo: {
+      btnLabel: "🔄 Desmontar a frase",
+      before: "Antes: 'O edital que me referi / A lei onde consta.'",
+      after: "Depois: 'Me referi AO edital → O edital A QUE me referi. Lei não é lugar físico → EM QUE consta.'",
+      steps: [
+        "1. É 'onde'? Refere-se a um lugar físico real? (Não → troque por 'em que / no qual').",
+        "2. É 'cujo'? Tem 'o/a' depois dele? (Sim → ERRADO! Tire o artigo).",
+        "3. O verbo lá na frente pede preposição? (Sim → puxe a preposição para ANTES do relativo)."
+      ]
+    },
+    colocacao: {
+      btnLabel: "🔄 Checar palavra-ímã",
+      before: "Antes: 'Se trata de lei / Não aplica-se.'",
+      after: "Depois: Início de frase → 'Trata-se'. Palavra negativa ('Não') puxa → 'Não SE aplica.'",
+      steps: [
+        "1. Começou a frase com 'se/me/lhe'? (Sim → ERRADO! Jogue para depois do verbo).",
+        "2. Tem palavra negativa ('não/nunca'), 'que' ou conjunção antes? (Sim → puxa para ANTES).",
+        "3. O verbo está no particípio ('feito/comprometido')? (Sim → nunca grude pronome nele)."
+      ]
+    },
+    conjuncao: {
+      btnLabel: "🔄 Traduzir para palavra simples",
+      before: "Antes: 'Conquanto o prazo seja curto, concluiremos.'",
+      after: "Depois: 'MESMO QUE o prazo seja curto, concluiremos.' → Ideia de obstáculo superado (concessão)!",
+      steps: [
+        "1. Troque por 'mesmo que' — funcionou? (Sim → concessão: embora, conquanto, malgrado).",
+        "2. Troque por 'mas' — funcionou? (Sim → oposição: porém, contudo, todavia, entretanto).",
+        "3. Troque por 'porque' vs. 'então' — separa causa ('porquanto') de conclusão ('portanto')."
+      ]
+    },
+    vozes: {
+      btnLabel: "🔄 Checar o tempo verbal",
+      before: "Antes (Ativa): 'A banca aplicou (passado) a prova.'",
+      after: "Depois (Passiva): 'A prova FOI APLICADA (mesmo passado!) pela banca.'",
+      steps: [
+        "1. O tempo verbal (presente/passado/futuro) continuou o mesmo? (Não → elimine!).",
+        "2. Quem recebia a ação virou o novo sujeito? (Sim → voz passiva).",
+        "3. A ação é mútua ('um ao outro')? (Sim → voz reflexiva recíproca)."
+      ]
+    },
+    verbos: {
+      btnLabel: "🔄 Voltar ao verbo-mãe",
+      before: "Antes: 'Quando o Estado intervir / Se ele propor.'",
+      after: "Depois: 'Intervir' copia 'VIR' → interVIER! 'Propor' copia 'PÔR' → proPUSER!",
+      steps: [
+        "1. Vem de VER? (Sim → 'se você VIR').",
+        "2. Vem de VIR (intervir, convir)? (Sim → 'quando interVIER').",
+        "3. Vem de PÔR ou TER (propor, manter)? (Sim → 'proPUSER', 'manTIVER')."
+      ]
+    },
+    ortografia: {
+      btnLabel: "🔄 Testar regra das letras",
+      before: "Antes: 'auto + organização / contra + regra / sa-ú-de'",
+      after: "Depois: Iguais separam ('auto-organização'); vogal+r dobra ('contrarregra'); 'ú' sozinho acentua ('saúde')!",
+      steps: [
+        "1. No hífen: vogais/consoantes iguais? (Sim → separa com hífen; Não → junta).",
+        "2. A segunda palavra começa com R ou S após vogal? (Sim → junta e dobra: 'antirracismo').",
+        "3. Na acentuação: toda proparoxítona leva acento; 'i/u' sozinho em hiato também (salvo antes de 'nh')."
+      ]
+    },
+    lexico: {
+      btnLabel: "🔄 Aplicar macete da letra",
+      before: "Antes: 'rAtificar vs. rEtificar / Iminente vs. Eminente'",
+      after: "Depois: rAtificar = Afirmar; rEtificar = Emendar; Iminente = Imediato; Eminente = Elevado!",
+      steps: [
+        "1. Compare a letra diferente (A/E, I/E, S/C) com uma palavra-chave fácil.",
+        "2. Substitua pelo sinônimo simples dentro da frase original.",
+        "3. Descarte se o sentido ficar contrário ao argumento do texto."
+      ]
+    },
+    formacao: {
+      btnLabel: "🔄 Testar remoção de peças",
+      before: "Antes: 'en + tard + ecer' vs. 'in + feliz + mente'",
+      after: "Depois: 'entarde' não existe → Parassintética! 'infeliz' e 'felizmente' existem → Prefixal e sufixal!",
+      steps: [
+        "1. Juntou duas palavras e sumiu letra ('plano+alto')? (Sim → aglutinação; Não → justaposição).",
+        "2. Tirou prefixo ou sufixo e a palavra quebrou? (Sim → parassintética).",
+        "3. A palavra ainda existe sem um dos pedaços? (Sim → prefixal e sufixal)."
+      ]
+    },
+    figuras: {
+      btnLabel: "🔄 Testar o contraste",
+      before: "Antes: 'luz e sombra' vs. 'silêncio ensurdecedor'",
+      after: "Depois: 'luz e sombra' podem existir juntas (Antítese) vs. 'silêncio ensurdecedor' se contradiz (Paradoxo)!",
+      steps: [
+        "1. O autor diz o oposto do que pensa para criticar? (Sim → ironia).",
+        "2. Aproxima palavras opostas possíveis? (Sim → antítese).",
+        "3. Junta ideias logicamente impossíveis juntas? (Sim → paradoxo)."
+      ]
+    },
+    implicitos: {
+      btnLabel: "🔄 Testar a palavra-gatilho",
+      before: "Antes: 'O projeto ainda enfrenta obstáculos.'",
+      after: "Depois: A palavra 'AINDA' prova (pressuposto) que já enfrentava obstáculos antes!",
+      steps: [
+        "1. Existe uma palavra exata na frase que garante a informação? (Sim → pressuposto).",
+        "2. Depende apenas de uma leitura entre linhas/insinuação? (Sim → subentendido).",
+        "3. Inventa algo além do texto? (Sim → extrapolação = ERRADA)."
+      ]
+    },
+    coesao: {
+      btnLabel: "🔄 Trocar pronome pelo nome",
+      before: "Antes: 'A escola abriu vagas. Isso ampliou o acesso.'",
+      after: "Depois: 'ISSO' olha para trás e retoma 'a escola ter aberto vagas' (anáfora)!",
+      steps: [
+        "1. O pronome retoma algo já escrito antes? (Sim → 'esse/essa/isso').",
+        "2. O pronome anuncia algo que vai aparecer depois? (Sim → 'este/esta/isto').",
+        "3. Troque o pronome pela expressão original e veja se a frase faz sentido."
+      ]
+    },
+    pronomes: {
+      btnLabel: "🔄 Testar se há verbo depois",
+      before: "Antes: 'Entregou a prova para mim corrigir.'",
+      after: "Depois: Tem verbo ('corrigir') depois? Quem corrige é EU → 'para EU corrigir'!",
+      steps: [
+        "1. Vem um verbo no infinitivo logo depois? (Sim → use 'EU', nunca 'mim').",
+        "2. O verbo pede complemento direto (sem preposição)? (Sim → use 'o/a/os/as').",
+        "3. O verbo pede 'a alguém'? (Sim → use 'lhe/lhes')."
+      ]
+    },
+    registro: {
+      btnLabel: "🔄 Cortar rodeios",
+      before: "Antes: 'Vamos estar analisando a proposta.'",
+      after: "Depois: Troque o gerundismo pelo verbo direto → 'Analisaremos a proposta.'",
+      steps: [
+        "1. Tem 'vai estar + gerúndio'? (Sim → corte e use o futuro direto).",
+        "2. Tem marca oral ('a gente', 'onde que', 'pra mim fazer')? (Sim → troque pela norma-padrão).",
+        "3. A frase ficou mais curta e direta mantendo o sentido? (Sim → gabarito!)."
+      ]
+    },
+    interpretacao: {
+      btnLabel: "🔄 Aplicar filtro de prova",
+      before: "Antes: Alternativa diz 'O autor afirma que SEMPRE ocorre falha.'",
+      after: "Depois: O texto diz 'frequentemente' ≠ 'SEMPRE' → Exagero detectado, alternativa eliminada!",
+      steps: [
+        "1. A alternativa tem absolutos ('sempre, nunca, unicamente') que não estão no texto? (Sim → elimine!).",
+        "2. Ela diz com outras palavras exatamente o que o texto prova? (Sim → forte candidata).",
+        "3. Confirme se nenhum pedaço final da frase contradiz o autor."
+      ]
+    }
+  };
+
+  function getVisualGrammarGuide(raw, explanation) {
+    if (!raw || raw.subject !== "portugues") return null;
+    const combined = `${raw.prompt || ""} ${explanation || ""}`;
+    const allowedDomains = PT_LESSON_DOMAINS[raw.lessonId] || [];
+    for (const det of VISUAL_GRAMMAR_DETECTORS) {
+      if (allowedDomains.length && !allowedDomains.includes(det.domain)) continue;
+      if (det.test(combined)) return det;
+    }
+    const primaryDomain = allowedDomains[0] || "interpretacao";
+    return DOMAIN_VISUAL_DEFAULTS[primaryDomain] || DOMAIN_VISUAL_DEFAULTS.interpretacao;
+  }
+
+  function buildVisualGrammarHtml(raw, explanation) {
+    const guide = getVisualGrammarGuide(raw, explanation);
+    if (!guide) return "";
+    const chipsHtml = guide.xray.map((c) => `
+      <span class="xray-chip ${c.cls}">
+        <span class="xray-chip-role">${escapeHtml(c.role)}</span>
+        <span class="xray-chip-text">${escapeHtml(c.text)}</span>
+      </span>
+    `).join("");
+
+    const allowedDomains = PT_LESSON_DOMAINS[raw.lessonId] || [];
+    const swapDomain = guide.domain || allowedDomains[0] || "interpretacao";
+    const swapData = DOMAIN_SWAP_FLOW[swapDomain] || DOMAIN_SWAP_FLOW.interpretacao;
+    const flowHtml = swapData.steps.map((st) => `<li>${escapeHtml(st)}</li>`).join("");
+
+    return `
+      <div class="xray-card">
+        <p class="xray-title">🔬 Raio-X Visual da Frase</p>
+        <div class="xray-chips">${chipsHtml}</div>
+        <p class="xray-note">${escapeHtml(guide.xrayNote)}</p>
+      </div>
+      <div class="contrast-card">
+        <p class="contrast-title">⚖️ Contraste Direto (Sem Jargão)</p>
+        <div class="contrast-grid">
+          <div class="contrast-col contrast-col-wrong">
+            <span class="contrast-tag">❌ Fala cotidiana / Erro comum</span>
+            <div>${guide.contrast.wrong}</div>
+          </div>
+          <div class="contrast-col contrast-col-right">
+            <span class="contrast-tag">✅ Padrão da prova</span>
+            <div>${guide.contrast.right}</div>
+          </div>
+        </div>
+        <p class="contrast-note">${escapeHtml(guide.contrast.note)}</p>
+      </div>
+      <div class="swap-card">
+        <div class="swap-head">
+          <strong style="font-size:0.86rem;">🔄 Teste da Troca + Checklist (Sim / Não)</strong>
+          <button type="button" class="btn-secondary btn-sm btn-swap-toggle" data-swapped="0">${escapeHtml(swapData.btnLabel)}</button>
+        </div>
+        <div class="swap-stage" data-before="${escapeHtml(swapData.before)}" data-after="${escapeHtml(swapData.after)}">${escapeHtml(swapData.before)}</div>
+        <ol class="flow-steps">${flowHtml}</ol>
+      </div>
+    `;
+  }
+
+  function renderPortugueseFeedback(raw, explanation, chosenWrongReason, chosenIdx) {
+    const simpleMode = isSimpleGrammarMode();
+    const displayWrong = simpleMode ? simplifyGrammarJargon(chosenWrongReason) : chosenWrongReason;
+    const wrongReasonHtml = displayWrong
+      ? `<div class="wrong-reason-box"><strong>❌ Por que a alternativa ${LETTERS[chosenIdx]} está incorreta:</strong><p style="margin:0.35rem 0 0;">${highlightGlossaryTerms(formatInlineMarkdown(displayWrong))}</p></div>`
+      : "";
+
+    const plainHtml = buildPlainPortugueseBox(raw, explanation);
+    const visualHtml = buildVisualGrammarHtml(raw, explanation);
+    const techHtml = highlightGlossaryTerms(formatInlineMarkdown(explanation));
+    const hasGlossaryBtn = techHtml.includes('class="glossary-term"') || wrongReasonHtml.includes('class="glossary-term"');
+    const hintHtml = hasGlossaryBtn ? `<span class="glossary-hint">💡 Toque em qualquer termo sublinhado para ver o significado na hora.</span>` : "";
+
+    const modeBarHtml = `
+      <div class="grammar-mode-bar">
+        <span class="grammar-mode-label">Estilo da explicação:</span>
+        <div class="grammar-mode-pills" role="group" aria-label="Modo de explicação gramatical">
+          <button type="button" class="grammar-mode-btn ${simpleMode ? "active" : ""}" data-gmode="simple">💬 Sem Gramatiquês</button>
+          <button type="button" class="grammar-mode-btn ${!simpleMode ? "active" : ""}" data-gmode="tech">📘 Modo Técnico</button>
+        </div>
+      </div>
+    `;
+
+    const techBlockHtml = simpleMode
+      ? `<details class="tech-accordion"><summary>📘 Ver explicação com terminologia oficial da banca</summary><div class="tech-accordion-body">${techHtml}${hintHtml}</div></details>`
+      : `<div class="tech-exp-wrap">${techHtml}${hintHtml}</div>`;
+
+    feedbackExplanation.innerHTML = `${modeBarHtml}${wrongReasonHtml}${plainHtml}${visualHtml}${techBlockHtml}<div id="glossary-popover" class="glossary-popover" hidden></div>`;
+
+    feedbackExplanation.querySelectorAll(".btn-swap-toggle").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const stage = btn.closest(".swap-card")?.querySelector(".swap-stage");
+        if (!stage) return;
+        const isSwapped = btn.dataset.swapped === "1";
+        btn.dataset.swapped = isSwapped ? "0" : "1";
+        stage.classList.toggle("swapped", !isSwapped);
+        stage.textContent = isSwapped ? stage.dataset.before : stage.dataset.after;
+      });
+    });
+
+    feedbackExplanation.querySelectorAll(".grammar-mode-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const nextSimple = btn.dataset.gmode === "simple";
+        if (nextSimple === isSimpleGrammarMode()) return;
+        setSimpleGrammarMode(nextSimple);
+        renderPortugueseFeedback(raw, explanation, chosenWrongReason, chosenIdx);
+      });
+    });
   }
 
   function handleAnswer(chosenIdx) {
@@ -2305,8 +3521,7 @@
     const hasGlossaryBtn = techHtml.includes('class="glossary-term"') || wrongReasonHtml.includes('class="glossary-term"');
     const hintHtml = hasGlossaryBtn ? `<span class="glossary-hint">💡 Toque em qualquer termo sublinhado para ver o significado na hora.</span>` : "";
     if (raw.subject === "portugues") {
-      const plainHtml = buildPlainPortugueseBox(raw, explanation);
-      feedbackExplanation.innerHTML = `${wrongReasonHtml}${plainHtml}<div class="tech-exp-wrap">${techHtml}${hintHtml}</div><div id="glossary-popover" class="glossary-popover" hidden></div>`;
+      renderPortugueseFeedback(raw, explanation, chosenWrongReason, chosenIdx);
     } else {
       feedbackExplanation.innerHTML = `${wrongReasonHtml}<div class="tech-exp-wrap">${techHtml}${hintHtml}</div><div id="glossary-popover" class="glossary-popover" hidden></div>`;
     }
@@ -2442,6 +3657,26 @@
   if (navHome) navHome.addEventListener("click", () => { renderHudAndHome(); showView("home"); });
   if (navAcademy) navAcademy.addEventListener("click", () => { renderAcademy(currentAcademyFilter); showView("academy"); });
   if (navArena) navArena.addEventListener("click", () => { renderArena(); showView("arena"); });
+  const navStats = document.getElementById("nav-stats");
+  if (navStats) navStats.addEventListener("click", () => { renderStatsView(); showView("stats"); });
+  const btnStatsBack = document.getElementById("btn-stats-back");
+  if (btnStatsBack) btnStatsBack.addEventListener("click", () => { renderHudAndHome(); showView("home"); });
+  const btnStatsAttack = document.getElementById("btn-stats-attack");
+  if (btnStatsAttack) btnStatsAttack.addEventListener("click", () => startAttackBottlenecks(10));
+  const btnStatsExport = document.getElementById("btn-stats-export");
+  if (btnStatsExport) btnStatsExport.addEventListener("click", () => document.getElementById("btn-export-progress")?.click());
+  const btnAttackHome = document.getElementById("btn-attack-bottlenecks");
+  if (btnAttackHome) btnAttackHome.addEventListener("click", () => startAttackBottlenecks(10));
+  const btnOpenIntuition = document.getElementById("btn-open-intuition");
+  if (btnOpenIntuition) btnOpenIntuition.addEventListener("click", () => startIntuitionBlitz());
+  const btnIntBack = document.getElementById("btn-intuition-back");
+  if (btnIntBack) btnIntBack.addEventListener("click", () => { renderHudAndHome(); showView("home"); });
+  const btnIntNext = document.getElementById("btn-intuition-next");
+  if (btnIntNext) btnIntNext.addEventListener("click", () => { if (intuitionState) { intuitionState.idx++; renderIntuitionItem(); } });
+  const btnIntAgain = document.getElementById("btn-intuition-again");
+  if (btnIntAgain) btnIntAgain.addEventListener("click", () => startIntuitionBlitz());
+  const btnIntHome = document.getElementById("btn-intuition-home");
+  if (btnIntHome) btnIntHome.addEventListener("click", () => { renderHudAndHome(); showView("home"); });
 
   document.getElementById("btn-reader-back").addEventListener("click", () => {
     if (readerState.returnView === "lesson" && session) {

@@ -14864,7 +14864,7 @@ window.LIBERATO_QUESTIONS = [
     "id": "PT_12_131",
     "subject": "portugues",
     "module": "Português Integrado",
-    "skillTag": "ortografia_acentuacao",
+    "skillTag": "lexico_semantica",
     "topic": "Léxico, Parônimos, Homônimos, Ortografia, Acentuação e Fonemas (Q126–Q150)",
     "passage": "",
     "prompt": "No enunciado *\"A regulamentação do Decreto nº 12.603/2025 trouxe transformações **iminentes** para a Educação Profissional e Tecnológica\"*, o vocábulo destacado significa:",
@@ -14879,7 +14879,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "*Iminente* significa próximo, prestes a acontecer ou imediato. Distingue-se de *eminente*, que significa elevado, notável ou ilustre.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "pt_14_ortografia_p2",
+    "lessonId": "pt_13_lexico_p2",
     "wrongReasons": [
       "Você marcou \"notáveis e ilustres, destacando a relevância histórica dos legisladores.\", o que diverge do critério da questão. A resposta correta estabelece: \"prestes a ocorrer, de realização imediata.\"",
       "Você marcou \"permanentes e imutáveis, impedindo revisões futuras no plano curricular.\", o que diverge do critério da questão. A resposta correta estabelece: \"prestes a ocorrer, de realização imediata.\"",
