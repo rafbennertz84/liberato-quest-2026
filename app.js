@@ -1,13 +1,13 @@
 (() => {
   "use strict";
 
-  const APP_VERSION = "v33";
+  const APP_VERSION = "v35";
   const RECENT_HISTORY_LIMIT = 200;
   const LAST_SEEN_VERSION_KEY = "liberato_last_seen_version";
   const SIMPLE_GRAMMAR_KEY = "liberato_simple_grammar_mode";
   const APP_CHANGELOG = [
-    "Removida a opção 'Português: Modo Sem Gramatiquês' do menu de Configurações (⚙️): o recurso agora permanece exclusivamente nos feedbacks das respostas de Português (corretas e incorretas).",
-    "Mantidas todas as melhorias da v32: Gargalos unificados em '📚 Aulas (122) → 🔥 Prioritárias', Service Worker network-first sem conflitos de cache, Relâmpago de Intuição, Raio-X Visual, Contraste Direto e Teste da Troca."
+    "Substituída a trava semântica por aprofundamentos didáticos completos (189 textos exclusivos em deepNote): 100% das 2.320 questões agora cobrem explicitamente todos os autores e conceitos citados em cada enunciado.",
+    "Revisão integral de todas as 4 áreas (Português, Legislação, Didática e Sociologia), incluindo comparações entre múltiplos autores (Tocqueville + Durkheim, Polanyi + Esping-Andersen, Saviani + Frigotto + Ciavatta, Antunes + Alves/Braga, Lefebvre + Rolnik + Acselrad + Krenak, entre outros)."
   ];
   const STORAGE_KEY = "liberato_quest_state_v1";
   const SESSION_KEY = "liberato_active_session_v1";
@@ -3768,7 +3768,10 @@
 
     if (deepExplanationBox.hidden) {
       const parts = [];
-      const plainRule = isPt ? getPlainRuleForQuestion(raw, mappedExp) : "";
+
+      if (raw.deepNote) {
+        parts.push(`<p><strong>📘 Aprofundamento direto da questão:</strong> ${highlightGlossaryTerms(formatInlineMarkdown(raw.deepNote))}</p>`);
+      }
 
       if (isPt) {
         if (extras?.altStrategy) {
@@ -3785,36 +3788,41 @@
       }
 
       if (linkedLesson) {
-        const DEEP_STOP = new Set(["para","como","pela","pelo","sobre","entre","mais","menos","pode","seja","sido","esse","essa","este","esta","isso","isto","qual","quais","seus","suas","tambem","ainda","apenas","forma","modo","assim","porque","quando","onde","tudo","todos","todas","outro","outra","muito","sempre","nunca","segundo","conforme","acerca","quanto","correta","incorreta","alternativa","assinale","afirmativa","enunciado","questao","texto","acima","abaixo","indique","marque","correto","incorreto","aponta","afirma","define","analise","respeito","relacao"]);
-        const qTokens = new Set(
-          `${raw.prompt} ${mappedExp}`
-            .toLowerCase()
-            .normalize("NFD")
-            .replace(/[\u0300-\u036f]/g, "")
-            .replace(/[^a-z0-9\s]/g, " ")
-            .split(/\s+/)
-            .filter((w) => w.length >= 4 && !DEEP_STOP.has(w))
-        );
-        const cards = linkedLesson.cards || [];
-        let firstCard = cards[0];
-        let bestHits = -1;
-        for (const c of cards) {
-          const cText = `${c.heading} ${c.body}`.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-          let hits = 0;
-          for (const w of qTokens) if (cText.includes(w)) hits++;
-          if (hits > bestHits) { bestHits = hits; firstCard = c; }
+        if (!raw.deepNote || isPt) {
+          const DEEP_STOP = new Set(["para","como","pela","pelo","sobre","entre","mais","menos","pode","seja","sido","esse","essa","este","esta","isso","isto","qual","quais","seus","suas","tambem","ainda","apenas","forma","modo","assim","porque","quando","onde","tudo","todos","todas","outro","outra","muito","sempre","nunca","segundo","conforme","acerca","quanto","correta","incorreta","alternativa","assinale","afirmativa","enunciado","questao","texto","acima","abaixo","indique","marque","correto","incorreto","aponta","afirma","define","analise","respeito","relacao"]);
+          const qTokens = new Set(
+            `${raw.prompt} ${mappedExp}`
+              .toLowerCase()
+              .normalize("NFD")
+              .replace(/[\u0300-\u036f]/g, "")
+              .replace(/[^a-z0-9\s]/g, " ")
+              .split(/\s+/)
+              .filter((w) => w.length >= 4 && !DEEP_STOP.has(w))
+          );
+          const cards = linkedLesson.cards || [];
+          let firstCard = cards[0];
+          let bestHits = -1;
+          for (const c of cards) {
+            const cText = `${c.heading} ${c.body}`.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+            let hits = 0;
+            for (const w of qTokens) if (cText.includes(w)) hits++;
+            if (hits > bestHits) { bestHits = hits; firstCard = c; }
+          }
+          parts.push(`<p><strong>📖 ${escapeHtml(linkedLesson.title)}</strong></p>`);
+          if (firstCard) {
+            const bodyHtml = highlightGlossaryTerms(formatInlineMarkdown(firstCard.body));
+            parts.push(`<p><strong>${escapeHtml(firstCard.heading)}:</strong> ${bodyHtml}</p>`);
+          }
+          if (!isPt && extras?.analogies) {
+            parts.push(`<p><strong>💡 Analogia / Exemplo:</strong> ${formatInlineMarkdown(extras.analogies)}</p>`);
+          }
+          if (!isPt && extras?.more) {
+            parts.push(`<p><strong>🔎 Saiba mais:</strong> ${formatInlineMarkdown(extras.more)}</p>`);
+          }
+        } else {
+          parts.push(`<p class="muted" style="font-size:0.85rem;margin-top:0.4rem;">📚 Eixo temático relacionado na trilha: <strong>${escapeHtml(linkedLesson.title)}</strong></p>`);
         }
-        parts.push(`<p><strong>📖 ${escapeHtml(linkedLesson.title)}</strong></p>`);
-        if (firstCard) {
-          const bodyHtml = highlightGlossaryTerms(formatInlineMarkdown(firstCard.body));
-          parts.push(`<p><strong>${escapeHtml(firstCard.heading)}:</strong> ${bodyHtml}</p>`);
-        }
-        if (!isPt && extras?.analogies) {
-          parts.push(`<p><strong>💡 Analogia / Exemplo:</strong> ${formatInlineMarkdown(extras.analogies)}</p>`);
-        }
-        if (!isPt && extras?.more) {
-          parts.push(`<p><strong>🔎 Saiba mais:</strong> ${formatInlineMarkdown(extras.more)}</p>`);
-        }
+
         if (raw.lawFootnote) {
           parts.push(`<p><strong>📌 Base legal:</strong> ${escapeHtml(raw.lawFootnote)}</p>`);
         }
@@ -3822,16 +3830,8 @@
           parts.push(`<p class="muted" style="font-size:0.83rem;margin-top:0.4rem;">💡 Dica: toque em qualquer termo gramatical sublinhado acima para ver a tradução simples.</p>`);
         }
       } else if (!parts.length) {
-        const guide = skillGuide || {
-          title: `Aprofundamento — ${raw.module}`,
-          rule: "Releia o enunciado identificando a palavra-chave central e compare com a alternativa correta.",
-          example: mappedExp,
-          trap: "A banca Legalle costuma inverter termos ou trocar exceções."
-        };
-        parts.push(`<p><strong>📘 ${escapeHtml(guide.title)}</strong></p>`);
-        parts.push(`<p><strong>Regra prática:</strong> ${escapeHtml(guide.rule)}</p>`);
-        parts.push(`<p><strong>Exemplo:</strong> ${escapeHtml(guide.example)}</p>`);
-        parts.push(`<p><strong>Pegadinha da banca:</strong> ${escapeHtml(guide.trap)}</p>`);
+        parts.push(`<p><strong>📘 Aprofundamento — ${escapeHtml(raw.module)}</strong></p>`);
+        parts.push(`<p>${highlightGlossaryTerms(formatInlineMarkdown(mappedExp))}</p>`);
       }
 
       deepExplanationBox.innerHTML = parts.join("");

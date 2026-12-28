@@ -1,4 +1,4 @@
-// Gerado e auditado automaticamente (v25 — 2.320 questões: auditoria integral de conteúdo, balanceamento e diagnósticos)
+// Gerado e auditado automaticamente (v35 — 2.320 questões: cobertura total de todos os autores e aprofundamentos didáticos completos)
 window.LIBERATO_QUESTIONS = [
   {
     "id": "ESP_01_01",
@@ -418,7 +418,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"A introdução de dinâmicas simuladas suplanta a leitura de textos sociológicos clássicos e…\", o que diverge do critério da questão. A resposta correta estabelece: \"Jogos e simulações bem planejados favorecem a problematização de papéis sociais, a argumentação…\"",
       "Você marcou \"O lúdico suspende a dimensão normativa das interações em sala de aula, uma vez que os…\", o que diverge do critério da questão. A resposta correta estabelece: \"Jogos e simulações bem planejados favorecem a problematização de papéis sociais, a argumentação…\""
-    ]
+    ],
+    "deepNote": "O **lúdico** na educação segundo **Johan Huizinga** (*Homo Ludens*), **Tizuko Morchida Kishimoto** e **Lev Vygotsky**: Huizinga mostra que o jogo é anterior à própria cultura e envolve liberdade, regras e simbolismo; Kishimoto diferencia o jogo livre do jogo educativo (equilíbrio entre função lúdica e função educativa); Vygotsky destaca o faz de conta como motor da **Zona de Desenvolvimento Proximal (ZDP)**, pois na brincadeira a criança aprende a seguir regras e criar significados simbólicos."
   },
   {
     "id": "ESP_01_16",
@@ -502,7 +503,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"A manipulação controlada de variáveis independentes em ambiente laboratorial duplo-cego…\", o que diverge do critério da questão. A resposta correta estabelece: \"A inserção prolongada no cotidiano do grupo estudado para compreender práticas, símbolos e…\"",
       "Você marcou \"A aplicação padronizada de questionários fechados por meio telefônico ou digital a uma…\", o que diverge do critério da questão. A resposta correta estabelece: \"A inserção prolongada no cotidiano do grupo estudado para compreender práticas, símbolos e…\"",
       ""
-    ]
+    ],
+    "deepNote": "**Bronislaw Malinowski** consolidou, em *Argonautas do Pacífico Ocidental* (1922), o método etnográfico da **observação participante**: em vez de depender de relatos de viajantes ('antropologia de gabinete'), o pesquisador convive prolongadamente com o grupo estudado, aprende sua língua e observa o cotidiano para compreender o 'ponto de vista do nativo'."
   },
   {
     "id": "ESP_01_19",
@@ -978,7 +980,8 @@ window.LIBERATO_QUESTIONS = [
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"O racismo institucional resulta exclusivamente da intenção consciente e declarada de…\". O correto é: \"O racismo decorre da própria organização histórica, política, econômica e jurídica da…\"",
       "Você marcou \"O racismo resume-se a desvios éticos ou patologias psicológicas de sujeitos isolados…\", o que diverge do critério da questão. A resposta correta estabelece: \"O racismo decorre da própria organização histórica, política, econômica e jurídica da sociedade…\"",
       ""
-    ]
+    ],
+    "deepNote": "Em *Racismo Estrutural*, **Silvio Almeida** sistematiza três concepções de racismo: **individualista** (reduz o racismo a desvios morais/psicológicos isolados), **institucional** (mostra como instituições operam regras que privilegiam grupos raciais dominantes) e **estrutural** (demonstra que o racismo é parte constituinte da organização política, econômica e histórica da sociedade, produzindo desigualdades mesmo sem intenção explícita)."
   },
   {
     "id": "ESP_01_36",
@@ -1034,7 +1037,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"A sequência linear inglesa repetiu-se de modo idêntico sem interrupções autoritárias…\", o que diverge do critério da questão. A resposta correta estabelece: \"Os direitos sociais foram inicialmente outorgados sob regimes autoritários (como na Era Vargas)…\"",
       "Você marcou \"Os direitos civis relativos à igualdade perante a lei e à proteção contra o arbítrio…\", o que diverge do critério da questão. A resposta correta estabelece: \"Os direitos sociais foram inicialmente outorgados sob regimes autoritários (como na Era Vargas)…\"",
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"A cidadania brasileira consolidou-se exclusivamente por iniciativa autônoma dos…\". O correto é: \"Os direitos sociais foram inicialmente outorgados sob regimes autoritários (como na Era…\""
-    ]
+    ],
+    "deepNote": "Comparação entre **T. H. Marshall** e **José Murilo de Carvalho**: na Inglaterra analisada por Marshall, a cidadania seguiu a sequência **civis (séc. XVIII) → políticos (séc. XIX) → sociais (séc. XX)**. No Brasil analisado por Carvalho (*Cidadania no Brasil: o longo caminho*), a ordem foi invertida: os direitos sociais avançaram sob ditadura (Era Vargas) antes da consolidação dos **direitos civis**, gerando uma cidadania historicamente incompleta ('estadania')."
   },
   {
     "id": "ESP_01_38",
@@ -1230,7 +1234,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"O conceito de racismo ambiental designa conflitos agrários entre produtores familiares…\", o que diverge do critério da questão. A resposta correta estabelece: \"A distribuição dos riscos ecológicos, da poluição industrial e dos impactos de grandes…\"",
       "Você marcou \"A Política Nacional do Meio Ambiente (Lei nº 6.938/1981) faculta a realização de Estudo…\", o que diverge do critério da questão. A resposta correta estabelece: \"A distribuição dos riscos ecológicos, da poluição industrial e dos impactos de grandes…\"",
       "Você marcou \"O Relatório Brundtland (1987) definiu o desenvolvimento sustentável como o crescimento…\", o que diverge do critério da questão. A resposta correta estabelece: \"A distribuição dos riscos ecológicos, da poluição industrial e dos impactos de grandes…\""
-    ]
+    ],
+    "deepNote": "Diálogo entre **Ulrich Beck** (*Sociedade de Risco*) e **Henri Acselrad** (*Justiça Ambiental*): Beck mostra que a modernidade industrial produz riscos globais fabricados pela própria tecnologia (riscos nucleares, climáticos, químicos). **Acselrad** aprofunda a crítica ao demonstrar que, embora globais, esses riscos NÃO são distribuídos democraticamente: recaem de modo desigual sobre populações empobrecidas, negras e indígenas (injustiça e racismo ambiental)."
   },
   {
     "id": "ESP_01_45",
@@ -1279,7 +1284,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Caio Prado Jr. interpreta o Brasil colônia pela ótica marxista do \"sentido da colonização\" (empresa comercial exportadora baseada na grande propriedade e no trabalho escravo); Freyre adota abordagem culturalista em *Casa-Grande & Senzala*; e Sérgio Buarque aplica tipos weberianos em *Raízes do Brasil*.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_37_soc_weber",
+    "lessonId": "esp_49_soc_pensamento_brasileiro",
     "wrongReasons": [
       "Você marcou \"Euclides da Cunha fundou o Departamento de Ciências Sociais da USP nos anos 1950…\", o que diverge do critério da questão. A resposta correta estabelece: \"Caio Prado Jr. analisou a colonização a partir de seu \"sentido\" mercantil e agroexportador voltado…\"",
       "Você marcou \"Oliveira Vianna formulou a crítica pioneira ao autoritarismo estatal e à herança ibérica…\", o que diverge do critério da questão. A resposta correta estabelece: \"Caio Prado Jr. analisou a colonização a partir de seu \"sentido\" mercantil e agroexportador voltado…\"",
@@ -2060,7 +2065,7 @@ window.LIBERATO_QUESTIONS = [
       "\"O regulamento interno da instituição foi atualizado ontem pela diretoria e já pode ser consultado na página oficial da escola.\""
     ],
     "answer": 2,
-    "explanation": "Há contradição lógica direta em afirmar que o trânsito livre levou a chegar \"atrasados\" \"vinte minutos antes do horário\".",
+    "explanation": "Há incoerência semântica (contradição lógica interna) porque a frase afirma simultaneamente que a equipe chegou 'atrasada' e 'vinte minutos antes do horário' — duas ideias incompatíveis no mesmo enunciado. Em questões de coerência, o leitor deve verificar se causa e consequência fazem sentido entre si.",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "pt_32_implicitos_figuras",
@@ -2256,7 +2261,7 @@ window.LIBERATO_QUESTIONS = [
       "Passageiros, de curta duração."
     ],
     "answer": 4,
-    "explanation": "*Efêmero* significa transitório, passageiro, aquilo que dura pouco tempo. Seu antônimo direto seria *duradouro* ou *permanente*.",
+    "explanation": "*Efêmero* significa passageiro, transitório, de curta duração. Na frase, a conjunção concessiva *Embora* anuncia justamente o contraste entre os 'resultados iniciais positivos' e o fato de eles terem durado pouco tempo. Seu antônimo direto seria *duradouro* ou *permanente*.",
     "difficulty": 1,
     "baseRating": 1000,
     "lessonId": "pt_20_conjuncoes_p2",
@@ -5997,7 +6002,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A triangulação cruza múltiplos métodos, fontes de dados ou perspectivas teóricas sobre o mesmo objeto, mitigando vieses de uma única técnica e fortalecendo a validade e a profundidade da interpretação.",
     "difficulty": 3,
     "baseRating": 1400,
-    "lessonId": "esp_37_soc_weber",
+    "lessonId": "esp_35_soc_metodos_pesquisa",
     "wrongReasons": [
       "Você marcou \"Preterir métodos qualitativos diante da disponibilidade de séries históricas de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Combinar diferentes técnicas, fontes ou abordagens para ampliar a validade e a consistência da…\"",
       "",
@@ -6452,7 +6457,8 @@ window.LIBERATO_QUESTIONS = [
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"Desenvolver-se exclusivamente por meio do consumo autônomo de mídias digitais sem…\". O correto é: \"Acontecer na infância, mediada por outros significativos e com forte carga afetiva…\"",
       "",
       "Você marcou \"Ocorrer na vida adulta, em instituições especializadas como o mercado de trabalho e a…\", o que diverge do critério da questão. A resposta correta estabelece: \"Acontecer na infância, mediada por outros significativos e com forte carga afetiva, internalizando…\""
-    ]
+    ],
+    "deepNote": "Em *A Construção Social da Realidade* (1966), **Peter Berger e Thomas Luckmann** explicam que a realidade social é construída e mantida pela interação humana em um processo dialético (exteriorização, objetivação e interiorização). Eles distinguem a **socialização primária** (infância, carregada de vínculo afetivo com a família) da **socialização secundária** (incorporação de papéis específicos em instituições como escola e trabalho)."
   },
   {
     "id": "ESP_07_94",
@@ -6480,7 +6486,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"Da atribuição das disparidades ocupacionais contemporâneas a escolhas vocacionais…\", o que diverge do critério da questão. A resposta correta estabelece: \"Da interação simultânea entre marcadores sociais como raça, gênero e classe, produzindo formas…\"",
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"Da redução analítica de todas as formas de discriminação social exclusivamente à…\". O correto é: \"Da interação simultânea entre marcadores sociais como raça, gênero e classe, produzindo formas…\""
-    ]
+    ],
+    "deepNote": "O conceito de **interseccionalidade**, sistematizado pela jurista **Kimberlé Crenshaw** e aprofundado por **Patricia Hill Collins**, mostra que marcadores como raça, gênero, classe e sexualidade não se somam mecanicamente — eles se entrecruzam e produzem experiências específicas de opressão e privilégio (por exemplo, a vulnerabilidade específica de mulheres negras)."
   },
   {
     "id": "ESP_07_95",
@@ -6557,14 +6564,15 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Uma democracia (ou poliarquia, em Dahl) exige contestação pública e participação inclusiva, sustentadas por eleições livres e justas, pluripartidarismo, freios e contrapesos institucionais e liberdades civis protegidas.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_20_soc_g_p2",
+    "lessonId": "esp_47_soc_estado_democracia",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"Alternância exclusivamente simbólica de lideranças dentro de uma mesma coalizão…\". O correto é: \"Eleições competitivas periódicas, pluralismo político, separação de poderes e garantias…\"",
       "Você marcou \"Concentração das funções legislativas e judiciais no Poder Executivo para assegurar…\", o que diverge do critério da questão. A resposta correta estabelece: \"Eleições competitivas periódicas, pluralismo político, separação de poderes e garantias efetivas…\"",
       "Você marcou \"Submissão direta das decisões de tribunais constitucionais às deliberações…\", o que diverge do critério da questão. A resposta correta estabelece: \"Eleições competitivas periódicas, pluralismo político, separação de poderes e garantias efetivas…\"",
       "",
       "Você marcou \"Voto obrigatório formalizado em constituição escrita, mesmo quando há partido único…\", o que diverge do critério da questão. A resposta correta estabelece: \"Eleições competitivas periódicas, pluralismo político, separação de poderes e garantias efetivas…\""
-    ]
+    ],
+    "deepNote": "Na Ciência Política comparada (**Robert Dahl** e **Norberto Bobbio**), a distinção entre regimes democráticos e autoritários apoia-se em critérios institucionais claros: pluralismo político, eleições livres e competitivas, alternância no poder, garantias de liberdades civis e limites constitucionais ao governante (em Dahl, a *poliarquia*; em Bobbio, as regras procedimentais do jogo democrático)."
   },
   {
     "id": "ESP_07_98",
@@ -6585,7 +6593,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Hirata e Kergoat demonstram que a divisão sexual do trabalho opera pela *separação* (atribuindo a esfera produtiva aos homens e a reprodutiva/cuidado às mulheres) e pela *hierarquização* (atribuindo maior valor econômico e prestígio social ao trabalho considerado masculino).",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_37_soc_weber",
+    "lessonId": "esp_46_soc_genero_racismo_violencia",
     "wrongReasons": [
       "Você marcou \"O princípio da equivalência salarial plena entre setores masculinos e femininos e o…\", o que diverge do critério da questão. A resposta correta estabelece: \"O princípio da separação entre trabalhos de homens e de mulheres e o princípio da hierarquização…\"",
       "",
@@ -6648,7 +6656,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Delegar poderes limitados e revogáveis a um governo representativo submetido à soberania…\", o que diverge do critério da questão. A resposta correta estabelece: \"Transferir seus direitos naturais de autogoverno a um soberano dotado de poder absoluto capaz de…\"",
       "Você marcou \"Substituir imediatamente a autoridade jurídica estatal por assembleias comunitárias…\", o que diverge do critério da questão. A resposta correta estabelece: \"Transferir seus direitos naturais de autogoverno a um soberano dotado de poder absoluto capaz de…\"",
       "Você marcou \"Abolir a propriedade privada e as leis civis positivas para restaurar a bondade natural…\", o que diverge do critério da questão. A resposta correta estabelece: \"Transferir seus direitos naturais de autogoverno a um soberano dotado de poder absoluto capaz de…\""
-    ]
+    ],
+    "deepNote": "No contratualismo absolutista de **Thomas Hobbes** (*Leviatã*), o estado de natureza é marcado pela insegurança radical ('guerra de todos contra todos' — o homem é o lobo do homem). Para preservar a própria vida, os indivíduos celebram um pacto transferindo seu poder a um soberano forte (o **Leviatã**) capaz de impor paz e ordem."
   },
   {
     "id": "ESP_07_101",
@@ -6816,7 +6825,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"O país garantiu o sufrágio universal irrestrito aos analfabetos e às mulheres desde a…\", o que diverge do critério da questão. A resposta correta estabelece: \"Os direitos sociais avançaram de modo expressivo sob tutela estatal autoritária antes da plena…\"",
       "",
       "Você marcou \"A ausência de experiências autoritárias no século XX permitiu o desenvolvimento linear e…\", o que diverge do critério da questão. A resposta correta estabelece: \"Os direitos sociais avançaram de modo expressivo sob tutela estatal autoritária antes da plena…\""
-    ]
+    ],
+    "deepNote": "Em *Cidadania no Brasil: o longo caminho*, **José Murilo de Carvalho** demonstra que a inversão da sequência de T. H. Marshall (direitos sociais concedidos de cima para baixo antes dos direitos políticos e civis) explica a fragilidade persistente dos direitos civis (segurança, justiça igualitária) no país."
   },
   {
     "id": "ESP_07_107",
@@ -6956,7 +6966,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"A eliminação progressiva dos índices de acidentes de trabalho graves graças à…\", o que diverge do critério da questão. A resposta correta estabelece: \"A fragmentação coletiva da categoria, a redução dos salários médios, o aumento da rotatividade e a…\"",
       "",
       "Você marcou \"A equiparação automática dos pisos salariais e dos benefícios previdenciários entre…\", o que diverge do critério da questão. A resposta correta estabelece: \"A fragmentação coletiva da categoria, a redução dos salários médios, o aumento da rotatividade e a…\""
-    ]
+    ],
+    "deepNote": "Pesquisadores como **Ricardo Antunes** e **Graça Druck** demonstram que a **terceirização** no Brasil não é apenas técnica de gestão: é o eixo central da precarização social do trabalho, associada a salários menores, jornadas mais extensas, maior índice de acidentes fatais, alta rotatividade e fragmentação sindical."
   },
   {
     "id": "ESP_07_112",
@@ -7180,7 +7191,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Bourdieu propõe a extinção da escolarização básica obrigatória por considerá-la incapaz…\", o que diverge do critério da questão. A resposta correta estabelece: \"Para Durkheim, a escola promove coesão moral; para Bourdieu, ela legitima o capital cultural e…\"",
       "Você marcou \"Nenhum dos dois autores analisou sistematicamente os currículos escolares e a formação…\", o que diverge do critério da questão. A resposta correta estabelece: \"Para Durkheim, a escola promove coesão moral; para Bourdieu, ela legitima o capital cultural e…\"",
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"Ambos convergem na tese de que o desempenho acadêmico dos estudantes resulta…\". O correto é: \"Para Durkheim, a escola promove coesão moral; para Bourdieu, ela legitima o capital cultural e…\""
-    ]
+    ],
+    "deepNote": "Contraste clássico na Sociologia da Educação entre **Émile Durkheim** e **Pierre Bourdieu**: para **Durkheim**, a educação é a ação das gerações adultas sobre as mais jovens para assegurar coesão moral e integração social; para **Bourdieu**, ao exigir um arbitrário cultural próximo ao das elites sob aparência de neutralidade, a escola reproduz desigualdades de classe e legitima privilégios como 'mérito pessoal'."
   },
   {
     "id": "ESP_07_120",
@@ -9336,7 +9348,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Didática Magna, tratado sistematizado por Comenius para orientar os colégios católicos da…\", o que diverge do critério da questão. A resposta correta estabelece: \"Ratio Studiorum, código pedagógico oficial da Companhia de Jesus.\"",
       "",
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"Estatutos da Universidade de Coimbra, que regiam exclusivamente o ensino primário…\". O correto é: \"Ratio Studiorum, código pedagógico oficial da Companhia de Jesus.\""
-    ]
+    ],
+    "deepNote": "No Brasil colonial (1549–1759), a Companhia de Jesus organizou o ensino segundo o **Ratio Studiorum** (1599), manual pedagógico jesuítico caracterizado pela disciplina rígida, ensino humanístico-literário centrado no latim e na retórica, memorização e formação das elites coloniais aliada à catequese indígena."
   },
   {
     "id": "ESP_09_122",
@@ -9476,7 +9489,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"A análise estrutural de textos clássicos greco-latinos, a memorização de declinações e a…\", o que diverge do critério da questão. A resposta correta estabelece: \"A imprensa escolar, o texto livre, a correspondência interescolar e a aula-passeio.\"",
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"O ensino exclusivamente individualizado por fichas autoinstrucionais padronizadas…\". O correto é: \"A imprensa escolar, o texto livre, a correspondência interescolar e a aula-passeio.\"",
       "Você marcou \"A aplicação de escalas psicométricas de inteligência geral para reorganizar as turmas…\", o que diverge do critério da questão. A resposta correta estabelece: \"A imprensa escolar, o texto livre, a correspondência interescolar e a aula-passeio.\""
-    ]
+    ],
+    "deepNote": "**Célestin Freinet** (1896–1966) desenvolveu na França uma pedagogia popular e cooperativista centrada no trabalho real e na livre expressão dos alunos. Entre suas técnicas mais cobradas em provas estão o **texto livre**, o **jornal escolar**, a **correspondência interescolar**, o **livro da vida** e as **aulas-passeio**."
   },
   {
     "id": "ESP_09_127",
@@ -9504,7 +9518,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"A formação de assembleias deliberativas semanais para que os alunos definam o currículo…\", o que diverge do critério da questão. A resposta correta estabelece: \"Um ambiente preparado, mobiliário adaptado à criança e materiais concretos autocorretivos.\"",
       "Você marcou \"A avaliação somativa semanal baseada em provas orais públicas e classificações numéricas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Um ambiente preparado, mobiliário adaptado à criança e materiais concretos autocorretivos.\""
-    ]
+    ],
+    "deepNote": "**Maria Montessori** iniciou seu método com crianças com deficiência e expandiu a **Pedagogia Científica** para a educação infantil geral, unindo ambiente preparado, materiais sensoriais autocorretivos e respeito ao ritmo autônomo da criança."
   },
   {
     "id": "ESP_09_128",
@@ -9560,7 +9575,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Unificou precocemente os currículos propedêuticos e técnicos no século XIX, garantindo a…\", o que diverge do critério da questão. A resposta correta estabelece: \"Separou a formação propedêutica destinada às elites da qualificação instrumental voltada aos…\"",
       "Você marcou \"Extinguiu a distinção entre ensino médio e ensino superior ao transformar todas as…\", o que diverge do critério da questão. A resposta correta estabelece: \"Separou a formação propedêutica destinada às elites da qualificação instrumental voltada aos…\"",
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"Proibiu a oferta de cursos técnicos integrados nas instituições federais para…\". O correto é: \"Separou a formação propedêutica destinada às elites da qualificação instrumental voltada aos…\""
-    ]
+    ],
+    "deepNote": "Na pedagogia crítica brasileira, **Dermeval Saviani** e **Gaudêncio Frigotto** convergem na defesa da escola pública unitária e da **educação politécnica**: ambos criticam a teoria do capital humano (que reduz educação a adestramento para o mercado) e propõem o **trabalho como princípio educativo** para formar sujeitos críticos e emancipados."
   },
   {
     "id": "ESP_09_130",
@@ -9868,7 +9884,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Substituir as avaliações contínuas e cumulativas por prova classificatória anual aplicada…\", o que diverge do critério da questão. A resposta correta estabelece: \"Ofertar novas estratégias e oportunidades pedagógicas ao longo do próprio período letivo para…\"",
       "Você marcou \"Diminuir a carga horária mínima anual prevista em lei para que estudantes com baixo…\", o que diverge do critério da questão. A resposta correta estabelece: \"Ofertar novas estratégias e oportunidades pedagógicas ao longo do próprio período letivo para…\"",
       "Você marcou \"Concentrar as atividades de recomposição de aprendizagem na última semana do ano letivo…\", o que diverge do critério da questão. A resposta correta estabelece: \"Ofertar novas estratégias e oportunidades pedagógicas ao longo do próprio período letivo para…\""
-    ]
+    ],
+    "deepNote": "O art. 24, inciso V, alínea 'e', da **LDB (Lei nº 9.394/1996)** torna obrigatórios os **estudos de recuperação**, de preferência paralelos ao período letivo, para os casos de baixo rendimento escolar. Isso reforça o caráter formativo e inclusivo da avaliação, impedindo que a recuperação seja reduzida a uma prova punitiva isolada no fim do ano."
   },
   {
     "id": "ESP_09_141",
@@ -10484,7 +10501,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Substituir os levantamentos censitários oficiais de grande escala mediante a…\", o que diverge do critério da questão. A resposta correta estabelece: \"Investigar em profundidade um fenômeno contemporâneo específico dentro de seu contexto real.\"",
       "Você marcou \"Isolar uma variável econômica única em ambiente laboratorial artificial, eliminando todas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Investigar em profundidade um fenômeno contemporâneo específico dentro de seu contexto real.\"",
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"Realizar exclusivamente a revisão bibliográfica teórica de autores clássicos sem…\". O correto é: \"Investigar em profundidade um fenômeno contemporâneo específico dentro de seu contexto real.\""
-    ]
+    ],
+    "deepNote": "O **estudo de caso** (analisado por sociólogos como **Howard Becker**) investiga em profundidade uma unidade social específica (uma escola, um bairro, um movimento) articulando múltiplas fontes empíricas para compreender processos sociais complexos sem pretender generalização estatística mecânica."
   },
   {
     "id": "ESP_09_163",
@@ -10596,7 +10614,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Neutraliza o viés de formulação das perguntas no questionário e garante respostas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Assegura a cada elemento da população probabilidade conhecida e não nula de seleção, permitindo…\"",
       "Você marcou \"Baseia-se na escolha intencional de informantes-chave indicados pelo pesquisador para…\", o que diverge do critério da questão. A resposta correta estabelece: \"Assegura a cada elemento da população probabilidade conhecida e não nula de seleção, permitindo…\"",
       "Você marcou \"Torna desnecessário o cálculo do tamanho amostral e a definição do universo populacional…\", o que diverge do critério da questão. A resposta correta estabelece: \"Assegura a cada elemento da população probabilidade conhecida e não nula de seleção, permitindo…\""
-    ]
+    ],
+    "deepNote": "Nos levantamentos quantitativos por amostragem (*surveys*), a **margem de erro** e o **nível de confiança** indicam a precisão estatística da amostra em relação à população total. Para evitar vieses, a seleção amostral (aleatória ou estratificada) deve representar proporcionalmente a diversidade do universo pesquisado."
   },
   {
     "id": "ESP_09_167",
@@ -10652,7 +10671,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Reduz a compreensão dos fenômenos coletivos à psicologia individual e às escolhas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Submete as crenças cotidianas ao crivo teórico, metodológico e empírico, desnaturalizando fenômenos…\"",
       "Esta alternativa cai em distorção/restrição indevida (\"substitui\") ao afirmar \"Substitui a pesquisa empírica de campo por opiniões normativas sobre como os…\". O correto é: \"Submete as crenças cotidianas ao crivo teórico, metodológico e empírico, desnaturalizando…\"",
       ""
-    ]
+    ],
+    "deepNote": "A **Imaginação Sociológica** de C. Wright Mills é a ferramenta intelectual que permite enxergar como decisões e dramas vividos na esfera privada são moldados por grandes transformações históricas e estruturais. É um conceito recorrente em provas sobre o papel crítico da Sociologia no Ensino Médio."
   },
   {
     "id": "ESP_09_169",
@@ -11016,7 +11036,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Coletar mitos e genealogias via intérpretes bilíngues em visitas breves, buscando…\", o que diverge do critério da questão. A resposta correta estabelece: \"Realizar imersão prolongada no cotidiano nativo, aprender a língua local e registrar as trocas…\"",
       "Esta alternativa cai em distorção/restrição indevida (\"neutralidade\") ao afirmar \"Aplicar questionários censitários padronizados e séries estatísticas de morbidade…\". O correto é: \"Realizar imersão prolongada no cotidiano nativo, aprender a língua local e registrar as trocas…\"",
       "Você marcou \"Adotar o método comparativo de gabinete, priorizando relatórios missionários e…\", o que diverge do critério da questão. A resposta correta estabelece: \"Realizar imersão prolongada no cotidiano nativo, aprender a língua local e registrar as trocas…\""
-    ]
+    ],
+    "deepNote": "A revolução metodológica de **Bronislaw Malinowski** na Antropologia consistiu em substituir especulações de gabinete pelo trabalho de campo imersivo (**observação participante**), registrando tanto as normas declaradas quanto os 'imponderáveis da vida real' no diário de campo."
   },
   {
     "id": "ESP_10_182",
@@ -11100,7 +11121,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Documentos oficiais produzidos pelos poderes públicos e acervos cartoriais custodiados…\", o que diverge do critério da questão. A resposta correta estabelece: \"Saberes, celebrações, formas de expressão e lugares que abrigam práticas culturais coletivas…\"",
       "Você marcou \"Práticas tradicionais que, registradas pelo IPHAN, tornam-se juridicamente estáticas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Saberes, celebrações, formas de expressão e lugares que abrigam práticas culturais coletivas…\"",
       "Você marcou \"Expressões folclóricas reconhecidas por tratados da UNESCO, pois a Constituição limita o…\", o que diverge do critério da questão. A resposta correta estabelece: \"Saberes, celebrações, formas de expressão e lugares que abrigam práticas culturais coletivas…\""
-    ]
+    ],
+    "deepNote": "Conforme o **Decreto nº 3.551/2000** e a atuação do **IPHAN**, o **patrimônio cultural imaterial** abrange saberes, ofícios, celebrações, formas de expressão e lugares (como a roda de capoeira, o frevo e o ofício das baianas de acarajé), preservados por meio de registro e salvaguarda dinâmica — e não pelo tombamento físico, próprio do patrimônio material."
   },
   {
     "id": "ESP_10_185",
@@ -11296,7 +11318,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"A separação jurídico-constitucional entre Estado e igrejas instaurada na Proclamação da…\", o que diverge do critério da questão. A resposta correta estabelece: \"Processos históricos de contato, ressignificação e síntese entre elementos de matrizes indígenas…\"",
       "",
       "Você marcou \"A substituição unilateral das festas populares regionais por cultos cívicos estatais…\", o que diverge do critério da questão. A resposta correta estabelece: \"Processos históricos de contato, ressignificação e síntese entre elementos de matrizes indígenas…\""
-    ]
+    ],
+    "deepNote": "Na antropologia e na história cultural brasileira, o **sincretismo cultural e religioso** designa a reelaboração criativa e assimétrica de práticas, símbolos e crenças oriundos de matrizes africanas, indígenas e europeias — marcada tanto por trocas culturais quanto por estratégias de resistência diante da imposição colonial."
   },
   {
     "id": "ESP_10_192",
@@ -11688,7 +11711,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"O pacto social é irrevogável e transfere todo o poder ao soberano absoluto, não restando…\", o que diverge do critério da questão. A resposta correta estabelece: \"O governo funda-se no consentimento para proteger direitos naturais (vida, liberdade, propriedade)…\"",
       "",
       "Você marcou \"O estado de natureza caracteriza-se inevitavelmente como guerra de todos contra todos…\", o que diverge do critério da questão. A resposta correta estabelece: \"O governo funda-se no consentimento para proteger direitos naturais (vida, liberdade, propriedade)…\""
-    ]
+    ],
+    "deepNote": "Contraste entre **Thomas Hobbes** e **John Locke**: enquanto Hobbes justifica o absolutismo para evitar o caos do estado de natureza, **John Locke** (*Segundo Tratado sobre o Governo*) afirma que o estado de natureza já possui direitos naturais (vida, liberdade e propriedade). O Estado nasce apenas para proteger esses direitos e tem poder **limitado** — se virar tirano, o povo tem direito à resistência."
   },
   {
     "id": "ESP_10_206",
@@ -11716,7 +11740,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Autoridade indivisível e inquestionável concentrada nas mãos de um monarca hereditário…\", o que diverge do critério da questão. A resposta correta estabelece: \"Vontade geral, orientada ao interesse comum do corpo político, distinta da mera soma de interesses…\"",
       "Você marcou \"Vontade de todos, definida como a simples agregação aritmética dos interesses privados e…\", o que diverge do critério da questão. A resposta correta estabelece: \"Vontade geral, orientada ao interesse comum do corpo político, distinta da mera soma de interesses…\"",
       ""
-    ]
+    ],
+    "deepNote": "Em *Do Contrato Social*, **Jean-Jacques Rousseau** rejeita tanto o absolutismo de Hobbes quanto o liberalismo proprietário de Locke: para ele, a soberania pertence de modo inalienável ao **povo**, expressa-se na **vontade geral** (interesse comum, não mera soma de interesses privados) e realiza a liberdade civil por meio da democracia direta/participativa."
   },
   {
     "id": "ESP_10_207",
@@ -11800,7 +11825,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"Proporcional de lista aberta, utilizado no Brasil para a eleição de Senadores…\", o que diverge do critério da questão. A resposta correta estabelece: \"Majoritário, aplicado às eleições de Presidente, Governador, Prefeito e Senador.\"",
       "Você marcou \"Majoritário em dois turnos para todos os cargos executivos e legislativos, inclusive em…\", o que diverge do critério da questão. A resposta correta estabelece: \"Majoritário, aplicado às eleições de Presidente, Governador, Prefeito e Senador.\""
-    ]
+    ],
+    "deepNote": "No sistema eleitoral brasileiro, cargos legislativos colegiados (Deputados Federais, Estaduais e Vereadores) seguem o **sistema proporcional** (com quociente eleitoral e partidário, refletindo a diversidade de correntes políticas), enquanto o Executivo e o Senado seguem o **sistema majoritário** (vence quem obtém mais votos)."
   },
   {
     "id": "ESP_10_210",
@@ -11912,7 +11938,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Redução exclusiva das migrações contemporâneas a escolhas profissionais voluntárias de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Assimetria entre a livre circulação de capitais e mercadorias e as barreiras jurídicas, muros e…\"",
       "Você marcou \"Superação definitiva dos conflitos xenofóbicos e dos controles biométricos fronteiriços…\", o que diverge do critério da questão. A resposta correta estabelece: \"Assimetria entre a livre circulação de capitais e mercadorias e as barreiras jurídicas, muros e…\"",
       ""
-    ]
+    ],
+    "deepNote": "Na sociologia contemporânea, os **fluxos migratórios e de refugiados** na globalização revelam uma assimetria estrutural: enquanto capitais e mercadorias circulam livremente, a mobilidade humana enfrenta fronteiras militarizadas, xenofobia e precarização laboral, exigindo proteção internacional baseada nos direitos humanos (Convenção de 1951 e Lei de Migração nº 13.445/2017)."
   },
   {
     "id": "ESP_10_214",
@@ -12024,7 +12051,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Atividade puramente instintiva e biologicamente programada, equivalente em sua natureza…\", o que diverge do critério da questão. A resposta correta estabelece: \"Categoria fundante do ser social: atividade teleológica consciente pela qual o humano transforma a…\"",
       "Você marcou \"Forma histórica transitória destinada a desaparecer integralmente com a automação…\", o que diverge do critério da questão. A resposta correta estabelece: \"Categoria fundante do ser social: atividade teleológica consciente pela qual o humano transforma a…\"",
       "Você marcou \"Penalidade moral transitória imposta pela divisão técnica fabril, desprovida de papel…\", o que diverge do critério da questão. A resposta correta estabelece: \"Categoria fundante do ser social: atividade teleológica consciente pela qual o humano transforma a…\""
-    ]
+    ],
+    "deepNote": "Em obras como *Adeus ao Trabalho?* e *Os Sentidos do Trabalho*, o sociólogo brasileiro **Ricardo Antunes** dialoga com **Karl Marx** para mostrar que a classe trabalhadora ('classe-que-vive-do-trabalho') não desapareceu com a reestruturação produtiva: ela se tornou mais heterogênea, fragmentada, terceirizada, feminilizada e precarizada (incluindo o infoproletariado digital)."
   },
   {
     "id": "ESP_10_218",
@@ -12248,7 +12276,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Substituição da prevenção de resíduos desde o projeto industrial pela exportação…\", o que diverge do critério da questão. A resposta correta estabelece: \"Reaproveitamento contínuo de materiais, reparabilidade, reciclagem e concepção sustentável desde o…\"",
       "",
       "Você marcou \"Restrição técnica ao reparo autônomo de dispositivos industriais pelos consumidores…\", o que diverge do critério da questão. A resposta correta estabelece: \"Reaproveitamento contínuo de materiais, reparabilidade, reciclagem e concepção sustentável desde o…\""
-    ]
+    ],
+    "deepNote": "Em contraste com a economia linear tradicional ('extrair → produzir → usar → descartar'), a **economia circular** propõe redesenhar produtos e cadeias produtivas para reduzir resíduos, prolongar a vida útil dos materiais, estimular reparo, reutilização e reciclagem, articulando sustentabilidade ecológica e inovação produtiva."
   },
   {
     "id": "ESP_10_226",
@@ -12472,7 +12501,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Consequência inevitável de fatores climáticos tropicais e limitações culturais endógenas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Resultado estrutural da inserção subordinada da região na divisão internacional do trabalho e no…\"",
       "Você marcou \"Etapa evolutiva natural e transitória de atraso tradicional, que seria superada…\", o que diverge do critério da questão. A resposta correta estabelece: \"Resultado estrutural da inserção subordinada da região na divisão internacional do trabalho e no…\"",
       ""
-    ]
+    ],
+    "deepNote": "A **Teoria da Dependência** latino-americana possui duas grandes vertentes: a **associada** (Fernando Henrique Cardoso e Enzo Faletto), que admite industrialização dependente associada ao capital externo, e a **marxista** (**Ruy Mauro Marini**, Theotônio dos Santos), segundo a qual a troca desigual centro-periferia leva a burguesia periférica a compensar perdas por meio da **superexploração da força de trabalho**."
   },
   {
     "id": "ESP_10_234",
@@ -21378,7 +21408,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"A politecnia orienta o ensino médio ao treinamento rápido para múltiplos postos da…\", o que diverge do critério da questão. A resposta correta estabelece: \"A politecnia visa ao domínio dos fundamentos científicos das diversas modalidades produtivas…\"",
       "Você marcou \"A politecnia exclui as ciências humanas do currículo técnico integrado para concentrar a…\", o que diverge do critério da questão. A resposta correta estabelece: \"A politecnia visa ao domínio dos fundamentos científicos das diversas modalidades produtivas…\"",
       "Você marcou \"Ambos os conceitos designam o mesmo projeto pedagógico de formação humana integral…\", o que diverge do critério da questão. A resposta correta estabelece: \"A politecnia visa ao domínio dos fundamentos científicos das diversas modalidades produtivas…\""
-    ]
+    ],
+    "deepNote": "O trio **Dermeval Saviani**, **Gaudêncio Frigotto** e **Maria Ciavatta** fundamenta no Brasil a concepção de **Ensino Médio Integrado** e **educação politécnica**: superar a dualidade estrutural histórica (ensino propedêutico para elites vs. ensino técnico estreito para trabalhadores), articulando ciência, cultura, tecnologia e trabalho como princípio educativo."
   },
   {
     "id": "ESP_17_246",
@@ -21518,7 +21549,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"De que modo as narrativas fluidas de identidade, gênero, etnia e subjetividade dissolvem…\", o que diverge do critério da questão. A resposta correta estabelece: \"Por que conhecimentos de grupos dominantes são legitimados no currículo oficial enquanto saberes…\"",
       "Você marcou \"Como otimizar a eficiência administrativa da escola por meio da definição comportamental…\", o que diverge do critério da questão. A resposta correta estabelece: \"Por que conhecimentos de grupos dominantes são legitimados no currículo oficial enquanto saberes…\"",
       "Você marcou \"Quais procedimentos estatísticos de gestão da qualidade total asseguram o alinhamento…\", o que diverge do critério da questão. A resposta correta estabelece: \"Por que conhecimentos de grupos dominantes são legitimados no currículo oficial enquanto saberes…\""
-    ]
+    ],
+    "deepNote": "Em *Documentos de Identidade*, **Tomaz Tadeu da Silva** organiza as teorias do currículo em tradicionais, críticas (como **Michael Apple**, **Basil Bernstein**, Paulo Freire e Bourdieu, que vinculam currículo a poder, classe e ideologia) e pós-críticas (identidade, diferença, gênero, raça e multiculturalismo)."
   },
   {
     "id": "ESP_17_251",
@@ -21686,7 +21718,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Analisar as próprias emoções, valores internos, forças e limitações pessoais para…\", o que diverge do critério da questão. A resposta correta estabelece: \"Reconhecer e classificar padrões entre espécies, fenômenos ambientais e elementos do mundo natural.\"",
       "Você marcou \"Transformar espacialmente objetos tridimensionais na mente, orientar-se geograficamente e…\", o que diverge do critério da questão. A resposta correta estabelece: \"Reconhecer e classificar padrões entre espécies, fenômenos ambientais e elementos do mundo natural.\"",
       "Você marcou \"Perceber e interpretar rapidamente intenções, estados de ânimo, temperamentos e desejos…\", o que diverge do critério da questão. A resposta correta estabelece: \"Reconhecer e classificar padrões entre espécies, fenômenos ambientais e elementos do mundo natural.\""
-    ]
+    ],
+    "deepNote": "Na **Teoria das Inteligências Múltiplas**, **Howard Gardner** contestou a visão tradicional que reduzia a inteligência a um único quociente (QI) lógico-matemático e linguístico. Gardner identificou múltiplas inteligências relativamente autônomas (linguística, lógico-matemática, espacial, musical, corporal-cinestésica, interpessoal, intrapessoal e naturalista), defendendo práticas pedagógicas diversificadas."
   },
   {
     "id": "ESP_17_257",
@@ -22127,14 +22160,15 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Mauss, a dádiva constitui um **fato social total** que mobiliza a totalidade da sociedade e suas instituições; longe de ser gratuita ou puramente mercantil, ela envolve a obrigação social de **dar**, **receber** e **retribuir**, tecendo alianças, hierarquias, prestígio e coesão social.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_36_soc_durkheim",
+    "lessonId": "esp_43_soc_antropologia_cultura",
     "wrongReasons": [
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"Contratos mercantis estritamente monetários orientados exclusivamente pela…\". O correto é: \"Uma tríplice obrigação social — dar, receber e retribuir — que articula dimensões econômicas…\"",
       "",
       "Você marcou \"Impulsos biológicos instintivos de solidariedade inata que operam independentemente de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Uma tríplice obrigação social — dar, receber e retribuir — que articula dimensões econômicas…\"",
       "Você marcou \"Decretos tributários centralizados impostos pelo Estado moderno burocrático com a…\", o que diverge do critério da questão. A resposta correta estabelece: \"Uma tríplice obrigação social — dar, receber e retribuir — que articula dimensões econômicas…\"",
       "Você marcou \"Práticas individuais isoladas desprovidas de valor simbólico, cujo único propósito…\", o que diverge do critério da questão. A resposta correta estabelece: \"Uma tríplice obrigação social — dar, receber e retribuir — que articula dimensões econômicas…\""
-    ]
+    ],
+    "deepNote": "No clássico *Ensaio sobre a Dádiva* (1925), **Marcel Mauss** analisa a troca de presentes em sociedades tradicionais como um **fato social total** (que envolve simultaneamente dimensões econômicas, jurídicas, morais e religiosas). A dádiva obedece a três obrigações interligadas: **dar, receber e retribuir**, criando alianças e prestígio social."
   },
   {
     "id": "ESP_17_273",
@@ -22267,7 +22301,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A mobilidade é **vertical ascendente** quando há elevação de posição na hierarquia socioeconômica (renda, escolaridade, prestígio ocupacional) e **intergeracional** quando a comparação ocorre entre a posição dos filhos e a posição de origem dos pais.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_37_soc_weber",
+    "lessonId": "esp_45_soc_estratificacao_movimentos",
     "wrongReasons": [
       "",
       "Você marcou \"Um operário metalúrgico que muda de empresa na mesma função técnica mantendo exatamente o…\", o que diverge do critério da questão. A resposta correta estabelece: \"A filha de trabalhadores rurais de baixa escolaridade que conclui o ensino superior e passa a…\"",
@@ -22302,7 +22336,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Herança patrimonialista direta das capitanias hereditárias ibéricas, interpretando a…\", o que diverge do critério da questão. A resposta correta estabelece: \"Transmissão familiar invisível e pré-escolar de disposições afetivas, cognitivas, disciplinares e…\"",
       "",
       "Esta alternativa cai em distorção/restrição indevida (\"neutralidade\") ao afirmar \"Neutralidade social dos exames vestibulares tradicionais, concebidos como…\". O correto é: \"Transmissão familiar invisível e pré-escolar de disposições afetivas, cognitivas…\""
-    ]
+    ],
+    "deepNote": "Em *A Ralé Brasileira* e *Os Batalhadores Brasileiros*, **Jessé Souza** rompe com a tese culturalista do 'patrimonialismo' (Faoro/Buarque) e usa a teoria de **Pierre Bourdieu** para mostrar que a desigualdade brasileira é produzida pela transmissão desigual de capital cultural, disciplina emocional e reconhecimento social."
   },
   {
     "id": "ESP_17_279",
@@ -22554,7 +22589,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"A cidadania nacional e os direitos humanos são excludentes, exigindo a superação das…\", o que diverge do critério da questão. A resposta correta estabelece: \"Privados do pertencimento a uma comunidade política organizada, indivíduos perdem na prática a…\"",
       "Você marcou \"O acesso aos direitos humanos fundamentais condiciona-se a critérios meritocráticos de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Privados do pertencimento a uma comunidade política organizada, indivíduos perdem na prática a…\""
-    ]
+    ],
+    "deepNote": "Para **Hannah Arendt**, os apátridas e refugiados do século XX revelaram o paradoxo dos direitos humanos: quando alguém perde o pertencimento a uma comunidade política estatal, perde na prática o **'direito a ter direitos'**, pois nenhuma instituição se responsabiliza por protegê-lo."
   },
   {
     "id": "ESP_17_288",
@@ -22806,7 +22842,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Distribuição igualitária de bolsas de pós-graduação e vagas docentes entre pesquisadores…\", o que diverge do critério da questão. A resposta correta estabelece: \"Desqualificação e negação sistemática dos saberes produzidos por sujeitos negros e indígenas…\"",
       "Você marcou \"Valorização espontânea da intelectualidade negra pelos currículos tradicionais de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Desqualificação e negação sistemática dos saberes produzidos por sujeitos negros e indígenas…\"",
       "Você marcou \"Substituição integral do conhecimento científico europeu moderno nas universidades…\", o que diverge do critério da questão. A resposta correta estabelece: \"Desqualificação e negação sistemática dos saberes produzidos por sujeitos negros e indígenas…\""
-    ]
+    ],
+    "deepNote": "Em diálogo com a noção de **epistemicídio** (também trabalhada por **Boaventura de Sousa Santos**), **Sueli Carneiro** analisa como o dispositivo de racialidade no Brasil apaga sistematicamente sujeitos, saberes e memórias negras na escola e na ciência, reduzindo a população negra a objeto e negando-lhe estatuto de sujeito de conhecimento."
   },
   {
     "id": "ESP_17_297",
@@ -22862,7 +22899,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"O código restrito é linguisticamente defeituoso e incapaz de expressar sentimentos…\", o que diverge do critério da questão. A resposta correta estabelece: \"Enquanto o código restrito liga-se ao contexto imediato, o código elaborado (exigido pela escola)…\"",
       "Você marcou \"Não existe qualquer relação entre origem social familiar, padrões de comunicação e…\", o que diverge do critério da questão. A resposta correta estabelece: \"Enquanto o código restrito liga-se ao contexto imediato, o código elaborado (exigido pela escola)…\"",
       ""
-    ]
+    ],
+    "deepNote": "Na Sociologia da Educação britânica, **Basil Bernstein** pesquisou como a origem de classe molda o acesso aos **códigos linguísticos** (código restrito, ligado ao contexto imediato, vs. código elaborado, abstrato e valorizado pela escola), explicando parte das desigualdades escolares sem culpar a capacidade intelectual dos alunos."
   },
   {
     "id": "ESP_17_299",
@@ -24012,7 +24050,7 @@ window.LIBERATO_QUESTIONS = [
       "Ironia, visto que o plano de curso sugere a impossibilidade prática de os estudantes do ensino médio compreenderem textos acadêmicos clássicos sem mediação universitária."
     ],
     "answer": 0,
-    "explanation": "\"Ler Florestan Fernandes e Darcy Ribeiro\" substitui a obra pelo autor, constituindo um exemplo clássico de metonímia.",
+    "explanation": "A expressão 'ler Florestan Fernandes e Darcy Ribeiro' emprega o nome dos autores no lugar das obras escritas por eles, configurando **metonímia** (relação de contiguidade lógica entre autor e obra). Diferencia-se da metáfora porque não se baseia em semelhança figurada, mas em substituição por vínculo real.",
     "difficulty": 2,
     "baseRating": 1200,
     "lessonId": "pt_32_implicitos_figuras",
@@ -39982,7 +40020,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"A ausência intencional de ordem espacial ou regras de uso, garantindo que a criança…\", o que diverge do critério da questão. A resposta correta estabelece: \"O controle do erro incorporado ao próprio objeto, permitindo a autocorreção autônoma e a educação…\"",
       "",
       "Você marcou \"A substituição do trabalho individual concentrado por competições coletivas cronometradas…\", o que diverge do critério da questão. A resposta correta estabelece: \"O controle do erro incorporado ao próprio objeto, permitindo a autocorreção autônoma e a educação…\""
-    ]
+    ],
+    "deepNote": "**Maria Montessori** (1870–1952), médica e educadora italiana, fundou a **Pedagogia Científica**, baseada na observação sistemática da criança, no **ambiente preparado** (mobiliário e materiais na altura infantil), nos materiais sensoriais autocorretivos e no estímulo à **autonomia** ('ajuda-me a fazer sozinho')."
   },
   {
     "id": "ESP_29_309",
@@ -40010,7 +40049,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"A aplicação periódica de testes psicométricos padronizados para segregar os estudantes em…\", o que diverge do critério da questão. A resposta correta estabelece: \"O uso da imprensa escolar, do texto livre e da correspondência interescolar para dar função social…\"",
       "Você marcou \"A instrução programada em máquinas de ensinar com reforço imediato individualizado para…\", o que diverge do critério da questão. A resposta correta estabelece: \"O uso da imprensa escolar, do texto livre e da correspondência interescolar para dar função social…\""
-    ]
+    ],
+    "deepNote": "A pedagogia de **Célestin Freinet** rompe com o ensino livresco e isolado ao transformar a sala de aula em uma oficina cooperativa de produção de sentido, na qual o estudante aprende por 'tateamento experimental' e comunicação real com a comunidade."
   },
   {
     "id": "ESP_29_310",
@@ -40150,7 +40190,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Defendem a privatização ampla do ensino básico como alternativa prioritária para…\", o que diverge do critério da questão. A resposta correta estabelece: \"Explicam o caráter reprodutivista da escola capitalista, mas não formulam proposta pedagógica…\"",
       "Você marcou \"Desconsideram a existência de conflitos de classe e de violência simbólica no interior…\", o que diverge do critério da questão. A resposta correta estabelece: \"Explicam o caráter reprodutivista da escola capitalista, mas não formulam proposta pedagógica…\"",
       "Você marcou \"Reduzem os problemas educacionais a deficiências metodológicas individuais, apostando no…\", o que diverge do critério da questão. A resposta correta estabelece: \"Explicam o caráter reprodutivista da escola capitalista, mas não formulam proposta pedagógica…\""
-    ]
+    ],
+    "deepNote": "Em *Escola e Democracia*, **Dermeval Saviani** classifica **Louis Althusser** (AIE) e **Pierre Bourdieu/Passeron** (violência simbólica) como **teorias crítico-reprodutivistas**: elas têm o mérito de denunciar a reprodução das desigualdades pela escola, mas, segundo Saviani, falham por não indicarem uma proposta pedagógica transformadora — lacuna que ele busca superar com a Pedagogia Histórico-Crítica."
   },
   {
     "id": "ESP_29_315",
@@ -40234,7 +40275,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"A criação de um sistema nacional centralizado de escolas técnicas agrícolas administrado…\", o que diverge do critério da questão. A resposta correta estabelece: \"A introdução de disciplinas científicas (como Matemática, Física, Química, Biologia e…\"",
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"A extinção integral das disciplinas matemáticas e físico-naturais para concentrar o…\". O correto é: \"A introdução de disciplinas científicas (como Matemática, Física, Química, Biologia e…\"",
       "Você marcou \"A implantação imediata da escola única e da coeducação obrigatória em regime integral…\", o que diverge do critério da questão. A resposta correta estabelece: \"A introdução de disciplinas científicas (como Matemática, Física, Química, Biologia e…\""
-    ]
+    ],
+    "deepNote": "A **Reforma Benjamin Constant** (Decreto nº 981/1890), no início da República brasileira, teve forte inspiração no **positivismo de Auguste Comte**, buscando substituir o predomínio humanístico-literário por um currículo mais científico (matemática, física, química, biologia e sociologia) e laico."
   },
   {
     "id": "ESP_29_318",
@@ -40402,7 +40444,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"A criação imediata das cotas sociais e raciais obrigatórias nas instituições federais…\", o que diverge do critério da questão. A resposta correta estabelece: \"A extinção da cátedra vitalícia, a adoção do sistema departamental e de créditos, e a instituição…\"",
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"A transformação de todas as faculdades isoladas privadas em institutos politécnicos…\". O correto é: \"A extinção da cátedra vitalícia, a adoção do sistema departamental e de créditos, e a…\"",
       "Você marcou \"A supressão do exame vestibular classificatório em favor do ingresso universal direto de…\", o que diverge do critério da questão. A resposta correta estabelece: \"A extinção da cátedra vitalícia, a adoção do sistema departamental e de créditos, e a instituição…\""
-    ]
+    ],
+    "deepNote": "Durante o regime militar brasileiro, a **Lei nº 5.540/1968** (Reforma Universitária) instituiu o sistema departamental, o vestibular classificatório, o regime de créditos e a indissociabilidade formal entre ensino e pesquisa, ao mesmo tempo em que subordinou a expansão do ensino superior à racionalidade tecnocrática e ao controle político."
   },
   {
     "id": "ESP_29_324",
@@ -40598,7 +40641,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Instrumentalização catártica, que transfere aos filhos dos trabalhadores o saber…\", o que diverge do critério da questão. A resposta correta estabelece: \"Violência simbólica, que legitima a cultura das classes dominantes como padrão universal e converte…\"",
       "Você marcou \"Autogestão institucional, mediante a qual as comunidades periféricas redefinem…\", o que diverge do critério da questão. A resposta correta estabelece: \"Violência simbólica, que legitima a cultura das classes dominantes como padrão universal e converte…\"",
       "Você marcou \"Conscientização dialógica, pela qual os estudantes subalternos desconstroem coletivamente…\", o que diverge do critério da questão. A resposta correta estabelece: \"Violência simbólica, que legitima a cultura das classes dominantes como padrão universal e converte…\""
-    ]
+    ],
+    "deepNote": "Comparação frequente em provas entre **Louis Althusser** e **Pierre Bourdieu**: ambos analisam como a escola reproduz relações capitalistas de dominação. **Althusser** enquadra a escola como o principal **Aparelho Ideológico de Estado (AIE)** que interpela sujeitos à submissão; **Bourdieu** detalha o mecanismo cultural interno dessa reprodução via **capital cultural, habitus e violência simbólica**."
   },
   {
     "id": "ESP_29_331",
@@ -40654,7 +40698,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Originam-se nas teorias pedagógicas e nas ciências da educação transmitidas pelas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Emergem da própria prática cotidiana do trabalho docente, sendo validados pela experiência…\"",
       "Você marcou \"Correspondem aos conhecimentos especializados das áreas científicas e humanísticas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Emergem da própria prática cotidiana do trabalho docente, sendo validados pela experiência…\"",
       "Você marcou \"Resultam de predisposições vocacionais e aptidões pessoais consolidadas antes do ingresso…\", o que diverge do critério da questão. A resposta correta estabelece: \"Emergem da própria prática cotidiana do trabalho docente, sendo validados pela experiência…\""
-    ]
+    ],
+    "deepNote": "O pesquisador canadense **Maurice Tardif** analisa os **saberes docentes** como plurais, heterogêneos e temporais, integrando quatro fontes: saberes da **formação profissional** (ciências da educação), saberes **disciplinares** (conteúdo específico), saberes **curriculares** (programas e objetivos) e saberes **experienciais** (construídos na prática cotidiana da sala de aula)."
   },
   {
     "id": "ESP_29_333",
@@ -40878,7 +40923,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Execução automática e repetitiva de uma rotina motora simples previamente padronizada em…\", o que diverge do critério da questão. A resposta correta estabelece: \"Capacidade de mobilizar e orquestrar conhecimentos, habilidades e atitudes pertinentes para…\"",
       "",
       "Esta alternativa cai em distorção/restrição indevida (\"dispensando\") ao afirmar \"Adaptação acrítica às exigências imediatas de produtividade empresarial, dispensando…\". O correto é: \"Capacidade de mobilizar e orquestrar conhecimentos, habilidades e atitudes pertinentes para…\""
-    ]
+    ],
+    "deepNote": "O sociólogo suíço **Philippe Perrenoud** define **competência** como a capacidade de mobilizar um conjunto de recursos cognitivos (saberes, habilidades, atitudes) para resolver com pertinência e eficácia situações complexas da vida real — influenciando os debates contemporâneos sobre currículo e avaliação."
   },
   {
     "id": "ESP_29_341",
@@ -41935,14 +41981,15 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Gardner, a inteligência interpessoal envolve perceber e responder adequadamente aos estados, intenções e emoções dos outros; a intrapessoal envolve acessar os próprios sentimentos, potencialidades e limites para orientar a conduta.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_33_didatica_inclusao_diversidade",
+    "lessonId": "esp_31_didatica_cognicao_aprendizagem",
     "wrongReasons": [
       "Você marcou \"A inteligência intrapessoal manifesta-se na liderança de grupos e na mediação de…\", o que diverge do critério da questão. A resposta correta estabelece: \"A inteligência interpessoal refere-se à capacidade de compreender intenções, motivações e desejos…\"",
       "Você marcou \"Ambas designam variantes da competência comunicativa verbal aplicada à oratória…\", o que diverge do critério da questão. A resposta correta estabelece: \"A inteligência interpessoal refere-se à capacidade de compreender intenções, motivações e desejos…\"",
       "Você marcou \"A inteligência interpessoal deriva da análise racional de indicadores demográficos e…\", o que diverge do critério da questão. A resposta correta estabelece: \"A inteligência interpessoal refere-se à capacidade de compreender intenções, motivações e desejos…\"",
       "",
       "Você marcou \"A inteligência intrapessoal corresponde à sensibilidade para classificar espécies…\", o que diverge do critério da questão. A resposta correta estabelece: \"A inteligência interpessoal refere-se à capacidade de compreender intenções, motivações e desejos…\""
-    ]
+    ],
+    "deepNote": "Na classificação de **Howard Gardner**, as duas inteligências pessoais complementares são a **intrapessoal** (capacidade de autoconhecimento, reconhecimento das próprias emoções e autorregulação) e a **interpessoal** (capacidade de compreender intenções, emoções e motivações das outras pessoas e cooperar com elas)."
   },
   {
     "id": "ESP_30_379",
@@ -41970,7 +42017,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"Aplicar oito provas padronizadas distintas por bimestre para classificar numericamente…\", o que diverge do critério da questão. A resposta correta estabelece: \"Diversificar as vias de acesso aos conteúdos e os instrumentos avaliativos, oferecendo múltiplas…\"",
       "Você marcou \"Segregar os estudantes em turmas rígidas de acordo com seu perfil dominante identificado…\", o que diverge do critério da questão. A resposta correta estabelece: \"Diversificar as vias de acesso aos conteúdos e os instrumentos avaliativos, oferecendo múltiplas…\""
-    ]
+    ],
+    "deepNote": "A aplicação pedagógica da teoria de **Howard Gardner** implica variar linguagens, projetos e instrumentos avaliativos na escola, reconhecendo que diferentes estudantes acessam e expressam o conhecimento por múltiplos canais cognitivos."
   },
   {
     "id": "ESP_30_380",
@@ -43146,7 +43194,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"A socialização primária apoia-se no domínio formal da linguagem escrita e científica, ao…\", o que diverge do critério da questão. A resposta correta estabelece: \"A socialização primária é caracterizada por uma forte carga emocional junto a outros…\"",
       "Você marcou \"A socialização primária efetiva-se no interior das instituições escolares formais de…\", o que diverge do critério da questão. A resposta correta estabelece: \"A socialização primária é caracterizada por uma forte carga emocional junto a outros…\"",
       ""
-    ]
+    ],
+    "deepNote": "Para Berger e Luckmann, a **socialização primária** constrói o primeiro mundo social do indivíduo com forte carga emocional, enquanto a **socialização secundária** introduz o sujeito em submundos institucionais especializados (profissões, escola, universidade), podendo inclusive gerar tensões com valores aprendidos na infância."
   },
   {
     "id": "ESP_32_482",
@@ -43174,7 +43223,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"A adesão irreflexiva e mecânica às imposições jurídicas do Estado moderno, decorrente do…\", o que diverge do critério da questão. A resposta correta estabelece: \"A internalização das atitudes organizadas da comunidade ou grupo social como um todo, permitindo…\"",
       "Esta alternativa cai em distorção/restrição indevida (\"substitui\") ao afirmar \"A figura específica de um único familiar próximo cuja aprovação afetiva substitui…\". O correto é: \"A internalização das atitudes organizadas da comunidade ou grupo social como um todo…\"",
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"A projeção inconsciente dos desejos reprimidos na figura de uma autoridade paterna…\". O correto é: \"A internalização das atitudes organizadas da comunidade ou grupo social como um todo…\""
-    ]
+    ],
+    "deepNote": "Na psicologia social sociológica de George Herbert Mead, o desenvolvimento do **Self** passa por etapas de socialização (imitação, brincadeira/play e jogo organizado/game), nas quais a criança aprende a incorporar as regras coletivas e o ponto de vista do **outro generalizado** (a comunidade como um todo)."
   },
   {
     "id": "ESP_32_483",
@@ -43398,7 +43448,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Esta alternativa cai em distorção/restrição indevida (\"impede\") ao afirmar \"Submissão voluntária dos trabalhadores urbanos ao coronelismo agrário tradicional…\". O correto é: \"Herança familiar precária de capital cultural e de disposições psicossociais valorizadas pelo…\"",
       "Você marcou \"Escolha cultural deliberada das classes populares brasileiras pela recusa ao trabalho…\", o que diverge do critério da questão. A resposta correta estabelece: \"Herança familiar precária de capital cultural e de disposições psicossociais valorizadas pelo…\""
-    ]
+    ],
+    "deepNote": "Dialogando diretamente com **Pierre Bourdieu**, **Jessé Souza** propôs categorias como 'ralé estrutural' e 'batalhadores' para explicar como classes sociais no Brasil se distinguem não só pela renda, mas sobretudo pela incorporação desigual de **habitus** e capital cultural."
   },
   {
     "id": "ESP_32_491",
@@ -43419,14 +43470,15 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Davis e Moore argumentaram que a estratificação é funcionalmente inevitável porque cargos mais importantes e que exigem longo treinamento precisam oferecer maiores recompensas para atrair talentos. Críticos (como Melvin Tumin) destacaram que a tese ignora barreiras de poder, herança de privilégios e o critério arbitrário do que é \"funcionalmente importante\".",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_37_soc_weber",
+    "lessonId": "esp_45_soc_estratificacao_movimentos",
     "wrongReasons": [
       "Você marcou \"Propõe que a estratificação social deriva do prestígio estamental atribuído por…\", o que diverge do critério da questão. A resposta correta estabelece: \"Defende que recompensas desiguais são funcionalmente necessárias para motivar indivíduos capazes a…\"",
       "Você marcou \"Sustenta que a desigualdade resulta da apropriação coercitiva do excedente por uma classe…\", o que diverge do critério da questão. A resposta correta estabelece: \"Defende que recompensas desiguais são funcionalmente necessárias para motivar indivíduos capazes a…\"",
       "Você marcou \"Argumenta que a mobilidade intergeracional é impossível em democracias liberais devido ao…\", o que diverge do critério da questão. A resposta correta estabelece: \"Defende que recompensas desiguais são funcionalmente necessárias para motivar indivíduos capazes a…\"",
       "Você marcou \"Afirma que a estratificação tende ao desaparecimento espontâneo com o avanço da…\", o que diverge do critério da questão. A resposta correta estabelece: \"Defende que recompensas desiguais são funcionalmente necessárias para motivar indivíduos capazes a…\"",
       ""
-    ]
+    ],
+    "deepNote": "A **teoria funcionalista da estratificação** de Kingsley Davis e Wilbert E. Moore (1945) sustenta que a desigualdade social seria 'funcionalmente necessária' para motivar os indivíduos mais talentosos a ocupar cargos complexos e importantes mediante maiores recompensas. A sociologia crítica contesta fortemente essa tese por ignorar herança patrimonial, monopólios educacionais e desigualdade de ponto de partida."
   },
   {
     "id": "ESP_32_492",
@@ -43790,7 +43842,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"A exploração de classe no capitalismo é historicamente anterior e hierarquicamente…\", o que diverge do critério da questão. A resposta correta estabelece: \"Patriarcado, racismo e capitalismo não operam como sistemas isolados ou apenas somados, mas…\"",
       "",
       "Você marcou \"As mulheres pertencentes às classes dominantes experimentam exatamente os mesmos graus de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Patriarcado, racismo e capitalismo não operam como sistemas isolados ou apenas somados, mas…\""
-    ]
+    ],
+    "deepNote": "A socióloga brasileira **Heleieth Saffioti** formulou a metáfora do **nó patriarcado-racismo-capitalismo**: em vez de tratar gênero, raça e classe como sistemas separados que se somam, Saffioti demonstra que eles formam uma estrutura unitária e contraditória de dominação-exploração na sociedade brasileira."
   },
   {
     "id": "ESP_32_505",
@@ -43874,7 +43927,8 @@ window.LIBERATO_QUESTIONS = [
       "Esta alternativa cai em distorção/restrição indevida (\"neutralidade\") ao afirmar \"Consiste em uma criação jurídica recente das políticas de ação afirmativa…\". O correto é: \"Integra a própria organização econômica, política e jurídica da sociedade, funcionando como…\"",
       "",
       "Você marcou \"Resulta de um resquício cultural transitório herdado da sociedade escravista rural…\", o que diverge do critério da questão. A resposta correta estabelece: \"Integra a própria organização econômica, política e jurídica da sociedade, funcionando como…\""
-    ]
+    ],
+    "deepNote": "A tipologia de **Silvio Almeida** (racismo individualista, institucional e estrutural) não nega a responsabilidade individual nem institucional, mas explica que atos isolados e práticas de instituições decorrem de uma **estrutura social** historicamente racializada."
   },
   {
     "id": "ESP_32_508",
@@ -43902,7 +43956,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"Valorizar as religiões de matriz africana como patrimônio oficial prioritário das elites…\", o que diverge do critério da questão. A resposta correta estabelece: \"Mascarar a persistência do preconceito e das desigualdades raciais estruturais sob a aparência de…\"",
       "Você marcou \"Reconhecer constitucionalmente a existência de crimes de racismo inafiançáveis e…\", o que diverge do critério da questão. A resposta correta estabelece: \"Mascarar a persistência do preconceito e das desigualdades raciais estruturais sob a aparência de…\""
-    ]
+    ],
+    "deepNote": "**Florestan Fernandes**, **Abdias do Nascimento** e **Kabengele Munanga** desmontam, por ângulos complementares, o mito da democracia racial no Brasil: Florestan analisa a não integração do negro na sociedade de classes pós-abolição; Abdias denuncia o genocídio do povo negro e o apagamento cultural; **Kabengele Munanga** demonstra como a ideologia do branqueamento e da mestiçagem operou para diluir a identidade negra e travar a mobilização antirracista."
   },
   {
     "id": "ESP_32_509",
@@ -44154,7 +44209,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"Restaurar a supervisão disciplinar taylorista que vedava iniciativas operárias de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Mobilizar a inteligência, o envolvimento emocional e a adesão voluntária do \"colaborador\" às metas…\"",
       "Você marcou \"Atenuar a cobrança de metas individuais de desempenho, adotando estabilidade contratual e…\", o que diverge do critério da questão. A resposta correta estabelece: \"Mobilizar a inteligência, o envolvimento emocional e a adesão voluntária do \"colaborador\" às metas…\""
-    ]
+    ],
+    "deepNote": "**Ricardo Antunes** e **Giovanni Alves** analisam a transição do fordismo para a acumulação flexível (toyotismo) e a precarização contemporânea: enquanto Antunes mapeia a morfologia ampliada da 'classe-que-vive-do-trabalho', **Giovanni Alves** destaca a 'captura da subjetividade' do trabalhador pelas metas flexíveis e a precarização existencial do trabalho."
   },
   {
     "id": "ESP_33_548",
@@ -44210,7 +44266,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Ampliação universal da representação sindical unificada por ramo econômico, eliminando a…\", o que diverge do critério da questão. A resposta correta estabelece: \"Segmentação da classe trabalhadora, rebaixamento salarial, maior rotatividade e vulnerabilidade…\"",
       "Você marcou \"Redução significativa dos índices de acidentes de trabalho graves e adoecimentos…\", o que diverge do critério da questão. A resposta correta estabelece: \"Segmentação da classe trabalhadora, rebaixamento salarial, maior rotatividade e vulnerabilidade…\"",
       ""
-    ]
+    ],
+    "deepNote": "Segundo **Graça Druck**, a ampliação da terceirização (inclusive para atividades-fim) generaliza a instabilidade, fragiliza a organização coletiva dos trabalhadores e cria uma hierarquia degradada dentro do mesmo local de trabalho."
   },
   {
     "id": "ESP_33_550",
@@ -44238,7 +44295,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"O princípio da rotatividade compulsória de papéis familiares entre cônjuges e o princípio…\", o que diverge do critério da questão. A resposta correta estabelece: \"O princípio da separação (existem trabalhos de homens e de mulheres) e o princípio da…\"",
       "Esta alternativa cai em distorção/restrição indevida (\"neutralidade\") ao afirmar \"O princípio da superação definitiva da dupla jornada após a urbanização moderna e o…\". O correto é: \"O princípio da separação (existem trabalhos de homens e de mulheres) e o princípio da…\""
-    ]
+    ],
+    "deepNote": "**Danièle Kergoat** e **Helena Hirata** sistematizaram a **divisão sexual do trabalho** a partir de dois princípios: **separação** (existem trabalhos de homens e trabalhos de mulheres) e **hierarquia** (o trabalho masculino vale mais social e salarialmente), destacando também a centralidade do trabalho de cuidado (*care*)."
   },
   {
     "id": "ESP_33_551",
@@ -44294,7 +44352,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"O acesso dos trabalhadores qualificados ao ensino superior público e à certificação…\", o que diverge do critério da questão. A resposta correta estabelece: \"A construção de uma narrativa biográfica coerente, a confiança mútua, a lealdade institucional e os…\"",
       "Você marcou \"A eficácia operacional das equipes temporárias de projeto, que passam a depender de…\", o que diverge do critério da questão. A resposta correta estabelece: \"A construção de uma narrativa biográfica coerente, a confiança mútua, a lealdade institucional e os…\""
-    ]
+    ],
+    "deepNote": "Em *A Corrosão do Caráter* (1998), **Richard Sennett** analisa os efeitos humanos do capitalismo flexível: empregos de curto prazo, mudanças constantes e fim das carreiras lineares dificultam construir narrativas de vida estáveis, laços duradouros de confiança e lealdade comunitária ('não há longo prazo')."
   },
   {
     "id": "ESP_33_553",
@@ -44574,7 +44633,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Subordinação hierárquica das cooperativas a conselhos de acionistas externos, priorizando…\", o que diverge do critério da questão. A resposta correta estabelece: \"Autogestão democrática dos empreendimentos pelos próprios trabalhadores, com propriedade coletiva…\"",
       "",
       "Você marcou \"Terceirização de atividades operacionais públicas para microempreendedores individuais…\", o que diverge do critério da questão. A resposta correta estabelece: \"Autogestão democrática dos empreendimentos pelos próprios trabalhadores, com propriedade coletiva…\""
-    ]
+    ],
+    "deepNote": "**Paul Singer** conceitua a **economia solidária** como modo de produção alternativo ao capitalismo, fundado na propriedade coletiva dos meios de produção, na **autogestão democrática** e na cooperação solidária entre trabalhadores associados."
   },
   {
     "id": "ESP_33_563",
@@ -44714,7 +44774,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Substituir integralmente a democracia participativa por comitês tecnocráticos…\", o que diverge do critério da questão. A resposta correta estabelece: \"Reduzir deliberadamente a produção e o consumo material nos países de alta renda, reorganizando a…\"",
       "Você marcou \"Apostar na dissociação absoluta automática entre crescimento infinito do PIB e extração…\", o que diverge do critério da questão. A resposta correta estabelece: \"Reduzir deliberadamente a produção e o consumo material nos países de alta renda, reorganizando a…\"",
       "Você marcou \"Paralisar imediatamente toda a infraestrutura hospitalar, educacional e de transporte…\", o que diverge do critério da questão. A resposta correta estabelece: \"Reduzir deliberadamente a produção e o consumo material nos países de alta renda, reorganizando a…\""
-    ]
+    ],
+    "deepNote": "**Serge Latouche** critica o chamado 'crescimento verde' por manter a ilusão do crescimento econômico infinito em um planeta finito, propondo o **decrescimento** (*degrowth*) — reorganização econômica baseada em sobriedade, redistribuição e sustentabilidade ecológica real."
   },
   {
     "id": "ESP_33_568",
@@ -44994,7 +45055,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"O subdesenvolvimento configura uma etapa evolutiva inicial idêntica à das economias…\", o que diverge do critério da questão. A resposta correta estabelece: \"O subdesenvolvimento resulta da inserção primário-exportadora e da deterioração dos termos de…\"",
       "Você marcou \"A industrialização por substituição de importações prejudica a América Latina, pois a…\", o que diverge do critério da questão. A resposta correta estabelece: \"O subdesenvolvimento resulta da inserção primário-exportadora e da deterioração dos termos de…\""
-    ]
+    ],
+    "deepNote": "Na tradição estruturalista da **CEPAL** e na obra de **Celso Furtado** (*Formação Econômica do Brasil*), o subdesenvolvimento não é uma etapa atrasada rumo ao desenvolvimento, mas uma condição histórica estrutural marcada por **heterogeneidade produtiva**, deterioração dos termos de troca e alta concentração de renda."
   },
   {
     "id": "ESP_33_578",
@@ -45022,7 +45084,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Substituição precoce e integral do trabalho humano pela automação microeletrônica…\", o que diverge do critério da questão. A resposta correta estabelece: \"Remuneração da força de trabalho abaixo do seu valor de reprodução, combinada ao prolongamento da…\"",
       "Você marcou \"Redução sistemática da jornada de trabalho semanal sem redução salarial, viabilizada…\", o que diverge do critério da questão. A resposta correta estabelece: \"Remuneração da força de trabalho abaixo do seu valor de reprodução, combinada ao prolongamento da…\"",
       "Você marcou \"Eliminação do exército industrial de reserva e da informalidade urbana, assegurando pleno…\", o que diverge do critério da questão. A resposta correta estabelece: \"Remuneração da força de trabalho abaixo do seu valor de reprodução, combinada ao prolongamento da…\""
-    ]
+    ],
+    "deepNote": "Em *Dialética da Dependência* (1973), **Ruy Mauro Marini** formula o conceito de **superexploração da força de trabalho**: nos países periféricos, o capital remunera o trabalhador abaixo do valor necessário à sua reprodução, prolonga jornadas e intensifica ritmos para compensar a transferência de mais-valia para os países centrais."
   },
   {
     "id": "ESP_33_579",
@@ -45050,7 +45113,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Por diferenças genéticas e aptidões cognitivas naturais entre estratos populacionais…\", o que diverge do critério da questão. A resposta correta estabelece: \"Pela reprodução moderna de privilégios de classe e disposições incorporadas (habitus) que…\"",
       "Você marcou \"Pela ausência de contato econômico e cultural do Brasil com os centros capitalistas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Pela reprodução moderna de privilégios de classe e disposições incorporadas (habitus) que…\"",
       "Você marcou \"Pela persistência atávica de uma suposta herança moral ibérica corrupta e pré-moderna no…\", o que diverge do critério da questão. A resposta correta estabelece: \"Pela reprodução moderna de privilégios de classe e disposições incorporadas (habitus) que…\""
-    ]
+    ],
+    "deepNote": "A crítica de **Jessé Souza** às teses clássicas de Gilberto Freyre, Sérgio Buarque de Holanda e Raymundo Faoro aponta que o uso político do 'patrimonialismo' e do 'homem cordial' serve frequentemente para demonizar o Estado e blindar os privilégios reproduzidos no mercado financeiro e educacional."
   },
   {
     "id": "ESP_33_580",
@@ -45162,7 +45226,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Substituição das disciplinas científicas convencionais por saberes orais populares nas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Desqualificação, apagamento e subalternização sistemática dos saberes, produções intelectuais e…\"",
       "Você marcou \"Valorização da perspectiva feminista universalista ocidental, tomada como referência…\", o que diverge do critério da questão. A resposta correta estabelece: \"Desqualificação, apagamento e subalternização sistemática dos saberes, produções intelectuais e…\"",
       "Você marcou \"Democratização plena dos cânones universitários, garantindo igual visibilidade teórica…\", o que diverge do critério da questão. A resposta correta estabelece: \"Desqualificação, apagamento e subalternização sistemática dos saberes, produções intelectuais e…\""
-    ]
+    ],
+    "deepNote": "**Sueli Carneiro** articula o conceito de **epistemicídio** (em diálogo crítico com Foucault e Boaventura de Sousa Santos) para denunciar o processo histórico de desqualificação e apagamento dos saberes africanos e afro-brasileiros nos currículos escolares e universitários."
   },
   {
     "id": "ESP_33_584",
@@ -45218,7 +45283,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"A ideologia da mestiçagem e do branqueamento serviu historicamente no Brasil para…\", o que diverge do critério da questão. A resposta correta estabelece: \"O racismo integra a própria organização econômica, política e ideológica da sociedade…\"",
       "Esta alternativa cai em distorção/restrição indevida (\"neutralidade\") ao afirmar \"As instituições jurídicas, policiais e educacionais operam com neutralidade…\". O correto é: \"O racismo integra a própria organização econômica, política e ideológica da sociedade…\""
-    ]
+    ],
+    "deepNote": "Articulando **Silvio Almeida** (*Racismo Estrutural*) e **Kabengele Munanga**, compreende-se que o racismo brasileiro não é desvio moral isolado, mas estrutura histórica, econômica e política encoberta pelo mito da democracia racial e pela ideologia do branqueamento, exigindo políticas afirmativas e educação antirracista."
   },
   {
     "id": "ESP_33_586",
@@ -45246,7 +45312,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Garantir que o feminismo hegemônico clássico universalize a experiência das mulheres…\", o que diverge do critério da questão. A resposta correta estabelece: \"Analisar a articulação imbricada de múltiplos eixos de opressão (raça, classe, gênero) e situar o…\"",
       "Você marcou \"Tratar gênero, raça e classe como variáveis estatísticas isoladas que se somam…\", o que diverge do critério da questão. A resposta correta estabelece: \"Analisar a articulação imbricada de múltiplos eixos de opressão (raça, classe, gênero) e situar o…\"",
       ""
-    ]
+    ],
+    "deepNote": "O pensamento negro feminista contemporâneo — com **Kimberlé Crenshaw** (interseccionalidade), **Patricia Hill Collins** (matriz de dominação e *outsider within*) e **Djamila Ribeiro** (*lugar de fala*) — demonstra que nenhum saber é neutro ou universal e que raça, gênero e classe atuam de forma inseparável nas hierarquias sociais."
   },
   {
     "id": "ESP_33_587",
@@ -45351,7 +45418,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Althusser argumenta que o par Escola-Família ocupa posição hegemônica entre os AIEs no capitalismo contemporâneo, reproduzindo tanto a qualificação técnica quanto a submissão ideológica necessária à reprodução das relações de produção.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_23_soc_j1_p2",
+    "lessonId": "esp_44_soc_ideologia_midia_consumo",
     "wrongReasons": [
       "Você marcou \"Recruta voluntariamente jovens adultos das classes dirigentes por períodos breves de fim…\", o que diverge do critério da questão. A resposta correta estabelece: \"Acolhe compulsoriamente as crianças por anos decisivos, inculcando saberes técnicos e a ideologia…\"",
       "Você marcou \"Desvincula a qualificação técnica da força de trabalho da aceitação subjetiva das regras…\", o que diverge do critério da questão. A resposta correta estabelece: \"Acolhe compulsoriamente as crianças por anos decisivos, inculcando saberes técnicos e a ideologia…\"",
@@ -45407,14 +45474,15 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Bernstein não hierarquiza cognitivamente os falantes, mas mostra que o código restrito (comum em contextos particulares e solidários) conflita com o código elaborado (abstrato e descontextualizado) legitimado como padrão único pela instituição escolar.",
     "difficulty": 1,
     "baseRating": 1000,
-    "lessonId": "esp_23_soc_j1_p2",
+    "lessonId": "esp_28_didatica_curriculo_ppp",
     "wrongReasons": [
       "",
       "Você marcou \"As pedagogias invisíveis e o currículo integrado eliminam automaticamente qualquer filtro…\", o que diverge do critério da questão. A resposta correta estabelece: \"A socialização operária privilegia o código restrito contextualizado, enquanto a escola exige e…\"",
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"A escola pública contemporânea adota exclusivamente o código linguístico popular…\". O correto é: \"A socialização operária privilegia o código restrito contextualizado, enquanto a escola exige…\"",
       "Você marcou \"Os filhos de trabalhadores possuem menor capacidade cognitiva inata para abstração…\", o que diverge do critério da questão. A resposta correta estabelece: \"A socialização operária privilegia o código restrito contextualizado, enquanto a escola exige e…\"",
       "Você marcou \"O código elaborado caracteriza-se por frases curtas, implícitas e presas ao contexto…\", o que diverge do critério da questão. A resposta correta estabelece: \"A socialização operária privilegia o código restrito contextualizado, enquanto a escola exige e…\""
-    ]
+    ],
+    "deepNote": "**Basil Bernstein** demonstrou que o fracasso escolar das camadas populares não decorre de 'déficit cognitivo', mas do choque entre o código sociolinguístico familiar e o **código elaborado** privilegiado pela escola, além das regras de classificação e enquadramento do currículo."
   },
   {
     "id": "ESP_33_593",
@@ -45435,14 +45503,15 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Ao propor o \"realismo social\", Young critica tanto o elitismo tradicional (\"conhecimento dos poderosos\") quanto o relativismo utilitarista que esvazia a escola; \"conhecimento poderoso\" é o conhecimento teórico sistemático ao qual todo estudante tem direito para compreender e transformar o mundo.",
     "difficulty": 2,
     "baseRating": 1200,
-    "lessonId": "esp_23_soc_j1_p2",
+    "lessonId": "esp_28_didatica_curriculo_ppp",
     "wrongReasons": [
       "Você marcou \"A memorização enciclopédica de conteúdos tradicionais canônicos estáveis, desvinculada…\", o que diverge do critério da questão. A resposta correta estabelece: \"O saber especializado, conceitual e disciplinar que confere aos estudantes capacidade explicativa…\"",
       "Você marcou \"O conjunto de competências operacionais pragmáticas demandadas em curto prazo pelo…\", o que diverge do critério da questão. A resposta correta estabelece: \"O saber especializado, conceitual e disciplinar que confere aos estudantes capacidade explicativa…\"",
       "Você marcou \"O acervo de tradições culturais elitistas utilizado pelos grupos dominantes para…\", o que diverge do critério da questão. A resposta correta estabelece: \"O saber especializado, conceitual e disciplinar que confere aos estudantes capacidade explicativa…\"",
       "Você marcou \"Os saberes cotidianos locais e opinativos trazidos espontaneamente pelos alunos…\", o que diverge do critério da questão. A resposta correta estabelece: \"O saber especializado, conceitual e disciplinar que confere aos estudantes capacidade explicativa…\"",
       ""
-    ]
+    ],
+    "deepNote": "Na Nova Sociologia da Educação britânica, **Michael Young** originalmente denunciou o currículo como construção social ligada ao poder; posteriormente, formulou o conceito de **'conhecimento poderoso'** (*powerful knowledge*), defendendo que a escola tem o dever democrático de garantir às classes populares o acesso ao conhecimento científico e disciplinar especializado que ultrapassa a experiência cotidiana imediata."
   },
   {
     "id": "ESP_33_594",
@@ -46002,7 +46071,8 @@ window.LIBERATO_QUESTIONS = [
       "Esta alternativa cai em distorção/restrição indevida (\"substitui\") ao afirmar \"A aprendizagem precoce substitui os materiais sensoriais concretos por exercícios…\". O correto é: \"O ambiente preparado, acessível e ordenado, permite à criança agir com autonomia, escolher…\"",
       "Você marcou \"O papel da escola infantil concentra-se no lazer recreativo livre com brinquedos de…\", o que diverge do critério da questão. A resposta correta estabelece: \"O ambiente preparado, acessível e ordenado, permite à criança agir com autonomia, escolher…\"",
       "Você marcou \"A inteligência infantil desenvolve-se mais rapidamente quando a criança permanece…\", o que diverge do critério da questão. A resposta correta estabelece: \"O ambiente preparado, acessível e ordenado, permite à criança agir com autonomia, escolher…\""
-    ]
+    ],
+    "deepNote": "Na **Pedagogia Científica** de Maria Montessori, o papel do educador não é impor respostas prontas, mas preparar o ambiente e oferecer materiais concretos autocorretivos que permitam à criança desenvolver concentração, disciplina interior e autonomia no próprio ritmo."
   },
   {
     "id": "ESP_34_614",
@@ -46030,7 +46100,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Exigirem a intervenção constante do professor para indicar verbalmente se o resultado…\", o que diverge do critério da questão. A resposta correta estabelece: \"Isolarem uma qualidade sensorial por vez e incorporarem o controle do erro, possibilitando que a…\"",
       "Você marcou \"Concentrarem todas as variáveis perceptivas simultaneamente em um único objeto complexo…\", o que diverge do critério da questão. A resposta correta estabelece: \"Isolarem uma qualidade sensorial por vez e incorporarem o controle do erro, possibilitando que a…\"",
       ""
-    ]
+    ],
+    "deepNote": "Maria Montessori destacou a importância dos **períodos sensíveis** do desenvolvimento infantil e do **ambiente preparado**, no qual a criança escolhe atividades adequadas ao seu estágio e corrige seus próprios erros por meio do manuseio sensorial dos materiais."
   },
   {
     "id": "ESP_34_615",
@@ -46058,7 +46129,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Esta alternativa cai em distorção/restrição indevida (\"exclusivamente\") ao afirmar \"Adquire conhecimentos exclusivamente por condicionamento repetitivo imposto pelos…\". O correto é: \"Assimila inconsciente e globalmente as impressões do ambiente em que vive e manifesta janelas…\"",
       "Você marcou \"Memoriza conceitos lógicos abstratos com maior facilidade que percepções sensoriais e…\", o que diverge do critério da questão. A resposta correta estabelece: \"Assimila inconsciente e globalmente as impressões do ambiente em que vive e manifesta janelas…\""
-    ]
+    ],
+    "deepNote": "Em provas de Didática, associe **Maria Montessori** a quatro palavras-chave: *Pedagogia Científica*, *ambiente preparado*, *materiais sensoriais autocorretivos* e *autonomia infantil*. Diferencia-se do ensino tradicional por colocar a atividade autônoma da criança no centro do aprendizado."
   },
   {
     "id": "ESP_34_616",
@@ -46114,7 +46186,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Recebe explicações dedutivas completas sobre as leis científicas que regem determinado…\", o que diverge do critério da questão. A resposta correta estabelece: \"Testa hipóteses diante de necessidades reais, experimenta soluções no meio e aprende pelos êxitos e…\"",
       "",
       "Esta alternativa cai em distorção/restrição indevida (\"apenas\") ao afirmar \"Participa apenas de brincadeiras simbólicas desconectadas de qualquer finalidade…\". O correto é: \"Testa hipóteses diante de necessidades reais, experimenta soluções no meio e aprende pelos…\""
-    ]
+    ],
+    "deepNote": "**Célestin Freinet** criticava tanto o autoritarismo da escola tradicional quanto o 'jogo artificial' desconectado da vida real: defendia o **trabalho-jogo** cooperativo, no qual a criança se engaja em atividades autênticas (jornal escolar, texto livre, correspondência, pesquisa) com sentido social concreto."
   },
   {
     "id": "ESP_34_618",
@@ -47290,7 +47363,8 @@ window.LIBERATO_QUESTIONS = [
       "Esta alternativa cai em distorção/restrição indevida (\"apenas\") ao afirmar \"A divisão estanque da matriz curricular em dois blocos sequenciais, concentrando a…\". O correto é: \"A articulação orgânica entre formação geral e formação profissional em torno do trabalho como…\"",
       "Esta alternativa cai em distorção/restrição indevida (\"dispensando\") ao afirmar \"A flexibilização individual total das disciplinas obrigatórias por meio de…\". O correto é: \"A articulação orgânica entre formação geral e formação profissional em torno do trabalho como…\"",
       "Você marcou \"A justaposição de disciplinas propedêuticas e técnicas em um mesmo turno escolar sem…\", o que diverge do critério da questão. A resposta correta estabelece: \"A articulação orgânica entre formação geral e formação profissional em torno do trabalho como…\""
-    ]
+    ],
+    "deepNote": "**Gaudêncio Frigotto** e **Maria Ciavatta** defendem o **currículo integrado** na Educação Profissional e Tecnológica (EPT) com base no trabalho como princípio educativo — integrando formação geral e formação profissional para romper a separação entre concepção (pensar) e execução (fazer)."
   },
   {
     "id": "ESP_35_660",
@@ -47346,7 +47420,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"O estudante possui ampla autonomia para escolher a sequência temática, o tempo de…\", o que diverge do critério da questão. A resposta correta estabelece: \"As disciplinas mantêm fronteiras rígidas e isoladas entre si, enquanto o professor controla de…\"",
       "Você marcou \"A avaliação concentra-se prioritariamente nas disposições afetivas e relacionais dos…\", o que diverge do critério da questão. A resposta correta estabelece: \"As disciplinas mantêm fronteiras rígidas e isoladas entre si, enquanto o professor controla de…\"",
       "Você marcou \"O trabalho pedagógico organiza-se em torno de ideias supradisciplinares compartilhadas…\", o que diverge do critério da questão. A resposta correta estabelece: \"As disciplinas mantêm fronteiras rígidas e isoladas entre si, enquanto o professor controla de…\""
-    ]
+    ],
+    "deepNote": "Para **Basil Bernstein**, o currículo organiza-se segundo dois princípios: **classificação** (grau de isolamento entre as disciplinas) e **enquadramento** (grau de controle de professores e alunos sobre seleção, ritmo e avaliação do conhecimento). Currículos de coleção têm classificação forte; currículos integrados têm classificação mais fraca."
   },
   {
     "id": "ESP_35_662",
@@ -49026,7 +49101,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"Um traço genético estável e isolado da cultura que define de modo rígido a profissão…\", o que diverge do critério da questão. A resposta correta estabelece: \"Um potencial biopsicológico para processar informações, resolver problemas ou criar produtos…\"",
       "Você marcou \"Uma preferência sensorial superficial de estudo, como gostar de estudar com música…\", o que diverge do critério da questão. A resposta correta estabelece: \"Um potencial biopsicológico para processar informações, resolver problemas ou criar produtos…\""
-    ]
+    ],
+    "deepNote": "Na **Teoria das Inteligências Múltiplas**, **Howard Gardner** contestou a redução da inteligência a um único índice psicométrico (QI), demonstrando que a cognição humana envolve múltiplas inteligências relativamente autônomas (linguística, lógico-matemática, espacial, musical, corporal-cinestésica, interpessoal, intrapessoal e naturalista)."
   },
   {
     "id": "ESP_36_722",
@@ -49054,7 +49130,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"A inteligência interpessoal refere-se à fluência retórica em discursos públicos, enquanto…\", o que diverge do critério da questão. A resposta correta estabelece: \"A interpessoal envolve compreender intenções e estados alheios, enquanto a intrapessoal diz…\"",
       "Você marcou \"Ambas constituem dimensões puramente afetivas sem relação direta com tomada de decisão…\", o que diverge do critério da questão. A resposta correta estabelece: \"A interpessoal envolve compreender intenções e estados alheios, enquanto a intrapessoal diz…\""
-    ]
+    ],
+    "deepNote": "Em questões sobre **Howard Gardner**, evite a pegadinha de confundir 'inteligências múltiplas' com 'estilos de aprendizagem' fixos ou rotulagem rígida de alunos: Gardner defende oferecer múltiplas portas de entrada ao mesmo conteúdo para ampliar o repertório de todos os estudantes."
   },
   {
     "id": "ESP_36_723",
@@ -49390,7 +49467,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Destina-se à educação infantil até os cinco anos, mostrando-se incompatível com a…\", o que diverge do critério da questão. A resposta correta estabelece: \"Integra prazer e intencionalidade educativa, mobilizando imaginação, regras e autorregulação no…\"",
       "Você marcou \"Funciona como prêmio recreativo após as tarefas escolares sérias, sem articulação com os…\", o que diverge do critério da questão. A resposta correta estabelece: \"Integra prazer e intencionalidade educativa, mobilizando imaginação, regras e autorregulação no…\"",
       ""
-    ]
+    ],
+    "deepNote": "Para **Tizuko Morchida Kishimoto** e **Lev Vygotsky**, o brincar e o lúdico não são mero passatempo nem 'isca' artificial para decorar conteúdos: constituem linguagens estruturantes da infância que desenvolvem imaginação, autorregulação, regras sociais e abstração simbólica."
   },
   {
     "id": "ESP_36_735",
@@ -52308,7 +52386,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"justificar a divisão doméstica de tarefas pela inclinação inata de cada gênero.\", o que diverge do critério da questão. A resposta correta estabelece: \"questionar como normas sociais definem padrões de beleza considerados corretos.\"",
       "Você marcou \"entender o uso cotidiano do dinheiro como um fenômeno anterior à vida social.\", o que diverge do critério da questão. A resposta correta estabelece: \"questionar como normas sociais definem padrões de beleza considerados corretos.\""
-    ]
+    ],
+    "deepNote": "O **estranhamento** é um princípio epistemológico fundamental da Sociologia e das OCEM: consiste em distanciar-se criticamente daquilo que parece óbvio ou cotidiano para interrogá-lo como fenômeno histórico e socialmente construído, superando explicações automáticas do senso comum."
   },
   {
     "id": "SOC_V16_D_11",
@@ -52728,7 +52807,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"desvalorizar as tradições populares em favor de costumes importados do exterior.\", o que diverge do critério da questão. A resposta correta estabelece: \"revelar regras implícitas, hierarquias e significados ocultos sob a familiaridade.\"",
       "Você marcou \"demonstrar que o comportamento individual independe das normas de convivência.\", o que diverge do critério da questão. A resposta correta estabelece: \"revelar regras implícitas, hierarquias e significados ocultos sob a familiaridade.\"",
       "Você marcou \"limitar o estudo sociológico às decisões tomadas nos altos escalões do Estado.\", o que diverge do critério da questão. A resposta correta estabelece: \"revelar regras implícitas, hierarquias e significados ocultos sob a familiaridade.\""
-    ]
+    ],
+    "deepNote": "Aplicar o **estranhamento** a objetos banais do cotidiano urbano (como filas, vestuário, algoritmos ou divisão de tarefas escolares) permite aos estudantes do Ensino Médio perceberem normas implícitas, relações de poder e desigualdades que normalmente passam despercebidas."
   },
   {
     "id": "SOC_V16_D_26",
@@ -53176,7 +53256,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"um desvio técnico que exige ocultar a condição de pesquisador nas visitas seguintes.\", o que diverge do critério da questão. A resposta correta estabelece: \"um dado reflexivo relevante para analisar as dinâmicas de interação e confiança local.\"",
       "Você marcou \"uma prova de que a investigação científica requer distanciamento rígido do observador.\", o que diverge do critério da questão. A resposta correta estabelece: \"um dado reflexivo relevante para analisar as dinâmicas de interação e confiança local.\""
-    ]
+    ],
+    "deepNote": "Na **observação participante**, o pesquisador não é um observador neutro e invisível: sua presença, classe, gênero e posição institucional afetam o campo observado. Por isso, a metodologia qualitativa exige **reflexividade** — explicitar no relato científico como a inserção do pesquisador interagiu com os sujeitos pesquisados."
   },
   {
     "id": "SOC_V16_D_42",
@@ -53232,7 +53313,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"remunerar financeiramente os entrevistados conforme o teor crítico de seus depoimentos.\", o que diverge do critério da questão. A resposta correta estabelece: \"obter consentimento livre e esclarecido dos participantes e proteger sua confidencialidade.\"",
       "Você marcou \"registrar conversas privadas sem ciência dos envolvidos para garantir espontaneidade.\", o que diverge do critério da questão. A resposta correta estabelece: \"obter consentimento livre e esclarecido dos participantes e proteger sua confidencialidade.\"",
       "Você marcou \"submeter os resultados finais à aprovação prévia das lideranças políticas locais.\", o que diverge do critério da questão. A resposta correta estabelece: \"obter consentimento livre e esclarecido dos participantes e proteger sua confidencialidade.\""
-    ]
+    ],
+    "deepNote": "A **ética em pesquisa qualitativa** (entrevistas em profundidade e observação participante) impõe transparência sobre os objetivos do estudo, consentimento livre e esclarecido, proteção do anonimato/sigilo dos informantes e compromisso de não causar danos morais ou sociais aos grupos pesquisados."
   },
   {
     "id": "SOC_V16_D_44",
@@ -54884,7 +54966,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Coletasse medidas cranianas e traços anatômicos para associar características físicas a…\", o que diverge do critério da questão. A resposta correta estabelece: \"Convivesse prolongadamente com o grupo estudado, aprendendo sua língua e participando do cotidiano…\"",
       "Você marcou \"Reproduzisse documentos oficiais estatais como fonte suficiente para descrever as…\", o que diverge do critério da questão. A resposta correta estabelece: \"Convivesse prolongadamente com o grupo estudado, aprendendo sua língua e participando do cotidiano…\"",
       ""
-    ]
+    ],
+    "deepNote": "Consolidada por **Bronislaw Malinowski**, a **observação participante** exige imersão prolongada, estranhamento crítico e rigor ético no trabalho de campo, permitindo captar significados simbólicos que questionários fechados não alcançam sozinhos."
   },
   {
     "id": "SOC_V16_F_08",
@@ -55129,14 +55212,15 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na teoria de Guy Debord, a sociedade do espetáculo designa o estágio em que a mercadoria ocupa toda a vida social e as relações humanas passam a ser mediadas por imagens e aparências espetacularizadas.",
     "difficulty": 1,
     "baseRating": 1050,
-    "lessonId": "esp_37_soc_weber",
+    "lessonId": "esp_44_soc_ideologia_midia_consumo",
     "wrongReasons": [
       "Você marcou \"Cultura cívica participativa, em que os cidadãos utilizam símbolos visuais para…\", o que diverge do critério da questão. A resposta correta estabelece: \"Sociedade do espetáculo, em que a aparência e a representação midiática subordinam a experiência…\"",
       "Você marcou \"Esfera pública burguesa, na qual a imprensa impressa assegura o debate racional entre…\", o que diverge do critério da questão. A resposta correta estabelece: \"Sociedade do espetáculo, em que a aparência e a representação midiática subordinam a experiência…\"",
       "Você marcou \"Ação comunicativa, voltada ao entendimento intersubjetivo livre de coerções econômicas e…\", o que diverge do critério da questão. A resposta correta estabelece: \"Sociedade do espetáculo, em que a aparência e a representação midiática subordinam a experiência…\"",
       "Você marcou \"Desencantamento do mundo, caracterizado pelo abandono de representações visuais em favor…\", o que diverge do critério da questão. A resposta correta estabelece: \"Sociedade do espetáculo, em que a aparência e a representação midiática subordinam a experiência…\"",
       ""
-    ]
+    ],
+    "deepNote": "Em *A Sociedade do Espetáculo* (1967), **Guy Debord** argumenta que, no capitalismo avançado, o espetáculo não é um mero conjunto de imagens, mas uma **relação social entre pessoas mediada por imagens**. A aparência e o consumo visual passam a substituir a experiência vivida autêntica, convertendo cidadãos em espectadores passivos."
   },
   {
     "id": "SOC_V16_F_17",
@@ -55409,14 +55493,15 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Althusser, os AIE funcionam predominantemente pela ideologia (e secundariamente pela sanção), interpelando os indivíduos e reproduzindo as condições subjetivas necessárias às relações sociais existentes.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_39_soc_bourdieu",
+    "lessonId": "esp_44_soc_ideologia_midia_consumo",
     "wrongReasons": [
       "Você marcou \"Atuam prioritariamente por meio da violência física e da coerção penal aplicada pelas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Interpelam os indivíduos como sujeitos, internalizando normas, saberes e papéis adequados às…\"",
       "Você marcou \"Operam de maneira neutra acima das divisões de classe, assegurando mobilidade social…\", o que diverge do critério da questão. A resposta correta estabelece: \"Interpelam os indivíduos como sujeitos, internalizando normas, saberes e papéis adequados às…\"",
       "",
       "Você marcou \"Limitam-se às instituições jurídicas pertencentes formalmente à administração pública…\", o que diverge do critério da questão. A resposta correta estabelece: \"Interpelam os indivíduos como sujeitos, internalizando normas, saberes e papéis adequados às…\"",
       "Você marcou \"Impedem a reprodução da força de trabalho qualificada ao rejeitarem o ensino de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Interpelam os indivíduos como sujeitos, internalizando normas, saberes e papéis adequados às…\""
-    ]
+    ],
+    "deepNote": "Em *Ideologia e Aparelhos Ideológicos de Estado*, **Louis Althusser** diferencia os **Aparelhos Repressivos de Estado (ARE)** (polícia, exército, tribunais — funcionam sobretudo pela força) dos **Aparelhos Ideológicos de Estado (AIE)** (escola, família, mídia, igrejas — funcionam sobretudo pela ideologia). Para Althusser, a **escola** tornou-se o AIE dominante no capitalismo maduro, embora os AIE também sejam atravessados por contradições e lutas de classes."
   },
   {
     "id": "SOC_V16_F_27",
@@ -55668,7 +55753,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"A ampliação do acesso ao crédito popular desestimula a troca frequente de bens ao…\", o que diverge do critério da questão. A resposta correta estabelece: \"O ritmo de consumo é induzido tanto por limites técnicos planejados quanto pela desvalorização…\"",
       "Você marcou \"As campanhas publicitárias perderam eficácia diante da resistência organizada dos…\", o que diverge do critério da questão. A resposta correta estabelece: \"O ritmo de consumo é induzido tanto por limites técnicos planejados quanto pela desvalorização…\""
-    ]
+    ],
+    "deepNote": "A substituição acelerada de eletrônicos, roupas e eletrodomésticos ainda funcionais por versões novas caracteriza a **obsolescência programada** (técnica) e a **obsolescência perceptiva/simbólica** (induzida pela publicidade e moda), mecanismos centrais da sociedade de consumo que ampliam o descarte de resíduos e a pressão ambiental."
   },
   {
     "id": "SOC_V16_F_36",
@@ -55696,7 +55782,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Valorizar projetos comunitários de agroecologia que questionam a concentração fundiária e…\", o que diverge do critério da questão. A resposta correta estabelece: \"Ocultar a responsabilidade estrutural do modelo produtivo e das grandes corporações, reduzindo a…\"",
       "Você marcou \"Incentivar boicotes coletivos organizados por sindicatos e associações contra corporações…\", o que diverge do critério da questão. A resposta correta estabelece: \"Ocultar a responsabilidade estrutural do modelo produtivo e das grandes corporações, reduzindo a…\"",
       ""
-    ]
+    ],
+    "deepNote": "A sociologia crítica do consumo aponta os limites do discurso simplista de 'consumo consciente' individual: embora escolhas cotidianas importem, responsabilizar apenas o consumidor oculta o papel decisivo das grandes corporações, das cadeias produtivas e da regulação estatal na crise climática."
   },
   {
     "id": "SOC_V16_F_37",
@@ -55892,7 +55979,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Democratização plena da autoestima coletiva, reduzindo pressões estéticas impostas…\", o que diverge do critério da questão. A resposta correta estabelece: \"Performatividade identitária mediada por métricas quantitativas, em que a visibilidade digital…\"",
       "Você marcou \"Recusa consciente dos padrões de consumo ao expor a vulnerabilidade cotidiana sem filtros…\", o que diverge do critério da questão. A resposta correta estabelece: \"Performatividade identitária mediada por métricas quantitativas, em que a visibilidade digital…\"",
       "Você marcou \"Desaparecimento das fronteiras entre esfera privada e instituições estatais mediante…\", o que diverge do critério da questão. A resposta correta estabelece: \"Performatividade identitária mediada por métricas quantitativas, em que a visibilidade digital…\""
-    ]
+    ],
+    "deepNote": "A curadoria cuidadosa de fotos, conquistas e opiniões em perfis digitais atualiza a **dramaturgia social** de Erving Goffman (gestão de impressões no 'palco' digital) e a lógica da sociedade do desempenho, criando pressão constante por validação algorítmica e comparação social."
   },
   {
     "id": "SOC_V16_F_44",
@@ -55976,7 +56064,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"Resulta da ruptura abrupta com referenciais familiares anteriores, promovida por…\", o que diverge do critério da questão. A resposta correta estabelece: \"Desenvolve-se na infância com forte carga afetiva, mediada por outros significativos que…\"",
       "Você marcou \"Manifesta-se pela aquisição de saberes específicos e vocabulários técnicos desvinculados…\", o que diverge do critério da questão. A resposta correta estabelece: \"Desenvolve-se na infância com forte carga afetiva, mediada por outros significativos que…\""
-    ]
+    ],
+    "deepNote": "Na sociologia do conhecimento de Berger e Luckmann, a socialização nunca termina na infância: ela combina a base afetiva da **socialização primária** com os aprendizados contínuos e especializados da **socialização secundária** ao longo da vida adulta."
   },
   {
     "id": "SOC_V16_G_02",
@@ -56004,7 +56093,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"preservação contínua das fronteiras entre as esferas de trabalho, lazer e descanso…\", o que diverge do critério da questão. A resposta correta estabelece: \"desconstrução da identidade prévia do sujeito por rituais de mortificação do eu e imposição de um…\"",
       "Você marcou \"substituição gradual de valores comunitários por competências empreendedoras voltadas à…\", o que diverge do critério da questão. A resposta correta estabelece: \"desconstrução da identidade prévia do sujeito por rituais de mortificação do eu e imposição de um…\"",
       "Você marcou \"reafirmação espontânea dos papéis sociais adquiridos na infância, sem interferência da…\", o que diverge do critério da questão. A resposta correta estabelece: \"desconstrução da identidade prévia do sujeito por rituais de mortificação do eu e imposição de um…\""
-    ]
+    ],
+    "deepNote": "Em *Manicômios, Prisões e Conventos*, **Erving Goffman** definiu **instituição total** como o local fechado de residência e trabalho onde um grande número de indivíduos separados da sociedade leva uma vida administrada por uma única autoridade, passando por rituais de **mortificação do eu** (perda de nome, roupas, privacidade e autonomia)."
   },
   {
     "id": "SOC_V16_G_03",
@@ -56053,14 +56143,15 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Na teoria interacionista de George Herbert Mead, após a fase do jogo com papéis específicos (outros significativos), a criança aprende a considerar simultaneamente as expectativas e regras organizadas de toda a comunidade, formando o conceito de outro generalizado.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_37_soc_weber",
+    "lessonId": "esp_06_soc_contemporaneas",
     "wrongReasons": [
       "Você marcou \"consciência coletiva mecânica, típica de sociedades sem divisão do trabalho.\", o que diverge do critério da questão. A resposta correta estabelece: \"outro generalizado, que sintetiza as atitudes e regras do grupo social como um todo.\"",
       "",
       "Você marcou \"habitus primário, constituído por disposições corporais inconscientes da elite cultural.\", o que diverge do critério da questão. A resposta correta estabelece: \"outro generalizado, que sintetiza as atitudes e regras do grupo social como um todo.\"",
       "Você marcou \"ação racional com relação a fins, orientada pelo cálculo utilitário de mercado.\", o que diverge do critério da questão. A resposta correta estabelece: \"outro generalizado, que sintetiza as atitudes e regras do grupo social como um todo.\"",
       "Você marcou \"status atribuído, fixado por critérios hereditários no momento do nascimento.\", o que diverge do critério da questão. A resposta correta estabelece: \"outro generalizado, que sintetiza as atitudes e regras do grupo social como um todo.\""
-    ]
+    ],
+    "deepNote": "Para George Herbert Mead (precursor do interacionismo simbólico), o **Self** (a consciência de si) não é inato nem puramente biológico: ele emerge na interação social por meio da linguagem e da capacidade de assumir o papel do outro. Mead distingue o **'Eu'** (dimensão espontânea e criativa do sujeito) do **'Mim'** (conjunto organizado das atitudes e expectativas dos outros — o 'outro generalizado' — internalizadas pelo indivíduo)."
   },
   {
     "id": "SOC_V16_G_05",
@@ -56081,7 +56172,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "O controle social informal atua por meio de sanções difusas no convívio cotidiano (aprovação, olhares de reprovação, fofoca, exclusão simbólica ou elogios), reforçando normas internalizadas na socialização, ao contrário do controle formal exercido por leis, polícia e tribunais.",
     "difficulty": 1,
     "baseRating": 1050,
-    "lessonId": "esp_37_soc_weber",
+    "lessonId": "esp_45_soc_estratificacao_movimentos",
     "wrongReasons": [
       "Você marcou \"controle social formal, exercido por tribunais superiores e forças armadas nacionais.\", o que diverge do critério da questão. A resposta correta estabelece: \"controle social informal, operado por sanções difusas como elogios, críticas e ridicularização.\"",
       "Você marcou \"mobilidade horizontal, marcada pela mudança de residência sem alteração de renda.\", o que diverge do critério da questão. A resposta correta estabelece: \"controle social informal, operado por sanções difusas como elogios, críticas e ridicularização.\"",
@@ -56144,7 +56235,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"substituir a comunicação simbólica por contatos presenciais obrigatórios, fortalecendo os…\", o que diverge do critério da questão. A resposta correta estabelece: \"ampliar a circulação em nichos identitários e câmaras de eco, reforçando afinidades culturais e…\"",
       "Você marcou \"garantir igualdade de visibilidade e poder de expressão para todos os usuários…\", o que diverge do critério da questão. A resposta correta estabelece: \"ampliar a circulação em nichos identitários e câmaras de eco, reforçando afinidades culturais e…\""
-    ]
+    ],
+    "deepNote": "Plataformas digitais e algoritmos de recomendação não apenas refletem preferências prévias: operam como mecanismos contemporâneos de **socialização algorítmica**, filtrando visões de mundo, reforçando câmaras de eco e moldando identidades, gostos e comportamentos políticos de jovens e adultos."
   },
   {
     "id": "SOC_V16_G_08",
@@ -56193,7 +56285,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Diferente das castas (hereditariedade religiosa e endogamia rígida) e dos estamentos (privilégios jurídicos e linhagem), a sociedade de classes baseia-se em posições econômicas e de mercado, apresentando igualdade jurídica formal e possibilidade teórica de mobilidade social.",
     "difficulty": 1,
     "baseRating": 1050,
-    "lessonId": "esp_37_soc_weber",
+    "lessonId": "esp_45_soc_estratificacao_movimentos",
     "wrongReasons": [
       "Você marcou \"critérios religiosos hereditários que proíbem o casamento entre membros de grupos…\", o que diverge do critério da questão. A resposta correta estabelece: \"posições econômicas relativas à propriedade e ao mercado, permitindo formalmente a mobilidade…\"",
       "",
@@ -56361,14 +56453,15 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Críticos da teoria funcionalista de Davis e Moore (como Melvin Tumin e teóricos do conflito) apontam que a estratificação não premia apenas talento e esforço funcionais, pois poder herdado, riqueza familiar, monopólios profissionais e discriminações restringem oportunidades e legitimam desigualdades.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_37_soc_weber",
+    "lessonId": "esp_45_soc_estratificacao_movimentos",
     "wrongReasons": [
       "Você marcou \"exagera o papel da luta de classes ao negar a existência de qualificações técnicas…\", o que diverge do critério da questão. A resposta correta estabelece: \"desconsidera a influência do poder herdado, dos privilégios familiares e das barreiras de classe na…\"",
       "Você marcou \"comprova empiricamente que as profissões socialmente mais úteis recebem proporcionalmente…\", o que diverge do critério da questão. A resposta correta estabelece: \"desconsidera a influência do poder herdado, dos privilégios familiares e das barreiras de classe na…\"",
       "",
       "Você marcou \"superestima o impacto das políticas redistributivas estatais sobre a redução das…\", o que diverge do critério da questão. A resposta correta estabelece: \"desconsidera a influência do poder herdado, dos privilégios familiares e das barreiras de classe na…\"",
       "Esta alternativa cai em distorção/restrição indevida (\"rejeita\") ao afirmar \"rejeita a importância da divisão social do trabalho para a organização produtiva das…\". O correto é: \"desconsidera a influência do poder herdado, dos privilégios familiares e das barreiras de…\""
-    ]
+    ],
+    "deepNote": "Kingsley Davis e Wilbert Moore defenderam, na corrente funcionalista, que salários e prestígios desiguais garantiriam que posições-chave fossem preenchidas pelos mais qualificados. Em provas, é fundamental reconhecer essa tese como **funcionalista** e distingui-la das críticas marxistas e weberianas da desigualdade."
   },
   {
     "id": "SOC_V16_G_16",
@@ -56424,7 +56517,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"redução generalizada das jornadas produtivas acompanhada de estabilidade salarial…\", o que diverge do critério da questão. A resposta correta estabelece: \"expansão de ocupações marcadas por instabilidade contratual, perda de proteção previdenciária e…\"",
       "Você marcou \"reversão da terceirização produtiva por meio da reestatização das cadeias logísticas e do…\", o que diverge do critério da questão. A resposta correta estabelece: \"expansão de ocupações marcadas por instabilidade contratual, perda de proteção previdenciária e…\"",
       "Você marcou \"redução acentuada das desigualdades de renda entre trabalhadores qualificados e informais…\", o que diverge do critério da questão. A resposta correta estabelece: \"expansão de ocupações marcadas por instabilidade contratual, perda de proteção previdenciária e…\""
-    ]
+    ],
+    "deepNote": "**Ricardo Antunes** e **Ruy Braga** investigam o **precariado** no Brasil contemporâneo (como trabalhadores jovens de telemarketing, entregas e serviços terceirizados): **Ruy Braga** mostra que esse precariado não é uma massa apática, mas um setor dinâmico da classe trabalhadora que protagoniza novas formas de conflito e mobilização social."
   },
   {
     "id": "SOC_V16_G_18",
@@ -56536,7 +56630,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"um resquício cultural pré-capitalista em vias de desaparecimento espontâneo diante da…\", o que diverge do critério da questão. A resposta correta estabelece: \"um elemento constitutivo da organização política, econômica e jurídica da sociedade que naturaliza…\"",
       "Você marcou \"um conflito psicológico decorrente de rivalidades regionais que não guarda relação com a…\", o que diverge do critério da questão. A resposta correta estabelece: \"um elemento constitutivo da organização política, econômica e jurídica da sociedade que naturaliza…\"",
       "Você marcou \"uma anomalia jurídica pontual solucionável pela simples revogação de normas explícitas de…\", o que diverge do critério da questão. A resposta correta estabelece: \"um elemento constitutivo da organização política, econômica e jurídica da sociedade que naturaliza…\""
-    ]
+    ],
+    "deepNote": "Segundo **Silvio Almeida**, o conceito de **racismo estrutural** exige ir além da punição a injúrias individuais: demanda políticas públicas estruturantes (como ações afirmativas, educação antirracista e redistribuição) capazes de transformar instituições e desigualdades materiais."
   },
   {
     "id": "SOC_V16_G_22",
@@ -56592,7 +56687,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"substituir o debate sobre redistribuição econômica por políticas culturais voltadas à…\", o que diverge do critério da questão. A resposta correta estabelece: \"examinar como eixos de subordinação — como raça, gênero, classe e sexualidade — se articulam de…\"",
       "Você marcou \"considerar que as discriminações raciais e de gênero operam como fatores independentes…\", o que diverge do critério da questão. A resposta correta estabelece: \"examinar como eixos de subordinação — como raça, gênero, classe e sexualidade — se articulam de…\""
-    ]
+    ],
+    "deepNote": "**Kimberlé Crenshaw** formulou a metáfora do cruzamento de avenidas para explicar a **interseccionalidade**, enquanto **Patricia Hill Collins** a expandiu na ideia de 'matriz de dominação', evidenciando como sistemas de poder (racismo, sexismo, classismo) se reforçam mutuamente."
   },
   {
     "id": "SOC_V16_G_24",
@@ -56669,7 +56765,7 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "A segregação socioespacial não é mero reflexo passivo da renda: ela ativa mecanismos de exclusão ao concentrar infraestrutura, empregos, lazer e serviços públicos em áreas valorizadas e empurrar populações de baixa renda para periferias precárias ou enclaves fortificados.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_39_soc_bourdieu",
+    "lessonId": "esp_45_soc_estratificacao_movimentos",
     "wrongReasons": [
       "",
       "Você marcou \"a formação de condomínios fechados e periferias precárias decorre de preferências…\", o que diverge do critério da questão. A resposta correta estabelece: \"o espaço urbano expressa e reforça hierarquias de classe e raça por meio do acesso desigual à…\"",
@@ -56704,7 +56800,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"a ausência de poupança privada voluntária decorrente de hábitos culturais incompatíveis…\", o que diverge do critério da questão. A resposta correta estabelece: \"a privação de liberdades substantivas e capacidades básicas para escolher e realizar modos de vida…\"",
       "Você marcou \"o nível de endividamento das famílias trabalhadoras em relação ao limite de crédito…\", o que diverge do critério da questão. A resposta correta estabelece: \"a privação de liberdades substantivas e capacidades básicas para escolher e realizar modos de vida…\""
-    ]
+    ],
+    "deepNote": "A abordagem das **capacidades** de Amartya Sen desloca o foco da pobreza de 'falta de renda monetária' para a **privação de capacidades básicas** (como acesso à educação, saneamento, saúde e liberdades políticas), mostrando por que dois países com PIB semelhante podem oferecer níveis muito diferentes de bem-estar real."
   },
   {
     "id": "SOC_V16_G_28",
@@ -56760,7 +56857,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"reduza as demandas de reconhecimento cultural a epifenômenos ideológicos derivados da…\", o que diverge do critério da questão. A resposta correta estabelece: \"articule simultaneamente a transformação da estrutura político-econômica e a desconstrução dos…\"",
       "Você marcou \"adote soluções afirmativas superficiais que preservem intactas tanto a divisão…\", o que diverge do critério da questão. A resposta correta estabelece: \"articule simultaneamente a transformação da estrutura político-econômica e a desconstrução dos…\"",
       "Você marcou \"substitua a noção de paridade participativa na esfera pública por critérios técnicos…\", o que diverge do critério da questão. A resposta correta estabelece: \"articule simultaneamente a transformação da estrutura político-econômica e a desconstrução dos…\""
-    ]
+    ],
+    "deepNote": "Na teoria crítica de Nancy Fraser, políticas de **reconhecimento** (valorização identitária/cultural) e políticas de **redistribuição** (combate à desigualdade econômica) não devem competir nem se substituir: grupos subordinados por gênero e raça sofrem injustiças bivalentes que demandam ambas as frentes para alcançar paridade de participação."
   },
   {
     "id": "SOC_V16_G_30",
@@ -56872,7 +56970,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"a proibição constitucional da participação popular direta na formulação e fiscalização…\", o que diverge do critério da questão. A resposta correta estabelece: \"a ampliação da institucionalização e da interlocução com o Estado por meio de conselhos gestores e…\"",
       "Você marcou \"a uniformização ideológica dos movimentos populares sob a tutela administrativa…\", o que diverge do critério da questão. A resposta correta estabelece: \"a ampliação da institucionalização e da interlocução com o Estado por meio de conselhos gestores e…\"",
       ""
-    ]
+    ],
+    "deepNote": "A cientista política **Evelina Dagnino** analisa como os movimentos sociais brasileiros dos anos 1970–1980 forjaram uma **nova cidadania** — construída de baixo para cima como 'direito a ter direitos' e participação ativa na gestão pública — e aponta a 'confluência perversa' quando o projeto neoliberal tenta apropriar-se do vocabulário da participação para retirar responsabilidades do Estado."
   },
   {
     "id": "SOC_V16_G_34",
@@ -56928,7 +57027,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"a legislação ambiental contemporânea prioriza a proteção de áreas periféricas em…\", o que diverge do critério da questão. A resposta correta estabelece: \"os riscos ambientais, a instalação de empreendimentos poluentes e a falta de saneamento recaem…\"",
       "",
       "Você marcou \"os desastres climáticos decorrem de variações geomorfológicas naturais sem conexão com o…\", o que diverge do critério da questão. A resposta correta estabelece: \"os riscos ambientais, a instalação de empreendimentos poluentes e a falta de saneamento recaem…\""
-    ]
+    ],
+    "deepNote": "Sistematizado por **Robert Bullard** nos EUA e **Henri Acselrad** no Brasil, o conceito de **racismo ambiental** demonstra que a localização de lixões, indústrias tóxicas e áreas de risco climático recai desproporcionalmente sobre populações negras, indígenas e periféricas."
   },
   {
     "id": "SOC_V16_G_36",
@@ -56956,7 +57056,8 @@ window.LIBERATO_QUESTIONS = [
       "Esta alternativa cai em distorção/restrição indevida (\"impede\") ao afirmar \"a ausência de acesso à informação impede que trabalhadores identifiquem interesses…\". O correto é: \"os benefícios conquistados por um bem coletivo favorecem a todos, estimulando indivíduos…\"",
       "Você marcou \"os custos financeiros de filiação partidária superam o valor total dos direitos…\", o que diverge do critério da questão. A resposta correta estabelece: \"os benefícios conquistados por um bem coletivo favorecem a todos, estimulando indivíduos racionais…\"",
       "Esta alternativa cai em distorção/restrição indevida (\"substitui\") ao afirmar \"a solidariedade moral imediata substitui o cálculo de custos e benefícios nas…\". O correto é: \"os benefícios conquistados por um bem coletivo favorecem a todos, estimulando indivíduos…\""
-    ]
+    ],
+    "deepNote": "Em *A Lógica da Ação Coletiva*, **Mancur Olson** demonstra que indivíduos racionais com interesses comuns nem sempre se mobilizam juntos: quando o benefício alcançado é um bem público (todos aproveitam mesmo sem participar), surge o efeito **carona (*free rider*)**. Para superá-lo, organizações costumam oferecer incentivos seletivos ou fortalecer identidades solidárias."
   },
   {
     "id": "SOC_V16_G_37",
@@ -56984,7 +57085,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"a concessão administrativa de terrenos públicos ociosos para grandes incorporadoras…\", o que diverge do critério da questão. A resposta correta estabelece: \"o direito coletivo dos cidadãos de participar democraticamente da produção, do uso e da…\"",
       "",
       "Você marcou \"a proteção jurídica do patrimônio arquitetônico colonial visando atrair fluxos turísticos…\", o que diverge do critério da questão. A resposta correta estabelece: \"o direito coletivo dos cidadãos de participar democraticamente da produção, do uso e da…\""
-    ]
+    ],
+    "deepNote": "Originalmente formulado por **Henri Lefebvre** e atualizado por **David Harvey**, o **direito à cidade** não é apenas acesso individual a serviços urbanos: é o direito coletivo de transformar a cidade segundo necessidades humanas e democráticas, enfrentando a especulação imobiliária e a segregação socioespacial."
   },
   {
     "id": "SOC_V16_G_38",
@@ -57068,7 +57170,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"restringe o alcance das campanhas políticas às redes de vizinhança, evitando o uso de…\", o que diverge do critério da questão. A resposta correta estabelece: \"estrutura-se pelo compartilhamento personalizado de quadros interpretativos em redes digitais com…\"",
       "",
       "Esta alternativa cai em distorção/restrição indevida (\"impede\") ao afirmar \"impede a conversão de pautas digitais em manifestações presenciais devido ao caráter…\". O correto é: \"estrutura-se pelo compartilhamento personalizado de quadros interpretativos em redes digitais…\""
-    ]
+    ],
+    "deepNote": "Lance Bennett e Alexandra Segerberg diferenciam a **ação coletiva tradicional** (estruturada por sindicatos, partidos e identidades organizacionais fortes) da **ação conectiva digital**, na qual redes sociais permitem mobilizações rápidas e descentralizadas baseadas no compartilhamento personalizado de conteúdos."
   },
   {
     "id": "SOC_V16_G_41",
@@ -57180,7 +57283,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"influência de subculturas religiosas tradicionais que rejeitam os princípios jurídicos…\", o que diverge do critério da questão. A resposta correta estabelece: \"discrepância entre as metas culturais de sucesso valorizadas pela sociedade e os meios…\"",
       "",
       "Você marcou \"aplicação rigorosa de penas alternativas em substituição ao encarceramento prolongado de…\", o que diverge do critério da questão. A resposta correta estabelece: \"discrepância entre as metas culturais de sucesso valorizadas pela sociedade e os meios…\""
-    ]
+    ],
+    "deepNote": "Retomando Durkheim, **Robert K. Merton** formulou a **teoria da anomia/tensão estrutural**: o desvio aumenta quando há descompasso entre as metas culturais valorizadas (ex.: sucesso financeiro) e os meios legítimos disponíveis para alcançá-las. Diante dessa tensão, Merton mapeia cinco modos de adaptação: conformidade, inovação, ritualismo, retraimento e rebelião."
   },
   {
     "id": "SOC_V16_G_45",
@@ -57236,7 +57340,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"a política sanitária moderna orientada para prolongar a expectativa de vida da população…\", o que diverge do critério da questão. A resposta correta estabelece: \"o poder soberano de ditar quem pode viver e quem deve morrer, administrando a exposição sistemática…\"",
       "Você marcou \"a descentralização democrática dos sistemas de segurança pública por meio de conselhos…\", o que diverge do critério da questão. A resposta correta estabelece: \"o poder soberano de ditar quem pode viver e quem deve morrer, administrando a exposição sistemática…\"",
       "Você marcou \"o declínio das fronteiras nacionais acompanhado da abolição das práticas de vigilância…\", o que diverge do critério da questão. A resposta correta estabelece: \"o poder soberano de ditar quem pode viver e quem deve morrer, administrando a exposição sistemática…\""
-    ]
+    ],
+    "deepNote": "Em diálogo com a biopolítica de Foucault, **Achille Mbembe** elaborou o conceito de **necropolítica**: o poder soberano de ditar quem pode viver e quem deve morrer, operando por meio de estados de exceção permanentes, militarização e racialização de territórios periféricos e coloniais."
   },
   {
     "id": "SOC_V16_G_47",
@@ -57264,7 +57369,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"uma estratégia consciente de protesto político adotada por movimentos juvenis contra a…\", o que diverge do critério da questão. A resposta correta estabelece: \"uma consequência da aplicação seletiva de regras e rótulos por grupos e agências sociais de…\"",
       "Você marcou \"uma patologia comportamental identificável por exames clínicos aplicados antes da…\", o que diverge do critério da questão. A resposta correta estabelece: \"uma consequência da aplicação seletiva de regras e rótulos por grupos e agências sociais de…\"",
       ""
-    ]
+    ],
+    "deepNote": "Na **teoria da rotulação** (*labeling theory*), formulada por Howard Becker em *Outsiders* (1963), o desvio não é uma qualidade intrínseca do ato, mas a consequência da aplicação bem-sucedida de regras e sanções por grupos sociais. Uma vez rotulado como 'desviante', o indivíduo pode internalizar esse estigma e iniciar uma 'carreira desviante'."
   },
   {
     "id": "SOC_V16_G_48",
@@ -57292,7 +57398,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"a adoção generalizada de práticas de justiça restaurativa que reduziram o tempo médio de…\", o que diverge do critério da questão. A resposta correta estabelece: \"a substituição do Estado social pelo Estado penal na gestão da pobreza, da precarização do trabalho…\"",
       "Você marcou \"a profissionalização técnica dos detentos nas unidades prisionais como estratégia…\", o que diverge do critério da questão. A resposta correta estabelece: \"a substituição do Estado social pelo Estado penal na gestão da pobreza, da precarização do trabalho…\""
-    ]
+    ],
+    "deepNote": "**Loïc Wacquant** (*As Prisões da Miséria*) e **Angela Davis** (*Estarão as Prisões Obsoletas?*) analisam o **encarceramento em massa** contemporâneo como engrenagem do Estado penal neoliberal e do racismo estrutural, que substitui políticas sociais por controle punitivo seletivo voltado sobretudo à população negra e pobre."
   },
   {
     "id": "SOC_V16_G_49",
@@ -57404,7 +57511,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"proteger a propriedade privada acumulada naturalmente antes do contrato mediante a…\", o que diverge do critério da questão. A resposta correta estabelece: \"assegurar a preservação da própria vida e a segurança coletiva diante da insegurança constante da…\"",
       "Você marcou \"instituir a vontade geral como princípio de autogoverno direto, substituindo a obediência…\", o que diverge do critério da questão. A resposta correta estabelece: \"assegurar a preservação da própria vida e a segurança coletiva diante da insegurança constante da…\"",
       "Você marcou \"promover a emancipação econômica do proletariado frente à exploração estrutural exercida…\", o que diverge do critério da questão. A resposta correta estabelece: \"assegurar a preservação da própria vida e a segurança coletiva diante da insegurança constante da…\""
-    ]
+    ],
+    "deepNote": "Para **Thomas Hobbes** (*Leviatã*), a legitimidade do Estado absolutista não vem do direito divino, mas de um **contrato social racional**: diante do medo da morte violenta no estado de natureza, os indivíduos cedem sua liberdade irrestrita ao soberano em troca de segurança e estabilidade."
   },
   {
     "id": "SOC_V16_H_03",
@@ -57432,7 +57540,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Rousseau vincula o surgimento do Estado à defesa da propriedade fundiária aristocrática…\", o que diverge do critério da questão. A resposta correta estabelece: \"Locke associa a legitimidade estatal à proteção dos direitos naturais prévios, ao passo que…\"",
       "Você marcou \"Rousseau sustenta que a desigualdade moral decorre da ausência de mercado livre, ao passo…\", o que diverge do critério da questão. A resposta correta estabelece: \"Locke associa a legitimidade estatal à proteção dos direitos naturais prévios, ao passo que…\"",
       "Você marcou \"Locke atribui ao Estado a tarefa de abolir a propriedade privada para restaurar a…\", o que diverge do critério da questão. A resposta correta estabelece: \"Locke associa a legitimidade estatal à proteção dos direitos naturais prévios, ao passo que…\""
-    ]
+    ],
+    "deepNote": "Comparação entre **John Locke** e **Jean-Jacques Rousseau**: Locke funda o liberalismo político (Estado limitado para garantir direitos individuais e propriedade privada, com representação política); Rousseau funda a tradição democrática radical (soberania popular inalienável baseada na **vontade geral**, criticando a desigualdade nascida da propriedade privada)."
   },
   {
     "id": "SOC_V16_H_04",
@@ -57796,7 +57905,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"naturais, consuetudinários e mercantis, garantidos pela atuação direta das corporações de…\", o que diverge do critério da questão. A resposta correta estabelece: \"civis, políticos e sociais, consolidados historicamente em sequência entre os séculos XVIII, XIX e…\"",
       "",
       "Você marcou \"tributários, eleitorais e hereditários, assegurados pelo parlamento inglês para preservar…\", o que diverge do critério da questão. A resposta correta estabelece: \"civis, políticos e sociais, consolidados historicamente em sequência entre os séculos XVIII, XIX e…\""
-    ]
+    ],
+    "deepNote": "No clássico *Cidadania, Classe Social e Status* (1950), o sociólogo britânico **T. H. Marshall** analisa a cidadania como conquista histórica progressiva em três gerações de direitos na Inglaterra: **direitos civis** (século XVIII — liberdade, propriedade, justiça), **direitos políticos** (século XIX — voto e participação) e **direitos sociais** (século XX — educação, saúde, bem-estar), capazes de atenuar desigualdades geradas pelo mercado capitalista."
   },
   {
     "id": "SOC_V16_H_17",
@@ -57824,7 +57934,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"O direito à jornada máxima de oito horas diárias, às férias remuneradas e à participação…\", o que diverge do critério da questão. A resposta correta estabelece: \"A liberdade de ir e vir, a liberdade de expressão, o direito à propriedade e o acesso igualitário à…\"",
       "Você marcou \"A criação de cotas raciais no ensino superior público, a política de salário mínimo…\", o que diverge do critério da questão. A resposta correta estabelece: \"A liberdade de ir e vir, a liberdade de expressão, o direito à propriedade e o acesso igualitário à…\""
-    ]
+    ],
+    "deepNote": "Para **T. H. Marshall**, existe uma tensão permanente entre o princípio igualitário da **cidadania** (direitos civis, políticos e sociais universais) e o sistema desigual de **classes sociais** produzido pelo capitalismo; os direitos sociais do Estado de Bem-Estar atuam justamente para reduzir essa desigualdade de status."
   },
   {
     "id": "SOC_V16_H_18",
@@ -57852,7 +57963,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"consolidação precoce dos direitos civis para toda a população trabalhadora rural ainda…\", o que diverge do critério da questão. A resposta correta estabelece: \"primazia dos direitos sociais concedidos sob tutela estatal, antecedendo a consolidação plena dos…\"",
       "Você marcou \"expansão contínua do sufrágio universal feminino e analfabeto no século XIX antes da…\", o que diverge do critério da questão. A resposta correta estabelece: \"primazia dos direitos sociais concedidos sob tutela estatal, antecedendo a consolidação plena dos…\"",
       "Você marcou \"rejeição histórica de qualquer legislação trabalhista estatal em virtude da força…\", o que diverge do critério da questão. A resposta correta estabelece: \"primazia dos direitos sociais concedidos sob tutela estatal, antecedendo a consolidação plena dos…\""
-    ]
+    ],
+    "deepNote": "Para **José Murilo de Carvalho**, diferentemente do percurso inglês estudado por T. H. Marshall, a cidadania brasileira nasceu marcada pela escravidão, pelo latifúndio e pela concessão estatal de direitos sociais em regimes autoritários, deixando os **direitos civis** como o elo mais frágil."
   },
   {
     "id": "SOC_V16_H_19",
@@ -57929,14 +58041,15 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Wanderley Guilherme dos Santos define 'cidadania regulada' como aquela cujas raízes não estão em um código de valores políticos universais, mas em um sistema de estratificação ocupacional: é cidadão quem possui profissão reconhecida em lei e carteira assinada.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_37_soc_weber",
+    "lessonId": "esp_47_soc_estado_democracia",
     "wrongReasons": [
       "Você marcou \"universalizados a todos os residentes no território nacional, independentemente de…\", o que diverge do critério da questão. A resposta correta estabelece: \"vinculados à inserção em ocupações reconhecidas e regulamentadas pelo Estado, cuja comprovação…\"",
       "Você marcou \"definidos a partir de negociações autônomas entre sindicatos livres e federações…\", o que diverge do critério da questão. A resposta correta estabelece: \"vinculados à inserção em ocupações reconhecidas e regulamentadas pelo Estado, cuja comprovação…\"",
       "Você marcou \"estendidos prioritariamente aos trabalhadores rurais camponeses antes de alcançarem as…\", o que diverge do critério da questão. A resposta correta estabelece: \"vinculados à inserção em ocupações reconhecidas e regulamentadas pelo Estado, cuja comprovação…\"",
       "Você marcou \"assegurados por tribunais internacionais do trabalho sediados fora do país, que…\", o que diverge do critério da questão. A resposta correta estabelece: \"vinculados à inserção em ocupações reconhecidas e regulamentadas pelo Estado, cuja comprovação…\"",
       ""
-    ]
+    ],
+    "deepNote": "O cientista político **Wanderley Guilherme dos Santos** cunhou o conceito de **cidadania regulada** para caracterizar o modelo brasileiro iniciado na Era Vargas: os direitos sociais e trabalhistas não eram reconhecidos universalmente a todos os cidadãos, mas apenas aos trabalhadores com profissão regulamentada e carteira assinada (excluindo trabalhadores rurais e informais)."
   },
   {
     "id": "SOC_V16_H_22",
@@ -57992,7 +58105,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"a restrição da participação política ao exercício periódico do voto obrigatório…\", o que diverge do critério da questão. A resposta correta estabelece: \"o protagonismo dos movimentos sociais como sujeitos ativos na invenção de novos direitos e na…\"",
       "Você marcou \"a subordinação das reivindicações culturais e identitárias de gênero e raça à pauta…\", o que diverge do critério da questão. A resposta correta estabelece: \"o protagonismo dos movimentos sociais como sujeitos ativos na invenção de novos direitos e na…\"",
       "Você marcou \"a substituição dos direitos constitucionalmente garantidos por programas filantrópicos…\", o que diverge do critério da questão. A resposta correta estabelece: \"o protagonismo dos movimentos sociais como sujeitos ativos na invenção de novos direitos e na…\""
-    ]
+    ],
+    "deepNote": "Para **Evelina Dagnino**, a **nova cidadania** emergente na redemocratização latino-americana não se limita ao voto nem à concessão estatal: ela envolve a criação ativa de direitos pelos movimentos sociais e a disputa por espaços públicos deliberativos."
   },
   {
     "id": "SOC_V16_H_24",
@@ -58216,7 +58330,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"reformas constitucionais consensuais aprovadas por unanimidade parlamentar para ampliar o…\", o que diverge do critério da questão. A resposta correta estabelece: \"ações graduais de governantes eleitos que enfraquecem árbitros institucionais, desacreditam…\"",
       "Você marcou \"substituição voluntária dos mandatos presidenciais por regimes parlamentaristas baseados…\", o que diverge do critério da questão. A resposta correta estabelece: \"ações graduais de governantes eleitos que enfraquecem árbitros institucionais, desacreditam…\""
-    ]
+    ],
+    "deepNote": "Em *Como as Democracias Morrem*, os cientistas políticos **Steven Levitsky e Daniel Ziblatt** mostram que, no século XXI, as democracias raramente caem por golpes militares clássicos: sofrem erosão gradual por dentro, conduzida por líderes eleitos que corroem duas normas informais vitais — a **tolerância mútua** (aceitar adversários como legítimos) e a **reserva institucional** (evitar abusar das prerrogativas legais para destruir freios e contrapesos)."
   },
   {
     "id": "SOC_V16_H_32",
@@ -58552,7 +58667,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"a concessão de asilo político a refugiados deve ser condicionada à assimilação…\", o que diverge do critério da questão. A resposta correta estabelece: \"o exercício efetivo dos direitos fundamentais pressupõe o pertencimento a uma comunidade política…\"",
       "Você marcou \"os Estados totalitários preservaram os direitos civis dos grupos minoritários ao…\", o que diverge do critério da questão. A resposta correta estabelece: \"o exercício efetivo dos direitos fundamentais pressupõe o pertencimento a uma comunidade política…\"",
       "Você marcou \"a criação de tribunais comerciais internacionais constitui condição suficiente para…\", o que diverge do critério da questão. A resposta correta estabelece: \"o exercício efetivo dos direitos fundamentais pressupõe o pertencimento a uma comunidade política…\""
-    ]
+    ],
+    "deepNote": "Na teoria política de **Hannah Arendt**, a política autêntica nasce da pluralidade humana e da ação compartilhada no espaço público (liberdade de agir e falar entre iguais), em contraste radical com o totalitarismo, que destrói a esfera pública e reduz os indivíduos à massa isolada."
   },
   {
     "id": "SOC_V16_H_44",
@@ -59028,7 +59144,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"A privatização ampla das reservas florestais como mecanismo de preservação ambiental.\", o que diverge do critério da questão. A resposta correta estabelece: \"O atendimento às necessidades presentes sem comprometer a capacidade das gerações futuras.\"",
       "Você marcou \"A substituição do planejamento estatal pela autorregulação espontânea das corporações.\", o que diverge do critério da questão. A resposta correta estabelece: \"O atendimento às necessidades presentes sem comprometer a capacidade das gerações futuras.\"",
       "Você marcou \"A priorização do crescimento do produto interno bruto acima de metas sociais locais.\", o que diverge do critério da questão. A resposta correta estabelece: \"O atendimento às necessidades presentes sem comprometer a capacidade das gerações futuras.\""
-    ]
+    ],
+    "deepNote": "O **Relatório Brundtland** (*Nosso Futuro Comum*, ONU, 1987) consolidou o conceito de **desenvolvimento sustentável**: atender às necessidades das gerações presentes sem comprometer a capacidade das gerações futuras de suprir suas próprias necessidades, articulando dimensões econômica, social e ambiental."
   },
   {
     "id": "SOC_V16_I_16",
@@ -59196,7 +59313,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Substituir o trabalho em equipe por tarefas isoladas sem comunicação entre os setores.\", o que diverge do critério da questão. A resposta correta estabelece: \"Engajar o intelecto e a iniciativa do trabalhador nos objetivos de qualidade da empresa.\"",
       "Você marcou \"Restringir a qualificação profissional ao manejo repetitivo de uma única ferramenta fixa.\", o que diverge do critério da questão. A resposta correta estabelece: \"Engajar o intelecto e a iniciativa do trabalhador nos objetivos de qualidade da empresa.\"",
       ""
-    ]
+    ],
+    "deepNote": "Na sociologia do trabalho brasileira, **Ricardo Antunes** e **Giovanni Alves** demonstram que o toyotismo e a gestão por metas intensificam o ritmo laboral e promovem a **captura da subjetividade** — exigindo engajamento emocional permanente do trabalhador em um cenário de vínculos cada vez mais instáveis."
   },
   {
     "id": "SOC_V16_I_22",
@@ -59252,7 +59370,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Ampliação do acesso à estabilidade funcional por meio de concursos públicos simplificados.\", o que diverge do critério da questão. A resposta correta estabelece: \"Contratação de pessoa jurídica para mascarar vínculo empregatício subordinado e reduzir encargos.\"",
       "Você marcou \"Conversão de trabalhadores informais em empregados registrados com plena proteção…\", o que diverge do critério da questão. A resposta correta estabelece: \"Contratação de pessoa jurídica para mascarar vínculo empregatício subordinado e reduzir encargos.\"",
       "Você marcou \"Criação de fundos públicos destinados à qualificação digital de jovens aprendizes urbanos.\", o que diverge do critério da questão. A resposta correta estabelece: \"Contratação de pessoa jurídica para mascarar vínculo empregatício subordinado e reduzir encargos.\""
-    ]
+    ],
+    "deepNote": "A **pejotização** consiste na contratação de trabalhadores subordinados como pessoas jurídicas (MEI ou empresa individual) para disfarçar o vínculo empregatício da CLT, transferindo riscos econômicos ao trabalhador e suprimindo direitos como férias remuneradas, 13º salário, FGTS e proteção previdenciária plena."
   },
   {
     "id": "SOC_V16_I_24",
@@ -59280,7 +59399,8 @@ window.LIBERATO_QUESTIONS = [
       "",
       "Você marcou \"Renúncia ao lucro de curto prazo para financiar programas estatais de transição ecológica.\", o que diverge do critério da questão. A resposta correta estabelece: \"Extração, propriedade e monetização massiva de dados gerados por usuários e trabalhadores.\"",
       "Você marcou \"Descentralização do código-fonte para impedir a formação de monopólios tecnológicos.\", o que diverge do critério da questão. A resposta correta estabelece: \"Extração, propriedade e monetização massiva de dados gerados por usuários e trabalhadores.\""
-    ]
+    ],
+    "deepNote": "Em *Capitalismo de Plataforma*, **Nick Srnicek** demonstra que grandes empresas digitais (plataformas de publicidade, nuvem, industriais e enxutas como aplicativos de entrega/transporte) estruturam-se como intermediárias proprietárias que extraem **dados** como matéria-prima central, geram efeitos de rede monopolistas e reconfiguram o controle sobre o trabalho."
   },
   {
     "id": "SOC_V16_I_25",
@@ -59476,7 +59596,8 @@ window.LIBERATO_QUESTIONS = [
       "Esta alternativa cai em distorção/restrição indevida (\"prescinde\") ao afirmar \"Prescinde da reprodução social doméstica quando automatiza as linhas de montagem…\". O correto é: \"Apropria-se de forma gratuita do trabalho de cuidados e dos bens naturais, erodindo suas bases.\"",
       "Esta alternativa cai em distorção/restrição indevida (\"substitui\") ao afirmar \"Substitui a exploração ecológica pela internalização voluntária dos principais…\". O correto é: \"Apropria-se de forma gratuita do trabalho de cuidados e dos bens naturais, erodindo suas bases.\"",
       "Você marcou \"Garante a sustentabilidade das comunidades ao converter florestas públicas em ativos…\", o que diverge do critério da questão. A resposta correta estabelece: \"Apropria-se de forma gratuita do trabalho de cuidados e dos bens naturais, erodindo suas bases.\""
-    ]
+    ],
+    "deepNote": "Nancy Fraser alerta que a crise contemporânea do capitalismo não é apenas econômica, mas também uma crise do **cuidado e da reprodução social**: o sistema depende do trabalho doméstico e afetivo (majoritariamente feminino e mal ou não remunerado), mas ao mesmo tempo pressiona e esgota as condições de realização desse cuidado."
   },
   {
     "id": "SOC_V16_I_32",
@@ -59672,7 +59793,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"A preservação climática depende da privatização plena das bacias hidrográficas…\", o que diverge do critério da questão. A resposta correta estabelece: \"A superação da crise ambiental requer reduzir a escala material de produção e redistribuir riqueza.\"",
       "Você marcou \"A transição ecológica exige acelerar a produção de bens duráveis para baratear…\", o que diverge do critério da questão. A resposta correta estabelece: \"A superação da crise ambiental requer reduzir a escala material de produção e redistribuir riqueza.\"",
       ""
-    ]
+    ],
+    "deepNote": "O economista e filósofo **Serge Latouche** é um dos principais teóricos do **decrescimento** (*degrowth*). Ele critica a ideia de que o crescimento infinito do PIB seja compatível com um planeta de recursos finitos, propondo reorganizar a sociedade em torno da sobriedade, da redistribuição, da durabilidade dos bens e do bem-viver."
   },
   {
     "id": "SOC_V16_I_39",
@@ -59700,7 +59822,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"Democratização da governança algorítmica mediante conselhos formados por usuários e…\", o que diverge do critério da questão. A resposta correta estabelece: \"Captura unilateral da experiência humana como matéria-prima comportamental para predição e controle.\"",
       "Você marcou \"Substituição da publicidade direcionada por assinaturas comunitárias sem rastreamento…\", o que diverge do critério da questão. A resposta correta estabelece: \"Captura unilateral da experiência humana como matéria-prima comportamental para predição e controle.\"",
       "Você marcou \"Valorização da privacidade informacional como barreira jurídica contra a modulação de…\", o que diverge do critério da questão. A resposta correta estabelece: \"Captura unilateral da experiência humana como matéria-prima comportamental para predição e controle.\""
-    ]
+    ],
+    "deepNote": "**Shoshana Zuboff** conceitua o **capitalismo de vigilância** como uma nova lógica de acumulação na qual grandes plataformas digitais capturam gratuitamente dados comportamentais ('superávit comportamental') para construir modelos preditivos que antecipam e moldam decisões de consumo e comportamento político."
   },
   {
     "id": "SOC_V16_I_40",
@@ -59805,14 +59928,15 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Em 'As Metamorfoses da Questão Social', Robert Castel mostra que a erosão do emprego estável e protegido desestrutura a integração social, produzindo zonas de vulnerabilidade e desfiliação que combinam precariedade laboral e isolamento relacional.",
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_37_soc_weber",
+    "lessonId": "esp_48_soc_trabalho_uberizacao",
     "wrongReasons": [
       "Você marcou \"Ampliação excessiva dos benefícios previdenciários públicos aos trabalhadores jovens.\", o que diverge do critério da questão. A resposta correta estabelece: \"Precarização do trabalho articulada à fragilização dos vínculos comunitários e protetivos.\"",
       "Você marcou \"Escolha deliberada das novas gerações por carreiras autônomas fora da seguridade social.\", o que diverge do critério da questão. A resposta correta estabelece: \"Precarização do trabalho articulada à fragilização dos vínculos comunitários e protetivos.\"",
       "Você marcou \"Fortificação das garantias trabalhistas em empresas digitais de alta capitalização global.\", o que diverge do critério da questão. A resposta correta estabelece: \"Precarização do trabalho articulada à fragilização dos vínculos comunitários e protetivos.\"",
       "Você marcou \"Superação do desemprego estrutural por políticas ativas de pleno emprego industrial.\", o que diverge do critério da questão. A resposta correta estabelece: \"Precarização do trabalho articulada à fragilização dos vínculos comunitários e protetivos.\"",
       ""
-    ]
+    ],
+    "deepNote": "Em *As Metamorfoses da Questão Social*, o sociólogo francês **Robert Castel** analisa o auge e a crise da **sociedade salarial** (em que o emprego formal estável garantia acesso a direitos e proteção social). Com a precarização e o desemprego estrutural, cresce a zona de vulnerabilidade e o risco de **desfiliação social** — a ruptura simultânea dos vínculos de trabalho e de inserção relacional/comunitária."
   },
   {
     "id": "SOC_V16_I_44",
@@ -60057,14 +60181,15 @@ window.LIBERATO_QUESTIONS = [
     "explanation": "Para Sérgio Buarque, os povos ibéricos desenvolveram uma 'cultura da personalidade' baseada no valor próprio do indivíduo, na frouxidão das instituições impessoais e na ética da aventura em detrimento da ética do trabalho disciplinado e racionalizado.",
     "difficulty": 2,
     "baseRating": 1220,
-    "lessonId": "esp_37_soc_weber",
+    "lessonId": "esp_49_soc_pensamento_brasileiro",
     "wrongReasons": [
       "Você marcou \"a disciplina coletiva imposta por guildas mercantis e a subordinação do indivíduo às…\", o que diverge do critério da questão. A resposta correta estabelece: \"a autonomia individual, o personalismo e a rejeição a hierarquias fundamentadas na obediência cega…\"",
       "Você marcou \"o trabalho metódico e regular como vocação moral superior aos vínculos de lealdade…\", o que diverge do critério da questão. A resposta correta estabelece: \"a autonomia individual, o personalismo e a rejeição a hierarquias fundamentadas na obediência cega…\"",
       "",
       "Você marcou \"o planejamento estatal centralizado voltado à industrialização acelerada e à reforma…\", o que diverge do critério da questão. A resposta correta estabelece: \"a autonomia individual, o personalismo e a rejeição a hierarquias fundamentadas na obediência cega…\"",
       "Você marcou \"a separação rigorosa entre a moral religiosa privada e a condução administrativa dos…\", o que diverge do critério da questão. A resposta correta estabelece: \"a autonomia individual, o personalismo e a rejeição a hierarquias fundamentadas na obediência cega…\""
-    ]
+    ],
+    "deepNote": "Em *Raízes do Brasil* (1936), **Sérgio Buarque de Holanda** aplica o método dos **tipos ideais** de **Max Weber** para analisar a herança ibérica no Brasil, formulando o conceito de **'homem cordial'** — não como sinônimo de bondade ou pacifismo, mas como predomínio das relações afetivas e pessoais (do *cor*, coração) sobre a impessoalidade burocrática e o espaço público."
   },
   {
     "id": "SOC_V16_J_08",
@@ -61128,7 +61253,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"separar institucionalmente a formação propedêutica destinada às elites da qualificação…\", o que diverge do critério da questão. A resposta correta estabelece: \"superar a dualidade estrutural entre trabalho manual e intelectual, articulando ciência…\"",
       "Você marcou \"substituir as disciplinas de ciências humanas e sociais aplicadas por módulos breves de…\", o que diverge do critério da questão. A resposta correta estabelece: \"superar a dualidade estrutural entre trabalho manual e intelectual, articulando ciência…\"",
       "Você marcou \"subordinar diretamente o projeto político-pedagógico dos institutos federais às metas de…\", o que diverge do critério da questão. A resposta correta estabelece: \"superar a dualidade estrutural entre trabalho manual e intelectual, articulando ciência…\""
-    ]
+    ],
+    "deepNote": "O debate brasileiro sobre Educação Profissional e Tecnológica (EPT) combina a **escola unitária** de **Antonio Gramsci** (superação da dualidade entre ensino intelectual para elites e manual para trabalhadores) com a **educação politécnica** e o **trabalho como princípio educativo** desenvolvidos por **Dermeval Saviani**, Gaudêncio Frigotto e Maria Ciavatta."
   },
   {
     "id": "SOC_V16_J_46",
@@ -61184,7 +61310,8 @@ window.LIBERATO_QUESTIONS = [
       "Você marcou \"os conflitos raciais desaparecem espontaneamente nas regiões brasileiras com maior renda…\", o que diverge do critério da questão. A resposta correta estabelece: \"o racismo integra a própria organização econômica, política, jurídica e institucional da sociedade…\"",
       "",
       "Você marcou \"a discriminação étnico-racial restringe-se ao plano subjetivo das opiniões pessoais…\", o que diverge do critério da questão. A resposta correta estabelece: \"o racismo integra a própria organização econômica, política, jurídica e institucional da sociedade…\""
-    ]
+    ],
+    "deepNote": "Autores como **Silvio Almeida**, **Kabengele Munanga** e **Nilma Lino Gomes** convergem ao mostrar que o racismo brasileiro opera estruturalmente sob o manto do 'mito da democracia racial', exigindo educação antirracista contínua e ações afirmativas como reparação histórica."
   },
   {
     "id": "SOC_V16_J_48",
@@ -61510,7 +61637,7 @@ window.LIBERATO_QUESTIONS = [
       "Apenas III e IV estão corretas."
     ],
     "answer": 3,
-    "explanation": "I e II estão corretas. III inverte Saviani (que defende o saber sistematizado clássico como instrumento de luta); IV contraria Freire, para quem toda educação é ato político.",
+    "explanation": "I e II estão corretas: Paulo Freire critica a 'educação bancária' (transmissão passiva) em favor do diálogo problematizador, enquanto Dermeval Saviani, na Pedagogia Histórico-Crítica, defende a apropriação do saber sistematizado como instrumento de emancipação popular. III erra ao inverter Saviani (ele valoriza o conhecimento científico clássico); IV erra porque, para Freire, nenhuma educação é neutra — todo ato educativo é político.",
     "wrongReasons": [
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
@@ -61538,7 +61665,7 @@ window.LIBERATO_QUESTIONS = [
       "Apenas I e II estão corretas."
     ],
     "answer": 4,
-    "explanation": "I e II definem com rigor politecnia e trabalho como princípio educativo. III confunde politecnia com tecnicismo; IV contradiz a formação omnilateral/integral.",
+    "explanation": "I e II estão corretas: na concepção de Saviani, Frigotto e Ciavatta, a politecnia significa dominar os fundamentos científicos, técnicos e históricos do trabalho moderno, articulando formação geral e técnica (trabalho como princípio educativo). III erra ao confundir politecnia com tecnicismo taylorista; IV contraria a formação omnilateral, na qual as Ciências Humanas e a Sociologia são essenciais.",
     "wrongReasons": [
       "As assertivas III e IV contêm inversões ou distorções teóricas explícitas, portanto qualquer combinação que as inclua está incorreta.",
       "A assertiva IV está incorreta por atribuir ao autor ou ao conceito uma tese que ele não sustenta.",
@@ -61548,7 +61675,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_26_didatica_paulo_freire_saviani"
+    "lessonId": "esp_26_didatica_paulo_freire_saviani",
+    "deepNote": "Para **Dermeval Saviani**, **Gaudêncio Frigotto** e **Maria Ciavatta**, a **educação politécnica** e o **Ensino Médio Integrado** não se confundem com o tecnicismo taylorista: significam dominar os fundamentos científicos, técnicos e históricos dos processos produtivos, unindo formação geral (incluindo Sociologia e Humanidades) e técnica numa formação humana **omnilateral**."
   },
   {
     "id": "SOC_V23_011",
@@ -61566,7 +61694,7 @@ window.LIBERATO_QUESTIONS = [
       "Todas as assertivas (I, II, III e IV) estão corretas."
     ],
     "answer": 0,
-    "explanation": "I e II caracterizam corretamente a Indústria Cultural. III e IV contradizem frontalmente a tese da *Dialética do Esclarecimento*.",
+    "explanation": "I e II estão corretas: Adorno e Horkheimer criaram o termo *Indústria Cultural* para mostrar que a cultura de massa não nasce espontaneamente do povo, mas é produzida em série pela lógica mercantil, gerando padronização, pseudo-individualização e semiformação (*Halbbildung*). III erra porque os autores veem o entretenimento industrializado como mecanismo de conformismo, não de emancipação; IV erra porque essas categorias continuam centrais para analisar a mídia e as plataformas digitais.",
     "wrongReasons": [
       "",
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
@@ -61622,7 +61750,7 @@ window.LIBERATO_QUESTIONS = [
       "Nenhuma das assertivas está correta."
     ],
     "answer": 2,
-    "explanation": "I e II distinguem com precisão poder disciplinar e biopolítica. III contradiz a microfísica do poder (produtivo, capilar, relacional); IV restringe indevidamente o panoptismo.",
+    "explanation": "I e II estão corretas: em Foucault, o poder disciplinar molda corpos individuais em instituições (escola, fábrica, quartel) via vigilância, normalização e exame, enquanto a biopolítica gere estatisticamente a população (natalidade, saúde, longevidade). III erra porque, na microfísica do poder, o poder é relacional, capilar e produtivo (não apenas repressivo ou restrito ao Estado); IV erra porque o panoptismo descreve uma lógica geral de vigilância internalizada, não apenas uma arquitetura prisional.",
     "wrongReasons": [
       "A assertiva IV está incorreta por atribuir ao autor ou ao conceito uma tese que ele não sustenta.",
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
@@ -61706,7 +61834,7 @@ window.LIBERATO_QUESTIONS = [
       "Todas as assertivas (I, II, III e IV) estão corretas."
     ],
     "answer": 0,
-    "explanation": "I e II estão corretas. III inverte Clóvis Moura (que evidencia a agência revolucionária dos quilombos); IV contradiz a 'redução sociológica' proposta por Guerreiro Ramos.",
+    "explanation": "I e II estão corretas: Lélia Gonzalez formulou a *amefricanidade* para evidenciar a matriz negra e indígena das Américas contra o mito da democracia racial, e Sueli Carneiro usa o conceito de *epistemicídio* para denunciar o apagamento de saberes negros. III inverte Clóvis Moura, que destacou os quilombos como resistência política ativa; IV contraria a 'redução sociológica' de Guerreiro Ramos, que rejeitava a importação acrítica de teorias estrangeiras.",
     "wrongReasons": [
       "",
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
@@ -61762,7 +61890,7 @@ window.LIBERATO_QUESTIONS = [
       "Nenhuma das assertivas está correta."
     ],
     "answer": 2,
-    "explanation": "I e II estão corretas. III ignora a vertente do 'desenvolvimento dependente-associado' (Cardoso e Faletto); IV contradiz o nexo centro-periferia em Marini.",
+    "explanation": "I e II estão corretas: na vertente marxista da Teoria da Dependência (Ruy Mauro Marini), a superexploração da força de trabalho compensa a transferência de valor da periferia ao centro; além disso, a teoria rompe com o dualismo ao mostrar que desenvolvimento e subdesenvolvimento fazem parte do mesmo sistema capitalista mundial. III erra ao ignorar a vertente de Cardoso e Faletto (desenvolvimento dependente-associado); IV erra porque a superexploração em Marini é produto da integração capitalista ao mercado mundial.",
     "wrongReasons": [
       "A assertiva IV está incorreta por atribuir ao autor ou ao conceito uma tese que ele não sustenta.",
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
@@ -61772,7 +61900,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_49_soc_pensamento_brasileiro"
+    "lessonId": "esp_49_soc_pensamento_brasileiro",
+    "deepNote": "Na **Teoria da Dependência**, tanto Cardoso/Faletto quanto **Ruy Mauro Marini** e Theotônio dos Santos superam o dualismo modernizador ao mostrar que subdesenvolvimento e desenvolvimento integram o mesmo sistema capitalista mundial; a especificidade marxista de Marini está na tese da **superexploração do trabalho** na periferia."
   },
   {
     "id": "SOC_V23_019",
@@ -61800,7 +61929,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_50_soc_pensamento_negro_ensino"
+    "lessonId": "esp_50_soc_pensamento_negro_ensino",
+    "deepNote": "Articulação direta de três referências: **T. H. Marshall** (sequência inglesa civis → políticos → sociais), **José Murilo de Carvalho** (inversão brasileira, em que direitos sociais vieram antes dos civis, deixando a justiça igualitária como elo frágil) e **Silvio Almeida** (o **racismo estrutural** como engrenagem histórica e econômica que produz cidadanias desiguais, atravessadas pela interseccionalidade)."
   },
   {
     "id": "SOC_V23_020",
@@ -61818,7 +61948,7 @@ window.LIBERATO_QUESTIONS = [
       "Apenas I e II estão corretas."
     ],
     "answer": 4,
-    "explanation": "I e II expressam os pilares pedagógicos do ensino de Sociologia. III contraria as DCNERER (trabalho transversal contínuo); IV inverte o conceito de triangulação metodológica.",
+    "explanation": "I e II estão corretas: o estranhamento e a desnaturalização são eixos epistemológicos do ensino de Sociologia (OCEM), e a pesquisa escolar na EPT articula teoria social e investigação da realidade local. III erra porque as Leis nº 10.639/2003 e nº 11.645/2008 exigem trabalho contínuo e transversal ao longo de todo o currículo, jamais restrito a datas comemorativas; IV inverte a triangulação metodológica, que justamente combina métodos quantitativos e qualitativos.",
     "wrongReasons": [
       "As assertivas III e IV contêm inversões ou distorções teóricas explícitas, portanto qualquer combinação que as inclua está incorreta.",
       "A assertiva IV está incorreta por atribuir ao autor ou ao conceito uma tese que ele não sustenta.",
@@ -61828,7 +61958,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_56_soc_comparacao_desigualdades_direitos"
+    "lessonId": "esp_12_soc_metodologia_ensino"
   },
   {
     "id": "SOC_V23_021",
@@ -61902,7 +62032,7 @@ window.LIBERATO_QUESTIONS = [
       "Nenhuma das assertivas está correta."
     ],
     "answer": 2,
-    "explanation": "I e II estão corretas. III descreve estratificação por faixa de renda (não o conceito marxiano); IV ignora a contradição dialética entre forças produtivas e relações de produção.",
+    "explanation": "I e II estão corretas: para Marx, a classe social define-se pela posição nas relações de produção (propriedade ou não dos meios de produção), distinguindo-se 'classe em si' (condição objetiva) de 'classe para si' (consciência e organização política). III erra ao reduzir classe marxiana a faixa de renda (critério estratificacional de mercado); IV erra porque o motor histórico em Marx é justamente a contradição dialética entre forças produtivas e relações de produção.",
     "wrongReasons": [
       "A assertiva IV está incorreta por atribuir ao autor ou ao conceito uma tese que ele não sustenta.",
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
@@ -61930,7 +62060,7 @@ window.LIBERATO_QUESTIONS = [
       "Apenas III e IV estão corretas."
     ],
     "answer": 3,
-    "explanation": "I e II sintetizam corretamente Bourdieu. III inverte sua tese central; IV contradiz a relação entre esperanças subjetivas e chances objetivas mediadas pelo *habitus*.",
+    "explanation": "I e II estão corretas: em *A Reprodução* e *Os Herdeiros*, Bourdieu e Passeron mostram que a escola trata desiguais como iguais diante da cultura dominante, convertendo herança social em 'dom natural', e definem capital social como rede durável de relações que potencializa outros capitais. III inverte a tese central de Bourdieu (a massificação não eliminou o peso da origem social); IV erra porque o *habitus* ajusta as expectativas subjetivas às chances objetivas de classe.",
     "wrongReasons": [
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
@@ -61958,7 +62088,7 @@ window.LIBERATO_QUESTIONS = [
       "Apenas I e II estão corretas."
     ],
     "answer": 4,
-    "explanation": "I e II definem com exatidão Althusser. III contradiz sua tese sobre a escola; IV erra porque Althusser explicita que os AIE também são palco e alvo da luta de classes.",
+    "explanation": "I e II estão corretas: para Althusser, os Aparelhos Ideológicos de Estado (AIE) atuam prioritariamente pela ideologia (sendo a escola o AIE dominante no capitalismo), que possui existência material em práticas e rituais e interpela os indivíduos como sujeitos. III erra porque a escola não transmite apenas técnicas neutras, mas também submissão à ideologia dominante; IV erra porque Althusser afirma expressamente que os AIE são também palco e alvo da luta de classes.",
     "wrongReasons": [
       "As assertivas III e IV contêm inversões ou distorções teóricas explícitas, portanto qualquer combinação que as inclua está incorreta.",
       "A assertiva IV está incorreta por atribuir ao autor ou ao conceito uma tese que ele não sustenta.",
@@ -61968,7 +62098,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_52_soc_comparacao_reproducao_emancipacao"
+    "lessonId": "esp_52_soc_comparacao_reproducao_emancipacao",
+    "deepNote": "Para **Louis Althusser**, a ideologia não é apenas um conjunto abstrato de ideias: ela possui **existência material** (inscrita em rituais, rotinas e instituições) e 'interpela os indivíduos como sujeitos'. A escola atua como AIE dominante ao reproduzir qualificações técnicas e submissão ideológica, mas permanece um espaço de disputa e contradição."
   },
   {
     "id": "SOC_V23_026",
@@ -61986,7 +62117,7 @@ window.LIBERATO_QUESTIONS = [
       "Todas as assertivas (I, II, III e IV) estão corretas."
     ],
     "answer": 0,
-    "explanation": "I e II estão corretas. III inverte a sociolinguística de Bernstein; IV contradiz o núcleo das teorias pós-críticas do currículo.",
+    "explanation": "I e II estão corretas: a Nova Sociologia da Educação e as teorias críticas do currículo mostram que o currículo seleciona saberes segundo relações de poder, e o 'currículo oculto' corresponde a normas, rotinas e valores transmitidos implicitamente no cotidiano escolar. III erra ao inverter Basil Bernstein, que justamente demonstrou como os códigos linguísticos (elaborado e restrito) impactam o desempenho escolar; IV erra porque gênero, raça, identidade e diferença são o núcleo das teorias pós-críticas do currículo.",
     "wrongReasons": [
       "",
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
@@ -61996,7 +62127,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_36_soc_durkheim"
+    "lessonId": "esp_28_didatica_curriculo_ppp",
+    "deepNote": "A **Nova Sociologia da Educação** (Michael Young, Basil Bernstein) e as teorias críticas/pós-críticas do currículo (Tomaz Tadeu da Silva) rompem com a ideia de currículo neutro. Bernstein mostrou como a distância entre o código linguístico familiar e o código elaborado exigido pela escola produz desigualdades; já o conceito de **currículo oculto** revela normas e hierarquias transmitidas fora dos planos oficiais."
   },
   {
     "id": "SOC_V23_027",
@@ -62098,7 +62230,7 @@ window.LIBERATO_QUESTIONS = [
       "Apenas I e II estão corretas."
     ],
     "answer": 4,
-    "explanation": "I e II sintetizam Castells e Han. III ignora a exclusão digital e a concentração de fluxos analisadas por Castells; IV inverte o diagnóstico de Han.",
+    "explanation": "I e II estão corretas: Manuel Castells define o informacionalismo como modo de desenvolvimento em que geração e processamento de informação geram produtividade e poder, enquanto Byung-Chul Han descreve a passagem da sociedade disciplinar ('dever') para a sociedade do desempenho ('poder fazer'), marcada por autoexploração e exaustão. III erra porque Castells analisa a exclusão digital e a assimetria das redes; IV erra porque, para Han, a hiperestimulação digital destrói o tempo contemplativo.",
     "wrongReasons": [
       "As assertivas III e IV contêm inversões ou distorções teóricas explícitas, portanto qualquer combinação que as inclua está incorreta.",
       "A assertiva IV está incorreta por atribuir ao autor ou ao conceito uma tese que ele não sustenta.",
@@ -62126,7 +62258,7 @@ window.LIBERATO_QUESTIONS = [
       "Todas as assertivas (I, II, III e IV) estão corretas."
     ],
     "answer": 0,
-    "explanation": "I e II estão corretas. III contradiz o conceito de 'moinho de gastar gente' em Darcy Ribeiro; IV inverte o estruturalismo cepalino de Furtado.",
+    "explanation": "I e II estão corretas: Darcy Ribeiro interpreta o Brasil como um 'Povo Novo' forjado no encontro violento de matrizes indígenas, africanas e europeias, e Celso Furtado explica o subdesenvolvimento como estrutura histórica ligada à inserção primário-exportadora e à concentração de renda (e não mera etapa atrasada). III erra ao negar a violência colonial (o 'moinho de gastar gente' em Darcy); IV inverte Furtado, que defendia planejamento estatal para superar disparidades regionais.",
     "wrongReasons": [
       "",
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
@@ -62136,7 +62268,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_49_soc_pensamento_brasileiro"
+    "lessonId": "esp_49_soc_pensamento_brasileiro",
+    "deepNote": "Aproximação entre **Darcy Ribeiro** e **Celso Furtado**: ambos rompem com explicações simplistas do atraso brasileiro. **Darcy Ribeiro** (*O Povo Brasileiro*) interpreta o Brasil como um 'Povo Novo' forjado no encontro violento ('moinho de gastar gente') das matrizes indígena, africana e europeia; **Celso Furtado** explica o subdesenvolvimento como estrutura econômica dependente que exige planejamento estatal e transformação estrutural."
   },
   {
     "id": "SOC_V23_032",
@@ -62154,7 +62287,7 @@ window.LIBERATO_QUESTIONS = [
       "Apenas II, III e IV estão corretas."
     ],
     "answer": 1,
-    "explanation": "I e II refletem a obra de Jessé Souza. III e IV representam justamente as teses que o autor combate frontalmente.",
+    "explanation": "I e II estão corretas: dialogando com Pierre Bourdieu, Jessé Souza sustenta que a desigualdade brasileira resulta da transmissão desigual de capital cultural, disposições emocionais e reconhecimento social, e critica o uso ideológico do 'patrimonialismo' quando serve para demonizar o Estado e ocultar privilégios do mercado. III erra porque Souza combate frontalmente o mito da meritocracia pura; IV erra porque o autor rejeita a redução da desigualdade e da corrupção modernas à tese culturalista do 'homem cordial'.",
     "wrongReasons": [
       "A assertiva IV está incorreta por atribuir ao autor ou ao conceito uma tese que ele não sustenta.",
       "",
@@ -62164,7 +62297,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_49_soc_pensamento_brasileiro"
+    "lessonId": "esp_49_soc_pensamento_brasileiro",
+    "deepNote": "O sociólogo **Jessé Souza** aplica e adapta a teoria de Pierre Bourdieu ao Brasil contemporâneo, argumentando que a desigualdade brasileira (como a formação da chamada 'ralé estrutural') decorre da transmissão desigual de capital cultural, disciplina emocional e reconhecimento social — e não de 'falta de mérito' nem de um suposto 'homem cordial' ou 'patrimonialismo' que demoniza o Estado enquanto oculta privilégios do mercado."
   },
   {
     "id": "SOC_V23_033",
@@ -62182,7 +62316,7 @@ window.LIBERATO_QUESTIONS = [
       "Nenhuma das assertivas está correta."
     ],
     "answer": 2,
-    "explanation": "I e II estão corretas. III contradiz a definição procedimental de Bobbio; IV inverte Schumpeter (para quem a democracia é método de competição entre elites pelo voto).",
+    "explanation": "I e II estão corretas: Robert Dahl emprega o termo *poliarquia* para democracias reais com competição pública e inclusão política, e a democracia participativa/deliberativa amplia a representação por meio de conselhos, conferências e controle social. III erra porque a definição procedimental de Norberto Bobbio exige regras claras e liberdades civis garantidas; IV inverte Joseph Schumpeter, que define a democracia elitista competitiva como disputa de elites pelo voto, e não participação direta diária.",
     "wrongReasons": [
       "A assertiva IV está incorreta por atribuir ao autor ou ao conceito uma tese que ele não sustenta.",
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
@@ -62192,7 +62326,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes"
+    "lessonId": "esp_47_soc_estado_democracia",
+    "deepNote": "Panorama da teoria democrática contemporânea: **Robert Dahl** (*poliarquia*: competição política + inclusão participativa), **Norberto Bobbio** (democracia procedimental fundada em regras claras e liberdades), **Joseph Schumpeter** (visão elitista competitiva centrada na disputa pelo voto) e **Carole Pateman / Boaventura de Sousa Santos** (democracia participativa e deliberativa com conselhos e controle social)."
   },
   {
     "id": "SOC_V23_034",
@@ -62210,7 +62345,7 @@ window.LIBERATO_QUESTIONS = [
       "Apenas III e IV estão corretas."
     ],
     "answer": 3,
-    "explanation": "I e II definem os pilares da divisão sexual do trabalho. III contraria indicadores empíricos do IBGE/IPEA; IV contradiz a sociologia do *care* de Hirata.",
+    "explanation": "I e II estão corretas: conforme Danièle Kergoat, Helena Hirata e Silvia Federici, a divisão sexual do trabalho opera pelos princípios da separação (atividades de homens vs. mulheres) e da hierarquia (maior valorização do trabalho masculino), apoiando-se no trabalho reprodutivo não remunerado que sustenta o capitalismo. III erra porque dados do IBGE/IPEA comprovam a persistência de desigualdades salariais e teto de vidro; IV erra porque Hirata analisa o trabalho de cuidado (*care*) em suas dimensões econômicas, de gênero e raciais.",
     "wrongReasons": [
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
@@ -62220,7 +62355,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos"
+    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos",
+    "deepNote": "A **divisão sexual do trabalho** (Danièle Kergoat, Helena Hirata e Silvia Federici) explica como o capitalismo se sustenta não apenas na exploração do trabalho assalariado, mas também no **trabalho reprodutivo e de cuidados (*care*)**, historicamente atribuído de forma gratuita ou mal remunerada às mulheres (sobretudo mulheres negras). Opera pelos princípios da **separação** (papéis masculinos vs. femininos) e da **hierarquia** (maior valorização econômica e simbólica do trabalho masculino)."
   },
   {
     "id": "SOC_V23_035",
@@ -62238,7 +62374,7 @@ window.LIBERATO_QUESTIONS = [
       "Apenas I e II estão corretas."
     ],
     "answer": 4,
-    "explanation": "I e II estão corretas. III ignora que o Estado neoliberal atua fortemente para garantir mercados e controle; IV inverte o conceito de desmercadorização.",
+    "explanation": "I e II estão corretas: David Harvey interpreta o neoliberalismo como projeto de restauração do poder de classe (privatizações, financeirização e flexibilização laboral), e Esping-Andersen classifica os regimes de bem-estar social pelo grau de desmercadorização dos direitos. III erra porque o Estado neoliberal não desaparece — ele atua fortemente para garantir mercados, propriedade e controle penal; IV inverte desmercadorização, que significa justamente garantir direitos sociais independentemente da compra no mercado.",
     "wrongReasons": [
       "As assertivas III e IV contêm inversões ou distorções teóricas explícitas, portanto qualquer combinação que as inclua está incorreta.",
       "A assertiva IV está incorreta por atribuir ao autor ou ao conceito uma tese que ele não sustenta.",
@@ -62248,7 +62384,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_48_soc_trabalho_uberizacao"
+    "lessonId": "esp_48_soc_trabalho_uberizacao",
+    "deepNote": "Três referências sobre *Welfare State* e neoliberalismo: **Gøsta Esping-Andersen** (classifica regimes de bem-estar — liberal, conservador e social-democrata — pelo grau de **desmercadorização** dos direitos sociais); **David Harvey** (neoliberalismo como restauração do poder de classe por privatizações e flexibilização, com Estado forte para mercados); e **Wendy Brown** (neoliberalismo como **racionalidade política** que transforma todos os cidadãos em 'capital humano' competitivo, corroendo a democracia)."
   },
   {
     "id": "SOC_V23_036",
@@ -62266,7 +62403,7 @@ window.LIBERATO_QUESTIONS = [
       "Todas as assertivas (I, II, III e IV) estão corretas."
     ],
     "answer": 0,
-    "explanation": "I e II estão corretas. III inverte Beauvoir (construção histórico-social, não biológica); IV contradiz a teoria da performatividade de gênero em Butler.",
+    "explanation": "I e II estão corretas: Joan Scott conceitua gênero como relação social baseada em diferenças percebidas entre os sexos e forma primária de significar relações de poder, enquanto Heleieth Saffioti analisa o nó indissociável entre patriarcado, racismo e capitalismo. III inverte Simone de Beauvoir, cuja frase 'não se nasce mulher: torna-se mulher' afirma a construção histórico-social (não biológica) do gênero; IV contradiz Judith Butler, para quem o gênero é performativo e construído discursivamente.",
     "wrongReasons": [
       "",
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
@@ -62276,7 +62413,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_56_soc_comparacao_desigualdades_direitos"
+    "lessonId": "esp_56_soc_comparacao_desigualdades_direitos",
+    "deepNote": "Quatro referências centrais nos estudos de gênero e feminismos: **Simone de Beauvoir** ('não se nasce mulher: torna-se mulher' — construção histórico-social, não destino biológico); **Joan Scott** (gênero como relação social e forma primária de significar poder); **Judith Butler** (performatividade de gênero — normas reiteradas discursivamente); e **Heleieth Saffioti** (nó indissociável patriarcado-racismo-capitalismo)."
   },
   {
     "id": "SOC_V23_037",
@@ -62294,7 +62432,7 @@ window.LIBERATO_QUESTIONS = [
       "Apenas II, III e IV estão corretas."
     ],
     "answer": 1,
-    "explanation": "I e II estão corretas. III inverte gentrificação (valorização imobiliária que expulsa moradores de baixa renda); IV contraria a ecologia política e a sociologia ambiental.",
+    "explanation": "I e II estão corretas: o 'direito à cidade' em Henri Lefebvre envolve a participação coletiva na produção democrática do espaço urbano, e a justiça ambiental (Henri Acselrad) denuncia a concentração desigual de riscos ecológicos sobre populações negras, indígenas e periféricas (racismo ambiental). III inverte o conceito de gentrificação, que é a valorização imobiliária que expulsa moradores de baixa renda; IV contraria a sociologia ambiental, que integra natureza, sociedade e conflitos territoriais.",
     "wrongReasons": [
       "A assertiva IV está incorreta por atribuir ao autor ou ao conceito uma tese que ele não sustenta.",
       "",
@@ -62304,7 +62442,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_48_soc_trabalho_uberizacao"
+    "lessonId": "esp_48_soc_trabalho_uberizacao",
+    "deepNote": "Quatro referências da sociologia urbana e socioambiental: **Henri Lefebvre** (o **direito à cidade** como apropriação coletiva e democrática do espaço urbano); **Raquel Rolnik** (financeirização da moradia, segregação e expulsão pela gentrificação); **Henri Acselrad** (justiça ambiental e **racismo ambiental**); e **Ailton Krenak** (crítica indígena à separação mercantil entre humanidade e natureza)."
   },
   {
     "id": "SOC_V23_038",
@@ -62350,7 +62489,7 @@ window.LIBERATO_QUESTIONS = [
       "Apenas III e IV estão corretas."
     ],
     "answer": 3,
-    "explanation": "I e II estão corretas. III confunde Estado laico (neutralidade e liberdade religiosa) com Estado ateu/antirreligioso; IV contradiz toda a sociologia da religião de Weber.",
+    "explanation": "I e II estão corretas: para Durkheim, a religião organiza o mundo entre o sagrado e o profano e promove coesão moral, enquanto autores contemporâneos como Peter Berger e José Casanova mostram que a modernidade não eliminou a religião, que permanece ativa na esfera pública (desprivatização). III confunde Estado laico (neutralidade estatal e liberdade de crença) com Estado antirreligioso; IV contradiz Max Weber, cuja obra clássica demonstra justamente a afinidade entre éticas religiosas e condutas econômicas.",
     "wrongReasons": [
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
@@ -62360,7 +62499,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho"
+    "lessonId": "esp_05_soc_classicos",
+    "deepNote": "A **Sociologia da Religião** reúne abordagens complementares: em **Durkheim**, a religião divide o mundo entre sagrado e profano e promove coesão moral; em **Weber**, éticas religiosas mantêm afinidades eletivas com condutas econômicas (como a ética protestante e o espírito do capitalismo); já **Peter Berger** (em sua revisão posterior) e **José Casanova** mostram que a modernidade não eliminou a religião, que segue ativa na esfera pública — o que convive com o **Estado laico** (neutro e garantidor da liberdade de crença, jamais antirreligioso)."
   },
   {
     "id": "SOC_V23_040",
@@ -62388,7 +62528,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_56_soc_comparacao_desigualdades_direitos"
+    "lessonId": "esp_35_soc_metodos_pesquisa",
+    "deepNote": "Na pesquisa em Ciências Sociais, **observação participante**, **entrevistas em profundidade** e **questionários estatísticos** são técnicas complementares (triangulação metodológica). A ética em pesquisa com seres humanos exige consentimento livre e esclarecido, sigilo/anonimato dos participantes e proteção redobrada quando envolve crianças e adolescentes."
   },
   {
     "id": "SOC_V23_041",
@@ -62490,7 +62631,7 @@ window.LIBERATO_QUESTIONS = [
       "Apenas III e IV estão corretas."
     ],
     "answer": 3,
-    "explanation": "I e II estão corretas. III cai no mito da neutralidade algorítmica; IV contradiz a Lei nº 14.533/2023, que inclui letramento digital crítico e cidadania digital.",
+    "explanation": "I e II estão corretas: Shoshana Zuboff define o 'capitalismo de vigilância' pela extração de dados comportamentais para prever e moldar condutas, e algoritmos orientados a engajamento amplificam bolhas informacionais e polarização. III cai no mito da neutralidade algorítmica, já que algoritmos reproduzem vieses sociais presentes nos dados e no desenho técnico; IV contraria a Lei nº 14.533/2023 (Política Nacional de Educação Digital), que inclui letramento digital crítico e cidadania digital.",
     "wrongReasons": [
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
@@ -62500,7 +62641,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_40_soc_frankfurt_habermas"
+    "lessonId": "esp_40_soc_frankfurt_habermas",
+    "deepNote": "O debate contemporâneo sobre **plataformas digitais e esfera pública** (**Shoshana Zuboff**, Evgeny Morozov e Sérgio Amadeu) desmonta o mito da neutralidade algorítmica: sistemas orientados por engajamento lucram com a extração de dados e amplificam bolhas e desinformação, tornando central o letramento digital crítico previsto na Lei nº 14.533/2023."
   },
   {
     "id": "SOC_V23_045",
@@ -62518,7 +62660,7 @@ window.LIBERATO_QUESTIONS = [
       "Apenas I e II estão corretas."
     ],
     "answer": 4,
-    "explanation": "I e II traduzem com rigor Victor Nunes Leal. III erra na localização histórica e espacial; IV descreve o universalismo de procedimentos, oposto ao clientelismo.",
+    "explanation": "I e II estão corretas: em *Coronelismo, Enxada e Voto*, Victor Nunes Leal mostra que o coronelismo nasce do compromisso entre um poder privado rural decadente e um poder público fortalecido, operando via 'voto de cabresto' e controle de favores locais na Primeira República. III erra ao situar o coronelismo como fenômeno urbano pós-1988; IV descreve o universalismo de procedimentos, que é exatamente o oposto da troca personalizada do clientelismo.",
     "wrongReasons": [
       "As assertivas III e IV contêm inversões ou distorções teóricas explícitas, portanto qualquer combinação que as inclua está incorreta.",
       "A assertiva IV está incorreta por atribuir ao autor ou ao conceito uma tese que ele não sustenta.",
@@ -62528,7 +62670,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes"
+    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes",
+    "deepNote": "Em *Coronelismo, Enxada e Voto* (1949), **Victor Nunes Leal** demonstra que o coronelismo na Primeira República não era sinal de poder privado absoluto, mas um **compromisso de troca** entre coronéis rurais economicamente enfraquecidos e governos estaduais fortalecidos (votos de cabresto em troca de verbas, cargos e controle local). Difere totalmente do universalismo impessoal de direitos."
   },
   {
     "id": "SOC_V23_046",
@@ -62546,7 +62689,7 @@ window.LIBERATO_QUESTIONS = [
       "Todas as assertivas (I, II, III e IV) estão corretas."
     ],
     "answer": 0,
-    "explanation": "I e II estão corretas. III e IV contradizem os efeitos jurídicos e sociológicos documentados sobre pejotização e contrato intermitente.",
+    "explanation": "I e II estão corretas: estudos de Graça Druck, Maria Augusta Tavares e José Dari Krein demonstram que a terceirização irrestrita fragmenta sindicatos, aumenta a rotatividade e os acidentes, e que a informalidade é funcional à redução de custos na acumulação capitalista periférica. III erra porque a pejotização retira direitos trabalhistas e previdenciários típicos da CLT; IV erra porque o contrato intermitente (Reforma Trabalhista de 2017) remunera apenas pelas horas efetivamente convocadas, sem garantia de salário mensal fixo.",
     "wrongReasons": [
       "",
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
@@ -62556,7 +62699,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos"
+    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos",
+    "deepNote": "Os estudos de **Graça Druck**, **Maria Augusta Tavares** e **José Dari Krein** sobre o trabalho no Brasil mostram que terceirização irrestrita, pejotização e trabalho intermitente reduzem o alcance da proteção da CLT, fragmentam sindicatos e articulam a informalidade diretamente à acumulação capitalista."
   },
   {
     "id": "SOC_V23_047",
@@ -62602,7 +62746,7 @@ window.LIBERATO_QUESTIONS = [
       "Nenhuma das assertivas está correta."
     ],
     "answer": 2,
-    "explanation": "I e II estão corretas. III contraria o art. 2º § 1º da LBI (avaliação multiprofissional e interdisciplinar); IV contradiz o paradigma da educação inclusiva.",
+    "explanation": "I e II estão corretas: o modelo social da deficiência (incorporado pela LBI — Lei nº 13.146/2015) entende a deficiência na interação entre impedimentos de longo prazo e barreiras sociais, e o capacitismo é a discriminação que hierarquiza corpos segundo um padrão normativo. III erra porque o art. 2º, § 1º, da LBI exige avaliação biopsicossocial realizada por equipe multiprofissional e interdisciplinar (não apenas laudo médico); IV contraria o paradigma da educação inclusiva na rede regular.",
     "wrongReasons": [
       "A assertiva IV está incorreta por atribuir ao autor ou ao conceito uma tese que ele não sustenta.",
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
@@ -62612,7 +62756,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_37_soc_weber"
+    "lessonId": "esp_33_didatica_inclusao_diversidade",
+    "deepNote": "A **Sociologia da Deficiência** e a **LBI (Lei nº 13.146/2015)** adotam o **modelo social**: a deficiência não é apenas uma condição biomédica individual, mas resulta da interação entre impedimentos de longo prazo e barreiras arquitetônicas, comunicacionais, tecnológicas e atitudinais (capacitismo). Por isso, o art. 2º, § 1º, da LBI exige avaliação **biopsicossocial** por equipe multiprofissional e interdisciplinar."
   },
   {
     "id": "SOC_V23_049",
@@ -62630,7 +62775,7 @@ window.LIBERATO_QUESTIONS = [
       "Apenas III e IV estão corretas."
     ],
     "answer": 3,
-    "explanation": "I e II refletem com rigor Simmel. III inverte o papel do dinheiro na metrópole; IV contraria a sociologia do conflito de Simmel (o conflito é também forma de sociação).",
+    "explanation": "I e II estão corretas: em *A Metrópole e a Vida Mental*, Georg Simmel explica a atitude *blasé* como defesa psíquica diante do excesso de estímulos urbanos e da economia monetária, e define a sociedade como processo dinâmico de *sociação* (formas de interação recíproca entre indivíduos). III erra porque, para Simmel, o dinheiro torna as relações mais impessoais, objetivas e calculáveis (e não mais afetivas); IV erra porque, na sociologia simmeliana, o conflito também é uma forma de sociação capaz de integrar grupos e definir fronteiras.",
     "wrongReasons": [
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
@@ -62640,7 +62785,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho"
+    "lessonId": "esp_06_soc_contemporaneas",
+    "deepNote": "Georg Simmel (1858–1918) é um dos fundadores da microssociologia alemã. Diferentemente de Durkheim (que parte dos fatos sociais coletivos), Simmel entende a sociedade como **sociação**: a rede viva de interações recíprocas entre indivíduos. Em *A Metrópole e a Vida Mental* (1903), explica que o bombardeio constante de estímulos na grande cidade e o domínio da economia monetária (tudo reduzido a números e preço) levam o indivíduo urbano a desenvolver a **atitude blasé** — uma postura de indiferença e reserva usada como proteção psíquica. Além disso, para Simmel, o **conflito** não é apenas destrutivo: ele também é uma forma de sociação que organiza identidades, resolve tensões e fortalece a coesão interna dos grupos."
   },
   {
     "id": "SOC_V23_050",
@@ -62658,7 +62804,7 @@ window.LIBERATO_QUESTIONS = [
       "Apenas I e II estão corretas."
     ],
     "answer": 4,
-    "explanation": "I e II estão corretas. III inverte Becker (o desvio é criado pela aplicação de regras e rótulos por grupos sociais); IV restringe indevidamente os três tipos de estigma em Goffman.",
+    "explanation": "I e II estão corretas: Erving Goffman usa a metáfora dramatúrgica (fachada, palco e bastidores) para explicar a gestão de impressões na vida cotidiana e define 'instituição total' como espaço fechado que promove a mortificação do eu sob uma única autoridade. III inverte a teoria da rotulação (*labeling theory*) de Howard Becker, para quem o desvio não é biológico, mas criado pela aplicação social de regras e rótulos; IV erra porque Goffman classifica o estigma em três tipos (deformidades físicas, culpas de caráter e estigmas tribais de raça/religião/nação).",
     "wrongReasons": [
       "As assertivas III e IV contêm inversões ou distorções teóricas explícitas, portanto qualquer combinação que as inclua está incorreta.",
       "A assertiva IV está incorreta por atribuir ao autor ou ao conceito uma tese que ele não sustenta.",
@@ -62668,7 +62814,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_37_soc_weber"
+    "lessonId": "esp_06_soc_contemporaneas",
+    "deepNote": "Erving Goffman e o Interacionismo Simbólico (George Herbert Mead e Howard Becker) investigam como os significados sociais nascem nas interações face a face. Em *A Representação do Eu na Vida Cotidiana*, Goffman usa a metáfora do **teatro** (palco, bastidores e fachada) para mostrar como administramos a impressão que causamos aos outros. Em *Manicômios, Prisões e Conventos*, analisa as **instituições totais**, nas quais o sujeito vive isolado sob uma única autoridade e sofre a 'mortificação do eu'. Em *Estigma*, distingue três tipos de estigma (físicos, de caráter e tribais/identitários). Já Howard Becker, na **teoria da rotulação** (*labeling theory*), demonstra que o desvio não está 'dentro' do ato: um comportamento torna-se desviante quando grupos com poder criam regras e aplicam o rótulo de *outsider* a quem as infringe."
   },
   {
     "id": "SOC_V23_051",
@@ -62686,7 +62833,7 @@ window.LIBERATO_QUESTIONS = [
       "Todas as assertivas (I, II, III e IV) estão corretas."
     ],
     "answer": 0,
-    "explanation": "I e II estão corretas. III inverte o rompimento constitucional de 1988; IV contraria a abrangência nacional da Lei nº 11.645/2008.",
+    "explanation": "I e II estão corretas: a Constituição de 1988 rompeu com o paradigma assimilacionista ao reconhecer aos povos indígenas sua organização social, línguas, culturas e direitos originários sobre as terras tradicionalmente ocupadas, onde território articula vida física, memória e cosmologia. III erra ao afirmar que a CF/88 reforçou a assimilação do antigo Estatuto do Índio (1973); IV erra porque a Lei nº 11.645/2008 torna obrigatório o ensino de história e cultura indígena em toda a educação básica nacional, e não apenas na região Norte.",
     "wrongReasons": [
       "",
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
@@ -62696,7 +62843,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_37_soc_weber"
+    "lessonId": "esp_46_soc_genero_racismo_violencia",
+    "deepNote": "A **Constituição Federal de 1988** (Arts. 231 e 232) promoveu uma virada histórica ao abandonar o paradigma assimilacionista do antigo Estatuto do Índio (1973), reconhecendo aos povos indígenas o direito permanente à diferença cultural e os **direitos originários** sobre as terras tradicionalmente ocupadas. No currículo escolar, a **Lei nº 11.645/2008** tornou obrigatório o estudo da história e cultura indígena em toda a educação básica do país."
   },
   {
     "id": "SOC_V23_052",
@@ -62752,7 +62900,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos"
+    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos",
+    "deepNote": "Em *A Grande Transformação* (1944), **Karl Polanyi** mostra que a economia sempre esteve 'enraizada' (*embedded*) nas relações sociais, até o capitalismo tentar criar um mercado autorregulado tratando **terra, trabalho e dinheiro** como **mercadorias fictícias** (pois não foram produzidos para venda). Essa mercantilização destrói o tecido social e provoca um **duplo movimento**: a sociedade se mobiliza para criar regulações e proteção social contra os excessos do mercado."
   },
   {
     "id": "SOC_V23_054",
@@ -62770,7 +62919,7 @@ window.LIBERATO_QUESTIONS = [
       "Apenas III e IV estão corretas."
     ],
     "answer": 3,
-    "explanation": "I e II sintetizam Nancy Fraser. III e IV contrariam sua crítica ao deslocamento unilateral e sua tese de que gênero e raça são categorias bivalentes.",
+    "explanation": "I e II estão corretas: Nancy Fraser propõe uma teoria bidimensional (e depois tridimensional) da justiça social que combina redistribuição econômica, reconhecimento cultural e representação política, guiada pelo princípio da 'paridade de participação' na vida pública. III erra porque Fraser critica justamente o abandono da redistribuição em favor de lutas puramente identitárias; IV erra porque, para a autora, gênero e raça são categorias bivalentes — envolvem simultaneamente injustiças econômicas e culturais.",
     "wrongReasons": [
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
@@ -62780,7 +62929,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_56_soc_comparacao_desigualdades_direitos"
+    "lessonId": "esp_56_soc_comparacao_desigualdades_direitos",
+    "deepNote": "Nancy Fraser é uma das principais teóricas críticas contemporâneas. Ela propõe um modelo **tridimensional de justiça social** guiado pelo princípio da **paridade de participação** (todos devem poder participar como iguais na vida pública): 1) **Redistribuição** (justiça econômica contra exploração e pobreza); 2) **Reconhecimento** (justiça cultural contra desrespeito e estigmas); 3) **Representação** (justiça política quanto a quem tem voz nas decisões). Para Fraser, gênero e raça são **categorias bivalentes** — exigem simultaneamente redistribuição e reconhecimento."
   },
   {
     "id": "SOC_V23_055",
@@ -62798,7 +62948,7 @@ window.LIBERATO_QUESTIONS = [
       "Apenas I e II estão corretas."
     ],
     "answer": 4,
-    "explanation": "I e II refletem fielmente *A Imaginação Sociológica*. III inverte o exemplo clássico de Mills sobre desemprego; IV contradiz o artesanato intelectual rigoroso defendido pelo autor.",
+    "explanation": "I e II estão corretas: para C. Wright Mills, a *Imaginação Sociológica* conecta biografia individual e história coletiva (mostrando como problemas pessoais se ligam a questões públicas estruturais) e critica tanto a 'Grande Teoria' (abstração sem empiria) quanto o 'empirismo abstrato' (técnica sem reflexão histórica). III inverte o exemplo clássico de Mills, para quem o desemprego em massa é questão estrutural e não falha individual; IV erra porque Mills defende rigor metodológico e artesanato intelectual.",
     "wrongReasons": [
       "As assertivas III e IV contêm inversões ou distorções teóricas explícitas, portanto qualquer combinação que as inclua está incorreta.",
       "A assertiva IV está incorreta por atribuir ao autor ou ao conceito uma tese que ele não sustenta.",
@@ -62808,7 +62958,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_04_soc_metodologia_pesquisa",
+    "deepNote": "Em *A Imaginação Sociológica* (1959), Charles Wright Mills define a tarefa central da Sociologia como a capacidade de ligar **biografia individual** e **história social**, distinguindo 'inquietações pessoais de meio' (um desempregado isolado) de 'questões públicas da estrutura social' (milhões de desempregados em uma crise econômica). Mills critica dois desvios acadêmicos: a **Grande Teoria** (conceitos excessivamente abstratos e vazios) e o **empirismo abstrato** (técnicas estatísticas descoladas de teoria e contexto histórico)."
   },
   {
     "id": "SOC_V23_056",
@@ -62826,7 +62977,7 @@ window.LIBERATO_QUESTIONS = [
       "Todas as assertivas (I, II, III e IV) estão corretas."
     ],
     "answer": 0,
-    "explanation": "I e II estão corretas. III contradiz a distinção entre colonialismo (político-administrativo) e colonialidade (estrutura persistente); IV inverte *Pele Negra, Máscaras Brancas*.",
+    "explanation": "I e II estão corretas: Aníbal Quijano formula a 'colonialidade do poder' para mostrar que hierarquias raciais, econômicas e epistêmicas persistem após o fim do colonialismo formal, e a crítica ao eurocentrismo propõe 'ecologias de saberes' (Boaventura). III erra ao confundir o fim jurídico-administrativo do colonialismo no século XIX com o desaparecimento da colonialidade; IV inverte Frantz Fanon, que em *Pele Negra, Máscaras Brancas* analisa profundamente os impactos psíquicos e identitários do racismo colonial.",
     "wrongReasons": [
       "",
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
@@ -62836,7 +62987,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes"
+    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes",
+    "deepNote": "Os estudos **decoloniais** (Aníbal Quijano, Walter Mignolo, Boaventura de Sousa Santos) e **pós-coloniais** (Frantz Fanon) distinguem **colonialismo** (domínio político-administrativo encerrado formalmente com as independências) de **colonialidade** (estrutura persistente de poder, saber e ser que mantém hierarquias raciais e eurocêntricas). Em *Pele Negra, Máscaras Brancas*, Fanon analisa como o racismo colonial molda inclusive a subjetividade dos colonizados."
   },
   {
     "id": "SOC_V23_057",
@@ -62854,7 +63006,7 @@ window.LIBERATO_QUESTIONS = [
       "Apenas II, III e IV estão corretas."
     ],
     "answer": 1,
-    "explanation": "I e II estão corretas. III inverte o clássico ensaio *Do Artifacts Have Politics?* de Winner; IV contraria a integração CTS na EPT.",
+    "explanation": "I e II estão corretas: os Estudos Sociais da Ciência e Tecnologia (CTS) rejeitam o determinismo tecnológico e o mito da neutralidade dos artefatos, enquanto a tecnologia social (Renato Dagnino) propõe soluções participativas e inclusivas voltadas à autonomia comunitária. III inverte Langdon Winner (*Do Artifacts Have Politics?*), que demonstra como objetos e infraestruturas incorporam escolhas políticas e efeitos de exclusão; IV contraria a perspectiva CTS na EPT, que integra formação técnica e reflexão ética/sociológica.",
     "wrongReasons": [
       "A assertiva IV está incorreta por atribuir ao autor ou ao conceito uma tese que ele não sustenta.",
       "",
@@ -62864,7 +63016,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos"
+    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos",
+    "deepNote": "Os **Estudos Sociais da Ciência e Tecnologia (CTS)** — com autores como Bruno Latour, Langdon Winner e, no Brasil, Renato Dagnino — desmontam dois mitos comuns: o da **neutralidade científica/tecnológica** e o do **determinismo tecnológico**. Langdon Winner mostrou em *Do Artifacts Have Politics?* que até o desenho físico de pontes, máquinas e algoritmos embute decisões políticas. Já Renato Dagnino propõe a **Tecnologia Social** como alternativa participativa, acessível e inclusiva à tecnologia convencional orientada apenas ao lucro."
   },
   {
     "id": "SOC_V23_058",
@@ -62882,7 +63035,7 @@ window.LIBERATO_QUESTIONS = [
       "Nenhuma das assertivas está correta."
     ],
     "answer": 2,
-    "explanation": "I e II sintetizam Comte. III confunde Comte com Marx; IV ignora a pluralidade paradigmática (Weber, Marx, escola interpretativa).",
+    "explanation": "I e II estão corretas: Auguste Comte formulou a Lei dos Três Estados (teológico, metafísico e positivo) propondo o estudo científico da sociedade por leis empíricas e sintetizou seu projeto no lema 'Ordem e Progresso', que influenciou a República brasileira. III erra ao confundir o positivismo reformista/conservador de Comte com o materialismo dialético revolucionário de Karl Marx; IV erra porque a sociologia posterior diversificou-se amplamente (sociologia compreensiva de Weber, teoria crítica, construtivismo).",
     "wrongReasons": [
       "A assertiva IV está incorreta por atribuir ao autor ou ao conceito uma tese que ele não sustenta.",
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
@@ -62910,7 +63063,7 @@ window.LIBERATO_QUESTIONS = [
       "Apenas III e IV estão corretas."
     ],
     "answer": 3,
-    "explanation": "I e II refletem Veiga e Paro. III reduz a gestão democrática ao ato eleitoral; IV confunde autonomia relativa com soberania contra a lei.",
+    "explanation": "I e II estão corretas: para Ilma Passos Veiga, o PPP é uma construção coletiva contínua da intencionalidade educativa (não um papel burocrático arquivado), e para Vitor Paro a administração escolar democrática difere da gestão empresarial porque busca formação emancipatória, não lucro. III erra ao reduzir gestão democrática à eleição de diretores, excluindo conselhos e grêmios; IV erra porque a autonomia escolar é relativa e deve respeitar integralmente os princípios constitucionais e a LDB.",
     "wrongReasons": [
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
       "A assertiva III está incorreta por inverter ou distorcer o conceito sociológico central tratado na questão.",
@@ -62920,7 +63073,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_52_soc_comparacao_reproducao_emancipacao"
+    "lessonId": "esp_28_didatica_curriculo_ppp",
+    "deepNote": "Para **Ilma Passos Alencastro Veiga**, o **Projeto Político-Pedagógico (PPP)** é construção coletiva contínua da intencionalidade educativa da escola (jamais mera burocracia). Já **Vitor Henrique Paro** (**Vitor Paro**) demonstra que a gestão escolar democrática difere radicalmente da administração empresarial capitalista porque seu objetivo é a formação humana emancipatória — e não o lucro — exigindo conselhos escolares, grêmios e participação efetiva da comunidade."
   },
   {
     "id": "SOC_V23_060",
@@ -62938,7 +63092,7 @@ window.LIBERATO_QUESTIONS = [
       "Apenas I e II estão corretas."
     ],
     "answer": 4,
-    "explanation": "I e II estão corretas. III erra (a DUDH inclui trabalho, educação, saúde e seguridade); IV inverte o multiculturalismo emancipatório.",
+    "explanation": "I e II estão corretas: Hannah Arendt destaca o 'direito a ter direitos' como dependência de pertencimento a uma comunidade política garantidora, e Norberto Bobbio afirma que os direitos humanos são conquistas históricas cujo maior desafio atual é a proteção efetiva. III erra porque a Declaração Universal de 1948 inclui direitos econômicos, sociais e culturais (trabalho, educação, saúde, seguridade); IV inverte o multiculturalismo emancipatório (Boaventura), que defende diálogo intercultural horizontal contra hierarquias eurocêntricas.",
     "wrongReasons": [
       "As assertivas III e IV contêm inversões ou distorções teóricas explícitas, portanto qualquer combinação que as inclua está incorreta.",
       "A assertiva IV está incorreta por atribuir ao autor ou ao conceito uma tese que ele não sustenta.",
@@ -62948,7 +63102,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_56_soc_comparacao_desigualdades_direitos"
+    "lessonId": "esp_56_soc_comparacao_desigualdades_direitos",
+    "deepNote": "O debate contemporâneo sobre **Direitos Humanos** reúne três referências essenciais para provas: **Hannah Arendt** ('o direito a ter direitos' exige pertencimento a uma comunidade política que os assegure); **Norberto Bobbio** (direitos humanos são construções históricas, e o desafio atual é efetivá-los); e **Boaventura de Sousa Santos** (multiculturalismo emancipatório e diálogo intercultural contra imposições eurocêntricas)."
   },
   {
     "id": "SOC_V23_061",
@@ -63032,7 +63187,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_36_soc_durkheim"
+    "lessonId": "esp_36_soc_durkheim",
+    "deepNote": "Comparação entre **Émile Durkheim** e **Pierre Bourdieu** sobre interiorização de disposições: ambos rejeitam o individualismo voluntarista, mostrando que a sociedade molda profundamente o sujeito. A diferença central está no conflito de classe: **Durkheim** enfatiza a socialização e a educação moral como integração consensual à consciência coletiva; **Bourdieu**, por meio do conceito de **habitus**, demonstra que as disposições interiorizadas variam segundo a posição de classe e reproduzem hierarquias e dominação simbólica."
   },
   {
     "id": "SOC_V23_064",
@@ -63144,7 +63300,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_40_soc_frankfurt_habermas"
+    "lessonId": "esp_40_soc_frankfurt_habermas",
+    "deepNote": "Diálogo crítico entre **Max Weber** e **Jürgen Habermas**: Weber diagnosticou a modernidade como expansão implacável da **racionalidade instrumental** (cálculo meios-fins), prendendo os sujeitos na 'jaula de ferro' burocrática. **Habermas** recusa esse pessimismo unilateral ao distinguir duas racionalidades: a **instrumental/sistêmica** (Estado e mercado) e a **racionalidade comunicativa** (voltada ao entendimento intersubjetivo no 'mundo da vida'), defendendo que a democracia pode resistir à colonização do mundo da vida pelo sistema."
   },
   {
     "id": "SOC_V23_068",
@@ -63368,7 +63525,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_36_soc_durkheim"
+    "lessonId": "esp_36_soc_durkheim",
+    "deepNote": "Comparação direta entre **Alexis de Tocqueville** (*A Democracia na América*) e **Émile Durkheim** (*Da Divisão do Trabalho Social*): ambos analisam os riscos do individualismo na modernidade, mas por caminhos distintos. **Tocqueville** alerta que a igualdade democrática pode gerar retraimento à vida privada e a 'tirania da maioria' (ou despotismo brando), propondo como antídoto a vida associativa livre e a descentralização política. **Durkheim**, por sua vez, distingue o individualismo egoísta (anômico) do **individualismo moral** (culto à dignidade da pessoa humana), sustentando que a coesão nas sociedades modernas depende da solidariedade orgânica, de normas morais compartilhadas e de grupos profissionais/instituições mediadoras."
   },
   {
     "id": "SOC_V23_076",
@@ -63396,7 +63554,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_38_soc_marx"
+    "lessonId": "esp_38_soc_marx",
+    "deepNote": "Aproximação e diferença entre **Karl Marx** e **Karl Polanyi**: ambos criticam a naturalização do mercado capitalista e seus efeitos destrutivos sobre os trabalhadores. **Marx** analisa a exploração estrutural da mais-valia na esfera da produção e propõe a superação revolucionária do capitalismo; **Polanyi** (*A Grande Transformação*) foca a tentativa histórica de criar um mercado autorregulado tratando terra, trabalho e dinheiro como **mercadorias fictícias**, gerando o 'duplo movimento' de autoproteção social via regulação pública."
   },
   {
     "id": "SOC_V23_077",
@@ -63508,7 +63667,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_52_soc_comparacao_reproducao_emancipacao"
+    "lessonId": "esp_52_soc_comparacao_reproducao_emancipacao",
+    "deepNote": "**Michael Apple** contrapõe-se frontalmente à pedagogia tecnicista ao demonstrar que o currículo e os livros didáticos não são instrumentos neutros: representam um 'conhecimento oficial' resultante de disputas ideológicas, econômicas e culturais sobre o que vale a pena ensinar."
   },
   {
     "id": "SOC_V23_081",
@@ -63956,7 +64116,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos"
+    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos",
+    "deepNote": "Na sociologia econômica do trabalho, o **desemprego conjuntural** (ou cíclico) decorre de recessões econômicas passageiras e tende a recuar com a retomada do crescimento; já o **desemprego estrutural** resulta de mudanças profundas na base técnica e organizacional da produção (automação, robótica, reestruturação produtiva), eliminando postos de forma permanente e exigindo políticas de requalificação e proteção social."
   },
   {
     "id": "SOC_V23_097",
@@ -64012,7 +64173,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_50_soc_pensamento_negro_ensino"
+    "lessonId": "esp_50_soc_pensamento_negro_ensino",
+    "deepNote": "Na tipologia de **Silvio Almeida**, o **racismo individualista** vê o problema como falha moral isolada; o **institucional** identifica mecanismos internos de exclusão em órgãos públicos e privados; já o **estrutural** explica que as próprias instituições são racistas porque a estrutura histórica, econômica e política da sociedade é racista."
   },
   {
     "id": "SOC_V23_099",
@@ -64124,7 +64286,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho"
+    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho",
+    "deepNote": "Ruptura entre o **contratualismo moderno** (Hobbes, Locke, Rousseau) e a **Sociologia clássica** (Durkheim, Marx, Weber): os contratualistas explicavam a origem da sociedade e do Estado a partir de indivíduos abstratos em um 'estado de natureza' que firmam racionalmente um contrato social. Já os clássicos da Sociologia rejeitam essa ficção individualista, demonstrando que o indivíduo só se constitui dentro de relações sociais, históricas e materiais concretas."
   },
   {
     "id": "SOC_V23_103",
@@ -64152,7 +64315,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho"
+    "lessonId": "esp_51_soc_comparacao_classicos_estado_trabalho",
+    "deepNote": "Oposição entre **estrutural-funcionalismo** (Émile Durkheim e Talcott Parsons) e **teorias do conflito** (Karl Marx e tradições críticas): para **Durkheim e Parsons**, a sociedade é um sistema integrado de instituições que cumprem funções para manter o equilíbrio, o consenso normativo e a estabilidade (conflitos são vistos como disfunções ou anomia). Para as **teorias do conflito**, a desigualdade, a luta de classes e as disputas de poder são estruturais e constituem o próprio motor da mudança histórica."
   },
   {
     "id": "SOC_V23_104",
@@ -64208,7 +64372,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura",
+    "deepNote": "Em *A Identidade Cultural na Pós-Modernidade*, **Stuart Hall** distingue três concepções históricas de sujeito: o **sujeito do Iluminismo** (centrado, unificado e racional), o **sujeito sociológico** (formado na interação com a cultura) e o **sujeito pós-moderno**, cuja identidade é fragmentada, móvel, histórica e continuamente deslocada pela globalização e pela diáspora."
   },
   {
     "id": "SOC_V23_106",
@@ -64310,7 +64475,7 @@ window.LIBERATO_QUESTIONS = [
       "A economia solidária proíbe o uso de tecnologia moderna em cooperativas produtivas."
     ],
     "answer": 3,
-    "explanation": "Autogestão, propriedade coletiva e cooperação solidária distinguem o empreendimento solidário da firma capitalista heterogerida.",
+    "explanation": "Para Paul Singer, a economia solidária distingue-se estruturalmente da empresa capitalista pela posse coletiva dos meios de produção, pela autogestão democrática (um sócio, um voto) e pela repartição solidária dos resultados, superando a divisão hierárquica entre proprietários e assalariados.",
     "wrongReasons": [
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Autogestão, propriedade coletiva e cooperação solidária distinguem o empreendimento solidário da firma capitalista heterogerida.",
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Autogestão, propriedade coletiva e cooperação solidária distinguem o empreendimento solidário da firma capitalista heterogerida.",
@@ -64320,7 +64485,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos"
+    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos",
+    "deepNote": "O economista **Paul Singer** é a principal referência brasileira sobre **Economia Solidária**. Diferentemente da empresa capitalista (heterogestão: patrões decidem e ficam com o lucro; empregados obedecem por salário), os empreendimentos solidários (cooperativas, associações, fábricas recuperadas) baseiam-se na **autogestão democrática** (um sócio, um voto), na propriedade coletiva e na distribuição equitativa das sobras."
   },
   {
     "id": "SOC_V23_110",
@@ -64348,7 +64514,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos"
+    "lessonId": "esp_37_soc_weber"
   },
   {
     "id": "SOC_V23_111",
@@ -64376,7 +64542,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_41_soc_foucault_elias"
+    "lessonId": "esp_41_soc_foucault_elias",
+    "deepNote": "Diálogo entre **Michel Foucault** e **Achille Mbembe**: Foucault formulou o conceito de **biopolítica** para descrever o poder moderno focado em 'fazer viver e deixar morrer' (gestão estatística da saúde, natalidade e produtividade das populações). **Achille Mbembe** expande e critica essa noção com o conceito de **necropolítica**, mostrando que, especialmente em contextos coloniais e pós-coloniais, o poder soberano também opera para decidir quem pode viver e quem deve morrer, submetendo populações racializadas a 'mundos de morte'."
   },
   {
     "id": "SOC_V23_112",
@@ -64404,7 +64571,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_56_soc_comparacao_desigualdades_direitos"
+    "lessonId": "esp_08_soc_desigualdades",
+    "deepNote": "Em *Desenvolvimento como Liberdade*, o economista e filósofo **Amartya Sen** critica medir o desenvolvimento apenas pelo PIB ou pela renda per capita. Para ele, a renda é apenas um meio; o verdadeiro desenvolvimento consiste na expansão das **liberdades substantivas** e das **capacidades** (*capabilities*) das pessoas de escolher e viver a vida que têm razão para valorizar (saúde, educação, segurança, participação política). Essa abordagem inspirou diretamente a criação do **IDH**."
   },
   {
     "id": "SOC_V23_113",
@@ -64450,7 +64618,7 @@ window.LIBERATO_QUESTIONS = [
       "A Educação Integral dispensa infraestrutura escolar, alimentação e valorização docente."
     ],
     "answer": 3,
-    "explanation": "Tempo ampliado sem projeto emancipatório pode ser mero depósito; Educação Integral é concepção de formação humana omnilateral.",
+    "explanation": "A distinção é decisiva em provas de educação: **Educação Integral** é uma concepção pedagógica voltada ao desenvolvimento humano multidimensional (intelectual, crítico, corporal, ético e cidadão); já **Educação em Tempo Integral** refere-se à ampliação da carga horária diária (≥ 7h), que só realiza educação integral se articulada a um projeto pedagógico emancipatório.",
     "wrongReasons": [
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Tempo ampliado sem projeto emancipatório pode ser mero depósito; Educação Integral é concepção de formação humana omnilateral.",
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Tempo ampliado sem projeto emancipatório pode ser mero depósito; Educação Integral é concepção de formação humana omnilateral.",
@@ -64478,7 +64646,7 @@ window.LIBERATO_QUESTIONS = [
       "Canclini demonstra que, na América Latina, o culto, o popular tradicional e o massivo midiático não existem em compartimentos puros, mas se cruzam em processos dinâmicos de hibridação cultural e consumo."
     ],
     "answer": 4,
-    "explanation": "Canclini analisa as hibridações e defende que 'o consumo serve para pensar', superando oposições binárias simplistas.",
+    "explanation": "Em *Culturas Híbridas*, Néstor García Canclini demonstra que, na América Latina, o culto, o popular tradicional e o massivo midiático não existem como compartimentos puros e isolados, mas se entrecruzam em processos dinâmicos de hibridação cultural nos quais o próprio consumo funciona como espaço de disputa simbólica ('o consumo serve para pensar').",
     "wrongReasons": [
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Canclini analisa as hibridações e defende que 'o consumo serve para pensar', superando oposições binárias simplistas.",
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Canclini analisa as hibridações e defende que 'o consumo serve para pensar', superando oposições binárias simplistas.",
@@ -64488,7 +64656,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura",
+    "deepNote": "Em *Culturas Híbridas*, o antropólogo **Néstor García Canclini** mostra que na América Latina não existem fronteiras rígidas entre cultura 'erudita/culta', 'popular tradicional' e 'massiva/midiática'. Essas esferas se misturam continuamente em processos de **hibridação cultural** (como o artesanato indígena vendido em plataformas digitais). Além disso, Canclini defende que 'o consumo serve para pensar', pois consumir também expressa cidadania, identidade e pertencimento."
   },
   {
     "id": "SOC_V23_116",
@@ -64590,7 +64759,7 @@ window.LIBERATO_QUESTIONS = [
       "A superação definitiva do consumo midiático passivo graças à interatividade das plataformas comerciais."
     ],
     "answer": 0,
-    "explanation": "O modelo de negócios baseado em engajamento e extração de dados combina pseudo-individualização com confinamento informacional.",
+    "explanation": "O caso conecta Adorno/Horkheimer (Indústria Cultural e pseudo-individualização) a Shoshana Zuboff (capitalismo de vigilância): plataformas extraem dados comportamentais para maximizar o tempo de tela, criando a sensação de escolha personalizada enquanto confinam o estudante em bolhas algorítmicas que reforçam opiniões extremas.",
     "wrongReasons": [
       "",
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O modelo de negócios baseado em engajamento e extração de dados combina pseudo-individualização com confinamento informacional.",
@@ -64600,7 +64769,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_40_soc_frankfurt_habermas"
+    "lessonId": "esp_40_soc_frankfurt_habermas",
+    "deepNote": "Conexão entre **Adorno/Horkheimer** (Indústria Cultural) e **Shoshana Zuboff** (*Capitalismo de Vigilância*): enquanto a Escola de Frankfurt analisou a padronização e a pseudo-individualização nos meios de massa do século XX, **Zuboff** mostra como as plataformas digitais contemporâneas extraem 'superávit comportamental' (dados de cliques, tempo de tela e emoções) para prever e moldar condutas, criando bolhas algorítmicas altamente lucrativas."
   },
   {
     "id": "SOC_V23_120",
@@ -64618,7 +64788,7 @@ window.LIBERATO_QUESTIONS = [
       "Ação racional referente a valores voltada à preservação das tradições comunitárias."
     ],
     "answer": 1,
-    "explanation": "Em Durkheim, rupturas econômicas abruptas desorganizam os referenciais normativos coletivos, produzindo estado de anomia.",
+    "explanation": "Na sociologia de Émile Durkheim, mudanças econômicas abruptas (como o fechamento repentino de uma grande indústria) rompem os laços comunitários e desorganizam as regras morais que regulavam expectativas e condutas, produzindo um estado de **anomia social** (fraqueza ou ausência temporária de regulação normativa).",
     "wrongReasons": [
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Em Durkheim, rupturas econômicas abruptas desorganizam os referenciais normativos coletivos, produzindo estado de anomia.",
       "",
@@ -64702,7 +64872,7 @@ window.LIBERATO_QUESTIONS = [
       "O trabalho como princípio educativo, a pesquisa escolar e a perspectiva CTS na formação técnica integrada."
     ],
     "answer": 4,
-    "explanation": "A atividade integra ciência, tecnologia, sociedade e pesquisa empírica crítica — núcleo da formação politécnica/integrada na EPT.",
+    "explanation": "Ao articular Sociologia, Biologia, Química, legislação ambiental e pesquisa empírica com catadores locais, a atividade concretiza o **trabalho como princípio educativo**, a pesquisa escolar e a abordagem **CTS** (Ciência, Tecnologia e Sociedade), núcleo da formação politécnica e integrada na EPT.",
     "wrongReasons": [
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A atividade integra ciência, tecnologia, sociedade e pesquisa empírica crítica — núcleo da formação politécnica/integrada na EPT.",
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A atividade integra ciência, tecnologia, sociedade e pesquisa empírica crítica — núcleo da formação politécnica/integrada na EPT.",
@@ -64740,7 +64910,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_56_soc_comparacao_desigualdades_direitos"
+    "lessonId": "esp_33_didatica_inclusao_diversidade",
+    "deepNote": "De acordo com a **LBI (Lei nº 13.146/2015)** e o paradigma da educação inclusiva, a escola tem o dever de eliminar barreiras comunicacionais e oferecer recursos de acessibilidade (como intérprete de Libras e atendimento educacional especializado) na rede regular, sendo vedada a recusa de matrícula ou a cobrança de taxas extras."
   },
   {
     "id": "SOC_V23_125",
@@ -64786,7 +64957,7 @@ window.LIBERATO_QUESTIONS = [
       "Adotar o determinismo biológico como explicação primária do abandono escolar."
     ],
     "answer": 2,
-    "explanation": "Em *As Regras do Método Sociológico*, o primeiro passo científico é romper com as prenoções do senso comum.",
+    "explanation": "Em *As Regras do Método Sociológico*, Émile Durkheim estabelece como primeiro imperativo científico **afastar sistematicamente todas as prenoções** — isto é, romper com ideias prévias do senso comum ('falta de vontade') para tratar o fato social com objetividade empírica.",
     "wrongReasons": [
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Em *As Regras do Método Sociológico*, o primeiro passo científico é romper com as prenoções do senso comum.",
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Em *As Regras do Método Sociológico*, o primeiro passo científico é romper com as prenoções do senso comum.",
@@ -64814,7 +64985,7 @@ window.LIBERATO_QUESTIONS = [
       "Solidariedade mecânica própria de comunidades sem divisão funcional de papéis."
     ],
     "answer": 3,
-    "explanation": "Regras escritas, impessoalidade, competência técnica e previsibilidade definem o tipo ideal da burocracia racional-legal.",
+    "explanation": "Na tipologia da dominação legítima de Max Weber, critérios objetivos em edital, correção cega, competência técnica verificável e direito a recurso baseado em norma escrita representam o tipo ideal da **dominação racional-legal** e da burocracia moderna, pautada pela impessoalidade e previsibilidade.",
     "wrongReasons": [
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Regras escritas, impessoalidade, competência técnica e previsibilidade definem o tipo ideal da burocracia racional-legal.",
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Regras escritas, impessoalidade, competência técnica e previsibilidade definem o tipo ideal da burocracia racional-legal.",
@@ -64870,7 +65041,7 @@ window.LIBERATO_QUESTIONS = [
       "Neutralidade pedagógica plena assegurada pelo regimento escolar."
     ],
     "answer": 0,
-    "explanation": "O currículo oculto opera nas atitudes, expectativas e rotinas não escritas que reproduzem desigualdades no ambiente escolar.",
+    "explanation": "Quando o documento oficial promete igualdade de gênero, mas a rotina escolar direciona meninos à liderança técnica e meninas à secretaria, manifesta-se o **currículo oculto**: o conjunto de atitudes, expectativas e práticas não escritas que reproduzem hierarquias sociais no cotidiano da escola.",
     "wrongReasons": [
       "",
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O currículo oculto opera nas atitudes, expectativas e rotinas não escritas que reproduzem desigualdades no ambiente escolar.",
@@ -64908,7 +65079,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_38_soc_marx"
+    "lessonId": "esp_24_soc_j2_p2"
   },
   {
     "id": "SOC_V23_131",
@@ -64926,7 +65097,7 @@ window.LIBERATO_QUESTIONS = [
       "Transição justa orientada à proteção prioritária das comunidades vulneráveis."
     ],
     "answer": 2,
-    "explanation": "A exposição desproporcional de grupos racializados e empobrecidos a passivos ambientais define o racismo ambiental.",
+    "explanation": "Na sociologia ambiental de Henri Acselrad, a concentração sistemática de aterros sanitários, rejeitos tóxicos e indústrias poluentes em bairros periféricos de maioria negra e baixa renda caracteriza **injustiça ambiental** e **racismo ambiental**, revelando que riscos ecológicos são distribuídos de forma desigual segundo classe e raça.",
     "wrongReasons": [
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A exposição desproporcional de grupos racializados e empobrecidos a passivos ambientais define o racismo ambiental.",
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A exposição desproporcional de grupos racializados e empobrecidos a passivos ambientais define o racismo ambiental.",
@@ -64936,7 +65107,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_48_soc_trabalho_uberizacao",
+    "deepNote": "Formulado no debate brasileiro por **Henri Acselrad** e pelos movimentos negros e socioambientais, o conceito de **racismo ambiental** evidencia que riscos ecológicos (aterros, enchentes, poluição industrial, falta de saneamento) não atingem a população de modo aleatório, mas recaem desproporcionalmente sobre territórios negros, indígenas e periféricos."
   },
   {
     "id": "SOC_V23_132",
@@ -64954,7 +65126,7 @@ window.LIBERATO_QUESTIONS = [
       "O ócio criativo livre de pressões econômicas ou psicológicas."
     ],
     "answer": 3,
-    "explanation": "Byung-Chul Han analisa como o imperativo positivo do 'sim, nós podemos' internaliza a coerção e produz burnout e depressão.",
+    "explanation": "Em *Sociedade do Cansaço*, Byung-Chul Han mostra que o sujeito contemporâneo não depende mais apenas de ordens externas disciplinares: movido pelo imperativo positivo do 'sim, nós podemos' e pela busca incessante de performance, internaliza a cobrança, torna-se algoz e vítima de si mesmo e adoece por *burnout* e depressão.",
     "wrongReasons": [
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Byung-Chul Han analisa como o imperativo positivo do 'sim, nós podemos' internaliza a coerção e produz burnout e depressão.",
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Byung-Chul Han analisa como o imperativo positivo do 'sim, nós podemos' internaliza a coerção e produz burnout e depressão.",
@@ -65010,7 +65182,7 @@ window.LIBERATO_QUESTIONS = [
       "Integração policêntrica que reduz o tempo de deslocamento da classe trabalhadora."
     ],
     "answer": 0,
-    "explanation": "A gentrificação (enobrecimento urbano) expulsa populações de menor renda pelo encarecimento do custo de vida e da moradia.",
+    "explanation": "A **gentrificação** (enobrecimento urbano) ocorre quando intervenções urbanísticas e investimentos imobiliários valorizam rapidamente um bairro popular, elevando aluguéis e custo de vida até expulsar os moradores originais para periferias distantes, substituindo o perfil socioeconômico do território.",
     "wrongReasons": [
       "",
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A gentrificação (enobrecimento urbano) expulsa populações de menor renda pelo encarecimento do custo de vida e da moradia.",
@@ -65020,7 +65192,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes"
+    "lessonId": "esp_45_soc_estratificacao_movimentos",
+    "deepNote": "A **gentrificação** (do inglês *gentrification*) ocorre quando investimentos públicos e privados requalificam bairros populares centrais sem mecanismos de proteção habitacional, elevando o valor do solo e dos aluguéis até expulsar as famílias trabalhadoras tradicionais para periferias distantes."
   },
   {
     "id": "SOC_V23_135",
@@ -65038,7 +65211,7 @@ window.LIBERATO_QUESTIONS = [
       "Neutralidade institucional dos processos seletivos privados."
     ],
     "answer": 1,
-    "explanation": "Loïc Wacquant (dialogando com Goffman) analisa a 'estigmatização territorial' como barreira concreta ao emprego e à cidadania.",
+    "explanation": "Dialogando com o conceito de estigma em Erving Goffman, Loïc Wacquant conceitua a **estigmatização territorial** como o descrédito social atribuído a moradores de bairros periféricos pelo simples endereço de residência, gerando discriminação concreta no acesso ao emprego, aos serviços públicos e à cidadania.",
     "wrongReasons": [
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Loïc Wacquant (dialogando com Goffman) analisa a 'estigmatização territorial' como barreira concreta ao emprego e à cidadania.",
       "",
@@ -65048,7 +65221,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes"
+    "lessonId": "esp_45_soc_estratificacao_movimentos",
+    "deepNote": "Inspirado no conceito de estigma de Erving Goffman, **Loïc Wacquant** desenvolveu o conceito de **estigmatização territorial** para mostrar como bairros periféricos marginalizados recebem um rótulo negativo coletivo que acompanha seus moradores no mercado de trabalho, na escola e no contato com a polícia, reforçando a exclusão urbana."
   },
   {
     "id": "SOC_V23_136",
@@ -65066,7 +65240,7 @@ window.LIBERATO_QUESTIONS = [
       "Um fenômeno restrito a famílias sem acesso à escolaridade formal."
     ],
     "answer": 2,
-    "explanation": "Os indicadores do IBGE confirmam continuamente a sobrecarga feminina no trabalho reprodutivo (Hirata, Kergoat, Federici).",
+    "explanation": "A sobrecarga feminina nos afazeres domésticos e cuidados — mesmo quando há jornada remunerada equivalente à dos homens — comprova a persistência da **divisão sexual do trabalho** e da dupla jornada, analisadas por Helena Hirata, Danièle Kergoat e Silvia Federici e confirmadas continuamente pelos indicadores do IBGE.",
     "wrongReasons": [
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Os indicadores do IBGE confirmam continuamente a sobrecarga feminina no trabalho reprodutivo (Hirata, Kergoat, Federici).",
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Os indicadores do IBGE confirmam continuamente a sobrecarga feminina no trabalho reprodutivo (Hirata, Kergoat, Federici).",
@@ -65076,7 +65250,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos"
+    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos",
+    "deepNote": "A dupla jornada feminina comprovada pelas estatísticas do IBGE (mulheres dedicando quase o dobro de horas semanais ao trabalho doméstico e de cuidados mesmo quando trabalham fora em tempo integral) é a expressão empírica direta da **divisão sexual do trabalho**."
   },
   {
     "id": "SOC_V23_137",
@@ -65094,7 +65269,7 @@ window.LIBERATO_QUESTIONS = [
       "Desvincular a educação profissional da análise crítica sobre impactos sociais da tecnologia."
     ],
     "answer": 3,
-    "explanation": "A automação gera desemprego estrutural, demandando formação tecnológica crítica, reconversão e proteção social.",
+    "explanation": "A substituição permanente de postos manuais por robôs e automação caracteriza **desemprego estrutural** (mudança na base técnica da produção, e não apenas crise passageira). Na perspectiva da EPT crítica, o enfrentamento exige requalificação politécnica, proteção social e transição justa.",
     "wrongReasons": [
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A automação gera desemprego estrutural, demandando formação tecnológica crítica, reconversão e proteção social.",
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A automação gera desemprego estrutural, demandando formação tecnológica crítica, reconversão e proteção social.",
@@ -65132,7 +65307,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_56_soc_comparacao_desigualdades_direitos"
+    "lessonId": "esp_35_soc_metodos_pesquisa",
+    "deepNote": "Combinar questionários estatísticos (dados quantitativos de abrangência) com grupos focais ou entrevistas (compreensão qualitativa de sentidos) é um exemplo clássico de **triangulação metodológica**, estratégia que aumenta o rigor e a profundidade da pesquisa escolar em Sociologia."
   },
   {
     "id": "SOC_V23_139",
@@ -65150,7 +65326,7 @@ window.LIBERATO_QUESTIONS = [
       "Ausência de legitimidade democrática por incluir atores fora da burocracia estatal."
     ],
     "answer": 0,
-    "explanation": "Conselhos paritários deliberativos materializam a democracia participativa e deliberativa consagrada pela CF/88.",
+    "explanation": "Conselhos gestores paritários com poder deliberativo e fiscalizador expressam a **democracia participativa e deliberativa** prevista na Constituição de 1988, ampliando a democracia representativa com controle social direto da sociedade civil sobre as políticas públicas.",
     "wrongReasons": [
       "",
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Conselhos paritários deliberativos materializam a democracia participativa e deliberativa consagrada pela CF/88.",
@@ -65160,7 +65336,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_56_soc_comparacao_desigualdades_direitos"
+    "lessonId": "esp_47_soc_estado_democracia"
   },
   {
     "id": "SOC_V23_140",
@@ -65244,7 +65420,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_45_soc_estratificacao_movimentos",
+    "deepNote": "O contraste no tratamento de dois adolescentes que praticam o mesmo ato (pichação) conforme a classe social e o bairro ilustra diretamente a **teoria da rotulação** de Howard Becker: o rótulo de 'criminoso' ou 'irreverente' não decorre apenas da conduta em si, mas da seletividade social de quem aplica a norma."
   },
   {
     "id": "SOC_V23_143",
@@ -65262,7 +65439,7 @@ window.LIBERATO_QUESTIONS = [
       "A fragilidade histórica dos direitos civis (liberdade, segurança e justiça igualitária) mesmo quando direitos políticos e sociais já existem formalmente."
     ],
     "answer": 4,
-    "explanation": "Carvalho aponta que a garantia efetiva dos direitos civis para todos continua sendo o elo mais frágil da cidadania brasileira.",
+    "explanation": "Em *Cidadania no Brasil: o longo caminho*, José Murilo de Carvalho mostra que o Brasil inverteu a sequência clássica descrita por T. H. Marshall: os direitos sociais e políticos avançaram antes da consolidação universal dos **direitos civis** (segurança, integridade física e acesso efetivo à Justiça), que seguem como o elo mais frágil da cidadania brasileira.",
     "wrongReasons": [
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Carvalho aponta que a garantia efetiva dos direitos civis para todos continua sendo o elo mais frágil da cidadania brasileira.",
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Carvalho aponta que a garantia efetiva dos direitos civis para todos continua sendo o elo mais frágil da cidadania brasileira.",
@@ -65272,7 +65449,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes"
+    "lessonId": "esp_47_soc_estado_democracia",
+    "deepNote": "Em *Cidadania no Brasil: o longo caminho*, o historiador **José Murilo de Carvalho** compara o Brasil ao esquema clássico de T. H. Marshall (civis → políticos → sociais). No Brasil, a ordem se inverteu: direitos sociais foram introduzidos sob regimes autoritários (Era Vargas) antes da consolidação efetiva dos **direitos civis** (segurança, justiça igualitária e liberdade contra abusos), que permanecem o elo mais vulnerável da cidadania brasileira."
   },
   {
     "id": "SOC_V23_144",
@@ -65290,7 +65468,7 @@ window.LIBERATO_QUESTIONS = [
       "A superação definitiva da desigualdade salarial entre atividade-meio e atividade-fim."
     ],
     "answer": 0,
-    "explanation": "Graça Druck documenta como a terceirização aprofunda a precarização, a rotatividade e a fragmentação política dos trabalhadores.",
+    "explanation": "Nos estudos de Graça Druck sobre a precarização social do trabalho no Brasil, a terceirização cria trabalhadores de 'segunda classe' no mesmo ambiente laboral — com salários menores, maior rotatividade, maior exposição a acidentes e fragmentação da representação sindical.",
     "wrongReasons": [
       "",
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Graça Druck documenta como a terceirização aprofunda a precarização, a rotatividade e a fragmentação política dos trabalhadores.",
@@ -65300,7 +65478,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos"
+    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos",
+    "deepNote": "A pesquisa de **Graça Druck** documenta empiricamente como trabalhadores terceirizados de limpeza e segurança recebem menos, sofrem mais acidentes e ficam isolados da negociação coletiva dos efetivos — configurando uma 'cidadania laboral de segunda classe'."
   },
   {
     "id": "SOC_V23_145",
@@ -65346,7 +65525,7 @@ window.LIBERATO_QUESTIONS = [
       "Autonomia artesanal do operário sobre o ritmo e a concepção do produto."
     ],
     "answer": 2,
-    "explanation": "Aumento de produtividade mantendo a jornada fixa caracteriza a extração de mais-valia relativa.",
+    "explanation": "Na teoria de Karl Marx, há duas formas clássicas de ampliar a mais-valia: a **absoluta** (prolongamento da jornada de trabalho) e a **relativa** (manutenção da jornada fixa com aumento de produtividade via tecnologia/automação, reduzindo o tempo necessário para reproduzir o valor da força de trabalho). O caso da montadora exemplifica com precisão a **mais-valia relativa**.",
     "wrongReasons": [
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Aumento de produtividade mantendo a jornada fixa caracteriza a extração de mais-valia relativa.",
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Aumento de produtividade mantendo a jornada fixa caracteriza a extração de mais-valia relativa.",
@@ -65384,7 +65563,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_52_soc_comparacao_reproducao_emancipacao"
+    "lessonId": "esp_30_didatica_avaliacao"
   },
   {
     "id": "SOC_V23_148",
@@ -65402,7 +65581,7 @@ window.LIBERATO_QUESTIONS = [
       "A degradação da esfera pública deliberativa pela manipulação estratégica que bloqueia a formação racional da opinião pública."
     ],
     "answer": 4,
-    "explanation": "A manipulação algorítmica e a desinformação substituem o agir comunicativo pelo agir estratégico oculto.",
+    "explanation": "Para Jürgen Habermas, a democracia depende do **agir comunicativo** em uma esfera pública livre de coerção e voltada ao entendimento racional. Redes automatizadas de perfis falsos e desinformação segmentada substituem o debate público pelo **agir estratégico oculto**, degradando a formação democrática da opinião pública.",
     "wrongReasons": [
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A manipulação algorítmica e a desinformação substituem o agir comunicativo pelo agir estratégico oculto.",
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A manipulação algorítmica e a desinformação substituem o agir comunicativo pelo agir estratégico oculto.",
@@ -65440,7 +65619,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes"
+    "lessonId": "esp_43_soc_antropologia_cultura",
+    "deepNote": "Quando um museu municipal dedica 95% de seu acervo às elites imigrantes europeias e apaga a memória indígena e afro-brasileira local, manifesta-se o uso seletivo da **memória coletiva** (Maurice Halbwachs) e do patrimônio cultural como instrumento de poder simbólico e exclusão identitária."
   },
   {
     "id": "SOC_V23_150",
@@ -65468,7 +65648,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos"
+    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos",
+    "deepNote": "Conexão entre **Karl Polanyi** e **Gøsta Esping-Andersen**: Polanyi demonstra que tratar terra, trabalho e dinheiro como **mercadorias fictícias** destrói a coesão social e gera o 'duplo movimento' de proteção; **Esping-Andersen** operacionaliza essa proteção no conceito de **desmercadorização** — a capacidade do Estado de Bem-Estar de garantir direitos sociais (saúde, educação, previdência) independentemente da renda no mercado."
   },
   {
     "id": "SOC_V23_151",
@@ -65496,7 +65677,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_56_soc_comparacao_desigualdades_direitos"
+    "lessonId": "esp_35_soc_metodos_pesquisa",
+    "deepNote": "Publicar relatos sensíveis de adolescentes sem consentimento livre e esclarecido dos responsáveis (e assentimento dos jovens) nem anonimização dos dados viola princípios elementares da **ética em pesquisa** com seres humanos (Resoluções CNS nº 466/2012 e nº 510/2016) e do ECA."
   },
   {
     "id": "SOC_V23_152",
@@ -65514,7 +65696,7 @@ window.LIBERATO_QUESTIONS = [
       "O fim da especialização profissional nas organizações contemporâneas."
     ],
     "answer": 3,
-    "explanation": "Calculabilidade, protocolos impessoais e especialização técnica são traços centrais da racionalização weberiana.",
+    "explanation": "Na sociologia de Max Weber, a substituição de práticas tradicionais por protocolos clínicos padronizados, estatísticas, prontuários eletrônicos e metas mensuráveis expressa o avanço da **racionalização moderna** e da burocratização, orientadas pela calculabilidade técnica e pela impessoalidade.",
     "wrongReasons": [
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Calculabilidade, protocolos impessoais e especialização técnica são traços centrais da racionalização weberiana.",
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Calculabilidade, protocolos impessoais e especialização técnica são traços centrais da racionalização weberiana.",
@@ -65580,7 +65762,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_39_soc_bourdieu"
   },
   {
     "id": "SOC_V23_155",
@@ -65598,7 +65780,7 @@ window.LIBERATO_QUESTIONS = [
       "Um fenômeno exclusivamente demográfico sem relação com a estrutura agrária e fiscal."
     ],
     "answer": 1,
-    "explanation": "Furtado e a CEPAL demonstram que o subdesenvolvimento brasileiro reproduz heterogeneidade estrutural e concentração regional.",
+    "explanation": "À luz de Celso Furtado e da tradição estruturalista da CEPAL, as disparidades persistentes entre regiões metropolitanas e municípios rurais revelam a **heterogeneidade estrutural** do subdesenvolvimento brasileiro — resultado histórico da inserção econômica dependente e da concentração de renda, e não mero atraso temporário.",
     "wrongReasons": [
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Furtado e a CEPAL demonstram que o subdesenvolvimento brasileiro reproduz heterogeneidade estrutural e concentração regional.",
       "",
@@ -65608,7 +65790,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes"
+    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes",
+    "deepNote": "Para **Celso Furtado** e a **CEPAL**, a convivência entre ilhas de alta modernização e amplas regiões sem saneamento ou infraestrutura revela a **heterogeneidade estrutural** típica do subdesenvolvimento dependente."
   },
   {
     "id": "SOC_V23_156",
@@ -65626,7 +65809,7 @@ window.LIBERATO_QUESTIONS = [
       "Substituição do conhecimento científico por improviso sem fundamentação técnica."
     ],
     "answer": 2,
-    "explanation": "A tecnologia social alia rigor técnico, participação coletiva, reaplicabilidade e foco na resolução de problemas sociais reais.",
+    "explanation": "Segundo Renato Dagnino, a **tecnologia social** difere da tecnologia convencional voltada apenas ao lucro por unir rigor técnico, participação comunitária, baixo custo, reaplicabilidade e foco direto na inclusão social e na autonomia dos trabalhadores — caso exato do projeto de irrigação aberta com agricultores familiares.",
     "wrongReasons": [
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A tecnologia social alia rigor técnico, participação coletiva, reaplicabilidade e foco na resolução de problemas sociais reais.",
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A tecnologia social alia rigor técnico, participação coletiva, reaplicabilidade e foco na resolução de problemas sociais reais.",
@@ -65636,7 +65819,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos"
+    "lessonId": "esp_55_soc_comparacao_trabalho_algoritmos",
+    "deepNote": "Para Renato Dagnino, a **Tecnologia Social** é construída com participação ativa da comunidade beneficiada, utilizando conhecimento científico rigoroso aliado a saberes locais, baixo custo e reaplicabilidade — ideal para projetos integradores na Educação Profissional e Tecnológica (EPT)."
   },
   {
     "id": "SOC_V23_157",
@@ -65654,7 +65838,7 @@ window.LIBERATO_QUESTIONS = [
       "Movimento corporativo tradicional restrito a sindicatos industriais."
     ],
     "answer": 3,
-    "explanation": "A organização estudantil (como grêmios e assembleias) é forma legítima de participação política juvenil e exercício da cidadania.",
+    "explanation": "A organização de assembleias abertas, comissões e diálogo com gestores públicos demonstra **protagonismo juvenil** e **ação coletiva democrática**, articulando reivindicações materiais concretas (merenda, laboratórios) com a vivência prática da cidadania na escola.",
     "wrongReasons": [
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A organização estudantil (como grêmios e assembleias) é forma legítima de participação política juvenil e exercício da cidadania.",
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A organização estudantil (como grêmios e assembleias) é forma legítima de participação política juvenil e exercício da cidadania.",
@@ -65682,7 +65866,7 @@ window.LIBERATO_QUESTIONS = [
       "A elevada interdependência funcional típica da solidariedade orgânica nas sociedades com complexa divisão do trabalho."
     ],
     "answer": 4,
-    "explanation": "Na solidariedade orgânica, cada setor desempenha função especializada indispensável ao funcionamento do conjunto social.",
+    "explanation": "Na teoria de Émile Durkheim, sociedades modernas com alta divisão do trabalho funcionam por **solidariedade orgânica**: assim como órgãos de um corpo, os setores produtivos (transporte, saúde, escolas, abastecimento) são especializados e fortemente interdependentes — por isso a paralisação de um setor afeta rapidamente todo o conjunto social.",
     "wrongReasons": [
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Na solidariedade orgânica, cada setor desempenha função especializada indispensável ao funcionamento do conjunto social.",
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Na solidariedade orgânica, cada setor desempenha função especializada indispensável ao funcionamento do conjunto social.",
@@ -65710,7 +65894,7 @@ window.LIBERATO_QUESTIONS = [
       "Desescolarização informal centrada apenas em tutoriais digitais privados."
     ],
     "answer": 0,
-    "explanation": "A escola unitária de Gramsci (e o Ensino Médio Integrado no Brasil) busca superar a cisão entre trabalho intelectual e manual.",
+    "explanation": "A proposta de **escola unitária** em Antonio Gramsci — inspiração direta do Ensino Médio Integrado no Brasil — visa superar a dualidade estrutural da educação (escola acadêmica para as elites vs. adestramento manual para trabalhadores), articulando ciência, cultura e tecnologia para formar cidadãos dirigentes.",
     "wrongReasons": [
       "",
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A escola unitária de Gramsci (e o Ensino Médio Integrado no Brasil) busca superar a cisão entre trabalho intelectual e manual.",
@@ -65738,7 +65922,7 @@ window.LIBERATO_QUESTIONS = [
       "Superação do etnocentrismo pelo livre mercado da moda internacional."
     ],
     "answer": 1,
-    "explanation": "A crítica sociológica distingue intercâmbio intercultural equitativo de apropriação mercantil assimétrica.",
+    "explanation": "A antropologia contemporânea diferencia o intercâmbio intercultural equitativo da **apropriação mercantil assimétrica**: usar grafismos sagrados indígenas em produtos de luxo sem consentimento, crédito ou repartição de benefícios reproduz assimetrias coloniais de poder enquanto nega direitos coletivos ao povo originário.",
     "wrongReasons": [
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. A crítica sociológica distingue intercâmbio intercultural equitativo de apropriação mercantil assimétrica.",
       "",
@@ -65748,7 +65932,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_53_soc_comparacao_racionalidade_cultura"
+    "lessonId": "esp_43_soc_antropologia_cultura",
+    "deepNote": "Na antropologia contemporânea, o uso comercial de grafismos sagrados indígenas por marcas de luxo sem consentimento, autoria nem repartição de benefícios configura **apropriação cultural mercantil e assimétrica**, distinta do intercâmbio intercultural equitativo que pressupõe reconhecimento e direitos coletivos."
   },
   {
     "id": "SOC_V23_161",
@@ -65776,7 +65961,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes"
+    "lessonId": "esp_54_soc_comparacao_brasil_interpretacoes",
+    "deepNote": "O resgate de trabalhadores em condições análogas à escravidão em cadeias exportadoras modernas confirma a análise de **Florestan Fernandes** (articulação entre arcaico e moderno no capitalismo dependente) e **Ruy Mauro Marini** (superexploração da força de trabalho integrada ao mercado mundial)."
   },
   {
     "id": "SOC_V23_162",
@@ -65832,7 +66018,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_56_soc_comparacao_desigualdades_direitos"
+    "lessonId": "esp_35_soc_metodos_pesquisa",
+    "deepNote": "Na leitura crítica de estatísticas criminais, o aumento de boletins de ocorrência após a abertura de uma delegacia especializada ou campanha de acolhimento não indica necessariamente aumento real da violência: frequentemente revela redução da **subnotificação** ('cifra oculta'), pois mais vítimas passam a confiar no registro formal."
   },
   {
     "id": "SOC_V23_164",
@@ -65850,7 +66037,7 @@ window.LIBERATO_QUESTIONS = [
       "Diagnóstico estrutural que articula biografia individual e história coletiva."
     ],
     "answer": 0,
-    "explanation": "Transformar desigualdades estruturais em mérito ou falha individual é mecanismo clássico da ideologia meritocrática.",
+    "explanation": "Sob a lente crítica de Marx, Bourdieu e Jessé Souza, atribuir o sucesso ou fracasso econômico apenas ao 'esforço individual' opera como **ideologia meritocrática**, pois oculta heranças patrimoniais, desigualdades educacionais e tributação regressiva, naturalizando privilégios e culpabilizando os mais vulneráveis.",
     "wrongReasons": [
       "",
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. Transformar desigualdades estruturais em mérito ou falha individual é mecanismo clássico da ideologia meritocrática.",
@@ -65860,7 +66047,8 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_38_soc_marx"
+    "lessonId": "esp_38_soc_marx",
+    "deepNote": "Diálogo crítico entre **Karl Marx**, **Pierre Bourdieu** e **Jessé Souza** sobre a **meritocracia**: em Marx, a ideologia naturaliza desigualdades de classe como se fossem leis naturais; em Bourdieu, a escola converte herança cultural em 'dom individual'; em Jessé Souza, o mito da meritocracia oculta os privilégios de classe transmitidos na família e culpa os grupos vulneráveis ('ralé estrutural') pela própria exclusão."
   },
   {
     "id": "SOC_V23_165",
@@ -65878,7 +66066,7 @@ window.LIBERATO_QUESTIONS = [
       "Aumenta a precisão estatística das projeções de matrícula escolar na rede pública."
     ],
     "answer": 1,
-    "explanation": "O Censo (IBGE) é infraestrutura estatística indispensável para políticas públicas baseadas em evidências e justiça distributiva.",
+    "explanation": "O Censo Demográfico do IBGE fornece a base estatística universal e desagregada (por território, renda, idade, cor/raça e deficiência) indispensável para planejar escolas, hospitais, repasses orçamentários e políticas de igualdade racial; seu atraso ou corte compromete diretamente a justiça distributiva.",
     "wrongReasons": [
       "Incorreta: esta alternativa inverte ou distorce os conceitos centrais analisados no enunciado. O Censo (IBGE) é infraestrutura estatística indispensável para políticas públicas baseadas em evidências e justiça distributiva.",
       "",
@@ -65888,6 +66076,7 @@ window.LIBERATO_QUESTIONS = [
     ],
     "difficulty": 3,
     "baseRating": 1380,
-    "lessonId": "esp_56_soc_comparacao_desigualdades_direitos"
+    "lessonId": "esp_35_soc_metodos_pesquisa",
+    "deepNote": "O **Censo Demográfico (IBGE)** é a única pesquisa de cobertura universal dos domicílios brasileiros. Sem dados censitários atualizados e desagregados por município, renda, idade, cor/raça e deficiência, o poder público perde a base empírica para planejar escolas, unidades de saúde, políticas de cotas e repasses constitucionais."
   }
 ];
